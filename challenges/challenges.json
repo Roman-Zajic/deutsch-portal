@@ -65699,4 +65699,3838 @@
     }
   }
 }
+,
+  {
+    "lesson": {
+      "id": "2026-11-26",
+      "date": "26.11.2026",
+      "day": 45,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Comparatives: Comparing Two Things with -er and als",
+        "pl": "Stopień wyższy przymiotników: porównywanie dwóch rzeczy"
+      },
+      "subtitle": "Komparation: der Komparativ mit -er und als"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>The comparative</h3><p>Use the comparative to compare two things or people. Most adjectives add <strong>-er</strong>: <em>schnell</em> → <em>schneller</em>, <em>groß</em> → <em>größer</em>, <em>billig</em> → <em>billiger</em>. The second thing follows with <strong>als</strong> (than).</p>",
+          "<div class='box rule'><strong>Core rule:</strong> comparative adjective + <strong>als</strong> + the thing you compare with. Example: <em>Berlin ist größer als Leipzig.</em></div>",
+          "<h3>Umlaut in the comparative</h3><p>Many short adjectives with <em>a</em>, <em>o</em> or <em>u</em> add an umlaut: <em>alt → älter, groß → größer, jung → jünger, kurz → kürzer</em>. Not all do: <em>schnell → schneller</em> (no umlaut).</p>",
+          "<table><thead><tr><th>Positive</th><th>Comparative</th><th>Example</th></tr></thead><tbody><tr><td class='de'>schnell</td><td class='de'>schneller</td><td class='de'>Der Zug ist schneller als der Bus.</td></tr><tr><td class='de'>groß</td><td class='de'>größer</td><td class='de'>Das Haus ist größer als die Wohnung.</td></tr><tr><td class='de'>gut</td><td class='de'>besser</td><td class='de'>Der Kaffee ist besser als der Tee.</td></tr><tr><td class='de'>viel</td><td class='de'>mehr</td><td class='de'>Ich habe mehr Zeit als gestern.</td></tr></tbody></table>",
+          "<h3>Irregular comparatives</h3><p>Learn these by heart: <em>gut → besser, viel → mehr, gern → lieber, hoch → höher, nah → näher</em>. <em>Mehr</em> is the comparative of <em>viel</em>, not a general way to form comparatives — do not say <em>mehr schnell</em>.</p>",
+          "<h3>Equal comparison: so … wie</h3><p>For equality, use <strong>so + positive + wie</strong>: <em>Der Film ist so gut wie das Buch.</em> For inequality, use the comparative + <strong>als</strong>: <em>Der Film ist besser als das Buch.</em> Never combine them as <em>als wie</em>.</p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Der Zug ist mehr schnell als der Bus.</p><p>✓ Der Zug ist schneller als der Bus.</p><p>✗ Er ist größer als wie ich.</p><p>✓ Er ist größer als ich.</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> comparative = adjective + <strong>-er</strong>, then <strong>als</strong>. Equality = <strong>so … wie</strong>. If you hear <em>als</em>, the adjective before it must be comparative.</div>"
+        ],
+        "pl": [
+          "<h3>Stopień wyższy</h3><p>Stopnia wyższego używamy, gdy porównujemy dwie rzeczy lub osoby. Większość przymiotników dodaje końcówkę <strong>-er</strong>: <em>schnell</em> → <em>schneller</em>, <em>groß</em> → <em>größer</em>, <em>billig</em> → <em>billiger</em>. Drugi element porównania wprowadza spójnik <strong>als</strong> (niż).</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> przymiotnik w stopniu wyższym + <strong>als</strong> + element, z którym porównujemy. Przykład: <em>Berlin ist größer als Leipzig.</em></div>",
+          "<h3>Umlaut w stopniu wyższym</h3><p>Wiele krótkich przymiotników z <em>a</em>, <em>o</em> lub <em>u</em> dodaje umlaut: <em>alt → älter, groß → größer, jung → jünger, kurz → kürzer</em>. Nie wszystkie: <em>schnell → schneller</em> (bez umlautu).</p>",
+          "<table><thead><tr><th>Stopień równy</th><th>Stopień wyższy</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>schnell</td><td class='de'>schneller</td><td class='de'>Der Zug ist schneller als der Bus.</td></tr><tr><td class='de'>groß</td><td class='de'>größer</td><td class='de'>Das Haus ist größer als die Wohnung.</td></tr><tr><td class='de'>gut</td><td class='de'>besser</td><td class='de'>Der Kaffee ist besser als der Tee.</td></tr><tr><td class='de'>viel</td><td class='de'>mehr</td><td class='de'>Ich habe mehr Zeit als gestern.</td></tr></tbody></table>",
+          "<h3>Formy nieregularne</h3><p>Naucz się ich na pamięć: <em>gut → besser, viel → mehr, gern → lieber, hoch → höher, nah → näher</em>. <em>Mehr</em> to stopień wyższy od <em>viel</em>, a nie ogólny sposób tworzenia stopnia wyższego — nie mów <em>mehr schnell</em>.</p>",
+          "<h3>Porównanie równe: so … wie</h3><p>Gdy coś jest równe, używamy <strong>so + stopień równy + wie</strong>: <em>Der Film ist so gut wie das Buch.</em> Gdy coś jest nierówne, używamy stopnia wyższego + <strong>als</strong>: <em>Der Film ist besser als das Buch.</em> Nigdy nie łącz ich w <em>als wie</em>.</p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Der Zug ist mehr schnell als der Bus.</p><p>✓ Der Zug ist schneller als der Bus.</p><p>✗ Er ist größer als wie ich.</p><p>✓ Er ist größer als ich.</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> stopień wyższy = przymiotnik + <strong>-er</strong>, potem <strong>als</strong>. Równość = <strong>so … wie</strong>. Jeśli słyszysz <em>als</em>, przymiotnik przed nim musi być w stopniu wyższym.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Berlin ist **größer** als Leipzig.",
+        "en": "Berlin is bigger than Leipzig.",
+        "pl": "Berlin jest większy niż Lipsk.",
+        "level": "A1"
+      },
+      {
+        "de": "Der Zug ist **schneller** als der Bus.",
+        "en": "The train is faster than the bus.",
+        "pl": "Pociąg jest szybszy niż autobus.",
+        "level": "A1"
+      },
+      {
+        "de": "Der Kaffee hier ist **besser** als zu Hause.",
+        "en": "The coffee here is better than at home.",
+        "pl": "Kawa tutaj jest lepsza niż w domu.",
+        "level": "A1"
+      },
+      {
+        "de": "Heute habe ich **mehr** Zeit als gestern.",
+        "en": "Today I have more time than yesterday.",
+        "pl": "Dziś mam więcej czasu niż wczoraj.",
+        "level": "A2"
+      },
+      {
+        "de": "Das neue Handy ist **teurer** als das alte.",
+        "en": "The new phone is more expensive than the old one.",
+        "pl": "Nowy telefon jest droższy niż stary.",
+        "level": "A2"
+      },
+      {
+        "de": "Meine Schwester ist **jünger** als ich.",
+        "en": "My sister is younger than me.",
+        "pl": "Moja siostra jest młodsza ode mnie.",
+        "level": "A2"
+      },
+      {
+        "de": "Der Film ist **so gut wie** das Buch.",
+        "en": "The film is as good as the book.",
+        "pl": "Film jest tak dobry jak książka.",
+        "level": "B1"
+      },
+      {
+        "de": "Im Winter ist es **kälter** als im Herbst.",
+        "en": "In winter it is colder than in autumn.",
+        "pl": "Zimą jest zimniej niż jesienią.",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "The train is faster than the bus.",
+        "pl": "Pociąg jest szybszy niż autobus.",
+        "de": "Der Zug ist schneller als der Bus.",
+        "level": "A1"
+      },
+      {
+        "en": "My flat is smaller than your house.",
+        "pl": "Moje mieszkanie jest mniejsze niż twój dom.",
+        "de": "Meine Wohnung ist kleiner als dein Haus.",
+        "level": "A1"
+      },
+      {
+        "en": "This book is more interesting than that film.",
+        "pl": "Ta książka jest ciekawsza niż ten film.",
+        "de": "Dieses Buch ist interessanter als dieser Film.",
+        "level": "A2"
+      },
+      {
+        "en": "She is older than her brother.",
+        "pl": "Ona jest starsza od swojego brata.",
+        "de": "Sie ist älter als ihr Bruder.",
+        "level": "A2"
+      },
+      {
+        "en": "Today I have more work than yesterday.",
+        "pl": "Dziś mam więcej pracy niż wczoraj.",
+        "de": "Heute habe ich mehr Arbeit als gestern.",
+        "level": "A2"
+      },
+      {
+        "en": "The coffee here is better than in the office.",
+        "pl": "Kawa tutaj jest lepsza niż w biurze.",
+        "de": "Der Kaffee hier ist besser als im Büro.",
+        "level": "B1"
+      },
+      {
+        "en": "The new bike is lighter than the old one.",
+        "pl": "Nowy rower jest lżejszy niż stary.",
+        "de": "Das neue Fahrrad ist leichter als das alte.",
+        "level": "B1"
+      },
+      {
+        "en": "Leipzig is as beautiful as Dresden.",
+        "pl": "Lipsk jest tak piękny jak Drezno.",
+        "de": "Leipzig ist so schön wie Dresden.",
+        "level": "B1"
+      }
+    ],
+    "listening": {
+      "audioUrl": "",
+      "articles": [
+        {
+          "heading": "Zwei Städte im Vergleich",
+          "text": "Leipzig ist [[kleiner|2]] als Berlin, aber viele Menschen finden Leipzig [[gemütlicher|3]]. Die Mieten sind hier [[niedriger|4]] als in der Hauptstadt, und die Wege zur Arbeit sind [[kürzer|5]]. Berlin ist [[größer|1]] und hat [[mehr|6]] Museen, aber Leipzig ist [[ruhiger|7]] und [[grüner|8]]. Beide Städte sind [[interessant|9]], aber auf eine andere Art."
+        },
+        {
+          "heading": "Ein Test: zwei Fahrräder",
+          "text": "Das neue Fahrrad ist [[leichter|10]] als das alte Modell und fährt [[schneller|11]] auf gerader Strecke. Der [[Preis|12]] ist aber [[höher|13]] als bei der Konkurrenz. Die Bremsen sind [[besser|14]] als früher, und der Sattel ist [[bequemer|15]]. Für lange Touren ist das neue Modell die bessere [[Wahl|16]]."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "größer",
+          "translation": {
+            "en": "bigger",
+            "pl": "większy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of groß, with umlaut.",
+            "pl": "Stopień wyższy od groß, z umlautem."
+          },
+          "examples": [
+            "Berlin ist größer als Leipzig.",
+            "Das Haus ist größer als die Wohnung."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "kleiner",
+          "translation": {
+            "en": "smaller",
+            "pl": "mniejszy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of klein.",
+            "pl": "Stopień wyższy od klein."
+          },
+          "examples": [
+            "Leipzig ist kleiner als Berlin.",
+            "Meine Wohnung ist kleiner als dein Haus."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "gemütlich",
+          "translation": {
+            "en": "cosy, comfortable",
+            "pl": "przytulny, miły"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Describes a pleasant, comfortable atmosphere.",
+            "pl": "Opisuje przyjemną, przytulną atmosferę."
+          },
+          "examples": [
+            "Das Café ist sehr gemütlich.",
+            "Leipzig ist gemütlicher als Berlin."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "niedrig",
+          "translation": {
+            "en": "low",
+            "pl": "niski"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "For prices, numbers and heights; comparative: niedriger.",
+            "pl": "O cenach, liczbach i wysokości; stopień wyższy: niedriger."
+          },
+          "examples": [
+            "Die Mieten sind niedriger als in Berlin.",
+            "Die Preise sind niedrig."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "kürzer",
+          "translation": {
+            "en": "shorter",
+            "pl": "krótszy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of kurz, with umlaut.",
+            "pl": "Stopień wyższy od kurz, z umlautem."
+          },
+          "examples": [
+            "Der Weg ist kürzer als gestern.",
+            "Der Film ist kürzer als das Buch."
+          ]
+        },
+        {
+          "id": 6,
+          "word": "mehr",
+          "translation": {
+            "en": "more",
+            "pl": "więcej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of viel; also used with nouns: mehr Zeit.",
+            "pl": "Stopień wyższy od viel; także z rzeczownikami: mehr Zeit."
+          },
+          "examples": [
+            "Berlin hat mehr Museen.",
+            "Ich habe mehr Zeit als gestern."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "ruhig",
+          "translation": {
+            "en": "quiet, calm",
+            "pl": "spokojny, cichy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: ruhiger.",
+            "pl": "Stopień wyższy: ruhiger."
+          },
+          "examples": [
+            "Leipzig ist ruhiger als Berlin.",
+            "Das Dorf ist ruhig."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "grün",
+          "translation": {
+            "en": "green",
+            "pl": "zielony"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: grüner.",
+            "pl": "Stopień wyższy: grüner."
+          },
+          "examples": [
+            "Der Park ist grüner als der Platz.",
+            "Leipzig ist grüner als Berlin."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "interessant",
+          "translation": {
+            "en": "interesting",
+            "pl": "ciekawy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: interessanter.",
+            "pl": "Stopień wyższy: interessanter."
+          },
+          "examples": [
+            "Das Buch ist interessanter als der Film.",
+            "Beide Städte sind interessant."
+          ]
+        },
+        {
+          "id": 10,
+          "word": "leicht",
+          "translation": {
+            "en": "light, easy",
+            "pl": "lekki, łatwy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: leichter. Do not confuse with leicht = easy.",
+            "pl": "Stopień wyższy: leichter. Nie mylić ze znaczeniem „łatwy”."
+          },
+          "examples": [
+            "Das Fahrrad ist leichter als das alte.",
+            "Die Aufgabe ist leicht."
+          ]
+        },
+        {
+          "id": 11,
+          "word": "schnell",
+          "translation": {
+            "en": "fast",
+            "pl": "szybki"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: schneller, no umlaut.",
+            "pl": "Stopień wyższy: schneller, bez umlautu."
+          },
+          "examples": [
+            "Der Zug ist schneller als der Bus.",
+            "Das Fahrrad fährt schneller als früher."
+          ]
+        },
+        {
+          "id": 12,
+          "word": "der Preis",
+          "translation": {
+            "en": "the price",
+            "pl": "cena"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A1",
+          "plural": "die Preise",
+          "notes": {
+            "en": "Masculine noun; plural die Preise.",
+            "pl": "Rzeczownik rodzaju męskiego; liczba mnoga: die Preise."
+          },
+          "examples": [
+            "Der Preis ist höher als bei der Konkurrenz.",
+            "Der Preis ist fair."
+          ]
+        },
+        {
+          "id": 13,
+          "word": "hoch",
+          "translation": {
+            "en": "high",
+            "pl": "wysoki"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: höher. The -h- drops in the comparative.",
+            "pl": "Stopień wyższy: höher. W stopniu wyższym znika -h-."
+          },
+          "examples": [
+            "Der Preis ist höher als früher.",
+            "Das Haus ist hoch."
+          ]
+        },
+        {
+          "id": 14,
+          "word": "gut",
+          "translation": {
+            "en": "good",
+            "pl": "dobry"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Irregular comparative: besser.",
+            "pl": "Nieregularny stopień wyższy: besser."
+          },
+          "examples": [
+            "Die Bremsen sind besser als früher.",
+            "Der Kaffee ist besser als der Tee."
+          ]
+        },
+        {
+          "id": 15,
+          "word": "bequem",
+          "translation": {
+            "en": "comfortable",
+            "pl": "wygodny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: bequemer.",
+            "pl": "Stopień wyższy: bequemer."
+          },
+          "examples": [
+            "Der Sattel ist bequemer als früher.",
+            "Der Stuhl ist bequem."
+          ]
+        },
+        {
+          "id": 16,
+          "word": "die Wahl",
+          "translation": {
+            "en": "the choice",
+            "pl": "wybór"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "die Wahlen",
+          "notes": {
+            "en": "Feminine noun; 'die bessere Wahl' = the better choice.",
+            "pl": "Rzeczownik rodzaju żeńskiego; „die bessere Wahl” = lepszy wybór."
+          },
+          "examples": [
+            "Das neue Modell ist die bessere Wahl.",
+            "Die Wahl ist schwer."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Ask me, one question at a time, to compare two things in my day — my flat and my office, my old phone and my new phone, the bus and the train. I must answer every time with a full sentence using a comparative adjective and als, for example 'Der Zug ist schneller als der Bus.' If I use 'mehr' with an adjective, or 'als wie', quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Zadawaj mi pojedynczo pytania, w których porównuję dwie rzeczy z mojego dnia — mieszkanie i biuro, stary i nowy telefon, autobus i pociąg. Za każdym razem muszę odpowiedzieć pełnym zdaniem ze stopniem wyższym przymiotnika i spójnikiem als, na przykład „Der Zug ist schneller als der Bus.” Jeśli użyję „mehr” z przymiotnikiem albo „als wie”, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-11-27",
+      "date": "27.11.2026",
+      "day": 46,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Superlatives and Comparison with als and wie",
+        "pl": "Stopień najwyższy i porównania z als i wie"
+      },
+      "subtitle": "Komparation: der Superlativ mit -st-, am … -sten und der/die/das … -ste"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>The superlative</h3><p>Use the superlative to say something is the most of all. There are two main forms. As a predicate, use <strong>am + adjective + -sten</strong>: <em>Dieses Hotel ist am teuersten.</em> Before a noun, use the adjective ending: <em>das teuerste Hotel, der schnellste Zug</em>.</p>",
+          "<div class='box rule'><strong>Core rule:</strong> predicate: <strong>am … -sten</strong> (<em>am besten, am schnellsten</em>). Before a noun: <strong>der/die/das … -ste</strong> with the normal adjective ending (<em>die beste Lösung, das größte Haus</em>).</div>",
+          "<h3>Irregular superlatives</h3><p>Learn these by heart: <em>gut → am besten / der beste, viel → am meisten / die meisten, gern → am liebsten, hoch → am höchsten, nah → am nächsten</em>. <em>Meist-</em> is the superlative of <em>viel</em>, not of <em>mehr</em> in the sense of 'most'.</p>",
+          "<table><thead><tr><th>Positive</th><th>Comparative</th><th>Superlative (predicate)</th></tr></thead><tbody><tr><td class='de'>schnell</td><td class='de'>schneller</td><td class='de'>am schnellsten</td></tr><tr><td class='de'>groß</td><td class='de'>größer</td><td class='de'>am größten</td></tr><tr><td class='de'>gut</td><td class='de'>besser</td><td class='de'>am besten</td></tr><tr><td class='de'>viel</td><td class='de'>mehr</td><td class='de'>am meisten</td></tr></tbody></table>",
+          "<h3>als, wie and so … wie</h3><p>Repeat from yesterday: comparative + <strong>als</strong> (<em>größer als</em>), equality with <strong>so … wie</strong> (<em>so groß wie</em>), and after a superlative often <strong>von allen</strong> or <strong>in …</strong>: <em>Er ist der schnellste Läufer von allen.</em> <em>Das ist das beste Restaurant in der Stadt.</em></p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Das ist der am besten Film.</p><p>✓ Das ist der beste Film.</p><p>✗ Sie ist die am schönste Frau.</p><p>✓ Sie ist die schönste Frau.</p><p>✗ Er ist größer wie ich.</p><p>✓ Er ist größer als ich.</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> <em>am … -sten</em> stands alone at the end of the sentence. Before a noun, drop the <em>am</em> and use the adjective ending: <em>am besten</em> → <em>der beste</em>.</div>"
+        ],
+        "pl": [
+          "<h3>Stopień najwyższy</h3><p>Stopnia najwyższego używamy, gdy coś jest najbardziej ze wszystkich. Są dwie główne formy. W orzeczeniu używamy <strong>am + przymiotnik + -sten</strong>: <em>Dieses Hotel ist am teuersten.</em> Przed rzeczownikiem używamy końcówki przymiotnika: <em>das teuerste Hotel, der schnellste Zug</em>.</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> w orzeczeniu: <strong>am … -sten</strong> (<em>am besten, am schnellsten</em>). Przed rzeczownikiem: <strong>der/die/das … -ste</strong> ze zwykłą końcówką przymiotnika (<em>die beste Lösung, das größte Haus</em>).</div>",
+          "<h3>Formy nieregularne</h3><p>Naucz się ich na pamięć: <em>gut → am besten / der beste, viel → am meisten / die meisten, gern → am liebsten, hoch → am höchsten, nah → am nächsten</em>. <em>Meist-</em> to stopień najwyższy od <em>viel</em>.</p>",
+          "<table><thead><tr><th>Stopień równy</th><th>Stopień wyższy</th><th>Stopień najwyższy (orzeczenie)</th></tr></thead><tbody><tr><td class='de'>schnell</td><td class='de'>schneller</td><td class='de'>am schnellsten</td></tr><tr><td class='de'>groß</td><td class='de'>größer</td><td class='de'>am größten</td></tr><tr><td class='de'>gut</td><td class='de'>besser</td><td class='de'>am besten</td></tr><tr><td class='de'>viel</td><td class='de'>mehr</td><td class='de'>am meisten</td></tr></tbody></table>",
+          "<h3>als, wie i so … wie</h3><p>Powtórka z wczoraj: stopień wyższy + <strong>als</strong> (<em>größer als</em>), równość z <strong>so … wie</strong> (<em>so groß wie</em>), a po stopniu najwyższym często <strong>von allen</strong> lub <strong>in …</strong>: <em>Er ist der schnellste Läufer von allen.</em> <em>Das ist das beste Restaurant in der Stadt.</em></p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Das ist der am besten Film.</p><p>✓ Das ist der beste Film.</p><p>✗ Sie ist die am schönste Frau.</p><p>✓ Sie ist die schönste Frau.</p><p>✗ Er ist größer wie ich.</p><p>✓ Er ist größer als ich.</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> <em>am … -sten</em> stoi samo na końcu zdania. Przed rzeczownikiem odrzucamy <em>am</em> i używamy końcówki przymiotnika: <em>am besten</em> → <em>der beste</em>.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Dieses Hotel ist **am teuersten** in der Stadt.",
+        "en": "This hotel is the most expensive in the city.",
+        "pl": "Ten hotel jest najdroższy w mieście.",
+        "level": "A2"
+      },
+      {
+        "de": "Das ist das **beste** Restaurant hier.",
+        "en": "That is the best restaurant here.",
+        "pl": "To jest najlepsza restauracja tutaj.",
+        "level": "A1"
+      },
+      {
+        "de": "Er ist der **schnellste** Läufer von allen.",
+        "en": "He is the fastest runner of all.",
+        "pl": "On jest najszybszym biegaczem ze wszystkich.",
+        "level": "B1"
+      },
+      {
+        "de": "Ich trinke **am liebsten** Kaffee.",
+        "en": "I like coffee best.",
+        "pl": "Najchętniej piję kawę.",
+        "level": "A2"
+      },
+      {
+        "de": "Der **größte** See in Deutschland ist der Bodensee.",
+        "en": "The largest lake in Germany is Lake Constance.",
+        "pl": "Największym jeziorem w Niemczech jest Jezioro Bodeńskie.",
+        "level": "B1"
+      },
+      {
+        "de": "Sie hat die **meisten** Punkte.",
+        "en": "She has the most points.",
+        "pl": "Ona ma najwięcej punktów.",
+        "level": "A2"
+      },
+      {
+        "de": "Dieses Buch ist **so gut wie** das letzte.",
+        "en": "This book is as good as the last one.",
+        "pl": "Ta książka jest tak dobra jak poprzednia.",
+        "level": "B1"
+      },
+      {
+        "de": "Der Winter ist **am kältesten** im Januar.",
+        "en": "Winter is coldest in January.",
+        "pl": "Zima jest najzimniejsza w styczniu.",
+        "level": "A2"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "This is the best hotel in the city.",
+        "pl": "To jest najlepszy hotel w mieście.",
+        "de": "Das ist das beste Hotel in der Stadt.",
+        "level": "A1"
+      },
+      {
+        "en": "He is the fastest runner of all.",
+        "pl": "On jest najszybszym biegaczem ze wszystkich.",
+        "de": "Er ist der schnellste Läufer von allen.",
+        "level": "B1"
+      },
+      {
+        "en": "I like tea best.",
+        "pl": "Najchętniej piję herbatę.",
+        "de": "Ich trinke am liebsten Tee.",
+        "level": "A2"
+      },
+      {
+        "en": "This film is the most interesting of all.",
+        "pl": "Ten film jest najciekawszy ze wszystkich.",
+        "de": "Dieser Film ist am interessantesten von allen.",
+        "level": "B1"
+      },
+      {
+        "en": "She has the most experience in the team.",
+        "pl": "Ona ma najwięcej doświadczenia w zespole.",
+        "de": "Sie hat die meiste Erfahrung im Team.",
+        "level": "B1"
+      },
+      {
+        "en": "The cheapest ticket is on Monday.",
+        "pl": "Najtańszy bilet jest w poniedziałek.",
+        "de": "Das billigste Ticket gibt es am Montag.",
+        "level": "A2"
+      },
+      {
+        "en": "My brother is taller than me, but my father is the tallest.",
+        "pl": "Mój brat jest wyższy ode mnie, ale mój ojciec jest najwyższy.",
+        "de": "Mein Bruder ist größer als ich, aber mein Vater ist am größten.",
+        "level": "B1"
+      },
+      {
+        "en": "Leipzig is as beautiful as Dresden.",
+        "pl": "Lipsk jest tak piękny jak Drezno.",
+        "de": "Leipzig ist so schön wie Dresden.",
+        "level": "A2"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/C47D4037_2-podcast-2288-80072390.mp3",
+      "articles": [
+        {
+          "heading": "Die besten Cafés der Stadt",
+          "text": "Das Café am Markt ist das [[beliebteste|1]] Café der Stadt. Der Kaffee ist [[am besten|2]], und der Kuchen ist der [[leckerste|3]]. Das Café am Bahnhof ist [[billiger|4]], aber auch [[kleiner|5]]. Am [[schönsten|6]] ist die Terrasse im Sommer. Die [[meisten|7]] Gäste kommen am Wochenende."
+        },
+        {
+          "heading": "Der schnellste Weg zur Arbeit",
+          "text": "Mit dem Fahrrad ist man [[am schnellsten|8]] in der Stadt unterwegs. Der Bus ist [[langsamer|9]] als das Fahrrad, aber [[bequemer|10]]. Zu Fuß ist es [[am langsamsten|11]], aber auch am [[gesündesten|12]]. Der schnellste [[Weg|13]] ist nicht immer der [[beste|14]]."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "beliebt",
+          "translation": {
+            "en": "popular",
+            "pl": "popularny, lubiany"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Superlative: am beliebtesten / der beliebteste.",
+            "pl": "Stopień najwyższy: am beliebtesten / der beliebteste."
+          },
+          "examples": [
+            "Das ist das beliebteste Café.",
+            "Der Film ist sehr beliebt."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "am besten",
+          "translation": {
+            "en": "best (predicate)",
+            "pl": "najlepiej, najlepszy (w orzeczeniu)"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Superlative of gut in predicate position; before a noun use der beste.",
+            "pl": "Stopień najwyższy od gut w orzeczeniu; przed rzeczownikiem: der beste."
+          },
+          "examples": [
+            "Der Kaffee ist am besten.",
+            "Das ist der beste Kaffee."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "lecker",
+          "translation": {
+            "en": "delicious",
+            "pl": "pyszny, smaczny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Superlative: am leckersten.",
+            "pl": "Stopień najwyższy: am leckersten."
+          },
+          "examples": [
+            "Der Kuchen ist am leckersten.",
+            "Das Essen ist lecker."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "billig",
+          "translation": {
+            "en": "cheap",
+            "pl": "tani"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: billiger; superlative: am billigsten.",
+            "pl": "Stopień wyższy: billiger; najwyższy: am billigsten."
+          },
+          "examples": [
+            "Das Café ist billiger.",
+            "Das Ticket ist billig."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "klein",
+          "translation": {
+            "en": "small",
+            "pl": "mały"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Superlative: am kleinsten / der kleinste.",
+            "pl": "Stopień najwyższy: am kleinsten / der kleinste."
+          },
+          "examples": [
+            "Das Café ist kleiner.",
+            "Es ist das kleinste Café."
+          ]
+        },
+        {
+          "id": 6,
+          "word": "schön",
+          "translation": {
+            "en": "beautiful",
+            "pl": "piękny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Superlative: am schönsten.",
+            "pl": "Stopień najwyższy: am schönsten."
+          },
+          "examples": [
+            "Die Terrasse ist am schönsten.",
+            "Das Haus ist schön."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "die meisten",
+          "translation": {
+            "en": "most (people/things)",
+            "pl": "najwięcej, większość"
+          },
+          "partOfSpeech": "Pronoun",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Superlative of viele; plural form.",
+            "pl": "Stopień najwyższy od viele; forma liczby mnogiej."
+          },
+          "examples": [
+            "Die meisten Gäste kommen am Wochenende.",
+            "Die meisten Menschen arbeiten hier."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "am schnellsten",
+          "translation": {
+            "en": "fastest",
+            "pl": "najszybciej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Superlative of schnell in predicate position.",
+            "pl": "Stopień najwyższy od schnell w orzeczeniu."
+          },
+          "examples": [
+            "Mit dem Fahrrad ist man am schnellsten.",
+            "Er läuft am schnellsten."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "langsam",
+          "translation": {
+            "en": "slow",
+            "pl": "powolny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: langsamer; superlative: am langsamsten.",
+            "pl": "Stopień wyższy: langsamer; najwyższy: am langsamsten."
+          },
+          "examples": [
+            "Der Bus ist langsamer.",
+            "Er geht langsam."
+          ]
+        },
+        {
+          "id": 10,
+          "word": "bequem",
+          "translation": {
+            "en": "comfortable",
+            "pl": "wygodny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: bequemer.",
+            "pl": "Stopień wyższy: bequemer."
+          },
+          "examples": [
+            "Der Bus ist bequemer.",
+            "Der Stuhl ist bequem."
+          ]
+        },
+        {
+          "id": 11,
+          "word": "am langsamsten",
+          "translation": {
+            "en": "slowest",
+            "pl": "najwolniej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Superlative of langsam.",
+            "pl": "Stopień najwyższy od langsam."
+          },
+          "examples": [
+            "Zu Fuß ist es am langsamsten.",
+            "Er arbeitet am langsamsten."
+          ]
+        },
+        {
+          "id": 12,
+          "word": "gesund",
+          "translation": {
+            "en": "healthy",
+            "pl": "zdrowy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: gesünder; superlative: am gesündesten, with umlaut.",
+            "pl": "Stopień wyższy: gesünder; najwyższy: am gesündesten, z umlautem."
+          },
+          "examples": [
+            "Zu Fuß ist es am gesündesten.",
+            "Das Essen ist gesund."
+          ]
+        },
+        {
+          "id": 13,
+          "word": "der Weg",
+          "translation": {
+            "en": "the way, road",
+            "pl": "droga, ścieżka"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A1",
+          "plural": "die Wege",
+          "notes": {
+            "en": "Masculine noun; 'der schnellste Weg' = the fastest way.",
+            "pl": "Rzeczownik rodzaju męskiego; „der schnellste Weg” = najszybsza droga."
+          },
+          "examples": [
+            "Der schnellste Weg ist das Fahrrad.",
+            "Der Weg ist lang."
+          ]
+        },
+        {
+          "id": 14,
+          "word": "der beste",
+          "translation": {
+            "en": "the best (masculine)",
+            "pl": "najlepszy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Superlative before a masculine noun; feminine: die beste, neuter: das beste.",
+            "pl": "Stopień najwyższy przed rzeczownikiem męskim; żeński: die beste, nijaki: das beste."
+          },
+          "examples": [
+            "Der beste Weg ist nicht immer der schnellste.",
+            "Das ist der beste Film."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Ask me, one question at a time, about the best and worst things in my day — the best meal, the fastest way to work, the most expensive shop. I must answer every time with a full sentence using a superlative, for example 'Das ist das beste Restaurant in der Stadt.' or 'Mit dem Fahrrad bin ich am schnellsten.' If I say 'der am besten Film' or use 'wie' after a comparative, quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Zadawaj mi pojedynczo pytania o najlepsze i najgorsze rzeczy w moim dniu — najlepszy posiłek, najszybszą drogę do pracy, najdroższy sklep. Za każdym razem muszę odpowiedzieć pełnym zdaniem ze stopniem najwyższym, na przykład „Das ist das beste Restaurant in der Stadt.” albo „Mit dem Fahrrad bin ich am schnellsten.” Jeśli powiem „der am besten Film” albo użyję „wie” po stopniu wyższym, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-11-28",
+      "date": "28.11.2026",
+      "day": 47,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Adverbs and Their Comparison",
+        "pl": "Przysłówki i ich stopniowanie"
+      },
+      "subtitle": "Komparation von Adverbien: oft, gern, gut, viel, bald"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>Adverbs do not change for case</h3><p>Adverbs describe how, when or where something happens, and they never take case endings: <em>Er arbeitet schnell. Sie kommt oft zu spät. Wir wohnen hier.</em> Many adverbs look like adjectives, but they describe the verb, not a noun.</p>",
+          "<div class='box rule'><strong>Core rule:</strong> adverbs of manner and frequency can be compared like adjectives: <em>oft → öfter → am häufigsten, gern → lieber → am liebsten, gut → besser → am besten, viel → mehr → am meisten, bald → eher → am ehesten</em>.</div>",
+          "<h3>Common compared adverbs</h3><p>Learn these forms: <em>oft (often) → öfter → am häufigsten, gern (gladly) → lieber → am liebsten, gut (well) → besser → am besten, viel (much) → mehr → am meisten, früh (early) → früher → am frühesten, spät (late) → später → am spätesten</em>.</p>",
+          "<table><thead><tr><th>Adverb</th><th>Comparative</th><th>Superlative</th></tr></thead><tbody><tr><td class='de'>oft</td><td class='de'>öfter</td><td class='de'>am häufigsten</td></tr><tr><td class='de'>gern</td><td class='de'>lieber</td><td class='de'>am liebsten</td></tr><tr><td class='de'>gut</td><td class='de'>besser</td><td class='de'>am besten</td></tr><tr><td class='de'>viel</td><td class='de'>mehr</td><td class='de'>am meisten</td></tr></tbody></table>",
+          "<h3>Adverb or adjective?</h3><p>Compare: <em>ein schnelles Auto</em> (adjective before a noun, with an ending) vs. <em>Er fährt schnell.</em> (adverb, no ending). <em>Ein gutes Essen</em> vs. <em>Es schmeckt gut.</em> The form is the same; only the position and the ending change.</p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Er arbeitet gutere als ich.</p><p>✓ Er arbeitet besser als ich.</p><p>✗ Ich komme öfters zu spät.</p><p>✓ Ich komme öfter zu spät. (Öfters is colloquial; in standard German use öfter.)</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> adverbs compare with the same irregular forms as adjectives: <em>gut → besser → am besten, gern → lieber → am liebsten</em>. Learn them as one set.</div>"
+        ],
+        "pl": [
+          "<h3>Przysłówki nie odmieniają się przez przypadki</h3><p>Przysłówki opisują, jak, kiedy lub gdzie coś się dzieje, i nigdy nie przyjmują końcówek przypadków: <em>Er arbeitet schnell. Sie kommt oft zu spät. Wir wohnen hier.</em> Wiele przysłówków wygląda jak przymiotniki, ale opisują czasownik, a nie rzeczownik.</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> przysłówki sposobu i częstotliwości stopniujemy jak przymiotniki: <em>oft → öfter → am häufigsten, gern → lieber → am liebsten, gut → besser → am besten, viel → mehr → am meisten, bald → eher → am ehesten</em>.</div>",
+          "<h3>Częste przysłówki stopniowane</h3><p>Naucz się tych form: <em>oft (często) → öfter → am häufigsten, gern (chętnie) → lieber → am liebsten, gut (dobrze) → besser → am besten, viel (dużo) → mehr → am meisten, früh (wcześnie) → früher → am frühesten, spät (późno) → später → am spätesten</em>.</p>",
+          "<table><thead><tr><th>Przysłówek</th><th>Stopień wyższy</th><th>Stopień najwyższy</th></tr></thead><tbody><tr><td class='de'>oft</td><td class='de'>öfter</td><td class='de'>am häufigsten</td></tr><tr><td class='de'>gern</td><td class='de'>lieber</td><td class='de'>am liebsten</td></tr><tr><td class='de'>gut</td><td class='de'>besser</td><td class='de'>am besten</td></tr><tr><td class='de'>viel</td><td class='de'>mehr</td><td class='de'>am meisten</td></tr></tbody></table>",
+          "<h3>Przysłówek czy przymiotnik?</h3><p>Porównaj: <em>ein schnelles Auto</em> (przymiotnik przed rzeczownikiem, z końcówką) i <em>Er fährt schnell.</em> (przysłówek, bez końcówki). <em>Ein gutes Essen</em> i <em>Es schmeckt gut.</em> Forma jest ta sama; zmienia się tylko pozycja i końcówka.</p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Er arbeitet gutere als ich.</p><p>✓ Er arbeitet besser als ich.</p><p>✗ Ich komme öfters zu spät.</p><p>✓ Ich komme öfter zu spät. (Öfters jest potoczne; w standardowym niemieckim używamy öfter.)</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> przysłówki stopniujemy tymi samymi nieregularnymi formami co przymiotniki: <em>gut → besser → am besten, gern → lieber → am liebsten</em>. Naucz się ich jako jednego zestawu.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Ich komme **oft** zu spät, aber er kommt **öfter**.",
+        "en": "I am often late, but he is late more often.",
+        "pl": "Często się spóźniam, ale on spóźnia się częściej.",
+        "level": "A2"
+      },
+      {
+        "de": "Ich trinke **am liebsten** Tee.",
+        "en": "I like tea best.",
+        "pl": "Najchętniej piję herbatę.",
+        "level": "A2"
+      },
+      {
+        "de": "Er arbeitet **besser** als ich.",
+        "en": "He works better than me.",
+        "pl": "On pracuje lepiej ode mnie.",
+        "level": "A2"
+      },
+      {
+        "de": "Sie lernt **am meisten** in der Gruppe.",
+        "en": "She learns the most in the group.",
+        "pl": "Ona uczy się najwięcej w grupie.",
+        "level": "B1"
+      },
+      {
+        "de": "Wir stehen **früher** auf als früher.",
+        "en": "We get up earlier than before.",
+        "pl": "Wstajemy wcześniej niż kiedyś.",
+        "level": "A2"
+      },
+      {
+        "de": "Das Auto fährt **schnell**, aber der Zug fährt **schneller**.",
+        "en": "The car drives fast, but the train drives faster.",
+        "pl": "Samochód jedzie szybko, ale pociąg jedzie szybciej.",
+        "level": "A1"
+      },
+      {
+        "de": "Komm **bald** wieder!",
+        "en": "Come back soon!",
+        "pl": "Wróć wkrótce!",
+        "level": "A1"
+      },
+      {
+        "de": "Am Wochenende schlafe ich **am längsten**.",
+        "en": "At the weekend I sleep the longest.",
+        "pl": "W weekend śpię najdłużej.",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I like tea best.",
+        "pl": "Najchętniej piję herbatę.",
+        "de": "Ich trinke am liebsten Tee.",
+        "level": "A2"
+      },
+      {
+        "en": "He works better than me.",
+        "pl": "On pracuje lepiej ode mnie.",
+        "de": "Er arbeitet besser als ich.",
+        "level": "A2"
+      },
+      {
+        "en": "She comes to the office more often than I do.",
+        "pl": "Ona przychodzi do biura częściej niż ja.",
+        "de": "Sie kommt öfter ins Büro als ich.",
+        "level": "B1"
+      },
+      {
+        "en": "We get up earlier than yesterday.",
+        "pl": "Wstajemy wcześniej niż wczoraj.",
+        "de": "Wir stehen früher auf als gestern.",
+        "level": "A2"
+      },
+      {
+        "en": "He speaks German best in our group.",
+        "pl": "On mówi po niemiecku najlepiej w naszej grupie.",
+        "de": "Er spricht am besten Deutsch in unserer Gruppe.",
+        "level": "B1"
+      },
+      {
+        "en": "The train drives fast.",
+        "pl": "Pociąg jedzie szybko.",
+        "de": "Der Zug fährt schnell.",
+        "level": "A1"
+      },
+      {
+        "en": "I learn most at the weekend.",
+        "pl": "Najwięcej uczę się w weekend.",
+        "de": "Ich lerne am meisten am Wochenende.",
+        "level": "B1"
+      },
+      {
+        "en": "Please come soon.",
+        "pl": "Proszę, przyjdź wkrótce.",
+        "de": "Komm bitte bald.",
+        "level": "A1"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/A95F8DB0_2-podcast-2288-80083725.mp3",
+      "articles": [
+        {
+          "heading": "Wer lernt am besten?",
+          "text": "Anna lernt [[jeden Tag|1]], aber Peter lernt [[öfter|2]] und [[länger|3]]. Anna spricht [[besser|4]] Deutsch, aber Peter schreibt [[schneller|5]]. Am Wochenende lernt Anna [[am liebsten|6]] im Café. Peter lernt [[am meisten|7]] zu Hause. Beide lernen [[gut|8]], aber auf eine andere Art."
+        },
+        {
+          "heading": "Früh oder spät?",
+          "text": "Maria steht [[früh|9]] auf, um [[früher|10]] im Büro zu sein. Tom kommt [[später|11]] und arbeitet [[länger|3]] am Abend. Maria arbeitet [[schneller|12]] am Morgen, Tom arbeitet [[besser|4]] am Abend. Wer arbeitet [[am besten|13]]? Das hängt vom Tag ab."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "jeden Tag",
+          "translation": {
+            "en": "every day",
+            "pl": "codziennie"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Time adverb; no ending.",
+            "pl": "Okolicznik czasu; bez końcówki."
+          },
+          "examples": [
+            "Anna lernt jeden Tag.",
+            "Ich arbeite jeden Tag."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "öfter",
+          "translation": {
+            "en": "more often",
+            "pl": "częściej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of oft.",
+            "pl": "Stopień wyższy od oft."
+          },
+          "examples": [
+            "Peter lernt öfter.",
+            "Ich komme öfter zu spät."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "länger",
+          "translation": {
+            "en": "longer",
+            "pl": "dłużej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of lang / lange, with umlaut.",
+            "pl": "Stopień wyższy od lang / lange, z umlautem."
+          },
+          "examples": [
+            "Peter lernt länger.",
+            "Der Film dauert länger."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "besser",
+          "translation": {
+            "en": "better",
+            "pl": "lepiej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of gut / gut (adverb).",
+            "pl": "Stopień wyższy od gut."
+          },
+          "examples": [
+            "Anna spricht besser Deutsch.",
+            "Er arbeitet besser als ich."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "schneller",
+          "translation": {
+            "en": "faster",
+            "pl": "szybciej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of schnell.",
+            "pl": "Stopień wyższy od schnell."
+          },
+          "examples": [
+            "Peter schreibt schneller.",
+            "Der Zug fährt schneller."
+          ]
+        },
+        {
+          "id": 6,
+          "word": "am liebsten",
+          "translation": {
+            "en": "most gladly, best",
+            "pl": "najchętniej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Superlative of gern.",
+            "pl": "Stopień najwyższy od gern."
+          },
+          "examples": [
+            "Anna lernt am liebsten im Café.",
+            "Ich trinke am liebsten Tee."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "am meisten",
+          "translation": {
+            "en": "the most",
+            "pl": "najwięcej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Superlative of viel / mehr.",
+            "pl": "Stopień najwyższy od viel / mehr."
+          },
+          "examples": [
+            "Peter lernt am meisten zu Hause.",
+            "Ich lerne am meisten am Wochenende."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "gut",
+          "translation": {
+            "en": "well, good",
+            "pl": "dobrze, dobry"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "As an adverb: gut = well, no ending. Comparative: besser.",
+            "pl": "Jako przysłówek: gut = dobrze, bez końcówki. Stopień wyższy: besser."
+          },
+          "examples": [
+            "Beide lernen gut.",
+            "Es schmeckt gut."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "früh",
+          "translation": {
+            "en": "early",
+            "pl": "wcześnie"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: früher.",
+            "pl": "Stopień wyższy: früher."
+          },
+          "examples": [
+            "Maria steht früh auf.",
+            "Ich stehe früh auf."
+          ]
+        },
+        {
+          "id": 10,
+          "word": "früher",
+          "translation": {
+            "en": "earlier",
+            "pl": "wcześniej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of früh.",
+            "pl": "Stopień wyższy od früh."
+          },
+          "examples": [
+            "Maria ist früher im Büro.",
+            "Wir stehen früher auf."
+          ]
+        },
+        {
+          "id": 11,
+          "word": "später",
+          "translation": {
+            "en": "later",
+            "pl": "później"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative of spät.",
+            "pl": "Stopień wyższy od spät."
+          },
+          "examples": [
+            "Tom kommt später.",
+            "Ich komme später."
+          ]
+        },
+        {
+          "id": 12,
+          "word": "schnell",
+          "translation": {
+            "en": "fast, quickly",
+            "pl": "szybko"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Adverb, no ending; comparative: schneller.",
+            "pl": "Przysłówek, bez końcówki; stopień wyższy: schneller."
+          },
+          "examples": [
+            "Maria arbeitet schneller am Morgen.",
+            "Er fährt schnell."
+          ]
+        },
+        {
+          "id": 13,
+          "word": "am besten",
+          "translation": {
+            "en": "best",
+            "pl": "najlepiej"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Superlative of gut.",
+            "pl": "Stopień najwyższy od gut."
+          },
+          "examples": [
+            "Tom arbeitet am besten am Abend.",
+            "Er spricht am besten Deutsch."
+          ]
+        },
+        {
+          "id": 14,
+          "word": "bald",
+          "translation": {
+            "en": "soon",
+            "pl": "wkrótce"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: eher; superlative: am ehesten.",
+            "pl": "Stopień wyższy: eher; najwyższy: am ehesten."
+          },
+          "examples": [
+            "Komm bald wieder!",
+            "Bis bald!"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Ask me, one question at a time, how I do things in my day — when I get up, how often I learn German, what I like best. I must answer every time with a full sentence using a compared adverb, for example 'Ich lerne am liebsten im Café.' or 'Er arbeitet besser als ich.' If I use an adjective ending on an adverb, or say 'gutere', quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Zadawaj mi pojedynczo pytania, jak robię różne rzeczy w ciągu dnia — kiedy wstaję, jak często uczę się niemieckiego, co lubię najbardziej. Za każdym razem muszę odpowiedzieć pełnym zdaniem z przysłówkiem w stopniu wyższym lub najwyższym, na przykład „Ich lerne am liebsten im Café.” albo „Er arbeitet besser als ich.” Jeśli dodam końcówkę przymiotnika do przysłówka albo powiem „gutere”, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-11-29",
+      "date": "29.11.2026",
+      "day": 48,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Participles I and II as Adjectives",
+        "pl": "Imiesłowy Partizip I i II jako przymiotniki"
+      },
+      "subtitle": "Partizip I und II als Adjektiv"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>Partizip I as an adjective</h3><p>Partizip I is formed from the infinitive + <strong>-d</strong>: <em>laufen → laufend, schlafen → schlafend, interessieren → interessierend</em>. As an adjective it describes something happening now: <em>ein laufendes Kind, ein schlafendes Baby, ein interessierendes Buch</em> — actually, <em>interessant</em> is the usual form; use Partizip I for actions in progress.</p>",
+          "<div class='box rule'><strong>Core rule:</strong> Partizip I = infinitive + <strong>-d</strong>, active and ongoing: <em>der lachende Mann, die wartende Frau</em>. Partizip II = past participle, completed or passive: <em>das gekochte Ei, die geschlossene Tür, ein gebrauchtes Auto</em>.</div>",
+          "<h3>Partizip II as an adjective</h3><p>Use the Partizip II form you learned in days 8–9: <em>kochen → gekocht, schließen → geschlossen, schreiben → geschrieben</em>. Before a noun it takes the normal adjective ending: <em>ein gekochtes Ei, die geschlossene Tür, das geschriebene Buch</em>.</p>",
+          "<h3>Partizip I vs. Partizip II</h3><p>Compare: <em>ein weinendes Kind</em> (the child is crying now, active) vs. <em>ein verletztes Kind</em> (the child is hurt, completed/passive). <em>Ein lesender Mann</em> reads now; <em>ein gelesenes Buch</em> has been read.</p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ ein interessierendes Buch (unusual; use <em>ein interessantes Buch</em>)</p><p>✓ ein interessantes Buch</p><p>✗ die geöffnete Tür ist offen (correct, but <em>die offene Tür</em> is more natural for a state)</p><p>✓ die offene Tür</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> Partizip I = <strong>-d</strong>, active, now. Partizip II = the Perfekt form, finished. If you can add <em>gerade</em> (right now), use Partizip I: <em>das gerade spielende Kind</em>.</div>"
+        ],
+        "pl": [
+          "<h3>Partizip I jako przymiotnik</h3><p>Partizip I tworzymy od bezokolicznika + <strong>-d</strong>: <em>laufen → laufend, schlafen → schlafend</em>. Jako przymiotnik opisuje coś, co dzieje się teraz: <em>ein laufendes Kind, ein schlafendes Baby</em>. Dla „ciekawy” zwykłą formą jest <em>interessant</em>, a nie <em>interessierend</em>.</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> Partizip I = bezokolicznik + <strong>-d</strong>, czynny i trwający: <em>der lachende Mann, die wartende Frau</em>. Partizip II = imiesłów czasu przeszłego, dokonany lub bierny: <em>das gekochte Ei, die geschlossene Tür, ein gebrauchtes Auto</em>.</div>",
+          "<h3>Partizip II jako przymiotnik</h3><p>Używamy formy Partizip II z dni 8–9: <em>kochen → gekocht, schließen → geschlossen, schreiben → geschrieben</em>. Przed rzeczownikiem przyjmuje zwykłą końcówkę przymiotnika: <em>ein gekochtes Ei, die geschlossene Tür, das geschriebene Buch</em>.</p>",
+          "<h3>Partizip I a Partizip II</h3><p>Porównaj: <em>ein weinendes Kind</em> (dziecko płacze teraz, czynne) i <em>ein verletztes Kind</em> (dziecko jest ranne, dokonane/bierne). <em>Ein lesender Mann</em> czyta teraz; <em>ein gelesenes Buch</em> zostało przeczytane.</p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ ein interessierendes Buch (nietypowe; użyj <em>ein interessantes Buch</em>)</p><p>✓ ein interessantes Buch</p><p>✗ die geöffnete Tür ist offen (poprawne, ale <em>die offene Tür</em> jest naturalniejsze dla stanu)</p><p>✓ die offene Tür</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> Partizip I = <strong>-d</strong>, czynny, teraz. Partizip II = forma Perfektu, zakończony. Jeśli możesz dodać <em>gerade</em> (właśnie teraz), użyj Partizip I: <em>das gerade spielende Kind</em>.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Ein **lachendes** Kind spielt im Park.",
+        "en": "A laughing child is playing in the park.",
+        "pl": "Śmiejące się dziecko bawi się w parku.",
+        "level": "A2"
+      },
+      {
+        "de": "Das **gekochte** Ei ist noch warm.",
+        "en": "The boiled egg is still warm.",
+        "pl": "Ugotowane jajko jest jeszcze ciepłe.",
+        "level": "A2"
+      },
+      {
+        "de": "Die **geschlossene** Tür darf man nicht öffnen.",
+        "en": "You must not open the closed door.",
+        "pl": "Nie wolno otwierać zamkniętych drzwi.",
+        "level": "A2"
+      },
+      {
+        "de": "Ein **gebrauchtes** Auto ist billiger.",
+        "en": "A used car is cheaper.",
+        "pl": "Używany samochód jest tańszy.",
+        "level": "B1"
+      },
+      {
+        "de": "Die **wartende** Frau steht am Bahnhof.",
+        "en": "The waiting woman is standing at the station.",
+        "pl": "Czekająca kobieta stoi na dworcu.",
+        "level": "A2"
+      },
+      {
+        "de": "Das **geschriebene** Buch liegt auf dem Tisch.",
+        "en": "The written book is lying on the table.",
+        "pl": "Napisana książka leży na stole.",
+        "level": "B1"
+      },
+      {
+        "de": "Ein **interessantes** Buch, kein interessierendes Buch.",
+        "en": "An interesting book, not an 'interessierendes' book.",
+        "pl": "Ciekawa książka, a nie „interessierendes Buch”.",
+        "level": "B1"
+      },
+      {
+        "de": "Der **verletzte** Mann braucht Hilfe.",
+        "en": "The injured man needs help.",
+        "pl": "Ranny mężczyzna potrzebuje pomocy.",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "A laughing child is playing in the park.",
+        "pl": "Śmiejące się dziecko bawi się w parku.",
+        "de": "Ein lachendes Kind spielt im Park.",
+        "level": "A2"
+      },
+      {
+        "en": "The boiled egg is still warm.",
+        "pl": "Ugotowane jajko jest jeszcze ciepłe.",
+        "de": "Das gekochte Ei ist noch warm.",
+        "level": "A2"
+      },
+      {
+        "en": "A used car is cheaper than a new one.",
+        "pl": "Używany samochód jest tańszy niż nowy.",
+        "de": "Ein gebrauchtes Auto ist billiger als ein neues.",
+        "level": "B1"
+      },
+      {
+        "en": "The waiting woman is standing at the station.",
+        "pl": "Czekająca kobieta stoi na dworcu.",
+        "de": "Die wartende Frau steht am Bahnhof.",
+        "level": "A2"
+      },
+      {
+        "en": "The closed door must not be opened.",
+        "pl": "Nie wolno otwierać zamkniętych drzwi.",
+        "de": "Die geschlossene Tür darf man nicht öffnen.",
+        "level": "B1"
+      },
+      {
+        "en": "The injured man needs help.",
+        "pl": "Ranny mężczyzna potrzebuje pomocy.",
+        "de": "Der verletzte Mann braucht Hilfe.",
+        "level": "B1"
+      },
+      {
+        "en": "An interesting book is lying on the table.",
+        "pl": "Ciekawa książka leży na stole.",
+        "de": "Ein interessantes Buch liegt auf dem Tisch.",
+        "level": "B1"
+      },
+      {
+        "en": "The sleeping baby is quiet.",
+        "pl": "Śpiące dziecko jest ciche.",
+        "de": "Das schlafende Baby ist ruhig.",
+        "level": "A2"
+      }
+    ],
+    "listening": {
+      "audioUrl": "",
+      "articles": [],
+      "vocab": []
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. This is a short Sunday lesson with no news audio. Ask me, one question at a time, to describe people and things around me using Partizip I and Partizip II as adjectives — a laughing child, a closed door, a used car. I must answer every time with a full sentence, for example 'Ein lachendes Kind spielt im Park.' If I use Partizip I where Partizip II is needed, or the wrong adjective ending, quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. To krótka niedzielna lekcja bez nagrania z wiadomościami. Zadawaj mi pojedynczo pytania, w których opisuję ludzi i rzeczy wokół mnie, używając Partizip I i Partizip II jako przymiotników — śmiejące się dziecko, zamknięte drzwi, używany samochód. Za każdym razem muszę odpowiedzieć pełnym zdaniem, na przykład „Ein lachendes Kind spielt im Park.” Jeśli użyję Partizip I tam, gdzie potrzebne jest Partizip II, albo złej końcówki przymiotnika, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-11-30",
+      "date": "30.11.2026",
+      "day": 49,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Relative Clauses with was, wo, wohin and wann",
+        "pl": "Zdania względne z was, wo, wohin i wann"
+      },
+      "subtitle": "Relativsätze mit was, wo, wohin, wann"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>was, not der/die/das</h3><p>After <em>alles, etwas, nichts, vieles</em> and after a whole clause, use <strong>was</strong>, not <em>der/die/das</em>: <em>Alles, was ich weiß, ist neu. Das ist das Beste, was ich je gesehen habe.</em> After a superlative with <em>das</em>, also use <em>was</em>: <em>das Schönste, was es gibt</em>.</p>",
+          "<div class='box rule'><strong>Core rule:</strong> <strong>was</strong> after <em>alles / etwas / nichts / das + superlative</em> and after a whole sentence. <strong>Wo</strong> = place where, <strong>wohin</strong> = place to, <strong>wann</strong> = time when. The verb goes to the end in all of them.</div>",
+          "<h3>wo, wohin, wann</h3><p>Use <em>wo</em> for a place: <em>Das ist die Stadt, wo ich wohne.</em> (Standard German often prefers <em>in der</em>, but <em>wo</em> is common in speech.) Use <em>wohin</em> for direction: <em>Das ist das Land, wohin ich reisen will.</em> Use <em>wann</em> for time: <em>Das war der Tag, wann ich ankam.</em> — careful: standard German prefers <em>an dem</em> for time; <em>wann</em> is common in speech, and in writing use <em>an dem Tag, an dem …</em>.</p>",
+          "<table><thead><tr><th>Word</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td class='de'>was</td><td class='de'>what / that (after alles, etwas, nichts)</td><td class='de'>Alles, was ich weiß.</td></tr><tr><td class='de'>wo</td><td class='de'>where (place)</td><td class='de'>Die Stadt, wo ich wohne.</td></tr><tr><td class='de'>wohin</td><td class='de'>where to</td><td class='de'>Das Land, wohin ich reisen will.</td></tr><tr><td class='de'>wann</td><td class='de'>when (time, spoken)</td><td class='de'>Der Tag, wann ich ankam.</td></tr></tbody></table>",
+          "<h3>Word order</h3><p>As in all relative clauses, the conjugated verb goes to the end: <em>Das ist alles, was ich <strong>weiß</strong>. Das ist die Stadt, wo ich <strong>wohne</strong>.</em></p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Alles, das ich weiß, ist neu.</p><p>✓ Alles, was ich weiß, ist neu.</p><p>✗ Das ist das Beste, das ich je gesehen habe.</p><p>✓ Das ist das Beste, was ich je gesehen habe.</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> if the word before the comma is <em>alles, etwas, nichts</em> or a superlative with <em>das</em>, the next word is <strong>was</strong> — never <em>das</em>.</div>"
+        ],
+        "pl": [
+          "<h3>was, a nie der/die/das</h3><p>Po <em>alles, etwas, nichts, vieles</em> oraz po całym zdaniu używamy <strong>was</strong>, a nie <em>der/die/das</em>: <em>Alles, was ich weiß, ist neu. Das ist das Beste, was ich je gesehen habe.</em> Po stopniu najwyższym z <em>das</em> także używamy <em>was</em>: <em>das Schönste, was es gibt</em>.</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> <strong>was</strong> po <em>alles / etwas / nichts / das + stopień najwyższy</em> oraz po całym zdaniu. <strong>Wo</strong> = miejsce, w którym, <strong>wohin</strong> = miejsce, dokąd, <strong>wann</strong> = czas, kiedy. Czasownik idzie na koniec we wszystkich tych zdaniach.</div>",
+          "<h3>wo, wohin, wann</h3><p><em>Wo</em> oznacza miejsce: <em>Das ist die Stadt, wo ich wohne.</em> (W standardowym niemieckim często preferuje się <em>in der</em>, ale <em>wo</em> jest częste w mowie.) <em>Wohin</em> oznacza kierunek: <em>Das ist das Land, wohin ich reisen will.</em> <em>Wann</em> oznacza czas: <em>Das war der Tag, wann ich ankam.</em> — uwaga: w standardowym niemieckim dla czasu preferuje się <em>an dem</em>; <em>wann</em> jest częste w mowie, a w piśmie użyj <em>an dem Tag, an dem …</em>.</p>",
+          "<table><thead><tr><th>Słowo</th><th>Znaczenie</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>was</td><td class='de'>co / to, co (po alles, etwas, nichts)</td><td class='de'>Alles, was ich weiß.</td></tr><tr><td class='de'>wo</td><td class='de'>gdzie (miejsce)</td><td class='de'>Die Stadt, wo ich wohne.</td></tr><tr><td class='de'>wohin</td><td class='de'>dokąd</td><td class='de'>Das Land, wohin ich reisen will.</td></tr><tr><td class='de'>wann</td><td class='de'>kiedy (czas, w mowie)</td><td class='de'>Der Tag, wann ich ankam.</td></tr></tbody></table>",
+          "<h3>Szyk wyrazów</h3><p>Jak we wszystkich zdaniach względnych, czasownik odmieniony idzie na koniec: <em>Das ist alles, was ich <strong>weiß</strong>. Das ist die Stadt, wo ich <strong>wohne</strong>.</em></p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Alles, das ich weiß, ist neu.</p><p>✓ Alles, was ich weiß, ist neu.</p><p>✗ Das ist das Beste, das ich je gesehen habe.</p><p>✓ Das ist das Beste, was ich je gesehen habe.</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> jeśli słowo przed przecinkiem to <em>alles, etwas, nichts</em> lub stopień najwyższy z <em>das</em>, następne słowo to <strong>was</strong> — nigdy <em>das</em>.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Alles, **was** ich weiß, ist neu.",
+        "en": "Everything I know is new.",
+        "pl": "Wszystko, co wiem, jest nowe.",
+        "level": "B1"
+      },
+      {
+        "de": "Das ist das **Beste, was** ich je gesehen habe.",
+        "en": "That is the best thing I have ever seen.",
+        "pl": "To jest najlepsze, co kiedykolwiek widziałem.",
+        "level": "B1"
+      },
+      {
+        "de": "Das ist die Stadt, **wo** ich wohne.",
+        "en": "That is the city where I live.",
+        "pl": "To jest miasto, w którym mieszkam.",
+        "level": "A2"
+      },
+      {
+        "de": "Das ist das Land, **wohin** ich reisen will.",
+        "en": "That is the country I want to travel to.",
+        "pl": "To jest kraj, do którego chcę pojechać.",
+        "level": "B1"
+      },
+      {
+        "de": "Ich habe **nichts, was** ich sagen kann.",
+        "en": "I have nothing I can say.",
+        "pl": "Nie mam nic, co mógłbym powiedzieć.",
+        "level": "B1"
+      },
+      {
+        "de": "Das war der Tag, **an dem** ich ankam.",
+        "en": "That was the day I arrived.",
+        "pl": "To był dzień, w którym przyjechałem.",
+        "level": "B1"
+      },
+      {
+        "de": "Etwas, **was** ich nie vergesse, ist dieser Tag.",
+        "en": "Something I will never forget is this day.",
+        "pl": "Coś, czego nigdy nie zapomnę, to ten dzień.",
+        "level": "B1"
+      },
+      {
+        "de": "Kennst du das Dorf, **wo** meine Oma wohnt?",
+        "en": "Do you know the village where my grandma lives?",
+        "pl": "Znasz wioskę, w której mieszka moja babcia?",
+        "level": "A2"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "Everything I know is new.",
+        "pl": "Wszystko, co wiem, jest nowe.",
+        "de": "Alles, was ich weiß, ist neu.",
+        "level": "B1"
+      },
+      {
+        "en": "That is the best thing I have ever seen.",
+        "pl": "To jest najlepsze, co kiedykolwiek widziałem.",
+        "de": "Das ist das Beste, was ich je gesehen habe.",
+        "level": "B1"
+      },
+      {
+        "en": "That is the city where I live.",
+        "pl": "To jest miasto, w którym mieszkam.",
+        "de": "Das ist die Stadt, wo ich wohne.",
+        "level": "A2"
+      },
+      {
+        "en": "That is the country I want to travel to.",
+        "pl": "To jest kraj, do którego chcę pojechać.",
+        "de": "Das ist das Land, wohin ich reisen will.",
+        "level": "B1"
+      },
+      {
+        "en": "I have nothing I can say.",
+        "pl": "Nie mam nic, co mógłbym powiedzieć.",
+        "de": "Ich habe nichts, was ich sagen kann.",
+        "level": "B1"
+      },
+      {
+        "en": "Do you know the village where my grandma lives?",
+        "pl": "Znasz wioskę, w której mieszka moja babcia?",
+        "de": "Kennst du das Dorf, wo meine Oma wohnt?",
+        "level": "A2"
+      },
+      {
+        "en": "Something I will never forget is this day.",
+        "pl": "Coś, czego nigdy nie zapomnę, to ten dzień.",
+        "de": "Etwas, was ich nie vergesse, ist dieser Tag.",
+        "level": "B1"
+      },
+      {
+        "en": "That was the day I arrived.",
+        "pl": "To był dzień, w którym przyjechałem.",
+        "de": "Das war der Tag, an dem ich ankam.",
+        "level": "B1"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/D4D39EE9_2-podcast-2288-80095175.mp3",
+      "articles": [
+        {
+          "heading": "Alles, was ich brauche",
+          "text": "Alles, [[was|1]] ich für die Reise brauche, ist ein Rucksack und ein Ticket. Das ist das [[Beste|2]], was ich je gekauft habe: ein [[Ticket|3]] nach Berlin. Berlin ist die Stadt, [[wo|4]] ich schon lange wohnen will. Das ist das Land, [[wohin|5]] ich im Sommer reisen will — Deutschland ist groß, aber Berlin ist die Stadt, wo ich mich zu Hause fühle."
+        },
+        {
+          "heading": "Der Ort, wo ich lerne",
+          "text": "Das Café ist der Ort, [[wo|4]] ich am liebsten lerne. Es ist nichts, [[was|1]] mich dort stört. Das ist das [[Beste|2]] an diesem Café: es ist ruhig und das WLAN ist schnell. Kennst du einen Ort, wo du gut lernen kannst? Sag mir, [[wohin|5]] du am Wochenende gehst, wenn du lernen willst."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "was",
+          "translation": {
+            "en": "what, that",
+            "pl": "co, to, co"
+          },
+          "partOfSpeech": "Pronoun",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Relative pronoun after alles, etwas, nichts and superlatives with das.",
+            "pl": "Zaimek względny po alles, etwas, nichts oraz po stopniu najwyższym z das."
+          },
+          "examples": [
+            "Alles, was ich weiß, ist neu.",
+            "Das ist das Beste, was ich je gesehen habe."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "das Beste",
+          "translation": {
+            "en": "the best thing",
+            "pl": "najlepsza rzecz"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Nominalised superlative; takes was, not das, in a relative clause.",
+            "pl": "Zsubstantywizowany stopień najwyższy; w zdaniu względnym przyjmuje was, a nie das."
+          },
+          "examples": [
+            "Das ist das Beste, was ich je gesehen habe.",
+            "Das Beste ist das Ticket."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "das Ticket",
+          "translation": {
+            "en": "the ticket",
+            "pl": "bilet"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A1",
+          "plural": "die Tickets",
+          "notes": {
+            "en": "Neuter noun.",
+            "pl": "Rzeczownik rodzaju nijakiego."
+          },
+          "examples": [
+            "Ich habe ein Ticket nach Berlin.",
+            "Das Ticket ist teuer."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "wo",
+          "translation": {
+            "en": "where",
+            "pl": "gdzie"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Relative adverb for place; verb goes to the end.",
+            "pl": "Przysłówek względny miejsca; czasownik idzie na koniec."
+          },
+          "examples": [
+            "Die Stadt, wo ich wohne.",
+            "Das Café, wo ich lerne."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "wohin",
+          "translation": {
+            "en": "where to",
+            "pl": "dokąd"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Relative adverb for direction.",
+            "pl": "Przysłówek względny kierunku."
+          },
+          "examples": [
+            "Das Land, wohin ich reisen will.",
+            "Wohin gehst du?"
+          ]
+        },
+        {
+          "id": 6,
+          "word": "der Ort",
+          "translation": {
+            "en": "the place",
+            "pl": "miejsce"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A2",
+          "plural": "die Orte",
+          "notes": {
+            "en": "Masculine noun.",
+            "pl": "Rzeczownik rodzaju męskiego."
+          },
+          "examples": [
+            "Das Café ist der Ort, wo ich lerne.",
+            "Der Ort ist ruhig."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "nichts",
+          "translation": {
+            "en": "nothing",
+            "pl": "nic"
+          },
+          "partOfSpeech": "Pronoun",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Takes was in a relative clause: nichts, was …",
+            "pl": "W zdaniu względnym przyjmuje was: nichts, was …"
+          },
+          "examples": [
+            "Es ist nichts, was mich stört.",
+            "Ich habe nichts."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "ruhig",
+          "translation": {
+            "en": "quiet, calm",
+            "pl": "spokojny, cichy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: ruhiger.",
+            "pl": "Stopień wyższy: ruhiger."
+          },
+          "examples": [
+            "Das Café ist ruhig.",
+            "Leipzig ist ruhiger als Berlin."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "lernen",
+          "translation": {
+            "en": "to learn",
+            "pl": "uczyć się"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Regular verb; Partizip II: gelernt.",
+            "pl": "Czasownik regularny; Partizip II: gelernt."
+          },
+          "examples": [
+            "Ich lerne gern im Café.",
+            "Wo lernst du?"
+          ]
+        },
+        {
+          "id": 10,
+          "word": "das WLAN",
+          "translation": {
+            "en": "the Wi-Fi",
+            "pl": "Wi-Fi"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Neuter noun, no plural.",
+            "pl": "Rzeczownik rodzaju nijakiego, bez liczby mnogiej."
+          },
+          "examples": [
+            "Das WLAN ist schnell.",
+            "Das WLAN funktioniert nicht."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Ask me, one question at a time, about places and things in my life using relative clauses with was, wo and wohin — the city where I live, the best thing I have ever seen, the country I want to travel to. I must answer every time with a full sentence, for example 'Das ist die Stadt, wo ich wohne.' If I use 'das' after alles, etwas or nichts, or put the verb in the wrong place, quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Zadawaj mi pojedynczo pytania o miejsca i rzeczy w moim życiu, używając zdań względnych z was, wo i wohin — miasto, w którym mieszkam, najlepsza rzecz, jaką widziałem, kraj, do którego chcę pojechać. Za każdym razem muszę odpowiedzieć pełnym zdaniem, na przykład „Das ist die Stadt, wo ich wohne.” Jeśli użyję „das” po alles, etwas lub nichts albo postawię czasownik w złym miejscu, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-12-01",
+      "date": "01.12.2026",
+      "day": 50,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Object Order: Dative Before Accusative, Pronouns First",
+        "pl": "Szyk dopełnień: celownik przed biernikiem, zaimki pierwsze"
+      },
+      "subtitle": "Objektstellung: Dativ vor Akkusativ"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>Two objects: which comes first?</h3><p>When a sentence has two objects, the neutral order depends on what kind they are. With two nouns, the dative comes first: <em>Ich gebe dem Lehrer das Buch.</em> With pronouns, the order changes — read on.</p>",
+          "<div class='box rule'><strong>Core rule:</strong> noun + noun: <strong>dative before accusative</strong> (<em>Ich gebe dem Lehrer das Buch.</em>). Pronoun + pronoun: <strong>accusative before dative</strong> (<em>Ich gebe es dir.</em>). Mixed: the <strong>pronoun comes first</strong>, whatever its case (<em>Ich gebe es dem Lehrer. Ich gebe dir das Buch.</em>).</div>",
+          "<h3>The full pattern</h3><p>Two nouns: dative first — <em>Ich schenke meiner Mutter Blumen.</em> Two pronouns: accusative first — <em>Ich schenke sie ihr.</em> One pronoun and one noun: the pronoun first — <em>Ich schenke sie meiner Mutter.</em> (accusative pronoun first) and <em>Ich schenke ihr Blumen.</em> (dative pronoun first).</p>",
+          "<table><thead><tr><th>Objects</th><th>Order</th><th>Example</th></tr></thead><tbody><tr><td class='de'>noun + noun</td><td class='de'>Dative before accusative</td><td class='de'>Ich gebe dem Lehrer das Buch.</td></tr><tr><td class='de'>pronoun + pronoun</td><td class='de'>Accusative before dative</td><td class='de'>Ich gebe es dir.</td></tr><tr><td class='de'>pronoun (Acc) + noun (Dat)</td><td class='de'>Pronoun first</td><td class='de'>Ich gebe es dem Lehrer.</td></tr><tr><td class='de'>pronoun (Dat) + noun (Acc)</td><td class='de'>Pronoun first</td><td class='de'>Ich gebe dir das Buch.</td></tr></tbody></table>",
+          "<h3>Why the order matters</h3><p>German case endings usually show who gets what, so the order is flexible in speech, but the standard order above sounds natural and avoids confusion: <em>Ich zeige dem Kind den Hund.</em> vs. <em>Ich zeige ihn dem Kind.</em> Putting the accusative noun first (<em>Ich gebe das Buch dem Lehrer.</em>) is possible, but it emphasises the book — it is not the neutral order.</p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Ich gebe dir es.</p><p>✓ Ich gebe es dir.</p><p>✗ Ich gebe dem Lehrer es.</p><p>✓ Ich gebe es dem Lehrer.</p><p>✗ Ich gebe das Buch dir. (pronoun after a noun)</p><p>✓ Ich gebe dir das Buch.</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> nouns: dative first (<em>dem Lehrer das Buch</em>). Pronouns: short and early — if one object is a pronoun, it goes first; if both are pronouns, the accusative goes first (<em>es dir, ihn mir, sie uns</em>).</div>"
+        ],
+        "pl": [
+          "<h3>Dwa dopełnienia: które pierwsze?</h3><p>Gdy zdanie ma dwa dopełnienia, neutralna kolejność zależy od ich rodzaju. Przy dwóch rzeczownikach celownik stoi pierwszy: <em>Ich gebe dem Lehrer das Buch.</em> Przy zaimkach kolejność się zmienia — czytaj dalej.</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> rzeczownik + rzeczownik: <strong>celownik przed biernikiem</strong> (<em>Ich gebe dem Lehrer das Buch.</em>). Zaimek + zaimek: <strong>biernik przed celownikiem</strong> (<em>Ich gebe es dir.</em>). Mieszane: <strong>zaimek idzie pierwszy</strong>, niezależnie od przypadku (<em>Ich gebe es dem Lehrer. Ich gebe dir das Buch.</em>).</div>",
+          "<h3>Pełny wzór</h3><p>Dwa rzeczowniki: celownik pierwszy — <em>Ich schenke meiner Mutter Blumen.</em> Dwa zaimki: biernik pierwszy — <em>Ich schenke sie ihr.</em> Jeden zaimek i jeden rzeczownik: zaimek pierwszy — <em>Ich schenke sie meiner Mutter.</em> (zaimek w bierniku pierwszy) oraz <em>Ich schenke ihr Blumen.</em> (zaimek w celowniku pierwszy).</p>",
+          "<table><thead><tr><th>Dopełnienia</th><th>Kolejność</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>rzeczownik + rzeczownik</td><td class='de'>celownik przed biernikiem</td><td class='de'>Ich gebe dem Lehrer das Buch.</td></tr><tr><td class='de'>zaimek + zaimek</td><td class='de'>biernik przed celownikiem</td><td class='de'>Ich gebe es dir.</td></tr><tr><td class='de'>zaimek (bier.) + rzeczownik (cel.)</td><td class='de'>zaimek pierwszy</td><td class='de'>Ich gebe es dem Lehrer.</td></tr><tr><td class='de'>zaimek (cel.) + rzeczownik (bier.)</td><td class='de'>zaimek pierwszy</td><td class='de'>Ich gebe dir das Buch.</td></tr></tbody></table>",
+          "<h3>Dlaczego kolejność ma znaczenie</h3><p>Niemieckie końcówki przypadków zwykle pokazują, kto co dostaje, więc szyk w mowie jest elastyczny, ale standardowa kolejność brzmi naturalnie i unika nieporozumień: <em>Ich zeige dem Kind den Hund.</em> i <em>Ich zeige ihn dem Kind.</em> Postawienie rzeczownika w bierniku na pierwszym miejscu (<em>Ich gebe das Buch dem Lehrer.</em>) jest możliwe, ale podkreśla książkę — to nie jest neutralna kolejność.</p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Ich gebe dir es.</p><p>✓ Ich gebe es dir.</p><p>✗ Ich gebe dem Lehrer es.</p><p>✓ Ich gebe es dem Lehrer.</p><p>✗ Ich gebe das Buch dir. (zaimek po rzeczowniku)</p><p>✓ Ich gebe dir das Buch.</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> rzeczowniki: celownik pierwszy (<em>dem Lehrer das Buch</em>). Zaimki: krótkie i wcześnie — jeśli jedno dopełnienie jest zaimkiem, idzie pierwsze; jeśli oba są zaimkami, biernik idzie pierwszy (<em>es dir, ihn mir, sie uns</em>).</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Ich gebe **dem Lehrer das Buch**.",
+        "en": "I give the book to the teacher.",
+        "pl": "Daję książkę nauczycielowi.",
+        "level": "A2"
+      },
+      {
+        "de": "Ich gebe **es dir**.",
+        "en": "I give it to you.",
+        "pl": "Daję ci to.",
+        "level": "A2"
+      },
+      {
+        "de": "Ich gebe **es dem Lehrer**.",
+        "en": "I give it to the teacher.",
+        "pl": "Daję to nauczycielowi.",
+        "level": "B1"
+      },
+      {
+        "de": "Ich zeige **dem Kind den Hund**.",
+        "en": "I show the dog to the child.",
+        "pl": "Pokazuję psa dziecku.",
+        "level": "A2"
+      },
+      {
+        "de": "Ich zeige **ihn dem Kind**.",
+        "en": "I show him (it) to the child.",
+        "pl": "Pokazuję go dziecku.",
+        "level": "B1"
+      },
+      {
+        "de": "Kannst du **mir das Salz** geben?",
+        "en": "Can you give me the salt?",
+        "pl": "Czy możesz podać mi sól?",
+        "level": "A2"
+      },
+      {
+        "de": "Ich schicke **dir den Brief**.",
+        "en": "I send you the letter.",
+        "pl": "Wysyłam ci list.",
+        "level": "A2"
+      },
+      {
+        "de": "Er erklärt **es uns** noch einmal.",
+        "en": "He explains it to us once more.",
+        "pl": "On wyjaśnia nam to jeszcze raz.",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I give the book to the teacher.",
+        "pl": "Daję książkę nauczycielowi.",
+        "de": "Ich gebe dem Lehrer das Buch.",
+        "level": "A2"
+      },
+      {
+        "en": "I give it to you.",
+        "pl": "Daję ci to.",
+        "de": "Ich gebe es dir.",
+        "level": "A2"
+      },
+      {
+        "en": "I give it to the teacher.",
+        "pl": "Daję to nauczycielowi.",
+        "de": "Ich gebe es dem Lehrer.",
+        "level": "B1"
+      },
+      {
+        "en": "I show the dog to the child.",
+        "pl": "Pokazuję psa dziecku.",
+        "de": "Ich zeige dem Kind den Hund.",
+        "level": "A2"
+      },
+      {
+        "en": "Can you give me the salt?",
+        "pl": "Czy możesz podać mi sól?",
+        "de": "Kannst du mir das Salz geben?",
+        "level": "A2"
+      },
+      {
+        "en": "I send you the letter.",
+        "pl": "Wysyłam ci list.",
+        "de": "Ich schicke dir den Brief.",
+        "level": "A2"
+      },
+      {
+        "en": "He explains it to us once more.",
+        "pl": "On wyjaśnia nam to jeszcze raz.",
+        "de": "Er erklärt es uns noch einmal.",
+        "level": "B1"
+      },
+      {
+        "en": "She shows me the photo.",
+        "pl": "Ona pokazuje mi zdjęcie.",
+        "de": "Sie zeigt mir das Foto.",
+        "level": "A2"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/31FE5581_2-podcast-2288-80104450.mp3",
+      "articles": [
+        {
+          "heading": "Ein Geschenk für den Lehrer",
+          "text": "Anna gibt [[dem Lehrer|2]] [[das Buch|1]]. Sie gibt [[es|3]] [[ihm|4]] am Freitag. Der Lehrer gibt [[der Klasse|5]] [[das Buch|1]] und zeigt [[es|3]] [[uns|6]]. Wir geben [[dem Lehrer|2]] einen [[Kuchen|7]] und sagen: Danke!"
+        },
+        {
+          "heading": "Kannst du mir helfen?",
+          "text": "Kannst du [[mir|8]] [[das Salz|9]] geben? Ich gebe [[dir|13]] [[den Teller|10]]. Er gibt [[mir|8]] [[das Wasser|11]] und ich gebe [[es|3]] [[dir|13]]. So helfen wir uns in der Küche."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "das Buch",
+          "translation": {
+            "en": "the book",
+            "pl": "książka"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A1",
+          "plural": "die Bücher",
+          "notes": {
+            "en": "Neuter noun; accusative: das Buch.",
+            "pl": "Rzeczownik rodzaju nijakiego; biernik: das Buch."
+          },
+          "examples": [
+            "Anna gibt dem Lehrer das Buch.",
+            "Das Buch ist interessant."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "der Lehrer",
+          "translation": {
+            "en": "the teacher (male)",
+            "pl": "nauczyciel"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A1",
+          "plural": "die Lehrer",
+          "notes": {
+            "en": "Dative: dem Lehrer.",
+            "pl": "Celownik: dem Lehrer."
+          },
+          "examples": [
+            "Anna gibt das Buch dem Lehrer.",
+            "Der Lehrer ist nett."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "es",
+          "translation": {
+            "en": "it",
+            "pl": "to"
+          },
+          "partOfSpeech": "Pronoun",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Accusative pronoun for neuter nouns; comes before a dative pronoun.",
+            "pl": "Zaimek w bierniku dla rzeczowników nijakich; stoi przed zaimkiem w celowniku."
+          },
+          "examples": [
+            "Ich gebe es dir.",
+            "Ich gebe es dem Lehrer."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "ihm",
+          "translation": {
+            "en": "to him",
+            "pl": "jemu"
+          },
+          "partOfSpeech": "Pronoun",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Dative of er.",
+            "pl": "Celownik od er."
+          },
+          "examples": [
+            "Sie gibt es ihm.",
+            "Ich gebe ihm das Buch."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "die Klasse",
+          "translation": {
+            "en": "the class",
+            "pl": "klasa"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A1",
+          "plural": "die Klassen",
+          "notes": {
+            "en": "Feminine noun; dative: der Klasse.",
+            "pl": "Rzeczownik rodzaju żeńskiego; celownik: der Klasse."
+          },
+          "examples": [
+            "Der Lehrer gibt der Klasse das Buch.",
+            "Die Klasse ist groß."
+          ]
+        },
+        {
+          "id": 6,
+          "word": "uns",
+          "translation": {
+            "en": "us, to us",
+            "pl": "nam, nas"
+          },
+          "partOfSpeech": "Pronoun",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Accusative and dative of wir.",
+            "pl": "Biernik i celownik od wir."
+          },
+          "examples": [
+            "Er zeigt es uns.",
+            "Er erklärt es uns."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "der Kuchen",
+          "translation": {
+            "en": "the cake",
+            "pl": "ciasto"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A1",
+          "plural": "die Kuchen",
+          "notes": {
+            "en": "Masculine noun; accusative: den Kuchen.",
+            "pl": "Rzeczownik rodzaju męskiego; biernik: den Kuchen."
+          },
+          "examples": [
+            "Wir geben dem Lehrer einen Kuchen.",
+            "Der Kuchen ist lecker."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "mir",
+          "translation": {
+            "en": "to me, me",
+            "pl": "mi, mnie"
+          },
+          "partOfSpeech": "Pronoun",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Dative of ich.",
+            "pl": "Celownik od ich."
+          },
+          "examples": [
+            "Kannst du mir das Salz geben?",
+            "Er gibt mir das Wasser."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "das Salz",
+          "translation": {
+            "en": "the salt",
+            "pl": "sól"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Neuter noun, usually no plural.",
+            "pl": "Rzeczownik rodzaju nijakiego, zwykle bez liczby mnogiej."
+          },
+          "examples": [
+            "Kannst du mir das Salz geben?",
+            "Das Salz ist im Schrank."
+          ]
+        },
+        {
+          "id": 10,
+          "word": "der Teller",
+          "translation": {
+            "en": "the plate",
+            "pl": "talerz"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A2",
+          "plural": "die Teller",
+          "notes": {
+            "en": "Masculine noun; accusative: den Teller.",
+            "pl": "Rzeczownik rodzaju męskiego; biernik: den Teller."
+          },
+          "examples": [
+            "Ich gebe dir den Teller.",
+            "Der Teller ist sauber."
+          ]
+        },
+        {
+          "id": 11,
+          "word": "das Wasser",
+          "translation": {
+            "en": "the water",
+            "pl": "woda"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Neuter noun, usually no plural.",
+            "pl": "Rzeczownik rodzaju nijakiego, zwykle bez liczby mnogiej."
+          },
+          "examples": [
+            "Er gibt mir das Wasser.",
+            "Das Wasser ist kalt."
+          ]
+        },
+        {
+          "id": 12,
+          "word": "geben",
+          "translation": {
+            "en": "to give",
+            "pl": "dawać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Strong verb: gibt, gab, hat gegeben; takes accusative and dative objects.",
+            "pl": "Czasownik mocny: gibt, gab, hat gegeben; łączy się z biernikiem i celownikiem."
+          },
+          "examples": [
+            "Ich gebe dir das Buch.",
+            "Kannst du mir das Salz geben?"
+          ]
+        },
+        {
+          "id": 13,
+          "word": "dir",
+          "translation": {
+            "en": "to you",
+            "pl": "tobie, ci"
+          },
+          "partOfSpeech": "Pronoun",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Dative of du.",
+            "pl": "Celownik od du."
+          },
+          "examples": [
+            "Ich gebe dir das Buch.",
+            "Ich gebe dir den Teller."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Ask me, one question at a time, to give or show things to people in my day — a book to my teacher, the salt to my friend, a photo to my mother. I must answer every time with a full sentence with two objects, for example 'Ich gebe dem Lehrer das Buch.' or 'Ich gebe es dir.' If I put the objects in the wrong order, quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Zadawaj mi pojedynczo pytania, w których daję lub pokazuję rzeczy ludziom w moim dniu — książkę nauczycielowi, sól przyjacielowi, zdjęcie mamie. Za każdym razem muszę odpowiedzieć pełnym zdaniem z dwoma dopełnieniami, na przykład „Ich gebe dem Lehrer das Buch.” albo „Ich gebe es dir.” Jeśli ustawię dopełnienia w złej kolejności, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-12-02",
+      "date": "02.12.2026",
+      "day": 51,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Imperative Forms: du, ihr, Sie and wir",
+        "pl": "Tryb rozkazujący: du, ihr, Sie i wir"
+      },
+      "subtitle": "Imperativ: du, ihr, Sie und wir"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>The imperative</h3><p>Use the imperative to give orders, instructions and advice. There is a different form for <em>du</em>, <em>ihr</em>, <em>Sie</em> and <em>wir</em>. The <em>du</em> form is usually the verb stem: <em>kommen → Komm! gehen → Geh! sprechen → Sprich!</em></p>",
+          "<div class='box rule'><strong>Core rule:</strong> <em>du</em>: verb stem, often without -e (<em>Komm! Mach!</em>). <em>ihr</em>: verb + <em>-t</em> (<em>Kommt! Macht!</em>). <em>Sie</em>: infinitive + <em>Sie</em> (<em>Kommen Sie! Machen Sie!</em>). <em>wir</em>: <em>Gehen wir!</em> (a suggestion).</div>",
+          "<h3>Stem-changing verbs</h3><p>Verbs with a vowel change in the <em>du</em> form keep it in the imperative: <em>sprechen → Sprich! essen → Iss! lesen → Lies! geben → Gib! nehmen → Nimm!</em> Verbs with <em>-eln / -ern</em> keep the -e: <em>öffnen → Öffne! arbeiten → Arbeite!</em></p>",
+          "<table><thead><tr><th>Verb</th><th>du</th><th>ihr</th><th>Sie</th></tr></thead><tbody><tr><td class='de'>kommen</td><td class='de'>Komm!</td><td class='de'>Kommt!</td><td class='de'>Kommen Sie!</td></tr><tr><td class='de'>machen</td><td class='de'>Mach!</td><td class='de'>Macht!</td><td class='de'>Machen Sie!</td></tr><tr><td class='de'>sprechen</td><td class='de'>Sprich!</td><td class='de'>Sprecht!</td><td class='de'>Sprechen Sie!</td></tr><tr><td class='de'>sein</td><td class='de'>Sei!</td><td class='de'>Seid!</td><td class='de'>Seien Sie!</td></tr></tbody></table>",
+          "<h3>Separable verbs and bitte</h3><p>With separable verbs, the prefix goes to the end: <em>Steh auf! Macht die Tür zu! Rufen Sie mich an!</em> Soften an order with <em>bitte</em>: <em>Komm bitte her. Machen Sie bitte die Tür zu.</em> A polite request often uses <em>Könnten Sie bitte …?</em> instead of the imperative.</p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Komme hier! (du form: drop the -e)</p><p>✓ Komm hierher!</p><p>✗ Sprichst du langsamer! (do not use the present-tense du form)</p><p>✓ Sprich langsamer!</p><p>✗ Seid Sie bitte ruhig!</p><p>✓ Seien Sie bitte ruhig!</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> <em>du</em> = stem, <em>ihr</em> = stem + <em>-t</em>, <em>Sie</em> = infinitive + <em>Sie</em>. If the du form changes its vowel (<em>sprechen → sprichst</em>), the imperative changes too (<em>Sprich!</em>).</div>"
+        ],
+        "pl": [
+          "<h3>Tryb rozkazujący</h3><p>Trybu rozkazującego używamy do wydawania poleceń, instrukcji i rad. Istnieje inna forma dla <em>du</em>, <em>ihr</em>, <em>Sie</em> i <em>wir</em>. Forma <em>du</em> to zwykle temat czasownika: <em>kommen → Komm! gehen → Geh! sprechen → Sprich!</em></p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> <em>du</em>: temat czasownika, zwykle bez -e (<em>Komm! Mach!</em>). <em>ihr</em>: czasownik + <em>-t</em> (<em>Kommt! Macht!</em>). <em>Sie</em>: bezokolicznik + <em>Sie</em> (<em>Kommen Sie! Machen Sie!</em>). <em>wir</em>: <em>Gehen wir!</em> (propozycja).</div>",
+          "<h3>Czasowniki ze zmianą samogłoski</h3><p>Czasowniki ze zmianą samogłoski w formie <em>du</em> zachowują ją w trybie rozkazującym: <em>sprechen → Sprich! essen → Iss! lesen → Lies! geben → Gib! nehmen → Nimm!</em> Czasowniki na <em>-eln / -ern</em> zachowują -e: <em>öffnen → Öffne! arbeiten → Arbeite!</em></p>",
+          "<table><thead><tr><th>Czasownik</th><th>du</th><th>ihr</th><th>Sie</th></tr></thead><tbody><tr><td class='de'>kommen</td><td class='de'>Komm!</td><td class='de'>Kommt!</td><td class='de'>Kommen Sie!</td></tr><tr><td class='de'>machen</td><td class='de'>Mach!</td><td class='de'>Macht!</td><td class='de'>Machen Sie!</td></tr><tr><td class='de'>sprechen</td><td class='de'>Sprich!</td><td class='de'>Sprecht!</td><td class='de'>Sprechen Sie!</td></tr><tr><td class='de'>sein</td><td class='de'>Sei!</td><td class='de'>Seid!</td><td class='de'>Seien Sie!</td></tr></tbody></table>",
+          "<h3>Czasowniki rozdzielnie złożone i bitte</h3><p>W czasownikach rozdzielnie złożonych przedrostek idzie na koniec: <em>Steh auf! Macht die Tür zu! Rufen Sie mich an!</em> Złagodź polecenie słowem <em>bitte</em>: <em>Komm bitte her. Machen Sie bitte die Tür zu.</em> Grzeczna prośba często używa <em>Könnten Sie bitte …?</em> zamiast trybu rozkazującego.</p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Komme hier! (forma du: odrzucamy -e)</p><p>✓ Komm hierher!</p><p>✗ Sprichst du langsamer! (nie używamy czasu teraźniejszego du)</p><p>✓ Sprich langsamer!</p><p>✗ Seid Sie bitte ruhig!</p><p>✓ Seien Sie bitte ruhig!</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> <em>du</em> = temat, <em>ihr</em> = temat + <em>-t</em>, <em>Sie</em> = bezokolicznik + <em>Sie</em>. Jeśli forma du zmienia samogłoskę (<em>sprechen → sprichst</em>), tryb rozkazujący też się zmienia (<em>Sprich!</em>).</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "**Komm** hierher!",
+        "en": "Come here!",
+        "pl": "Chodź tutaj!",
+        "level": "A1"
+      },
+      {
+        "de": "**Macht** die Tür zu!",
+        "en": "Close the door! (to several people)",
+        "pl": "Zamknijcie drzwi!",
+        "level": "A1"
+      },
+      {
+        "de": "**Kommen Sie** bitte herein!",
+        "en": "Please come in!",
+        "pl": "Proszę wejść!",
+        "level": "A1"
+      },
+      {
+        "de": "**Sprich** langsamer, bitte!",
+        "en": "Speak more slowly, please!",
+        "pl": "Mów wolniej, proszę!",
+        "level": "A2"
+      },
+      {
+        "de": "**Sei** bitte ruhig!",
+        "en": "Please be quiet!",
+        "pl": "Proszę, bądź cicho!",
+        "level": "A1"
+      },
+      {
+        "de": "**Steh** auf und **mach** das Fenster auf!",
+        "en": "Stand up and open the window!",
+        "pl": "Wstań i otwórz okno!",
+        "level": "A2"
+      },
+      {
+        "de": "**Gehen wir** ins Kino!",
+        "en": "Let's go to the cinema!",
+        "pl": "Chodźmy do kina!",
+        "level": "A2"
+      },
+      {
+        "de": "**Rufen Sie** mich bitte an!",
+        "en": "Please call me!",
+        "pl": "Proszę do mnie zadzwonić!",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "Come here!",
+        "pl": "Chodź tutaj!",
+        "de": "Komm hierher!",
+        "level": "A1"
+      },
+      {
+        "en": "Close the door! (to several people)",
+        "pl": "Zamknijcie drzwi!",
+        "de": "Macht die Tür zu!",
+        "level": "A1"
+      },
+      {
+        "en": "Please come in!",
+        "pl": "Proszę wejść!",
+        "de": "Kommen Sie bitte herein!",
+        "level": "A1"
+      },
+      {
+        "en": "Speak more slowly, please!",
+        "pl": "Mów wolniej, proszę!",
+        "de": "Sprich langsamer, bitte!",
+        "level": "A2"
+      },
+      {
+        "en": "Please be quiet!",
+        "pl": "Proszę, bądź cicho!",
+        "de": "Sei bitte ruhig!",
+        "level": "A1"
+      },
+      {
+        "en": "Stand up and open the window!",
+        "pl": "Wstań i otwórz okno!",
+        "de": "Steh auf und mach das Fenster auf!",
+        "level": "A2"
+      },
+      {
+        "en": "Let's go to the cinema!",
+        "pl": "Chodźmy do kina!",
+        "de": "Gehen wir ins Kino!",
+        "level": "A2"
+      },
+      {
+        "en": "Please call me!",
+        "pl": "Proszę do mnie zadzwonić!",
+        "de": "Rufen Sie mich bitte an!",
+        "level": "B1"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/BB322B03_2-podcast-2288-80114873.mp3",
+      "articles": [
+        {
+          "heading": "Anweisungen im Büro",
+          "text": "[[Komm|1]] bitte her und [[mach|2]] die Tür zu! [[Sprich|3]] bitte [[langsamer|4]], ich verstehe dich nicht. [[Sei|5]] bitte [[ruhig|6]] im Meeting und [[hört|7]] gut zu! [[Rufen|8]] Sie mich bitte an, wenn es Fragen gibt."
+        },
+        {
+          "heading": "Ein Rezept: Mach es so",
+          "text": "[[Nimm|9]] zwei Eier und [[iss|10]] erst, wenn alles fertig ist. [[Mach|2]] den Herd an und [[rühr|11]] gut um! [[Seid|5]] bitte [[vorsichtig|12]] mit dem heißen Topf. [[Probiert|13]] das Gericht und sagt mir, wie es schmeckt!"
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "kommen",
+          "translation": {
+            "en": "to come",
+            "pl": "przychodzić"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Imperative du: Komm!",
+            "pl": "Tryb rozkazujący du: Komm!"
+          },
+          "examples": [
+            "Komm hierher!",
+            "Kommen Sie bitte herein!"
+          ]
+        },
+        {
+          "id": 2,
+          "word": "machen",
+          "translation": {
+            "en": "to do, make",
+            "pl": "robić"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Imperative du: Mach!",
+            "pl": "Tryb rozkazujący du: Mach!"
+          },
+          "examples": [
+            "Mach die Tür zu!",
+            "Mach das Fenster auf!"
+          ]
+        },
+        {
+          "id": 3,
+          "word": "sprechen",
+          "translation": {
+            "en": "to speak",
+            "pl": "mówić"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Imperative du: Sprich! (vowel change).",
+            "pl": "Tryb rozkazujący du: Sprich! (zmiana samogłoski)."
+          },
+          "examples": [
+            "Sprich langsamer, bitte!",
+            "Sprechen Sie bitte Deutsch!"
+          ]
+        },
+        {
+          "id": 4,
+          "word": "langsam",
+          "translation": {
+            "en": "slow, slowly",
+            "pl": "powoli"
+          },
+          "partOfSpeech": "Adverb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: langsamer.",
+            "pl": "Stopień wyższy: langsamer."
+          },
+          "examples": [
+            "Sprich langsamer!",
+            "Er geht langsam."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "sein",
+          "translation": {
+            "en": "to be",
+            "pl": "być"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Imperative: Sei! / Seid! / Seien Sie!",
+            "pl": "Tryb rozkazujący: Sei! / Seid! / Seien Sie!"
+          },
+          "examples": [
+            "Sei bitte ruhig!",
+            "Seien Sie bitte ruhig!"
+          ]
+        },
+        {
+          "id": 6,
+          "word": "ruhig",
+          "translation": {
+            "en": "quiet, calm",
+            "pl": "cichy, spokojny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Comparative: ruhiger.",
+            "pl": "Stopień wyższy: ruhiger."
+          },
+          "examples": [
+            "Sei bitte ruhig!",
+            "Das Café ist ruhig."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "hören",
+          "translation": {
+            "en": "to hear, listen",
+            "pl": "słyszeć, słuchać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Imperative ihr: Hört!",
+            "pl": "Tryb rozkazujący ihr: Hört!"
+          },
+          "examples": [
+            "Hört gut zu!",
+            "Ich höre dich nicht."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "anrufen",
+          "translation": {
+            "en": "to call (on the phone)",
+            "pl": "dzwonić"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Separable verb; imperative Sie: Rufen Sie mich an!",
+            "pl": "Czasownik rozdzielnie złożony; tryb rozkazujący Sie: Rufen Sie mich an!"
+          },
+          "examples": [
+            "Rufen Sie mich bitte an!",
+            "Ich rufe dich an."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "nehmen",
+          "translation": {
+            "en": "to take",
+            "pl": "brać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Imperative du: Nimm!",
+            "pl": "Tryb rozkazujący du: Nimm!"
+          },
+          "examples": [
+            "Nimm zwei Eier!",
+            "Ich nehme den Bus."
+          ]
+        },
+        {
+          "id": 10,
+          "word": "essen",
+          "translation": {
+            "en": "to eat",
+            "pl": "jeść"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Imperative du: Iss!",
+            "pl": "Tryb rozkazujący du: Iss!"
+          },
+          "examples": [
+            "Iss erst, wenn alles fertig ist!",
+            "Ich esse gern Pizza."
+          ]
+        },
+        {
+          "id": 11,
+          "word": "rühren",
+          "translation": {
+            "en": "to stir",
+            "pl": "mieszać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Imperative du: Rühr!",
+            "pl": "Tryb rozkazujący du: Rühr!"
+          },
+          "examples": [
+            "Rühr gut um!",
+            "Ich rühre die Suppe um."
+          ]
+        },
+        {
+          "id": 12,
+          "word": "vorsichtig",
+          "translation": {
+            "en": "careful",
+            "pl": "ostrożny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Adverb: vorsichtig = carefully.",
+            "pl": "Jako przysłówek: vorsichtig = ostrożnie."
+          },
+          "examples": [
+            "Seid bitte vorsichtig!",
+            "Er fährt vorsichtig."
+          ]
+        },
+        {
+          "id": 13,
+          "word": "probieren",
+          "translation": {
+            "en": "to try, taste",
+            "pl": "próbować, smakować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Imperative ihr: Probiert!",
+            "pl": "Tryb rozkazujący ihr: Probiert!"
+          },
+          "examples": [
+            "Probiert das Gericht!",
+            "Ich probiere den Kuchen."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Give me, one at a time, small tasks in imperative form — come here, close the door, speak more slowly, call me. I must answer every time with a full sentence in the imperative, for example 'Komm hierher!' or 'Kommen Sie bitte herein!' If I use the present-tense du form, or forget the vowel change in 'Sprich!', quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Dawaj mi pojedynczo małe zadania w trybie rozkazującym — chodź tutaj, zamknij drzwi, mów wolniej, zadzwoń do mnie. Za każdym razem muszę odpowiedzieć pełnym zdaniem w trybie rozkazującym, na przykład „Komm hierher!” albo „Kommen Sie bitte herein!” Jeśli użyję czasu teraźniejszego du albo zapomnę o zmianie samogłoski w „Sprich!”, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-12-03",
+      "date": "03.12.2026",
+      "day": 52,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Passive in the Present and Past",
+        "pl": "Strona bierna w czasie teraźniejszym i przeszłym"
+      },
+      "subtitle": "Passiv in allen Zeiten: Präsens und Präteritum"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>What is the passive?</h3><p>In the passive, the action is more important than the person who does it — or the person is unknown: <em>Das Haus wird gebaut. Der Brief wurde geschrieben.</em> The object of the active sentence becomes the subject of the passive sentence.</p>",
+          "<div class='box rule'><strong>Core rule:</strong> passive = <strong>werden + Partizip II</strong>. Present: <em>Das Haus wird gebaut.</em> Past (Präteritum): <em>Das Haus wurde gebaut.</em> Perfect: <em>Das Haus ist gebaut worden.</em></div>",
+          "<h3>Active vs. passive</h3><p>Active: <em>Die Firma baut das Haus.</em> Passive: <em>Das Haus wird von der Firma gebaut.</em> Use <strong>von</strong> for the person or thing that does the action, and <strong>durch</strong> for the means: <em>Das Haus wurde durch ein Feuer zerstört.</em></p>",
+          "<table><thead><tr><th>Tense</th><th>Passive form</th><th>Example</th></tr></thead><tbody><tr><td class='de'>Präsens</td><td class='de'>wird + Partizip II</td><td class='de'>Das Haus wird gebaut.</td></tr><tr><td class='de'>Präteritum</td><td class='de'>wurde + Partizip II</td><td class='de'>Das Haus wurde gebaut.</td></tr><tr><td class='de'>Perfekt</td><td class='de'>ist + Partizip II + worden</td><td class='de'>Das Haus ist gebaut worden.</td></tr></tbody></table>",
+          "<h3>When to use the passive</h3><p>Use the passive for processes, news and instructions, when the agent is unknown or unimportant: <em>Die Straße wird repariert. Das Buch wurde 1990 geschrieben. Hier wird Deutsch gesprochen.</em> In everyday speech, German often uses <em>man</em> instead: <em>Man repariert die Straße.</em></p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Das Haus wird gebaut werden. (do not add another werden in the present passive)</p><p>✓ Das Haus wird gebaut.</p><p>✗ Das Haus ist gebaut geworden. (Perfect passive uses <em>worden</em>, not <em>geworden</em>)</p><p>✓ Das Haus ist gebaut worden.</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> passive always needs <em>werden</em> (or <em>sein</em> in the Perfect: <em>ist … worden</em>) + Partizip II. If there is no <em>werden</em>, it is not a Vorgangspassiv — see tomorrow's lesson.</div>"
+        ],
+        "pl": [
+          "<h3>Czym jest strona bierna?</h3><p>W stronie biernej czynność jest ważniejsza niż osoba, która ją wykonuje — albo osoba jest nieznana: <em>Das Haus wird gebaut. Der Brief wurde geschrieben.</em> Dopełnienie zdania czynnego staje się podmiotem zdania biernego.</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> strona bierna = <strong>werden + Partizip II</strong>. Czas teraźniejszy: <em>Das Haus wird gebaut.</em> Czas przeszły (Präteritum): <em>Das Haus wurde gebaut.</em> Czas Perfekt: <em>Das Haus ist gebaut worden.</em></div>",
+          "<h3>Strona czynna a bierna</h3><p>Strona czynna: <em>Die Firma baut das Haus.</em> Strona bierna: <em>Das Haus wird von der Firma gebaut.</em> Używamy <strong>von</strong> dla osoby lub rzeczy wykonującej czynność oraz <strong>durch</strong> dla środka: <em>Das Haus wurde durch ein Feuer zerstört.</em></p>",
+          "<table><thead><tr><th>Czas</th><th>Forma bierna</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>Präsens</td><td class='de'>wird + Partizip II</td><td class='de'>Das Haus wird gebaut.</td></tr><tr><td class='de'>Präteritum</td><td class='de'>wurde + Partizip II</td><td class='de'>Das Haus wurde gebaut.</td></tr><tr><td class='de'>Perfekt</td><td class='de'>ist + Partizip II + worden</td><td class='de'>Das Haus ist gebaut worden.</td></tr></tbody></table>",
+          "<h3>Kiedy używać strony biernej</h3><p>Strony biernej używamy w procesach, wiadomościach i instrukcjach, gdy wykonawca jest nieznany lub nieważny: <em>Die Straße wird repariert. Das Buch wurde 1990 geschrieben. Hier wird Deutsch gesprochen.</em> W codziennej mowie niemiecki często używa <em>man</em>: <em>Man repariert die Straße.</em></p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Das Haus wird gebaut werden. (nie dodawaj kolejnego werden w czasie teraźniejszym strony biernej)</p><p>✓ Das Haus wird gebaut.</p><p>✗ Das Haus ist gebaut geworden. (w Perfekcie strony biernej używamy <em>worden</em>, a nie <em>geworden</em>)</p><p>✓ Das Haus ist gebaut worden.</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> strona bierna zawsze potrzebuje <em>werden</em> (lub <em>sein</em> w Perfekcie: <em>ist … worden</em>) + Partizip II. Jeśli nie ma <em>werden</em>, to nie jest Vorgangspassiv — patrz lekcja jutrzejsza.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Das Haus **wird gebaut**.",
+        "en": "The house is being built.",
+        "pl": "Dom jest budowany.",
+        "level": "B1"
+      },
+      {
+        "de": "Das Haus **wurde gebaut**.",
+        "en": "The house was built.",
+        "pl": "Dom został zbudowany.",
+        "level": "B1"
+      },
+      {
+        "de": "Das Haus **ist gebaut worden**.",
+        "en": "The house has been built.",
+        "pl": "Dom został zbudowany (Perfekt).",
+        "level": "B1"
+      },
+      {
+        "de": "Die Straße **wird repariert**.",
+        "en": "The street is being repaired.",
+        "pl": "Ulica jest remontowana.",
+        "level": "A2"
+      },
+      {
+        "de": "Das Buch **wurde 1990 geschrieben**.",
+        "en": "The book was written in 1990.",
+        "pl": "Książka została napisana w 1990 roku.",
+        "level": "B1"
+      },
+      {
+        "de": "Hier **wird Deutsch gesprochen**.",
+        "en": "German is spoken here.",
+        "pl": "Tutaj mówi się po niemiecku.",
+        "level": "A2"
+      },
+      {
+        "de": "Das Haus wird **von der Firma** gebaut.",
+        "en": "The house is being built by the company.",
+        "pl": "Dom jest budowany przez firmę.",
+        "level": "B1"
+      },
+      {
+        "de": "**Man repariert** die Straße.",
+        "en": "They are repairing the street. (lit. One repairs the street.)",
+        "pl": "Remontują ulicę.",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "The house is being built.",
+        "pl": "Dom jest budowany.",
+        "de": "Das Haus wird gebaut.",
+        "level": "B1"
+      },
+      {
+        "en": "The house was built.",
+        "pl": "Dom został zbudowany.",
+        "de": "Das Haus wurde gebaut.",
+        "level": "B1"
+      },
+      {
+        "en": "The street is being repaired.",
+        "pl": "Ulica jest remontowana.",
+        "de": "Die Straße wird repariert.",
+        "level": "A2"
+      },
+      {
+        "en": "The book was written in 1990.",
+        "pl": "Książka została napisana w 1990 roku.",
+        "de": "Das Buch wurde 1990 geschrieben.",
+        "level": "B1"
+      },
+      {
+        "en": "German is spoken here.",
+        "pl": "Tutaj mówi się po niemiecku.",
+        "de": "Hier wird Deutsch gesprochen.",
+        "level": "A2"
+      },
+      {
+        "en": "The house has been built.",
+        "pl": "Dom został zbudowany (Perfekt).",
+        "de": "Das Haus ist gebaut worden.",
+        "level": "B1"
+      },
+      {
+        "en": "The letter was sent yesterday.",
+        "pl": "List został wysłany wczoraj.",
+        "de": "Der Brief wurde gestern geschickt.",
+        "level": "B1"
+      },
+      {
+        "en": "The car is being washed.",
+        "pl": "Samochód jest myty.",
+        "de": "Das Auto wird gewaschen.",
+        "level": "A2"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/E17DA461_2-podcast-2288-80126442.mp3",
+      "articles": [
+        {
+          "heading": "Die neue Brücke wird gebaut",
+          "text": "Die neue Brücke wird [[gebaut|1]]. Sie [[wurde|2]] im Jahr 2024 geplant und [[wird|2]] 2027 fertig sein. Die Straße wird [[repariert|4]] und der Verkehr wird [[umgeleitet|5]]. Die Brücke ist aus [[Stahl|6]] gebaut. Nein — sie wird noch gebaut. Die Arbeiter sagen: Hier [[wird|2]] Tag und Nacht gearbeitet."
+        },
+        {
+          "heading": "Hier wird Deutsch gesprochen",
+          "text": "In diesem Café wird Deutsch [[gesprochen|9]]. Die Speisekarte [[wurde|2]] auf Deutsch und Englisch [[geschrieben|10]]. Das Essen [[wird|2]] jeden Tag frisch [[gekocht|11]]. Die Gäste [[werden|2]] freundlich [[bedient|12]]."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "bauen",
+          "translation": {
+            "en": "to build",
+            "pl": "budować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: gebaut; passive: wird gebaut.",
+            "pl": "Partizip II: gebaut; strona bierna: wird gebaut."
+          },
+          "examples": [
+            "Das Haus wird gebaut.",
+            "Die Firma baut das Haus."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "werden",
+          "translation": {
+            "en": "to become; auxiliary for passive and future",
+            "pl": "stawać się; czasownik posiłkowy strony biernej i czasu przyszłego"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Präteritum: wurde; Partizip II: geworden — but in the passive Perfect use worden.",
+            "pl": "Präteritum: wurde; Partizip II: geworden — ale w Perfekcie strony biernej używamy worden."
+          },
+          "examples": [
+            "Das Haus wurde gebaut.",
+            "Das Haus wird gebaut."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "die Brücke",
+          "translation": {
+            "en": "the bridge",
+            "pl": "most"
+          },
+          "partOfSpeech": "Noun",
+          "level": "A2",
+          "plural": "die Brücken",
+          "notes": {
+            "en": "Feminine noun.",
+            "pl": "Rzeczownik rodzaju żeńskiego."
+          },
+          "examples": [
+            "Die neue Brücke wird gebaut.",
+            "Die Brücke ist lang."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "reparieren",
+          "translation": {
+            "en": "to repair",
+            "pl": "naprawiać, remontować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: repariert.",
+            "pl": "Partizip II: repariert."
+          },
+          "examples": [
+            "Die Straße wird repariert.",
+            "Man repariert die Straße."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "umleiten",
+          "translation": {
+            "en": "to divert (traffic)",
+            "pl": "kierować objazdem"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Separable verb; Partizip II: umgeleitet.",
+            "pl": "Czasownik rozdzielnie złożony; Partizip II: umgeleitet."
+          },
+          "examples": [
+            "Der Verkehr wird umgeleitet.",
+            "Man leitet den Verkehr um."
+          ]
+        },
+        {
+          "id": 6,
+          "word": "der Stahl",
+          "translation": {
+            "en": "the steel",
+            "pl": "stal"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Masculine noun, usually no plural.",
+            "pl": "Rzeczownik rodzaju męskiego, zwykle bez liczby mnogiej."
+          },
+          "examples": [
+            "Die Brücke ist aus Stahl.",
+            "Stahl ist stark."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "worden",
+          "translation": {
+            "en": "been (passive Perfect)",
+            "pl": "został (Perfekt strony biernej)"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Use worden, not geworden, in the passive Perfect: ist gebaut worden.",
+            "pl": "W Perfekcie strony biernej używamy worden, a nie geworden: ist gebaut worden."
+          },
+          "examples": [
+            "Das Haus ist gebaut worden.",
+            "Der Brief ist geschickt worden."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "der Verkehr",
+          "translation": {
+            "en": "the traffic",
+            "pl": "ruch (drogowy)"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Masculine noun, usually no plural.",
+            "pl": "Rzeczownik rodzaju męskiego, zwykle bez liczby mnogiej."
+          },
+          "examples": [
+            "Der Verkehr wird umgeleitet.",
+            "Der Verkehr ist stark."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "sprechen",
+          "translation": {
+            "en": "to speak",
+            "pl": "mówić"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: gesprochen.",
+            "pl": "Partizip II: gesprochen."
+          },
+          "examples": [
+            "Hier wird Deutsch gesprochen.",
+            "Ich spreche Deutsch."
+          ]
+        },
+        {
+          "id": 10,
+          "word": "schreiben",
+          "translation": {
+            "en": "to write",
+            "pl": "pisać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: geschrieben.",
+            "pl": "Partizip II: geschrieben."
+          },
+          "examples": [
+            "Das Buch wurde geschrieben.",
+            "Ich schreibe einen Brief."
+          ]
+        },
+        {
+          "id": 11,
+          "word": "kochen",
+          "translation": {
+            "en": "to cook",
+            "pl": "gotować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: gekocht.",
+            "pl": "Partizip II: gekocht."
+          },
+          "examples": [
+            "Das Essen wird gekocht.",
+            "Ich koche gern."
+          ]
+        },
+        {
+          "id": 12,
+          "word": "bedienen",
+          "translation": {
+            "en": "to serve",
+            "pl": "obsługiwać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: bedient.",
+            "pl": "Partizip II: bedient."
+          },
+          "examples": [
+            "Die Gäste werden bedient.",
+            "Der Kellner bedient uns."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Ask me, one question at a time, about things being built, repaired or cooked in my town — a house, a street, a bridge. I must answer every time with a full sentence in the passive, for example 'Das Haus wird gebaut.' or 'Die Straße wurde repariert.' If I forget werden, or say 'geworden' instead of 'worden', quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Zadawaj mi pojedynczo pytania o rzeczy budowane, remontowane lub gotowane w moim mieście — dom, ulicę, most. Za każdym razem muszę odpowiedzieć pełnym zdaniem w stronie biernej, na przykład „Das Haus wird gebaut.” albo „Die Straße wurde repariert.” Jeśli zapomnę werden albo powiem „geworden” zamiast „worden”, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-12-04",
+      "date": "04.12.2026",
+      "day": 53,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Passive with Modal Verbs",
+        "pl": "Strona bierna z czasownikami modalnymi"
+      },
+      "subtitle": "Passiv mit Modalverben: muss, kann, soll, darf"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>Modal verbs in the passive</h3><p>Combine a modal verb with the passive infinitive <strong>Partizip II + werden</strong>: <em>Das Haus muss gebaut werden. Die Straße kann repariert werden. Das Buch soll gelesen werden.</em> The modal verb is conjugated; the passive infinitive goes to the end.</p>",
+          "<div class='box rule'><strong>Core rule:</strong> conjugated modal + <strong>Partizip II + werden</strong> at the end: <em>Das muss gemacht werden. Das kann nicht geändert werden.</em></div>",
+          "<h3>Present and past</h3><p>Present: <em>Das Haus muss gebaut werden.</em> Past (Präteritum of the modal): <em>Das Haus musste gebaut werden.</em> Perfect: <em>Das Haus hat gebaut werden müssen.</em> — the double infinitive at the end, with the modal in infinitive form, is the hardest part; learn the pattern as a whole.</p>",
+          "<table><thead><tr><th>Tense</th><th>Example</th></tr></thead><tbody><tr><td class='de'>Präsens</td><td class='de'>Das muss gemacht werden.</td></tr><tr><td class='de'>Präteritum</td><td class='de'>Das musste gemacht werden.</td></tr><tr><td class='de'>Perfekt</td><td class='de'>Das hat gemacht werden müssen.</td></tr></tbody></table>",
+          "<h3>Modal verbs and meaning</h3><p><em>müssen</em> = necessity: <em>Die Tür muss geschlossen werden.</em> <em>können</em> = possibility: <em>Das Problem kann gelöst werden.</em> <em>sollen</em> = order / recommendation: <em>Das soll geändert werden.</em> <em>dürfen</em> = permission: <em>Hier darf nicht geraucht werden.</em></p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Das muss gebaut wird. (the infinitive is <em>gebaut werden</em>, not <em>gebaut wird</em>)</p><p>✓ Das muss gebaut werden.</p><p>✗ Das hat gebaut werden musste. (Perfect: the modal is an infinitive, <em>müssen</em>)</p><p>✓ Das hat gebaut werden müssen.</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> the end of the sentence is always <strong>Partizip II + werden</strong> (present/past) or <strong>Partizip II + werden + modal infinitive</strong> (Perfect). Never put a conjugated <em>wird</em> after the modal.</div>"
+        ],
+        "pl": [
+          "<h3>Czasowniki modalne w stronie biernej</h3><p>Łączymy czasownik modalny z bezokolicznikiem biernym <strong>Partizip II + werden</strong>: <em>Das Haus muss gebaut werden. Die Straße kann repariert werden. Das Buch soll gelesen werden.</em> Czasownik modalny odmieniamy; bezokolicznik bierny idzie na koniec.</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> odmieniony czasownik modalny + <strong>Partizip II + werden</strong> na końcu: <em>Das muss gemacht werden. Das kann nicht geändert werden.</em></div>",
+          "<h3>Czas teraźniejszy i przeszły</h3><p>Czas teraźniejszy: <em>Das Haus muss gebaut werden.</em> Czas przeszły (Präteritum czasownika modalnego): <em>Das Haus musste gebaut werden.</em> Perfekt: <em>Das Haus hat gebaut werden müssen.</em> — podwójny bezokolicznik na końcu, z czasownikiem modalnym w bezokoliczniku, to najtrudniejsza część; naucz się wzoru jako całości.</p>",
+          "<table><thead><tr><th>Czas</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>Präsens</td><td class='de'>Das muss gemacht werden.</td></tr><tr><td class='de'>Präteritum</td><td class='de'>Das musste gemacht werden.</td></tr><tr><td class='de'>Perfekt</td><td class='de'>Das hat gemacht werden müssen.</td></tr></tbody></table>",
+          "<h3>Czasowniki modalne i znaczenie</h3><p><em>müssen</em> = konieczność: <em>Die Tür muss geschlossen werden.</em> <em>können</em> = możliwość: <em>Das Problem kann gelöst werden.</em> <em>sollen</em> = polecenie / zalecenie: <em>Das soll geändert werden.</em> <em>dürfen</em> = pozwolenie: <em>Hier darf nicht geraucht werden.</em></p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Das muss gebaut wird. (bezokolicznik to <em>gebaut werden</em>, a nie <em>gebaut wird</em>)</p><p>✓ Das muss gebaut werden.</p><p>✗ Das hat gebaut werden musste. (w Perfekcie czasownik modalny jest bezokolicznikiem: <em>müssen</em>)</p><p>✓ Das hat gebaut werden müssen.</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> koniec zdania to zawsze <strong>Partizip II + werden</strong> (czas teraźniejszy/przeszły) lub <strong>Partizip II + werden + bezokolicznik modalny</strong> (Perfekt). Nigdy nie stawiaj odmienionego <em>wird</em> po czasowniku modalnym.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Das Haus **muss gebaut werden**.",
+        "en": "The house must be built.",
+        "pl": "Dom musi zostać zbudowany.",
+        "level": "B1"
+      },
+      {
+        "de": "Die Straße **kann repariert werden**.",
+        "en": "The street can be repaired.",
+        "pl": "Ulica może zostać wyremontowana.",
+        "level": "B1"
+      },
+      {
+        "de": "Das Problem **kann gelöst werden**.",
+        "en": "The problem can be solved.",
+        "pl": "Problem może zostać rozwiązany.",
+        "level": "B1"
+      },
+      {
+        "de": "Die Tür **muss geschlossen werden**.",
+        "en": "The door must be closed.",
+        "pl": "Drzwi muszą zostać zamknięte.",
+        "level": "A2"
+      },
+      {
+        "de": "Hier **darf nicht geraucht werden**.",
+        "en": "Smoking is not allowed here.",
+        "pl": "Tutaj nie wolno palić.",
+        "level": "B1"
+      },
+      {
+        "de": "Das **soll geändert werden**.",
+        "en": "That should be changed.",
+        "pl": "To powinno zostać zmienione.",
+        "level": "B1"
+      },
+      {
+        "de": "Das Haus **musste gebaut werden**.",
+        "en": "The house had to be built.",
+        "pl": "Dom musiał zostać zbudowany.",
+        "level": "B1"
+      },
+      {
+        "de": "Das **hat gemacht werden müssen**.",
+        "en": "That had to be done.",
+        "pl": "To musiało zostać zrobione.",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "The house must be built.",
+        "pl": "Dom musi zostać zbudowany.",
+        "de": "Das Haus muss gebaut werden.",
+        "level": "B1"
+      },
+      {
+        "en": "The street can be repaired.",
+        "pl": "Ulica może zostać wyremontowana.",
+        "de": "Die Straße kann repariert werden.",
+        "level": "B1"
+      },
+      {
+        "en": "The problem can be solved.",
+        "pl": "Problem może zostać rozwiązany.",
+        "de": "Das Problem kann gelöst werden.",
+        "level": "B1"
+      },
+      {
+        "en": "The door must be closed.",
+        "pl": "Drzwi muszą zostać zamknięte.",
+        "de": "Die Tür muss geschlossen werden.",
+        "level": "A2"
+      },
+      {
+        "en": "Smoking is not allowed here.",
+        "pl": "Tutaj nie wolno palić.",
+        "de": "Hier darf nicht geraucht werden.",
+        "level": "B1"
+      },
+      {
+        "en": "That should be changed.",
+        "pl": "To powinno zostać zmienione.",
+        "de": "Das soll geändert werden.",
+        "level": "B1"
+      },
+      {
+        "en": "The house had to be built.",
+        "pl": "Dom musiał zostać zbudowany.",
+        "de": "Das Haus musste gebaut werden.",
+        "level": "B1"
+      },
+      {
+        "en": "The letter must be sent today.",
+        "pl": "List musi zostać wysłany dzisiaj.",
+        "de": "Der Brief muss heute geschickt werden.",
+        "level": "B1"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/B18D118A_2-podcast-2288-80138493.mp3",
+      "articles": [
+        {
+          "heading": "Was muss gemacht werden?",
+          "text": "Die Brücke [[muss|1]] gebaut werden. Die Straße [[kann|2]] repariert werden, aber sie [[muss|1]] auch [[gesperrt|3]] werden. Das Problem [[kann|2]] [[gelöst|4]] werden, wenn alle helfen. Hier darf nicht [[geraucht|5]] werden. Die Tür [[muss|1]] [[geschlossen|6]] werden, wenn es kalt ist."
+        },
+        {
+          "heading": "Regeln im Haus",
+          "text": "Die Fenster [[sollen|7]] [[geöffnet|8]] werden, wenn es warm ist. Das Licht [[muss|1]] [[ausgeschaltet|9]] werden, wenn niemand da ist. Der Müll [[kann|2]] am Montag [[abgeholt|10]] werden. Die Wohnung [[soll|7]] nur mit Schuhen [[betreten|11]] werden? Nein — die Schuhe [[müssen|1]] [[ausgezogen|12]] werden."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "müssen",
+          "translation": {
+            "en": "must, to have to",
+            "pl": "musieć"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Modal verb; Präteritum: musste; passive: muss + Partizip II + werden.",
+            "pl": "Czasownik modalny; Präteritum: musste; strona bierna: muss + Partizip II + werden."
+          },
+          "examples": [
+            "Das Haus muss gebaut werden.",
+            "Ich muss arbeiten."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "können",
+          "translation": {
+            "en": "can, to be able to",
+            "pl": "móc, umieć"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Modal verb; Präteritum: konnte.",
+            "pl": "Czasownik modalny; Präteritum: konnte."
+          },
+          "examples": [
+            "Die Straße kann repariert werden.",
+            "Ich kann Deutsch sprechen."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "sperren",
+          "translation": {
+            "en": "to close off, block",
+            "pl": "zamknąć, zablokować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: gesperrt.",
+            "pl": "Partizip II: gesperrt."
+          },
+          "examples": [
+            "Die Straße muss gesperrt werden.",
+            "Man sperrt die Straße."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "lösen",
+          "translation": {
+            "en": "to solve",
+            "pl": "rozwiązywać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: gelöst.",
+            "pl": "Partizip II: gelöst."
+          },
+          "examples": [
+            "Das Problem kann gelöst werden.",
+            "Ich löse das Problem."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "rauchen",
+          "translation": {
+            "en": "to smoke",
+            "pl": "palić"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: geraucht.",
+            "pl": "Partizip II: geraucht."
+          },
+          "examples": [
+            "Hier darf nicht geraucht werden.",
+            "Er raucht nicht."
+          ]
+        },
+        {
+          "id": 6,
+          "word": "schließen",
+          "translation": {
+            "en": "to close",
+            "pl": "zamykać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: geschlossen.",
+            "pl": "Partizip II: geschlossen."
+          },
+          "examples": [
+            "Die Tür muss geschlossen werden.",
+            "Ich schließe die Tür."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "sollen",
+          "translation": {
+            "en": "should, to be supposed to",
+            "pl": "powinien"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Modal verb; Präteritum: sollte.",
+            "pl": "Czasownik modalny; Präteritum: sollte."
+          },
+          "examples": [
+            "Das soll geändert werden.",
+            "Ich soll arbeiten."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "öffnen",
+          "translation": {
+            "en": "to open",
+            "pl": "otwierać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: geöffnet.",
+            "pl": "Partizip II: geöffnet."
+          },
+          "examples": [
+            "Die Fenster sollen geöffnet werden.",
+            "Ich öffne das Fenster."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "ausschalten",
+          "translation": {
+            "en": "to switch off",
+            "pl": "wyłączać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Separable verb; Partizip II: ausgeschaltet.",
+            "pl": "Czasownik rozdzielnie złożony; Partizip II: ausgeschaltet."
+          },
+          "examples": [
+            "Das Licht muss ausgeschaltet werden.",
+            "Ich schalte das Licht aus."
+          ]
+        },
+        {
+          "id": 10,
+          "word": "abholen",
+          "translation": {
+            "en": "to collect, pick up",
+            "pl": "odbierać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Separable verb; Partizip II: abgeholt.",
+            "pl": "Czasownik rozdzielnie złożony; Partizip II: abgeholt."
+          },
+          "examples": [
+            "Der Müll kann abgeholt werden.",
+            "Ich hole dich ab."
+          ]
+        },
+        {
+          "id": 11,
+          "word": "betreten",
+          "translation": {
+            "en": "to enter",
+            "pl": "wchodzić"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: betreten.",
+            "pl": "Partizip II: betreten."
+          },
+          "examples": [
+            "Die Wohnung darf nur mit Schuhen betreten werden.",
+            "Bitte nicht betreten!"
+          ]
+        },
+        {
+          "id": 12,
+          "word": "ausziehen",
+          "translation": {
+            "en": "to take off (shoes/clothes)",
+            "pl": "zdejmować (buty/ubranie)"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Separable verb; Partizip II: ausgezogen.",
+            "pl": "Czasownik rozdzielnie złożony; Partizip II: ausgezogen."
+          },
+          "examples": [
+            "Die Schuhe müssen ausgezogen werden.",
+            "Ich ziehe die Schuhe aus."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Ask me, one question at a time, what must, can or should be done in my house and my town — a bridge, a street, a door. I must answer every time with a full sentence in the passive with a modal verb, for example 'Die Straße muss gesperrt werden.' or 'Das Problem kann gelöst werden.' If I forget werden at the end, or say 'gebaut wird' after a modal, quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Zadawaj mi pojedynczo pytania, co musi, może lub powinno zostać zrobione w moim domu i mieście — most, ulica, drzwi. Za każdym razem muszę odpowiedzieć pełnym zdaniem w stronie biernej z czasownikiem modalnym, na przykład „Die Straße muss gesperrt werden.” albo „Das Problem kann gelöst werden.” Jeśli zapomnę werden na końcu albo powiem „gebaut wird” po czasowniku modalnym, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-12-05",
+      "date": "05.12.2026",
+      "day": 54,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Zustandspassiv vs. Vorgangspassiv: sein vs. werden",
+        "pl": "Strona bierna stanu a czynności: sein czy werden"
+      },
+      "subtitle": "sein + Partizip II vs. werden + Partizip II"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>Two passives, two meanings</h3><p>German has two passives. The <strong>Vorgangspassiv</strong> (process passive) uses <strong>werden + Partizip II</strong> and describes an action: <em>Das Haus wird gebaut.</em> The <strong>Zustandspassiv</strong> (state passive) uses <strong>sein + Partizip II</strong> and describes a state, a result: <em>Das Haus ist gebaut.</em></p>",
+          "<div class='box rule'><strong>Core rule:</strong> action in progress: <strong>werden + Partizip II</strong> (<em>wird gebaut, wurde repariert</em>). Finished state: <strong>sein + Partizip II</strong> (<em>ist gebaut, ist repariert, ist geschlossen</em>).</div>",
+          "<h3>Compare the two</h3><p><em>Die Tür wird geschlossen.</em> — someone is closing the door right now. <em>Die Tür ist geschlossen.</em> — the door is closed (a state). <em>Das Essen wird gekocht.</em> — cooking is in progress. <em>Das Essen ist gekocht.</em> — the food is ready.</p>",
+          "<table><thead><tr><th>Form</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td class='de'>werden + Partizip II</td><td class='de'>action, process</td><td class='de'>Das Haus wird gebaut.</td></tr><tr><td class='de'>sein + Partizip II</td><td class='de'>state, result</td><td class='de'>Das Haus ist gebaut.</td></tr><tr><td class='de'>werden + Partizip II</td><td class='de'>action, process</td><td class='de'>Die Straße wird repariert.</td></tr><tr><td class='de'>sein + Partizip II</td><td class='de'>state, result</td><td class='de'>Die Straße ist repariert.</td></tr></tbody></table>",
+          "<h3>Which verbs work in the Zustandspassiv?</h3><p>Only verbs that describe a lasting result work well: <em>gebaut, geschlossen, geöffnet, repariert, gekocht, geschrieben</em>. Verbs without a lasting result, like <em>sehen</em> or <em>hören</em>, are rare in the Zustandspassiv — do not say <em>Das Lied ist gehört.</em></p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Das Haus ist gebaut werden. (never combine sein with werden here)</p><p>✓ Das Haus ist gebaut. / Das Haus wird gebaut.</p><p>✗ Die Tür ist geschlossen werden.</p><p>✓ Die Tür ist geschlossen. / Die Tür wird geschlossen.</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> ask: is it happening now (<em>werden</em>) or is it finished (<em>sein</em>)? <em>Wird gebaut</em> = builders are working. <em>Ist gebaut</em> = the house stands finished.</div>"
+        ],
+        "pl": [
+          "<h3>Dwie strony bierne, dwa znaczenia</h3><p>Niemiecki ma dwie strony bierne. <strong>Vorgangspassiv</strong> (bierna czynności) używa <strong>werden + Partizip II</strong> i opisuje czynność: <em>Das Haus wird gebaut.</em> <strong>Zustandspassiv</strong> (bierna stanu) używa <strong>sein + Partizip II</strong> i opisuje stan, wynik: <em>Das Haus ist gebaut.</em></p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> czynność w toku: <strong>werden + Partizip II</strong> (<em>wird gebaut, wurde repariert</em>). Stan gotowy: <strong>sein + Partizip II</strong> (<em>ist gebaut, ist repariert, ist geschlossen</em>).</div>",
+          "<h3>Porównaj obie formy</h3><p><em>Die Tür wird geschlossen.</em> — ktoś właśnie zamyka drzwi. <em>Die Tür ist geschlossen.</em> — drzwi są zamknięte (stan). <em>Das Essen wird gekocht.</em> — gotowanie trwa. <em>Das Essen ist gekocht.</em> — jedzenie jest gotowe.</p>",
+          "<table><thead><tr><th>Forma</th><th>Znaczenie</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>werden + Partizip II</td><td class='de'>czynność, proces</td><td class='de'>Das Haus wird gebaut.</td></tr><tr><td class='de'>sein + Partizip II</td><td class='de'>stan, wynik</td><td class='de'>Das Haus ist gebaut.</td></tr><tr><td class='de'>werden + Partizip II</td><td class='de'>czynność, proces</td><td class='de'>Die Straße wird repariert.</td></tr><tr><td class='de'>sein + Partizip II</td><td class='de'>stan, wynik</td><td class='de'>Die Straße ist repariert.</td></tr></tbody></table>",
+          "<h3>Które czasowniki działają w Zustandspassiv?</h3><p>Tylko czasowniki opisujące trwały wynik działają dobrze: <em>gebaut, geschlossen, geöffnet, repariert, gekocht, geschrieben</em>. Czasowniki bez trwałego wyniku, jak <em>sehen</em> czy <em>hören</em>, rzadko występują w Zustandspassiv — nie mów <em>Das Lied ist gehört.</em></p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Das Haus ist gebaut werden. (nigdy nie łącz sein z werden w tym miejscu)</p><p>✓ Das Haus ist gebaut. / Das Haus wird gebaut.</p><p>✗ Die Tür ist geschlossen werden.</p><p>✓ Die Tür ist geschlossen. / Die Tür wird geschlossen.</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> zapytaj: czy to się dzieje teraz (<em>werden</em>), czy jest już skończone (<em>sein</em>)? <em>Wird gebaut</em> = budowlańcy pracują. <em>Ist gebaut</em> = dom stoi gotowy.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Das Haus **wird gebaut**.",
+        "en": "The house is being built.",
+        "pl": "Dom jest budowany.",
+        "level": "B1"
+      },
+      {
+        "de": "Das Haus **ist gebaut**.",
+        "en": "The house is built (finished).",
+        "pl": "Dom jest zbudowany (gotowy).",
+        "level": "B1"
+      },
+      {
+        "de": "Die Tür **wird geschlossen**.",
+        "en": "The door is being closed.",
+        "pl": "Drzwi są zamykane.",
+        "level": "B1"
+      },
+      {
+        "de": "Die Tür **ist geschlossen**.",
+        "en": "The door is closed.",
+        "pl": "Drzwi są zamknięte.",
+        "level": "A2"
+      },
+      {
+        "de": "Das Essen **wird gekocht**.",
+        "en": "The food is being cooked.",
+        "pl": "Jedzenie jest gotowane.",
+        "level": "A2"
+      },
+      {
+        "de": "Das Essen **ist gekocht**.",
+        "en": "The food is cooked (ready).",
+        "pl": "Jedzenie jest ugotowane (gotowe).",
+        "level": "B1"
+      },
+      {
+        "de": "Die Straße **wird repariert**.",
+        "en": "The street is being repaired.",
+        "pl": "Ulica jest remontowana.",
+        "level": "A2"
+      },
+      {
+        "de": "Die Straße **ist repariert**.",
+        "en": "The street is repaired (finished).",
+        "pl": "Ulica jest wyremontowana (gotowa).",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "The house is being built.",
+        "pl": "Dom jest budowany.",
+        "de": "Das Haus wird gebaut.",
+        "level": "B1"
+      },
+      {
+        "en": "The house is built (finished).",
+        "pl": "Dom jest zbudowany (gotowy).",
+        "de": "Das Haus ist gebaut.",
+        "level": "B1"
+      },
+      {
+        "en": "The door is being closed.",
+        "pl": "Drzwi są zamykane.",
+        "de": "Die Tür wird geschlossen.",
+        "level": "B1"
+      },
+      {
+        "en": "The door is closed.",
+        "pl": "Drzwi są zamknięte.",
+        "de": "Die Tür ist geschlossen.",
+        "level": "A2"
+      },
+      {
+        "en": "The food is being cooked.",
+        "pl": "Jedzenie jest gotowane.",
+        "de": "Das Essen wird gekocht.",
+        "level": "A2"
+      },
+      {
+        "en": "The food is cooked (ready).",
+        "pl": "Jedzenie jest ugotowane (gotowe).",
+        "de": "Das Essen ist gekocht.",
+        "level": "B1"
+      },
+      {
+        "en": "The street is being repaired.",
+        "pl": "Ulica jest remontowana.",
+        "de": "Die Straße wird repariert.",
+        "level": "A2"
+      },
+      {
+        "en": "The street is repaired (finished).",
+        "pl": "Ulica jest wyremontowana (gotowa).",
+        "de": "Die Straße ist repariert.",
+        "level": "B1"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/10B3EAF8_2-podcast-2288-80148266.mp3",
+      "articles": [
+        {
+          "heading": "Das neue Haus",
+          "text": "Das Haus wird [[gebaut|1]], aber es [[ist|2]] noch nicht fertig. Die Tür wird [[geschlossen|3]], wenn es regnet. Am Abend [[ist|2]] die Tür [[geschlossen|3]]. Das Essen wird [[gekocht|4]] und dann [[ist|2]] es [[gekocht|4]]. Die Straße wird [[repariert|5]], aber morgen [[ist|2]] sie [[repariert|5]]."
+        },
+        {
+          "heading": "Offen oder geschlossen?",
+          "text": "Das Fenster [[ist|2]] [[geöffnet|6]] und die Luft ist frisch. Die Tür [[ist|2]] [[geschlossen|3]], aber das Fenster wird [[geöffnet|6]], wenn es warm ist. Das Buch [[ist|2]] [[geschrieben|7]], aber es wird noch nicht [[gedruckt|8]]. Ist das Haus schon [[gebaut|1]]? Ja, es [[ist|2]] gebaut."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "bauen",
+          "translation": {
+            "en": "to build",
+            "pl": "budować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: gebaut; Vorgangspassiv: wird gebaut; Zustandspassiv: ist gebaut.",
+            "pl": "Partizip II: gebaut; Vorgangspassiv: wird gebaut; Zustandspassiv: ist gebaut."
+          },
+          "examples": [
+            "Das Haus wird gebaut.",
+            "Das Haus ist gebaut."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "sein",
+          "translation": {
+            "en": "to be",
+            "pl": "być"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Auxiliary of the Zustandspassiv: ist + Partizip II.",
+            "pl": "Czasownik posiłkowy Zustandspassiv: ist + Partizip II."
+          },
+          "examples": [
+            "Das Haus ist gebaut.",
+            "Die Tür ist geschlossen."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "schließen",
+          "translation": {
+            "en": "to close",
+            "pl": "zamykać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: geschlossen.",
+            "pl": "Partizip II: geschlossen."
+          },
+          "examples": [
+            "Die Tür wird geschlossen.",
+            "Die Tür ist geschlossen."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "kochen",
+          "translation": {
+            "en": "to cook",
+            "pl": "gotować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: gekocht.",
+            "pl": "Partizip II: gekocht."
+          },
+          "examples": [
+            "Das Essen wird gekocht.",
+            "Das Essen ist gekocht."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "reparieren",
+          "translation": {
+            "en": "to repair",
+            "pl": "naprawiać, remontować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A2",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: repariert.",
+            "pl": "Partizip II: repariert."
+          },
+          "examples": [
+            "Die Straße wird repariert.",
+            "Die Straße ist repariert."
+          ]
+        },
+        {
+          "id": 6,
+          "word": "öffnen",
+          "translation": {
+            "en": "to open",
+            "pl": "otwierać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: geöffnet.",
+            "pl": "Partizip II: geöffnet."
+          },
+          "examples": [
+            "Das Fenster ist geöffnet.",
+            "Ich öffne das Fenster."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "schreiben",
+          "translation": {
+            "en": "to write",
+            "pl": "pisać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "A1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: geschrieben.",
+            "pl": "Partizip II: geschrieben."
+          },
+          "examples": [
+            "Das Buch ist geschrieben.",
+            "Ich schreibe einen Brief."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "drucken",
+          "translation": {
+            "en": "to print",
+            "pl": "drukować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Partizip II: gedruckt.",
+            "pl": "Partizip II: gedruckt."
+          },
+          "examples": [
+            "Das Buch wird noch nicht gedruckt.",
+            "Ich drucke das Dokument."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. Ask me, one question at a time, whether things in my house and town are being done right now or are already finished — a house, a door, a meal, a street. I must answer every time with a full sentence in the passive, choosing werden for an action and sein for a finished state, for example 'Das Haus wird gebaut.' or 'Das Haus ist gebaut.' If I mix up werden and sein, quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. Zadawaj mi pojedynczo pytania, czy rzeczy w moim domu i mieście są właśnie robione, czy już skończone — dom, drzwi, posiłek, ulica. Za każdym razem muszę odpowiedzieć pełnym zdaniem w stronie biernej, wybierając werden dla czynności i sein dla gotowego stanu, na przykład „Das Haus wird gebaut.” albo „Das Haus ist gebaut.” Jeśli pomylę werden i sein, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  },
+  {
+    "lesson": {
+      "id": "2026-12-06",
+      "date": "06.12.2026",
+      "day": 55,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Direct Speech: Quoting What Someone Said",
+        "pl": "Mowa zależna i niezależna: cytowanie tego, co ktoś powiedział"
+      },
+      "subtitle": "Direkte Rede: wörtliches Zitieren"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<h3>Direct speech</h3><p>In direct speech you quote someone's exact words, in quotation marks: <em>Er sagt: „Ich komme morgen.” Sie fragt: „Kommst du mit?”</em> The quoted sentence keeps its own word order, punctuation and tense.</p>",
+          "<div class='box rule'><strong>Core rule:</strong> direct speech = reporting verb + colon + <strong>„…”</strong> with the original sentence unchanged: <em>Anna sagt: „Ich bin müde.”</em> In writing, the quoted sentence starts with a capital letter.</div>",
+          "<h3>Reporting verbs</h3><p>Common reporting verbs: <em>sagen (say), fragen (ask), antworten (answer), meinen (think/say), rufen (call out), flüstern (whisper)</em>. <em>Sagen</em> takes a dass-clause in indirect speech, but in direct speech it takes a quote: <em>Er sagt, dass er kommt.</em> vs. <em>Er sagt: „Ich komme.”</em></p>",
+          "<h3>Punctuation</h3><p>In German, direct speech uses low-high quotes <strong>„…”</strong>, not English “...”. A comma or colon introduces the quote, and the quoted sentence ends with its own punctuation inside the quotes: <em>Sie fragt: „Kommst du morgen?”</em></p>",
+          "<div class='box warn'><strong>Common mistakes:</strong><p>✗ Er sagt: “Ich komme morgen.” (English quotes)</p><p>✓ Er sagt: „Ich komme morgen.”</p><p>✗ Sie fragt: „Kommst du morgen”. (missing question mark inside the quotes)</p><p>✓ Sie fragt: „Kommst du morgen?”</p></div>",
+          "<div class='box tip'><strong>Memory aid:</strong> direct speech is a copy — copy the words, the tense and the word order exactly. Changing them is the first step to indirect speech, which comes in later lessons.</div>"
+        ],
+        "pl": [
+          "<h3>Mowa niezależna</h3><p>W mowie niezależnej cytujemy dokładne słowa kogoś, w cudzysłowie: <em>Er sagt: „Ich komme morgen.” Sie fragt: „Kommst du mit?”</em> Cytowane zdanie zachowuje własny szyk, interpunkcję i czas.</p>",
+          "<div class='box rule'><strong>Główna zasada:</strong> mowa niezależna = czasownik wprowadzający + dwukropek + <strong>„…”</strong> z oryginalnym zdaniem bez zmian: <em>Anna sagt: „Ich bin müde.”</em> W piśmie cytowane zdanie zaczyna się wielką literą.</div>",
+          "<h3>Czasowniki wprowadzające</h3><p>Częste czasowniki wprowadzające: <em>sagen (mówić), fragen (pytać), antworten (odpowiadać), meinen (myśleć/mówić), rufen (wołać), flüstern (szeptać)</em>. <em>Sagen</em> w mowie zależnej łączy się ze zdaniem z dass, a w niezależnej z cytatem: <em>Er sagt, dass er kommt.</em> i <em>Er sagt: „Ich komme.”</em></p>",
+          "<h3>Interpunkcja</h3><p>W języku niemieckim mowa niezależna używa cudzysłowu dolno-górnego <strong>„…”</strong>, a nie angielskiego “...”. Cytat wprowadza przecinek lub dwukropek, a cytowane zdanie kończy się własnym znakiem interpunkcyjnym wewnątrz cudzysłowu: <em>Sie fragt: „Kommst du morgen?”</em></p>",
+          "<div class='box warn'><strong>Częste błędy:</strong><p>✗ Er sagt: “Ich komme morgen.” (angielski cudzysłów)</p><p>✓ Er sagt: „Ich komme morgen.”</p><p>✗ Sie fragt: „Kommst du morgen”. (brak znaku zapytania wewnątrz cudzysłowu)</p><p>✓ Sie fragt: „Kommst du morgen?”</p></div>",
+          "<div class='box tip'><strong>Wskazówka do zapamiętania:</strong> mowa niezależna to kopia — kopiuj słowa, czas i szyk dokładnie. Ich zmiana to pierwszy krok do mowy zależnej, która pojawi się w późniejszych lekcjach.</div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Er sagt: „Ich komme morgen.”",
+        "en": "He says: 'I am coming tomorrow.'",
+        "pl": "On mówi: „Przyjdę jutro.”",
+        "level": "A2"
+      },
+      {
+        "de": "Sie fragt: „Kommst du mit?”",
+        "en": "She asks: 'Are you coming with me?'",
+        "pl": "Ona pyta: „Idziesz ze mną?”",
+        "level": "A2"
+      },
+      {
+        "de": "Anna sagt: „Ich bin müde.”",
+        "en": "Anna says: 'I am tired.'",
+        "pl": "Anna mówi: „Jestem zmęczona.”",
+        "level": "A1"
+      },
+      {
+        "de": "Er antwortet: „Ja, gern.”",
+        "en": "He answers: 'Yes, gladly.'",
+        "pl": "On odpowiada: „Tak, chętnie.”",
+        "level": "A1"
+      },
+      {
+        "de": "Sie flüstert: „Sei bitte leise.”",
+        "en": "She whispers: 'Please be quiet.'",
+        "pl": "Ona szepcze: „Proszę, bądź cicho.”",
+        "level": "B1"
+      },
+      {
+        "de": "Er ruft: „Komm her!”",
+        "en": "He calls out: 'Come here!'",
+        "pl": "On woła: „Chodź tutaj!”",
+        "level": "A1"
+      },
+      {
+        "de": "Er sagt, dass er morgen kommt.",
+        "en": "He says that he is coming tomorrow. (indirect speech)",
+        "pl": "On mówi, że przyjdzie jutro. (mowa zależna)",
+        "level": "B1"
+      },
+      {
+        "de": "Sie meint: „Das ist eine gute Idee.”",
+        "en": "She says: 'That is a good idea.'",
+        "pl": "Ona mówi: „To dobry pomysł.”",
+        "level": "B1"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "He says: 'I am coming tomorrow.'",
+        "pl": "On mówi: „Przyjdę jutro.”",
+        "de": "Er sagt: „Ich komme morgen.”",
+        "level": "A2"
+      },
+      {
+        "en": "She asks: 'Are you coming with me?'",
+        "pl": "Ona pyta: „Idziesz ze mną?”",
+        "de": "Sie fragt: „Kommst du mit?”",
+        "level": "A2"
+      },
+      {
+        "en": "Anna says: 'I am tired.'",
+        "pl": "Anna mówi: „Jestem zmęczona.”",
+        "de": "Anna sagt: „Ich bin müde.”",
+        "level": "A1"
+      },
+      {
+        "en": "He answers: 'Yes, gladly.'",
+        "pl": "On odpowiada: „Tak, chętnie.”",
+        "de": "Er antwortet: „Ja, gern.”",
+        "level": "A1"
+      },
+      {
+        "en": "She whispers: 'Please be quiet.'",
+        "pl": "Ona szepcze: „Proszę, bądź cicho.”",
+        "de": "Sie flüstert: „Sei bitte leise.”",
+        "level": "B1"
+      },
+      {
+        "en": "He calls out: 'Come here!'",
+        "pl": "On woła: „Chodź tutaj!”",
+        "de": "Er ruft: „Komm her!”",
+        "level": "A1"
+      },
+      {
+        "en": "He says that he is coming tomorrow. (indirect speech)",
+        "pl": "On mówi, że przyjdzie jutro. (mowa zależna)",
+        "de": "Er sagt, dass er morgen kommt.",
+        "level": "B1"
+      },
+      {
+        "en": "She says: 'That is a good idea.'",
+        "pl": "Ona mówi: „To dobry pomysł.”",
+        "de": "Sie meint: „Das ist eine gute Idee.”",
+        "level": "B1"
+      }
+    ],
+    "listening": {
+      "audioUrl": "",
+      "articles": [],
+      "vocab": []
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German tutor. This is a short Sunday lesson with no news audio. Ask me, one question at a time, to quote what people in my day said — my teacher, my friend, my mother. I must answer every time with a full sentence in direct speech, for example 'Er sagt: „Ich komme morgen.”' If I use English quotes, or change the quoted words, quote my sentence, give the correct one, explain the rule in one sentence and ask me to repeat it aloud.",
+        "pl": "Jesteś moim nauczycielem niemieckiego. To krótka niedzielna lekcja bez nagrania z wiadomościami. Zadawaj mi pojedynczo pytania, w których cytuję, co powiedzieli ludzie w moim dniu — nauczyciel, przyjaciel, mama. Za każdym razem muszę odpowiedzieć pełnym zdaniem w mowie niezależnej, na przykład „Er sagt: „Ich komme morgen.”” Jeśli użyję angielskiego cudzysłowu albo zmienię cytowane słowa, zacytuj moje zdanie, podaj poprawne, wyjaśnij zasadę w jednym zdaniu i poproś o głośne powtórzenie."
+      }
+    }
+  }
 ]
