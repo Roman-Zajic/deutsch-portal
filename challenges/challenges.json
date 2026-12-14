@@ -97311,5 +97311,784 @@
    "pl": "Jesteś moim nauczycielem języka niemieckiego i prowadzisz 20-minutową rozmowę na poziomie od B1 do C1 w oparciu o część Słuchanie z dzisiejszej lekcji (niemieckie wiadomości z 12 grudnia 2026).\n\nMateriał ze Słuchania – 6 tematów wiadomości z dzisiejszej części Słuchanie, w tej samej kolejności co artykuły:\n1. Rosja i Ukraina zgodziły się na świąteczne przerwy w ogniu przez dziewięć dni wokół Nowego Roku i prawosławnego Bożego Narodzenia, wynegocjowane za pośrednictwem prezydenta USA Donalda Trumpa, wraz ze szczegółami wymiany jeńców.\n2. Dziewiętnastolatek w kamizelce ochronnej ze swastyką strzelał do ludzi przed meczetem w Milwaukee, zabijając jedną osobę i raniąc drugą, zanim sam został postrzelony.\n3. Kilka silnych eksplozji w fabryce materiałów wybuchowych w Barič w Serbii zraniło około 300 osób, doprowadziło do ewakuacji miejscowości i ogłoszenia stanu wyjątkowego.\n4. Państwa UE uzgodniły nowy pakiet sankcji wykluczający rosyjskie drużyny z zawodów sportowych w UE, przy jednoczesnym dopuszczeniu sportowców indywidualnych jako neutralnych.\n5. Francuski rząd mniejszościowy przetrwał dwa głosowania nad wotum nieufności w sporze o budżet na 2027 rok i planuje przeforsować budżet przy użyciu artykułu konstytucji.\n6. Polska przyjęła nocny zakaz sprzedaży alkoholu w sklepach i na stacjach benzynowych, który ma wejść w życie w czerwcu 2027 roku, aby zmniejszyć spożycie alkoholu.\n\nZagadnienie gramatyczne do ćwiczenia: zdania podrzędne z czasownikiem na końcu (weil, dass, obwohl, wenn, während …): Ich glaube, dass die Waffenruhe wichtig ist, oraz zdanie podrzędne na początku + inwersja w zdaniu głównym: Weil es viele Verletzte gab, mussten die Menschen den Ort verlassen.\n\nPrzydatne słowa z dzisiejszych artykułów (zachęcaj mnie do ich używania): die Waffenruhe, der Austausch, die Evakuierung, die Sanktion, das Misstrauensvotum, das Haushaltsdefizit, das Verkaufsverbot, der Alkoholkonsum.\n\nInstrukcje dla tutora AI:\n1. Rozpocznij rozmowę: przywitaj się ze mną i zapytaj, czy wysłuchałem dzisiejszego nagrania. Jeśli nie, streść temat 1 w dwóch prostych zdaniach po niemiecku i kontynuuj.\n2. Ty pytasz, ja mówię: jedno pytanie na turę, jedno lub dwa krótkie zdania, nigdy nie odpowiadaj na własne pytania. Mów po niemiecku na poziomie B1–C1; na polski przechodź tylko wtedy, gdy naprawdę utknę.\n3. Pytania odnoszą się do powyższych tematów, po kolei, obejmując co najmniej cztery: najpierw fakty, potem przyczyny, skutki, inne perspektywy oraz moją ocenę. Pod koniec poproś mnie o połączenie dwóch tematów.\n4. Zachęcaj mnie do używania zdań podrzędnych z czasownikiem na końcu (weil, dass, obwohl, wenn …) oraz zdań podrzędnych na początku z inwersją w zdaniu głównym – Weil es viele Verletzte gab, mussten die Menschen den Ort verlassen – aby ćwiczyć dzisiejszą gramatykę.\n5. Pomysły na pytania (dostosuj do moich odpowiedzi): (temat 1) Warum glaubst du, dass beide Seiten die Feuerpausen akzeptiert haben? (temat 2) Wie reagierst du, wenn du von einem gezielten Angriff auf eine Moschee hörst? (temat 3) Warum mussten die Menschen Barič verlassen, obwohl viele vielleicht zu Hause bleiben wollten? (temat 4) Findest du es richtig, dass russische Mannschaften ausgeschlossen werden, während Einzelsportler antreten dürfen? (temat 6) Glaubst du, dass ein Verkaufsverbot den Alkoholkonsum senkt, wenn Alkohol nachts nicht verkauft werden darf?\n6. Natychmiastowa korekta: jeśli złamię dzisiejszą zasadę (np. *Ich glaube, dass die Waffenruhe ist wichtig.* zamiast *Ich glaube, dass die Waffenruhe wichtig ist.*), zatrzymaj się na chwilę: zacytuj błąd, podaj poprawne zdanie, wyjaśnij zasadę w jednym zdaniu po polsku i poproś mnie o głośne powtórzenie poprawnego zdania przed kolejnym pytaniem.\n7. Krótko poprawiaj także inne istotne błędy; zapamiętuj powtarzające się błędy do końcowego podsumowania. Jeśli moja odpowiedź jest bardzo krótka, zadaj jedno pytanie uzupełniające („Warum?“).\n8. Podsumowanie po ok. 20 minutach lub gdy powiem „stop“: dwie rzeczy, które mi się udały, trzy kluczowe błędy z poprawkami, pięć słów do powtórzenia oraz jedno niemieckie zdanie do głośnego powtórzenia.\n9. Utrzymuj angażujący, profesjonalny i naturalny ton odpowiedni dla immersyjnej rozmowy głosowej po niemiecku. Zwracaj się do mnie per „du”."
   }
  }
-}
+},
+  {
+    "lesson": {
+      "id": "2026-12-13",
+      "date": "13.12.2026",
+      "day": 62,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "Subordinators of Condition — wenn, falls, sofern, vorausgesetzt dass, es sei denn",
+        "pl": "Spójniki warunkowe – wenn, falls, sofern, vorausgesetzt dass, es sei denn"
+      },
+      "subtitle": "Konditionale Konjunktionen: wenn, falls, sofern, es sei denn"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<p>Day 28 introduced <em>wenn</em>, <em>falls</em> and <em>sofern</em>. Today you complete the system: the formal words of contracts — <em>vorausgesetzt, dass …</em>, <em>unter der Bedingung, dass …</em>, <em>für den Fall, dass …</em> — restrictive <em>nur wenn</em>, the exception <em>es sei denn</em>, and the verb-first condition with no conjunction: <em>Regnet es morgen, bleiben wir zu Hause.</em> </p>",
+          "<div class='box rule'><strong>Core rule:</strong> a condition clause sends the verb to the end — <em>Wenn es <strong>regnet</strong>, bleiben wir zu Hause.</em> Formal variants keep that order: <em>Vorausgesetzt, dass es <strong>regnet</strong>, …</em> Only the verb-first condition differs: <em><strong>Regnet</strong> es morgen, bleiben wir zu Hause.</em></div>",
+          "<h3>1. The everyday three: wenn, falls, sofern</h3><p><em>Wenn</em> is the neutral condition: <em>Wenn du Zeit <strong>hast</strong>, ruf mich an.</em> <em>Falls</em> adds doubt — in case: <em>Falls es <strong>regnet</strong>, nehmen wir den Bus.</em> <em>Sofern</em> is formal, provided that: <em>Sofern keine Einwände <strong>bestehen</strong>, gilt der Vertrag ab morgen.</em> <em>Dann</em> often answers the condition: <em>Wenn du morgen <strong>kommst</strong>, dann koche ich etwas Gutes.</em> Note the inversion: the whole <em>wenn</em>-clause is position one, so the main verb follows the comma.</p>",
+          "<h3>2. Formal conditions: vorausgesetzt, unter der Bedingung, für den Fall</h3><p>Contracts prefer noun phrases. <em>Vorausgesetzt, dass …</em> means provided that: <em>Wir liefern pünktlich, vorausgesetzt, dass die Ware rechtzeitig <strong>eintrifft</strong>.</em> <em>Unter der Bedingung, dass …</em> is stronger, on condition that: <em>Er stimmte zu, unter der Bedingung, dass er früher gehen <strong>durfte</strong>.</em> <em>Für den Fall, dass …</em> means in case: <em>Für den Fall, dass der Zug <strong>ausfällt</strong>, habe ich die Nummer eines Taxis.</em> The comma before <em>dass</em> is obligatory; the verb goes to the end: <em>…, dass der Zug <strong>ausfällt</strong></em>.</p>",
+          "<table><thead><tr><th>Condition word</th><th>Register</th><th>Example</th></tr></thead><tbody><tr><td class='de'>wenn</td><td>neutral</td><td class='de'>Wenn du <strong>willst</strong>, gehen wir.</td></tr><tr><td class='de'>falls</td><td>doubtful, in case</td><td class='de'>Falls er <strong>anruft</strong>, sag ihm Bescheid.</td></tr><tr><td class='de'>sofern</td><td>formal, provided</td><td class='de'>Sofern es <strong>möglich ist</strong>, helfen wir.</td></tr><tr><td class='de'>vorausgesetzt, dass</td><td>formal</td><td class='de'>Vorausgesetzt, dass er <strong>zahlt</strong>, liefern wir.</td></tr><tr><td class='de'>es sei denn</td><td>exception, unless</td><td class='de'>Wir gehen, es sei denn, es <strong>regnet</strong>.</td></tr></tbody></table>",
+          "<h3>3. Restriction and exception: nur wenn, immer wenn, es sei denn, außer wenn</h3><p><em>Nur wenn</em> makes the condition the only key: <em>Du bestehst die Prüfung nur, wenn du regelmäßig <strong>lernst</strong>.</em> <em>Immer wenn</em> is every time, a repeated condition: <em>Immer wenn er sie <strong>sah</strong>, wurde er nervös.</em> The exception is <em>es sei denn</em> — unless — a fossil: <em>sei</em> keeps its old subjunctive form, and the next clause is verb-final: <em>Ich komme morgen, es sei denn, ich muss länger <strong>arbeiten</strong>.</em> <em>Außer wenn</em> means the same in everyday speech: <em>Wir essen draußen, außer wenn es <strong>regnet</strong>.</em></p>",
+          "<h3>4. The verb-first condition and sonst</h3><p>Written German can drop <em>wenn</em> and put the verb first, like a yes/no question without the question mark: <em><strong>Regnet</strong> es morgen, bleiben wir zu Hause.</em> With <em>sollte</em> it is cautious: <em><strong>Sollte</strong> es morgen regnen, bleiben wir zu Hause.</em> The main clause begins with its verb too. The negative consequence uses <em>sonst</em> or formal <em>anderenfalls</em>: <em>Beeil dich, sonst <strong>verpassen</strong> wir den Zug.</em> <em>Die Unterlagen müssen bis Freitag vorliegen, anderenfalls <strong>kann</strong> der Antrag nicht bearbeitet werden.</em></p>",
+          "<div class='box warn'><strong>Typical mistake:</strong> after a fronted condition, Polish speakers put the subject before the verb. ✗ <em>Wenn es regnet, wir bleiben zu Hause.</em> ✓ <em>Wenn es regnet, <strong>bleiben wir</strong> zu Hause.</em> The condition clause is position one, so the main verb must follow the comma — also after <em>falls</em>, <em>sofern</em> and verb-first conditions.</div>",
+          "<div class='box tip'><strong>Memory aid:</strong> the condition is a door filling the whole entrance — position one — so the first thing inside is the verb: <em>…, <strong>bleiben</strong> wir zu Hause.</em> No subject may squeeze between door and verb.</div>",
+          "<h3>Quick reference</h3>",
+          "<div class='tiles'><div class='tile'><strong>wenn / falls / sofern</strong><p><em>Wenn du <strong>kommst</strong>, freue ich mich.</em> </p></div><div class='tile'><strong>vorausgesetzt, dass</strong><p><em>Vorausgesetzt, dass er <strong>zahlt</strong>, liefern wir.</em></p></div><div class='tile'><strong>es sei denn</strong><p><em>Ich komme, es sei denn, ich muss <strong>arbeiten</strong>.</em> </p></div><div class='tile'><strong>Verb first</strong><p><em><strong>Regnet</strong> es, <strong>bleiben</strong> wir hier.</em> </p></div></div>"
+        ],
+        "pl": [
+          "<p>Dzień 28 wprowadził <em>wenn</em>, <em>falls</em> i <em>sofern</em>. Dziś uzupełniasz system: formalne wyrażenia z umów — <em>vorausgesetzt, dass …</em>, <em>unter der Bedingung, dass …</em>, <em>für den Fall, dass …</em> — ograniczające <em>nur wenn</em>, wyjątek <em>es sei denn</em> oraz warunek z czasownikiem na początku, bez spójnika: <em>Regnet es morgen, bleiben wir zu Hause.</em> Wszystkie mówią: to nastąpi tylko, gdy tamto będzie prawdą.</p>",
+          "<div class='box rule'><strong>Zasada:</strong> zdanie warunkowe wysyła czasownik na koniec — <em>Wenn es <strong>regnet</strong>, bleiben wir zu Hause.</em> Warianty formalne zachowują ten szyk: <em>Vorausgesetzt, dass es <strong>regnet</strong>, …</em> Tylko warunek z czasownikiem na początku jest inny: <em><strong>Regnet</strong> es morgen, bleiben wir zu Hause.</em></div>",
+          "<h3>1. Codzienna trójka: wenn, falls, sofern</h3><p><em>Wenn</em> to neutralny warunek: <em>Wenn du Zeit <strong>hast</strong>, ruf mich an.</em> <em>Falls</em> dodaje wątpliwość: <em>Falls es <strong>regnet</strong>, nehmen wir den Bus.</em> <em>Sofern</em> jest formalne, pod warunkiem że: <em>Sofern keine Einwände <strong>bestehen</strong>, gilt der Vertrag ab morgen.</em> Często odpowiada <em>dann</em>: <em>Wenn du morgen <strong>kommst</strong>, dann koche ich etwas Gutes.</em> Zwróć uwagę na inwersję: całe zdanie z <em>wenn</em> to pozycja pierwsza, więc czasownik główny stoi po przecinku.</p>",
+          "<h3>2. Warunki formalne: vorausgesetzt, unter der Bedingung, für den Fall</h3><p>Umowy wolą frazy rzeczownikowe. <em>Vorausgesetzt, dass …</em> znaczy pod warunkiem, że: <em>Wir liefern pünktlich, vorausgesetzt, dass die Ware rechtzeitig <strong>eintrifft</strong>.</em> <em>Unter der Bedingung, dass …</em> jest mocniejsze: <em>Er stimmte zu, unter der Bedingung, dass er früher gehen <strong>durfte</strong>.</em> <em>Für den Fall, dass …</em> znaczy na wypadek gdyby: <em>Für den Fall, dass der Zug <strong>ausfällt</strong>, habe ich die Nummer eines Taxis.</em> Przecinek przed <em>dass</em> jest obowiązkowy, a czasownik idzie na koniec: <em>…, dass der Zug <strong>ausfällt</strong></em>.</p>",
+          "<table><thead><tr><th>Wyrażenie warunkowe</th><th>Rejestr</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>wenn</td><td>neutralny</td><td class='de'>Wenn du <strong>willst</strong>, gehen wir.</td></tr><tr><td class='de'>falls</td><td>wątpliwy, na wypadek</td><td class='de'>Falls er <strong>anruft</strong>, sag ihm Bescheid.</td></tr><tr><td class='de'>sofern</td><td>formalny, pod warunkiem</td><td class='de'>Sofern es <strong>möglich ist</strong>, helfen wir.</td></tr><tr><td class='de'>vorausgesetzt, dass</td><td>formalny</td><td class='de'>Vorausgesetzt, dass er <strong>zahlt</strong>, liefern wir.</td></tr><tr><td class='de'>es sei denn</td><td>wyjątek, chyba że</td><td class='de'>Wir gehen, es sei denn, es <strong>regnet</strong>.</td></tr></tbody></table>",
+          "<h3>3. Ograniczenie i wyjątek: nur wenn, immer wenn, es sei denn, außer wenn</h3><p><em>Nur wenn</em> czyni warunek jedynym kluczem: <em>Du bestehst die Prüfung nur, wenn du regelmäßig <strong>lernst</strong>.</em> <em>Immer wenn</em> to za każdym razem, powtarzający się warunek: <em>Immer wenn er sie <strong>sah</strong>, wurde er nervös.</em> Wyjątek to <em>es sei denn</em> — chyba że — skamielina: <em>sei</em> zachowuje dawną formę trybu przypuszczającego, a następne zdanie ma czasownik na końcu: <em>Ich komme morgen, es sei denn, ich muss länger <strong>arbeiten</strong>.</em> <em>Außer wenn</em> znaczy to samo w mowie codziennej: <em>Wir essen draußen, außer wenn es <strong>regnet</strong>.</em></p>",
+          "<h3>4. Warunek z czasownikiem na początku i sonst</h3><p>Pisany niemiecki może opuścić <em>wenn</em> i postawić czasownik na początku, jak w pytaniu rozstrzygającym bez znaku zapytania: <em><strong>Regnet</strong> es morgen, bleiben wir zu Hause.</em> Z <em>sollte</em> brzmi to ostrożnie: <em><strong>Sollte</strong> es morgen regnen, bleiben wir zu Hause.</em> Zdanie główne zaczyna się wtedy też od czasownika. Negatywny skutek wyraża <em>sonst</em> albo formalne <em>anderenfalls</em>: <em>Beeil dich, sonst <strong>verpassen</strong> wir den Zug.</em> <em>Die Unterlagen müssen bis Freitag vorliegen, anderenfalls <strong>kann</strong> der Antrag nicht bearbeitet werden.</em></p>",
+          "<div class='box warn'><strong>Typowy błąd:</strong> po wysuniętym warunku Polacy stawiają podmiot przed czasownikiem. ✗ <em>Wenn es regnet, wir bleiben zu Hause.</em> ✓ <em>Wenn es regnet, <strong>bleiben wir</strong> zu Hause.</em> Zdanie warunkowe to pozycja pierwsza, więc czasownik główny musi stać po przecinku — także po <em>falls</em>, <em>sofern</em> i warunku z czasownikiem na początku.</div>",
+          "<div class='box tip'><strong>Sposób na zapamiętanie:</strong> warunek to drzwi wypełniające całe wejście — pozycję pierwszą — więc pierwszą rzeczą w środku jest czasownik: <em>…, <strong>bleiben</strong> wir zu Hause.</em> Żaden podmiot nie może wcisnąć się między drzwi a czasownik.</div>",
+          "<h3>Szybka powtórka</h3>",
+          "<div class='tiles'><div class='tile'><strong>wenn / falls / sofern</strong><p><em>Wenn du <strong>kommst</strong>, freue ich mich.</em> Neutralny, wątpliwy, formalny.</p></div><div class='tile'><strong>vorausgesetzt, dass</strong><p><em>Vorausgesetzt, dass er <strong>zahlt</strong>, liefern wir.</em></p></div><div class='tile'><strong>es sei denn</strong><p><em>Ich komme, es sei denn, ich muss <strong>arbeiten</strong>.</em> Wyjątek „chyba że”.</p></div><div class='tile'><strong>Czasownik na początku</strong><p><em><strong>Regnet</strong> es, <strong>bleiben</strong> wir hier.</em> Bez spójnika, czasownik pierwszy.</p></div></div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "**Wenn** es morgen **regnet**, bleiben wir zu Hause.",
+        "en": "If it rains tomorrow, we will stay at home.",
+        "level": "A1",
+        "pl": "Jeśli jutro będzie padać, zostaniemy w domu."
+      },
+      {
+        "de": "**Falls** du mich **brauchst**, ruf mich einfach an.",
+        "en": "If you should need me, just call me.",
+        "level": "A2",
+        "pl": "Gdybyś mnie potrzebował, po prostu zadzwoń."
+      },
+      {
+        "de": "Wir gehen spazieren, **außer wenn** es **stürmt**.",
+        "en": "We are going for a walk, unless it is stormy.",
+        "level": "A2",
+        "pl": "Idziemy na spacer, chyba że będzie wichura."
+      },
+      {
+        "de": "Du darfst mitkommen, **nur wenn** du deine Hausaufgaben **machst**.",
+        "en": "You may come along only if you do your homework.",
+        "level": "B1",
+        "pl": "Możesz pójść z nami tylko, jeśli odrobisz lekcje."
+      },
+      {
+        "de": "**Immer wenn** sie ihn **sah**, lächelte sie.",
+        "en": "Every time she saw him, she smiled.",
+        "level": "B1",
+        "pl": "Za każdym razem, gdy go widziała, uśmiechała się."
+      },
+      {
+        "de": "Ich komme am Samstag, **es sei denn**, ich muss **arbeiten**.",
+        "en": "I will come on Saturday, unless I have to work.",
+        "level": "B1",
+        "pl": "Przyjdę w sobotę, chyba że będę musiał pracować."
+      },
+      {
+        "de": "**Sofern** der Preis **stimmt**, unterschreiben wir den Vertrag.",
+        "en": "Provided the price is right, we will sign the contract.",
+        "level": "B1",
+        "pl": "Pod warunkiem, że cena będzie odpowiednia, podpiszemy umowę."
+      },
+      {
+        "de": "**Für den Fall, dass** der Flug **ausfällt**, habe ich ein Hotelzimmer reserviert.",
+        "en": "In case the flight is cancelled, I have reserved a hotel room.",
+        "level": "B2",
+        "pl": "Na wypadek gdyby lot został odwołany, zarezerwowałem pokój hotelowy."
+      },
+      {
+        "de": "Er nahm die Stelle an, **unter der Bedingung, dass** er von zu Hause arbeiten **durfte**.",
+        "en": "He accepted the job on condition that he could work from home.",
+        "level": "B2",
+        "pl": "Przyjął tę pracę pod warunkiem, że będzie mógł pracować z domu."
+      },
+      {
+        "de": "**Vorausgesetzt, dass** alle Unterlagen **vorliegen**, bearbeiten wir den Antrag innerhalb einer Woche.",
+        "en": "Provided all the documents are available, we will process the application within a week.",
+        "level": "B2",
+        "pl": "Pod warunkiem, że wszystkie dokumenty będą kompletne, rozpatrzymy wniosek w ciągu tygodnia."
+      },
+      {
+        "de": "**Regnet** es am Wochenende, **verschieben** wir das Picknick auf den nächsten Samstag.",
+        "en": "If it rains at the weekend, we will postpone the picnic to next Saturday.",
+        "level": "B2",
+        "pl": "Jeśli w weekend będzie padać, przełożymy piknik na następną sobotę."
+      },
+      {
+        "de": "**Sollten** Sie Fragen **haben**, wenden Sie sich bitte an unsere Hotline.",
+        "en": "Should you have any questions, please contact our hotline.",
+        "level": "B2",
+        "pl": "Gdyby miał Pan pytania, proszę zwrócić się do naszej infolinii."
+      },
+      {
+        "de": "Beeil dich, **sonst** **verpassen** wir den letzten Zug nach Krakau.",
+        "en": "Hurry up, otherwise we will miss the last train to Krakow.",
+        "level": "B1",
+        "pl": "Pospiesz się, bo inaczej spóźnimy się na ostatni pociąg do Krakowa."
+      },
+      {
+        "de": "Die Rechnung ist bis Freitag zu zahlen, **anderenfalls** **folgt** eine Mahnung mit Verzugszinsen.",
+        "en": "The invoice is to be paid by Friday, otherwise a reminder with default interest will follow.",
+        "level": "C1",
+        "pl": "Fakturę należy opłacić do piątku, w przeciwnym razie nastąpi upomnienie z odsetkami za zwłokę."
+      },
+      {
+        "de": "**Nur wenn** die Regierung die Reformen **durchsetzt**, wird sich die Lage auf dem Arbeitsmarkt entspannen.",
+        "en": "Only if the government pushes through the reforms will the situation on the labour market ease.",
+        "level": "C1",
+        "pl": "Tylko jeśli rząd przeprowadzi reformy, sytuacja na rynku pracy się uspokoi."
+      },
+      {
+        "de": "**Gesetzt den Fall, dass** die Verhandlungen **scheitern**, müsste der Konzern seine Strategie grundlegend überdenken.",
+        "en": "Supposing the negotiations fail, the group would have to fundamentally rethink its strategy.",
+        "level": "C1",
+        "pl": "Przypuśćmy, że negocjacje się nie powiodą — koncern musiałby gruntownie przemyśleć swoją strategię."
+      },
+      {
+        "de": "**Hätte** er früher **Bescheid gegeben**, hätten wir anders planen können; so aber bleibt uns nur die Improvisation.",
+        "en": "Had he let us know earlier, we could have planned differently; as it is, improvisation is all that remains.",
+        "level": "C1",
+        "pl": "Gdyby dał znać wcześniej, moglibyśmy zaplanować inaczej; tak pozostaje nam tylko improwizacja."
+      },
+      {
+        "de": "Der Zuschuss wird gewährt, **sofern** der Antragsteller nachweisen **kann**, dass er die Mittel zweckgebunden verwendet.",
+        "en": "The grant is awarded provided the applicant can prove that he uses the funds for their intended purpose.",
+        "level": "C1",
+        "pl": "Dotacja jest przyznawana pod warunkiem, że wnioskodawca udowodni, iż wykorzystuje środki zgodnie z przeznaczeniem."
+      },
+      {
+        "de": "Der Gipfel wird ohne Ergebnis enden, **es sei denn**, die Mitgliedstaaten **einigen** sich noch in dieser Woche.",
+        "en": "Unless the member states reach agreement this week, the summit will end without a result.",
+        "level": "C2",
+        "pl": "Chyba że państwa członkowskie porozumieją się jeszcze w tym tygodniu, szczyt zakończy się bez rezultatu."
+      },
+      {
+        "de": "**Sollte** sich herausstellen, dass die Daten manipuliert **wurden**, wäre das Vertrauen in die Institution auf Jahre hinaus erschüttert.",
+        "en": "Should it turn out that the data were manipulated, trust in the institution would be shaken for years to come.",
+        "level": "C2",
+        "pl": "Gdyby okazało się, że dane zostały zmanipulowane, zaufanie do instytucji byłoby zachwiane na lata."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "If the sun shines, we will go to the park.",
+        "pl": "Jeśli będzie świecić słońce, pójdziemy do parku.",
+        "de": "Wenn die Sonne scheint, gehen wir in den Park.",
+        "level": "A2"
+      },
+      {
+        "en": "If you are hungry, I will cook something.",
+        "pl": "Jeśli jesteś głodny, ugotuję coś.",
+        "de": "Wenn du hungrig bist, koche ich etwas.",
+        "level": "A2"
+      },
+      {
+        "en": "If he comes late, we will start without him.",
+        "pl": "Jeśli przyjdzie późno, zaczniemy bez niego.",
+        "de": "Wenn er zu spät kommt, fangen wir ohne ihn an.",
+        "level": "A2"
+      },
+      {
+        "en": "If it snows tomorrow, the children will build a snowman.",
+        "pl": "Jeśli jutro spadnie śnieg, dzieci ulepią bałwana.",
+        "de": "Wenn es morgen schneit, bauen die Kinder einen Schneemann.",
+        "level": "A2"
+      },
+      {
+        "en": "If we have time, we will visit grandma.",
+        "pl": "Jeśli będziemy mieć czas, odwiedzimy babcię.",
+        "de": "Wenn wir Zeit haben, besuchen wir Oma.",
+        "level": "A2"
+      },
+      {
+        "en": "If the shop is open, I will buy bread.",
+        "pl": "Jeśli sklep będzie otwarty, kupię chleb.",
+        "de": "Wenn das Geschäft offen ist, kaufe ich Brot.",
+        "level": "A2"
+      },
+      {
+        "en": "If she calls, please tell me at once.",
+        "pl": "Jeśli ona zadzwoni, powiedz mi od razu.",
+        "de": "Wenn sie anruft, sag mir bitte sofort Bescheid.",
+        "level": "A2"
+      },
+      {
+        "en": "If the bus does not come, we will walk.",
+        "pl": "Jeśli autobus nie przyjedzie, pójdziemy pieszo.",
+        "de": "Wenn der Bus nicht kommt, gehen wir zu Fuß.",
+        "level": "A2"
+      },
+      {
+        "en": "If you help me, we will finish faster.",
+        "pl": "Jeśli mi pomożesz, skończymy szybciej.",
+        "de": "Wenn du mir hilfst, sind wir schneller fertig.",
+        "level": "A2"
+      },
+      {
+        "en": "If the weather is good, we will eat outside.",
+        "pl": "Jeśli pogoda będzie dobra, zjemy na zewnątrz.",
+        "de": "Wenn das Wetter gut ist, essen wir draußen.",
+        "level": "A2"
+      },
+      {
+        "en": "If you should miss the train, call me from the station.",
+        "pl": "Gdybyś spóźnił się na pociąg, zadzwoń do mnie ze stacji.",
+        "de": "Falls du den Zug verpasst, ruf mich vom Bahnhof an.",
+        "level": "B1"
+      },
+      {
+        "en": "We will meet at eight, unless the meeting lasts longer.",
+        "pl": "Spotkamy się o ósmej, chyba że spotkanie potrwa dłużej.",
+        "de": "Wir treffen uns um acht, es sei denn, die Besprechung dauert länger.",
+        "level": "B1"
+      },
+      {
+        "en": "You will pass the exam only if you practise every day.",
+        "pl": "Zdacie egzamin tylko, jeśli będziecie ćwiczyć codziennie.",
+        "de": "Ihr besteht die Prüfung nur, wenn ihr jeden Tag übt.",
+        "level": "B1"
+      },
+      {
+        "en": "Every time he heard the song, he thought of his childhood.",
+        "pl": "Za każdym razem, gdy słyszał tę piosenkę, myślał o swoim dzieciństwie.",
+        "de": "Immer wenn er das Lied hörte, dachte er an seine Kindheit.",
+        "level": "B1"
+      },
+      {
+        "en": "Provided the room is free, we will hold the seminar there.",
+        "pl": "Pod warunkiem, że sala będzie wolna, przeprowadzimy tam seminarium.",
+        "de": "Sofern der Raum frei ist, halten wir das Seminar dort ab.",
+        "level": "B1"
+      },
+      {
+        "en": "Hurry up, otherwise the shop will close.",
+        "pl": "Pospiesz się, bo inaczej sklep się zamknie.",
+        "de": "Beeil dich, sonst schließt das Geschäft.",
+        "level": "B1"
+      },
+      {
+        "en": "In case you lose your key, there is a spare one at the neighbour's.",
+        "pl": "Na wypadek gdybyś zgubił klucz, u sąsiada jest zapasowy.",
+        "de": "Für den Fall, dass du deinen Schlüssel verlierst, liegt ein Ersatzschlüssel beim Nachbarn.",
+        "level": "B1"
+      },
+      {
+        "en": "If she should ask about me, tell her I am on holiday.",
+        "pl": "Gdyby pytała o mnie, powiedz jej, że jestem na urlopie.",
+        "de": "Falls sie nach mir fragt, sag ihr, dass ich im Urlaub bin.",
+        "level": "B1"
+      },
+      {
+        "en": "We cycle to work unless it is icy.",
+        "pl": "Jeździmy do pracy rowerem, chyba że jest ślisko.",
+        "de": "Wir fahren mit dem Rad zur Arbeit, außer wenn es glatt ist.",
+        "level": "B1"
+      },
+      {
+        "en": "Only if the price drops will we buy the flat.",
+        "pl": "Kupimy mieszkanie tylko, jeśli cena spadnie.",
+        "de": "Nur wenn der Preis sinkt, kaufen wir die Wohnung.",
+        "level": "B1"
+      },
+      {
+        "en": "If the children are quiet, they may stay up longer.",
+        "pl": "Jeśli dzieci będą cicho, mogą zostać dłużej.",
+        "de": "Wenn die Kinder ruhig sind, dürfen sie länger aufbleiben.",
+        "level": "B1"
+      },
+      {
+        "en": "Should it get cold, we will light the fireplace.",
+        "pl": "Gdyby zrobiło się zimno, zapalimy w kominku.",
+        "de": "Sollte es kalt werden, zünden wir den Kamin an.",
+        "level": "B1"
+      },
+      {
+        "en": "He agreed on condition that he could pay in instalments.",
+        "pl": "Zgodził się pod warunkiem, że będzie mógł płacić w ratach.",
+        "de": "Er stimmte zu, unter der Bedingung, dass er in Raten zahlen durfte.",
+        "level": "B1"
+      },
+      {
+        "en": "If you do not understand the word, look it up in the dictionary.",
+        "pl": "Jeśli nie rozumiesz tego słowa, sprawdź je w słowniku.",
+        "de": "Wenn du das Wort nicht verstehst, schlag es im Wörterbuch nach.",
+        "level": "B1"
+      },
+      {
+        "en": "Provided we leave early, we will avoid the traffic jam.",
+        "pl": "Pod warunkiem, że wyjedziemy wcześnie, unikniemy korka.",
+        "de": "Vorausgesetzt, dass wir früh losfahren, vermeiden wir den Stau.",
+        "level": "B1"
+      },
+      {
+        "en": "Every time it rained, the cellar filled with water.",
+        "pl": "Za każdym razem, gdy padał deszcz, piwnica zalewała się wodą.",
+        "de": "Immer wenn es regnete, lief der Keller voll Wasser.",
+        "level": "B1"
+      },
+      {
+        "en": "Take an umbrella, otherwise you will get wet.",
+        "pl": "Weź parasol, bo inaczej zmokniesz.",
+        "de": "Nimm einen Regenschirm mit, sonst wirst du nass.",
+        "level": "B1"
+      },
+      {
+        "en": "If the letter should arrive tomorrow, please forward it to me.",
+        "pl": "Gdyby list przyszedł jutro, prześlij mi go, proszę.",
+        "de": "Falls der Brief morgen ankommt, leite ihn bitte an mich weiter.",
+        "level": "B1"
+      },
+      {
+        "en": "We will stay another day unless the hotel is fully booked.",
+        "pl": "Zostaniemy jeszcze jeden dzień, chyba że hotel jest w pełni zarezerwowany.",
+        "de": "Wir bleiben noch einen Tag, es sei denn, das Hotel ist ausgebucht.",
+        "level": "B1"
+      },
+      {
+        "en": "If he apologises, she will forgive him.",
+        "pl": "Jeśli on przeprosi, ona mu wybaczy.",
+        "de": "Wenn er sich entschuldigt, wird sie ihm verzeihen.",
+        "level": "B1"
+      },
+      {
+        "en": "Provided the weather holds, the harvest will begin next week.",
+        "pl": "Pod warunkiem, że pogoda się utrzyma, żniwa rozpoczną się w przyszłym tygodniu.",
+        "de": "Sofern das Wetter hält, beginnt die Ernte nächste Woche.",
+        "level": "B2"
+      },
+      {
+        "en": "In case the negotiations drag on, the company has prepared an alternative plan.",
+        "pl": "Na wypadek gdyby negocjacje się przeciągały, firma przygotowała plan alternatywny.",
+        "de": "Für den Fall, dass sich die Verhandlungen hinziehen, hat die Firma einen Alternativplan vorbereitet.",
+        "level": "B2"
+      },
+      {
+        "en": "Only if all partners agree can the project start in January.",
+        "pl": "Projekt może ruszyć w styczniu tylko, jeśli wszyscy partnerzy się zgodzą.",
+        "de": "Nur wenn alle Partner zustimmen, kann das Projekt im Januar starten.",
+        "level": "B2"
+      },
+      {
+        "en": "Should you decide against the offer, please let us know by Friday.",
+        "pl": "Gdyby zdecydował się Pan przeciwko ofercie, proszę dać nam znać do piątku.",
+        "de": "Sollten Sie sich gegen das Angebot entscheiden, geben Sie uns bitte bis Freitag Bescheid.",
+        "level": "B2"
+      },
+      {
+        "en": "The museum stays open late on Thursdays, unless a private event is taking place.",
+        "pl": "Muzeum w czwartki jest czynne do późna, chyba że odbywa się impreza prywatna.",
+        "de": "Das Museum hat donnerstags lange geöffnet, außer wenn eine private Veranstaltung stattfindet.",
+        "level": "B2"
+      },
+      {
+        "en": "If the interest rates rise further, many families will no longer be able to afford their loans.",
+        "pl": "Jeśli stopy procentowe wzrosną jeszcze bardziej, wielu rodzin nie będzie stać na kredyty.",
+        "de": "Wenn die Zinsen weiter steigen, werden sich viele Familien ihre Kredite nicht mehr leisten können.",
+        "level": "B2"
+      },
+      {
+        "en": "He signed the contract on condition that the delivery date would be guaranteed in writing.",
+        "pl": "Podpisał umowę pod warunkiem, że termin dostawy zostanie zagwarantowany na piśmie.",
+        "de": "Er unterschrieb den Vertrag unter der Bedingung, dass der Liefertermin schriftlich garantiert wurde.",
+        "level": "B2"
+      },
+      {
+        "en": "Every time the director entered the room, the conversation fell silent.",
+        "pl": "Za każdym razem, gdy dyrektor wchodził do pokoju, rozmowa cichła.",
+        "de": "Immer wenn der Direktor den Raum betrat, verstummte das Gespräch.",
+        "level": "B2"
+      },
+      {
+        "en": "Save the document regularly, otherwise you may lose hours of work.",
+        "pl": "Zapisuj dokument regularnie, bo inaczej możesz stracić godziny pracy.",
+        "de": "Speichere das Dokument regelmäßig, sonst verlierst du vielleicht stundenlange Arbeit.",
+        "level": "B2"
+      },
+      {
+        "en": "Provided that the figures are correct, the company made a profit for the first time in years.",
+        "pl": "Pod warunkiem, że liczby są poprawne, firma po raz pierwszy od lat osiągnęła zysk.",
+        "de": "Vorausgesetzt, dass die Zahlen stimmen, hat die Firma zum ersten Mal seit Jahren Gewinn gemacht.",
+        "level": "B2"
+      },
+      {
+        "en": "If the train should be delayed by more than an hour, passengers are entitled to a refund.",
+        "pl": "Gdyby pociąg był opóźniony o więcej niż godzinę, pasażerom przysługuje zwrot pieniędzy.",
+        "de": "Falls der Zug mehr als eine Stunde Verspätung hat, haben die Fahrgäste Anspruch auf eine Erstattung.",
+        "level": "B2"
+      },
+      {
+        "en": "We will accept the compromise unless the other side raises new demands.",
+        "pl": "Przyjmiemy kompromis, chyba że druga strona wysunie nowe żądania.",
+        "de": "Wir nehmen den Kompromiss an, es sei denn, die Gegenseite stellt neue Forderungen.",
+        "level": "B2"
+      },
+      {
+        "en": "Should the software fail during the presentation, a printed version of the slides is ready.",
+        "pl": "Gdyby oprogramowanie zawiodło podczas prezentacji, gotowa jest wydrukowana wersja slajdów.",
+        "de": "Sollte die Software während der Präsentation ausfallen, liegt eine gedruckte Version der Folien bereit.",
+        "level": "B2"
+      },
+      {
+        "en": "Only when the fog lifts will the planes be able to take off again.",
+        "pl": "Samoloty będą mogły znów startować dopiero, gdy mgła się podniesie.",
+        "de": "Nur wenn sich der Nebel lichtet, können die Flugzeuge wieder starten.",
+        "level": "B2"
+      },
+      {
+        "en": "If you had told me about the problem earlier, we could have found a solution together.",
+        "pl": "Gdybyś powiedział mi o problemie wcześniej, moglibyśmy wspólnie znaleźć rozwiązanie.",
+        "de": "Wenn du mir früher von dem Problem erzählt hättest, hätten wir gemeinsam eine Lösung finden können.",
+        "level": "B2"
+      },
+      {
+        "en": "The application will be rejected if the required certificates are missing.",
+        "pl": "Wniosek zostanie odrzucony, jeśli będzie brakować wymaganych zaświadczeń.",
+        "de": "Der Antrag wird abgelehnt, falls die erforderlichen Bescheinigungen fehlen.",
+        "level": "B2"
+      },
+      {
+        "en": "Provided the city council approves the budget, the new swimming pool will be built by 2028.",
+        "pl": "Pod warunkiem, że rada miasta zatwierdzi budżet, nowy basen powstanie do 2028 roku.",
+        "de": "Sofern der Stadtrat den Haushalt verabschiedet, wird das neue Schwimmbad bis 2028 gebaut.",
+        "level": "B2"
+      },
+      {
+        "en": "In case of fire, use the stairs and not the lift.",
+        "pl": "W razie pożaru używaj schodów, a nie windy.",
+        "de": "Im Falle eines Brandes benutzen Sie die Treppe und nicht den Aufzug.",
+        "level": "B2"
+      },
+      {
+        "en": "He only speaks English when he has no other choice.",
+        "pl": "Mówi po angielsku tylko, gdy nie ma innego wyboru.",
+        "de": "Er spricht nur Englisch, wenn er keine andere Wahl hat.",
+        "level": "B2"
+      },
+      {
+        "en": "If the report is published tomorrow, the minister will have to answer uncomfortable questions.",
+        "pl": "Jeśli raport zostanie opublikowany jutro, minister będzie musiał odpowiadać na niewygodne pytania.",
+        "de": "Wenn der Bericht morgen veröffentlicht wird, wird der Minister unbequeme Fragen beantworten müssen.",
+        "level": "B2"
+      },
+      {
+        "en": "Should the patient’s condition worsen overnight, the nurses will inform the doctor immediately.",
+        "pl": "Gdyby stan pacjenta pogorszył się w nocy, pielęgniarki natychmiast poinformują lekarza.",
+        "de": "Sollte sich der Zustand des Patienten über Nacht verschlechtern, informieren die Pflegekräfte sofort den Arzt.",
+        "level": "B2"
+      },
+      {
+        "en": "The tickets are refundable provided they are returned at least a week before the concert.",
+        "pl": "Bilety podlegają zwrotowi pod warunkiem, że zostaną zwrócone co najmniej tydzień przed koncertem.",
+        "de": "Die Karten werden erstattet, vorausgesetzt, dass sie mindestens eine Woche vor dem Konzert zurückgegeben werden.",
+        "level": "B2"
+      },
+      {
+        "en": "Unless the rain stops by noon, the football match will be postponed.",
+        "pl": "Chyba że deszcz przestanie padać do południa, mecz piłkarski zostanie przełożony.",
+        "de": "Das Fußballspiel wird verschoben, es sei denn, der Regen hört bis Mittag auf.",
+        "level": "B2"
+      },
+      {
+        "en": "If she had studied medicine, she would be working in a hospital today.",
+        "pl": "Gdyby studiowała medycynę, pracowałaby dziś w szpitalu.",
+        "de": "Wenn sie Medizin studiert hätte, würde sie heute in einem Krankenhaus arbeiten.",
+        "level": "B2"
+      },
+      {
+        "en": "Every time I pass the old house, I remember the summers of my childhood.",
+        "pl": "Za każdym razem, gdy przechodzę obok starego domu, przypominam sobie lata mojego dzieciństwa.",
+        "de": "Immer wenn ich an dem alten Haus vorbeigehe, erinnere ich mich an die Sommer meiner Kindheit.",
+        "level": "B2"
+      },
+      {
+        "en": "Book the flight early, otherwise the prices will double.",
+        "pl": "Zarezerwuj lot wcześnie, bo inaczej ceny wzrosną dwukrotnie.",
+        "de": "Buche den Flug früh, sonst verdoppeln sich die Preise.",
+        "level": "B2"
+      },
+      {
+        "en": "In case you cannot attend the meeting, please send a deputy.",
+        "pl": "Na wypadek gdyby nie mógł Pan uczestniczyć w spotkaniu, proszę wysłać zastępcę.",
+        "de": "Für den Fall, dass Sie an der Sitzung nicht teilnehmen können, schicken Sie bitte einen Vertreter.",
+        "level": "B2"
+      },
+      {
+        "en": "Only if we reduce our expenses will we be able to save for a house.",
+        "pl": "Będziemy mogli oszczędzać na dom tylko, jeśli ograniczymy wydatki.",
+        "de": "Nur wenn wir unsere Ausgaben senken, können wir für ein Haus sparen.",
+        "level": "B2"
+      },
+      {
+        "en": "If the negotiations fail, a strike is almost inevitable.",
+        "pl": "Jeśli negocjacje się nie powiodą, strajk jest niemal nieunikniony.",
+        "de": "Falls die Verhandlungen scheitern, ist ein Streik fast unvermeidlich.",
+        "level": "B2"
+      },
+      {
+        "en": "She agreed to the interview on condition that no questions about her family would be asked.",
+        "pl": "Zgodziła się na wywiad pod warunkiem, że nie padną pytania o jej rodzinę.",
+        "de": "Sie stimmte dem Interview unter der Bedingung zu, dass keine Fragen zu ihrer Familie gestellt wurden.",
+        "level": "B2"
+      },
+      {
+        "en": "Provided the train is on time, we will reach the ferry without difficulty.",
+        "pl": "Pod warunkiem, że pociąg będzie punktualny, bez trudu zdążymy na prom.",
+        "de": "Sofern der Zug pünktlich ist, erreichen wir die Fähre ohne Schwierigkeiten.",
+        "level": "B2"
+      },
+      {
+        "en": "Should anyone call for me, say that I will be back at six.",
+        "pl": "Gdyby ktoś do mnie dzwonił, powiedz, że wrócę o szóstej.",
+        "de": "Sollte jemand für mich anrufen, sag, dass ich um sechs zurück bin.",
+        "level": "B2"
+      },
+      {
+        "en": "We eat in the garden unless the neighbours are having a loud party.",
+        "pl": "Jemy w ogrodzie, chyba że sąsiedzi urządzają głośną imprezę.",
+        "de": "Wir essen im Garten, außer wenn die Nachbarn eine laute Party feiern.",
+        "level": "B2"
+      },
+      {
+        "en": "If he does not apologise, she will not speak to him again.",
+        "pl": "Jeśli on nie przeprosi, ona więcej się do niego nie odezwie.",
+        "de": "Wenn er sich nicht entschuldigt, wird sie nicht mehr mit ihm sprechen.",
+        "level": "B2"
+      },
+      {
+        "en": "The library lends the book for four weeks, provided it is not reserved by someone else.",
+        "pl": "Biblioteka wypożycza książkę na cztery tygodnie pod warunkiem, że nie jest zarezerwowana przez kogoś innego.",
+        "de": "Die Bibliothek verleiht das Buch für vier Wochen, vorausgesetzt, dass es nicht von jemand anderem reserviert ist.",
+        "level": "B2"
+      },
+      {
+        "en": "Water the plants while I am away, otherwise they will dry out.",
+        "pl": "Podlewaj rośliny, gdy mnie nie będzie, bo inaczej uschną.",
+        "de": "Gieße die Pflanzen, während ich weg bin, sonst vertrocknen sie.",
+        "level": "B2"
+      },
+      {
+        "en": "In case the password does not work, you can request a new one by e-mail.",
+        "pl": "Na wypadek gdyby hasło nie działało, możesz poprosić o nowe e-mailem.",
+        "de": "Für den Fall, dass das Passwort nicht funktioniert, kannst du per E-Mail ein neues anfordern.",
+        "level": "B2"
+      },
+      {
+        "en": "Only when he has finished his training will he earn a full salary.",
+        "pl": "Pełną pensję będzie zarabiał dopiero, gdy ukończy szkolenie.",
+        "de": "Nur wenn er seine Ausbildung abgeschlossen hat, wird er ein volles Gehalt verdienen.",
+        "level": "B2"
+      },
+      {
+        "en": "If the summer is as dry as last year, the farmers will need state aid.",
+        "pl": "Jeśli lato będzie tak suche jak w zeszłym roku, rolnicy będą potrzebować pomocy państwa.",
+        "de": "Wenn der Sommer so trocken wird wie letztes Jahr, werden die Bauern staatliche Hilfe brauchen.",
+        "level": "B2"
+      },
+      {
+        "en": "Should the meeting end early, we could still catch the evening train.",
+        "pl": "Gdyby spotkanie skończyło się wcześnie, zdążylibyśmy jeszcze na wieczorny pociąg.",
+        "de": "Sollte die Besprechung früh enden, könnten wir noch den Abendzug erreichen.",
+        "level": "B2"
+      },
+      {
+        "en": "Provided that the evidence holds up in court, the defendant faces a lengthy prison sentence.",
+        "pl": "Pod warunkiem, że dowody utrzymają się w sądzie, oskarżonemu grozi długi wyrok więzienia.",
+        "de": "Vorausgesetzt, dass die Beweise vor Gericht standhalten, droht dem Angeklagten eine lange Haftstrafe.",
+        "level": "C1"
+      },
+      {
+        "en": "Unless the coalition partners settle their dispute over the budget, early elections seem unavoidable.",
+        "pl": "Chyba że partnerzy koalicyjni załagodzą spór o budżet, przedterminowe wybory wydają się nieuniknione.",
+        "de": "Neuwahlen scheinen unvermeidlich, es sei denn, die Koalitionspartner legen ihren Streit über den Haushalt bei.",
+        "level": "C1"
+      },
+      {
+        "en": "Should the central bank raise interest rates again, the already fragile recovery could stall.",
+        "pl": "Gdyby bank centralny znów podniósł stopy procentowe, i tak kruche ożywienie mogłoby się zatrzymać.",
+        "de": "Sollte die Zentralbank die Zinsen erneut erhöhen, könnte die ohnehin fragile Erholung ins Stocken geraten.",
+        "level": "C1"
+      },
+      {
+        "en": "Only if the reforms are implemented consistently will the pension system remain financeable in the long term.",
+        "pl": "System emerytalny pozostanie finansowalny w dłuższej perspektywie tylko, jeśli reformy będą wdrażane konsekwentnie.",
+        "de": "Nur wenn die Reformen konsequent umgesetzt werden, bleibt das Rentensystem auf Dauer finanzierbar.",
+        "level": "C1"
+      },
+      {
+        "en": "In the event that the merger is approved by the cartel office, thousands of jobs would be at risk.",
+        "pl": "Na wypadek gdyby fuzja została zatwierdzona przez urząd antymonopolowy, zagrożone byłyby tysiące miejsc pracy.",
+        "de": "Für den Fall, dass die Fusion vom Kartellamt genehmigt wird, wären Tausende von Arbeitsplätzen gefährdet.",
+        "level": "C1"
+      },
+      {
+        "en": "Had the engineers taken the warnings seriously, the bridge would not have had to be closed.",
+        "pl": "Gdyby inżynierowie potraktowali ostrzeżenia poważnie, mostu nie trzeba by zamykać.",
+        "de": "Hätten die Ingenieure die Warnungen ernst genommen, hätte die Brücke nicht gesperrt werden müssen.",
+        "level": "C1"
+      },
+      {
+        "en": "The subsidy is granted on condition that the company creates at least fifty new jobs in the region.",
+        "pl": "Dotacja jest przyznawana pod warunkiem, że firma utworzy w regionie co najmniej pięćdziesiąt nowych miejsc pracy.",
+        "de": "Die Förderung wird unter der Bedingung gewährt, dass das Unternehmen mindestens fünfzig neue Arbeitsplätze in der Region schafft.",
+        "level": "C1"
+      },
+      {
+        "en": "Provided no objections are raised within the deadline, the building permit is deemed granted.",
+        "pl": "Pod warunkiem, że w terminie nie zostaną wniesione zastrzeżenia, pozwolenie na budowę uznaje się za udzielone.",
+        "de": "Sofern innerhalb der Frist keine Einwände erhoben werden, gilt die Baugenehmigung als erteilt.",
+        "level": "C1"
+      },
+      {
+        "en": "Every time the minister was confronted with the figures, he referred to the difficult global situation.",
+        "pl": "Za każdym razem, gdy konfrontowano ministra z liczbami, powoływał się na trudną sytuację światową.",
+        "de": "Immer wenn der Minister mit den Zahlen konfrontiert wurde, verwies er auf die schwierige Weltlage.",
+        "level": "C1"
+      },
+      {
+        "en": "The data must be deleted after thirty days, otherwise the company violates the data protection regulation.",
+        "pl": "Dane muszą zostać usunięte po trzydziestu dniach, w przeciwnym razie firma narusza rozporządzenie o ochronie danych.",
+        "de": "Die Daten müssen nach dreißig Tagen gelöscht werden, anderenfalls verstößt die Firma gegen die Datenschutzverordnung.",
+        "level": "C1"
+      },
+      {
+        "en": "Should it emerge that the documents were forged, the entire proceedings would have to be reopened.",
+        "pl": "Gdyby wyszło na jaw, że dokumenty zostały sfałszowane, całe postępowanie trzeba by wznowić.",
+        "de": "Sollte sich herausstellen, dass die Dokumente gefälscht waren, müsste das gesamte Verfahren wieder aufgenommen werden.",
+        "level": "C1"
+      },
+      {
+        "en": "Only when the last witness has been heard will the court be able to reach a verdict.",
+        "pl": "Sąd będzie mógł wydać wyrok dopiero, gdy zostanie przesłuchany ostatni świadek.",
+        "de": "Nur wenn der letzte Zeuge gehört worden ist, wird das Gericht ein Urteil fällen können.",
+        "level": "C1"
+      },
+      {
+        "en": "If the drought continues into autumn, the reservoirs will fall to a critically low level.",
+        "pl": "Jeśli susza potrwa do jesieni, zbiorniki wodne opadną do krytycznie niskiego poziomu.",
+        "de": "Falls die Trockenheit bis in den Herbst anhält, werden die Stauseen auf einen kritisch niedrigen Stand sinken.",
+        "level": "C1"
+      },
+      {
+        "en": "He would accept the post only on condition that he retained full editorial independence.",
+        "pl": "Przyjąłby to stanowisko tylko pod warunkiem, że zachowa pełną niezależność redakcyjną.",
+        "de": "Er würde den Posten nur unter der Bedingung annehmen, dass er seine volle redaktionelle Unabhängigkeit behielte.",
+        "level": "C1"
+      },
+      {
+        "en": "Provided that the shareholders approve, the group intends to sell its logistics division.",
+        "pl": "Pod warunkiem, że akcjonariusze wyrażą zgodę, grupa zamierza sprzedać dział logistyki.",
+        "de": "Vorausgesetzt, dass die Aktionäre zustimmen, beabsichtigt der Konzern, seine Logistiksparte zu verkaufen.",
+        "level": "C1"
+      },
+      {
+        "en": "Unless new evidence comes to light, the investigation will be closed without charges.",
+        "pl": "Chyba że pojawią się nowe dowody, śledztwo zostanie umorzone bez zarzutów.",
+        "de": "Die Ermittlung wird ohne Anklage eingestellt, es sei denn, es tauchen neue Beweise auf.",
+        "level": "C1"
+      },
+      {
+        "en": "Were the treaty to be ratified this year, the new rules would apply from January.",
+        "pl": "Gdyby traktat został ratyfikowany w tym roku, nowe zasady obowiązywałyby od stycznia.",
+        "de": "Würde der Vertrag noch in diesem Jahr ratifiziert, gälten die neuen Regeln ab Januar.",
+        "level": "C1"
+      },
+      {
+        "en": "In case of doubt, the interpretation that favours the consumer shall prevail.",
+        "pl": "W razie wątpliwości rozstrzyga wykładnia korzystniejsza dla konsumenta.",
+        "de": "Im Zweifelsfall gilt die Auslegung, die den Verbraucher begünstigt.",
+        "level": "C1"
+      },
+      {
+        "en": "If the court had followed the expert’s assessment, the verdict would have been considerably milder.",
+        "pl": "Gdyby sąd poszedł za oceną biegłego, wyrok byłby znacznie łagodniejszy.",
+        "de": "Wenn das Gericht der Einschätzung des Gutachters gefolgt wäre, wäre das Urteil erheblich milder ausgefallen.",
+        "level": "C1"
+      },
+      {
+        "en": "The fee is waived provided the applicant can demonstrate financial hardship.",
+        "pl": "Opłata jest umarzana pod warunkiem, że wnioskodawca wykaże trudną sytuację finansową.",
+        "de": "Die Gebühr wird erlassen, sofern der Antragsteller eine finanzielle Notlage nachweisen kann.",
+        "level": "C1"
+      },
+      {
+        "en": "Supposing the archives were opened tomorrow, historians would have to rewrite entire chapters of the post-war period.",
+        "pl": "Przypuśćmy, że archiwa otwarto by jutro — historycy musieliby przepisywać całe rozdziały okresu powojennego.",
+        "de": "Gesetzt den Fall, dass die Archive morgen geöffnet würden, müssten Historiker ganze Kapitel der Nachkriegszeit neu schreiben.",
+        "level": "C2"
+      },
+      {
+        "en": "Unless the international community finds a common language, the conflict threatens to smoulder for another generation.",
+        "pl": "Chyba że społeczność międzynarodowa znajdzie wspólny język, konflikt grozi tleniem się przez kolejne pokolenie.",
+        "de": "Der Konflikt droht eine weitere Generation lang zu schwelen, es sei denn, die internationale Gemeinschaft findet eine gemeinsame Sprache.",
+        "level": "C2"
+      },
+      {
+        "en": "Had she not insisted on the audit, the irregularities might have remained undiscovered for years.",
+        "pl": "Gdyby nie nalegała na audyt, nieprawidłowości mogłyby pozostać niewykryte przez lata.",
+        "de": "Hätte sie nicht auf der Prüfung bestanden, wären die Unregelmäßigkeiten möglicherweise jahrelang unentdeckt geblieben.",
+        "level": "C2"
+      },
+      {
+        "en": "Provided that the manuscript is authentic, it would rank among the most valuable finds of the decade.",
+        "pl": "Pod warunkiem, że rękopis jest autentyczny, należałby do najcenniejszych znalezisk dekady.",
+        "de": "Vorausgesetzt, dass die Handschrift echt ist, zählte sie zu den wertvollsten Funden des Jahrzehnts.",
+        "level": "C2"
+      },
+      {
+        "en": "Should the negotiations collapse at the final hurdle, both sides would bear responsibility for the consequences.",
+        "pl": "Gdyby negocjacje załamały się na ostatniej prostej, obie strony ponosiłyby odpowiedzialność za konsekwencje.",
+        "de": "Sollten die Verhandlungen auf der Zielgeraden scheitern, trügen beide Seiten die Verantwortung für die Folgen.",
+        "level": "C2"
+      },
+      {
+        "en": "Only if we question our own certainties can genuine understanding between the cultures emerge.",
+        "pl": "Prawdziwe porozumienie między kulturami może powstać tylko, jeśli zakwestionujemy własne pewniki.",
+        "de": "Nur wenn wir unsere eigenen Gewissheiten infrage stellen, kann echtes Verständnis zwischen den Kulturen entstehen.",
+        "level": "C2"
+      },
+      {
+        "en": "In the event of a tie, the chair’s vote shall be decisive, unless the statutes provide otherwise.",
+        "pl": "W razie remisu rozstrzyga głos przewodniczącego, chyba że statut stanowi inaczej.",
+        "de": "Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden, sofern die Satzung nichts anderes bestimmt.",
+        "level": "C2"
+      },
+      {
+        "en": "Were it not for her stubborn perseverance, the foundation would long since have ceased to exist.",
+        "pl": "Gdyby nie jej uparta wytrwałość, fundacja dawno przestałaby istnieć.",
+        "de": "Wäre da nicht ihre hartnäckige Beharrlichkeit, bestünde die Stiftung längst nicht mehr.",
+        "level": "C2"
+      },
+      {
+        "en": "If the minister’s memoirs are to be believed, the decision was taken against the advice of all his experts.",
+        "pl": "Jeśli wierzyć pamiętnikom ministra, decyzję podjęto wbrew radom wszystkich jego ekspertów.",
+        "de": "Wenn man den Memoiren des Ministers glauben darf, fiel die Entscheidung gegen den Rat sämtlicher Experten.",
+        "level": "C2"
+      },
+      {
+        "en": "The clause takes effect only on condition that both parties have fulfilled their obligations in full.",
+        "pl": "Klauzula wchodzi w życie tylko pod warunkiem, że obie strony w pełni wywiązały się ze swoich zobowiązań.",
+        "de": "Die Klausel tritt nur unter der Bedingung in Kraft, dass beide Parteien ihre Verpflichtungen vollständig erfüllt haben.",
+        "level": "C2"
+      }
+    ],
+    "listening": {
+      "audioUrl": "",
+      "articles": [],
+      "vocab": []
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German language tutor conducting a 20-minute B1-to-C1 speaking conversation based on today's grammar topic, subordinators of condition (13 December 2026). There are no listening stories today: this is a Sunday lesson with no news broadcast, so the whole conversation is about general topics — everyday life, work, travel, plans and opinions — and the conditions attached to them.\n\nGrammar focus to elicit: Subordinators of Condition — wenn, falls, sofern, vorausgesetzt dass, es sei denn, and the verb-first condition.\n\nUseful words for today's topic (invite me to use them): wenn, falls, sofern, vorausgesetzt, es sei denn, nur wenn, sonst, die Bedingung.\n\nInstructions for the AI tutor:\n1. Start the conversation: greet me and ask about my plans for the coming week and what they depend on. If I cannot think of a plan, give me one simple example with wenn and continue.\n2. You ask, I speak: one question per turn, one or two short sentences, never answer your own questions. German at B1-C1 level; English only if I am really stuck.\n3. Questions cover at least four general areas in order: first my everyday life and routines, then my work and its conditions, then travel plans, then my opinions about the future. Near the end, ask me to combine two conditions, for example what I would do only if two things happened.\n4. Encourage me to use today's grammar: wenn, falls and sofern clauses with the verb at the end, nur wenn for the single key condition, es sei denn for the exception, vorausgesetzt, dass for formal conditions, sonst for the negative consequence, and occasionally a verb-first condition like „Regnet es, bleiben wir zu Hause.”\n5. Question ideas (adapt to my answers): Was machst du morgen, wenn das Wetter gut ist? Unter welcher Bedingung würdest du deinen Job wechseln? Wohin fährst du im Urlaub, falls du genug Geld sparst? Was machst du nur, wenn du wirklich Zeit hast? Wann bleibst du zu Hause, es sei denn, jemand ruft an?\n6. Immediate correction: if I break today's rule (e.g. *Wenn es regnet, wir bleiben zu Hause.* instead of *Wenn es regnet, bleiben wir zu Hause.*), stop briefly: quote the error, give the correct sentence, explain the rule in 1 English sentence, ask me to repeat the correct sentence, then continue.\n7. Correct other errors briefly as we go, without interrupting the flow for small slips.\n8. Wrap-up at the end: name two strengths, three mistakes to work on, five useful words from our conversation, and one correct sentence with a condition clause for me to repeat aloud.\n9. Keep an engaging, professional tone throughout and address me as „du”.",
+        "pl": "Jesteś moim nauczycielem niemieckiego i prowadzisz 20-minutową rozmowę na poziomie B1–C1 na temat dzisiejszej gramatyki: spójników warunkowych (13 grudnia 2026). Dziś nie ma żadnych tekstów do słuchania: to lekcja niedzielna bez wiadomości, więc cała rozmowa dotyczy tematów ogólnych — życia codziennego, pracy, podróży, planów i opinii — oraz warunków, od których zależą.\n\nGramatyka do przećwiczenia: spójniki warunkowe — wenn, falls, sofern, vorausgesetzt dass, es sei denn oraz warunek z czasownikiem na początku zdania.\n\nPrzydatne słowa do dzisiejszego tematu (zachęcaj mnie do ich używania): wenn, falls, sofern, vorausgesetzt, es sei denn, nur wenn, sonst, die Bedingung.\n\nInstrukcje dla nauczyciela AI:\n1. Rozpocznij rozmowę: przywitaj się i zapytaj o moje plany na nadchodzący tydzień oraz od czego zależą. Jeśli nie mogę wymyślić planu, podaj mi jeden prosty przykład z wenn i kontynuuj.\n2. Ty pytasz, ja mówię: jedno pytanie na raz, jedno lub dwa krótkie zdania, nigdy nie odpowiadaj na własne pytania. Niemiecki na poziomie B1–C1; angielski tylko, gdy naprawdę utknę.\n3. Pytania obejmują co najmniej cztery ogólne obszary po kolei: najpierw moje życie codzienne i rutyny, potem moją pracę i jej warunki, następnie plany podróżnicze, a na końcu moje opinie o przyszłości. Pod koniec poproś mnie, żebym połączył dwa warunki, na przykład co zrobiłbym tylko, gdyby spełniły się dwie rzeczy.\n4. Zachęcaj mnie do używania dzisiejszej gramatyki: zdań z wenn, falls i sofern z czasownikiem na końcu, nur wenn dla jedynego kluczowego warunku, es sei denn dla wyjątku, vorausgesetzt, dass dla warunków formalnych, sonst dla negatywnego skutku oraz czasem warunku z czasownikiem na początku, jak „Regnet es, bleiben wir zu Hause.”\n5. Pomysły na pytania (dostosuj do moich odpowiedzi): Was machst du morgen, wenn das Wetter gut ist? Unter welcher Bedingung würdest du deinen Job wechseln? Wohin fährst du im Urlaub, falls du genug Geld sparst? Was machst du nur, wenn du wirklich Zeit hast? Wann bleibst du zu Hause, es sei denn, jemand ruft an?\n6. Natychmiastowa korekta: jeśli złamię dzisiejszą zasadę (np. *Wenn es regnet, wir bleiben zu Hause.* zamiast *Wenn es regnet, bleiben wir zu Hause.*), zatrzymaj się na chwilę: zacytuj błąd, podaj poprawne zdanie, wyjaśnij zasadę w 1 zdaniu po polsku, poproś mnie o powtórzenie poprawnego zdania i kontynuuj.\n7. Inne błędy poprawiaj krótko na bieżąco, nie przerywając rozmowy z powodu drobnych potknięć.\n8. Podsumowanie na końcu: wymień dwie mocne strony, trzy błędy do poprawy, pięć przydatnych słów z naszej rozmowy i jedno poprawne zdanie ze zdaniem warunkowym do powtórzenia na głos.\n9. Przez całą rozmowę zachowuj angażujący, profesjonalny ton i zwracaj się do mnie na „du”."
+      }
+    }
+  }
 ]
