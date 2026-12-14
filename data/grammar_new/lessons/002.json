@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "002",
+    "code": "002",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Present Tense of sein in Statements and Questions",
+      "pl": "Czas teraźniejszy czasownika sein w zdaniach twierdzących i pytaniach"
+    },
+    "subtitle": "Das Verb sein im Präsens"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>The verb <strong>sein</strong> (to be) is the single most frequent verb in German, and just like <em>to be</em> in English or <em>być</em> in Polish, it is completely irregular. You use it constantly to introduce yourself, describe qualities, state nationalities and professions, locate people or offices, and ask basic or formal questions. Unlike regular German verbs that follow a predictable stem-plus-ending pattern, <em>sein</em> changes its root entirely across persons. Learning these forms automatically and mastering where the verb stands in statements versus questions creates the structural foundation for every German sentence you will ever build.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> The present tense forms of <em>sein</em> are <strong>ich bin</strong>, <strong>du bist</strong>, <strong>er/sie/es ist</strong>, <strong>wir sind</strong>, <strong>ihr seid</strong>, and <strong>sie/Sie sind</strong>. In a statement, the conjugated form stands in <strong>Position 2</strong>. In a yes/no question, it moves to <strong>Position 1</strong>.</div>",
+        "<h3>1. Why sein is irregular—and how Polish and English instincts differ</h3><p>English speakers already expect <em>am / is / are</em> to look unrelated to <em>be</em>, and Polish speakers know <em>jestem / jesteś / jest / są</em>. However, Polish allows you to drop the pronoun (<em>Jestem w biurze</em>) and sometimes omit the verb in definitions, whereas German <strong>never drops the subject pronoun</strong> and <strong>never omits the verb</strong> in the present tense. You must always pair the person with its exact form of <em>sein</em>.</p><ul><li><em>Ich <strong>bin</strong> neu in der Abteilung.</em> (pronoun <em>ich</em> + <em>bin</em> cannot be omitted)</li><li><em>Du <strong>bist</strong> heute sehr pünktlich.</em> (informal singular <em>du</em> always pairs with <em>bist</em>)</li><li><em>Der Bericht <strong>ist</strong> noch nicht vollständig.</em> (any singular noun acts like <em>er/sie/es</em> and takes <em>ist</em>)</li><li><em>Die Zahlen <strong>sind</strong> für das Quartal stabil.</em> (any plural noun acts like <em>sie</em> and takes <em>sind</em>)</li></ul><p>Notice the subtle spelling contrast between <strong>ihr seid</strong> (you all are, ending in <strong>-d</strong>) and <strong>wir/sie/Sie sind</strong> (we/they/you formal are, ending in <strong>-nd</strong>). Confusing <em>seid</em> with the preposition/conjunction <em>seit</em> (since) is a classic spelling mistake even among native speakers, so remember: verb = <em>sei<strong>d</strong></em>, time = <em>sei<strong>t</strong></em>.</p>",
+        "<table><thead><tr><th>Person</th><th>Pronoun</th><th>Form of <em>sein</em></th><th>English</th><th>Example</th></tr></thead><tbody><tr><td>1st sg.</td><td class='de'>ich</td><td class='de'><strong>bin</strong></td><td>I am</td><td class='de'>Ich <strong>bin</strong> Wirtschaftsprüfer.</td></tr><tr><td>2nd sg. (inf.)</td><td class='de'>du</td><td class='de'><strong>bist</strong></td><td>you are</td><td class='de'>Du <strong>bist</strong> sehr hilfsbereit.</td></tr><tr><td>3rd sg.</td><td class='de'>er / sie / es</td><td class='de'><strong>ist</strong></td><td>he / she / it is</td><td class='de'>Es <strong>ist</strong> bereits zwölf Uhr.</td></tr><tr><td>1st pl.</td><td class='de'>wir</td><td class='de'><strong>sind</strong></td><td>we are</td><td class='de'>Wir <strong>sind</strong> im Konferenzraum.</td></tr><tr><td>2nd pl. (inf.)</td><td class='de'>ihr</td><td class='de'><strong>seid</strong></td><td>you (all) are</td><td class='de'>Ihr <strong>seid</strong> heute früh hier.</td></tr><tr><td>3rd pl. / Formal</td><td class='de'>sie / Sie</td><td class='de'><strong>sind</strong></td><td>they / you are</td><td class='de'><strong>Sind</strong> Sie der neue Kollege?</td></tr></tbody></table>",
+        "<h3>2. Word order in statements, yes/no questions, and W-questions</h3><p>German word order depends strictly on the sentence type, and <em>sein</em> demonstrates this rule with total clarity. In a standard declarative statement, the conjugated verb is locked into <strong>Position 2</strong>—even when a time or place phrase opens the sentence. If you start with <em>Heute</em> or <em>Im Moment</em>, the subject steps behind the verb so that <em>ist</em> or <em>sind</em> stays second.</p><ul><li><em>Der Vertrag <strong>ist</strong> rechtsgültig.</em> (Subject in Pos. 1 → <em>ist</em> in Pos. 2)</li><li><em>Heute <strong>ist</strong> der Vertrag endlich rechtsgültig.</em> (Time phrase in Pos. 1 → <em>ist</em> stays in Pos. 2, subject moves to Pos. 3)</li><li><em><strong>Ist</strong> der Vertrag rechtsgültig?</em> (Yes/No question → <em>ist</em> jumps to Pos. 1)</li><li><em>Warum <strong>ist</strong> der Vertrag noch nicht unterschrieben?</em> (W-question → question word in Pos. 1, <em>ist</em> in Pos. 2)</li></ul><p>Notice that German never adds an auxiliary like English <em>do</em> or Polish <em>czy</em> to form a question. Simply inverting <em>Sie sind</em> into <em>Sind Sie...?</em> turns a statement into a direct yes/no question.</p>",
+        "<table><thead><tr><th>Sentence Type</th><th>Position 1</th><th>Position 2</th><th>Rest of Clause</th><th>Example</th></tr></thead><tbody><tr><td>Statement (neutral)</td><td>Subject</td><td class='de'><strong>sein</strong></td><td>Predicate / Time / Place</td><td class='de'>Wir <strong>sind</strong> ein starkes Team.</td></tr><tr><td>Statement (inverted)</td><td>Time / Place</td><td class='de'><strong>sein</strong></td><td>Subject + Predicate</td><td class='de'>Montags <strong>bin</strong> ich im Büro.</td></tr><tr><td>Yes/No Question</td><td class='de'><strong>sein</strong></td><td>Subject</td><td>Predicate?</td><td class='de'><strong>Seid</strong> ihr mit dem Plan zufrieden?</td></tr><tr><td>W-Question</td><td>W-Word (Wer, Wo, Wie...)</td><td class='de'><strong>sein</strong></td><td>Subject (+ Rest)?</td><td class='de'>Wo <strong>ist</strong> die aktuelle Bilanz?</td></tr></tbody></table>",
+        "<h3>3. Formal Sie vs. plural ihr, and the nominative rule after sein</h3><p>Learners often hesitate between <em>ihr seid</em> and <em>Sie sind</em>. Use <em>ihr</em> when speaking casually to two or more friends, children, or close peers. Use capitalized <em>Sie</em> + <em>sind</em> whenever addressing one or more people formally in business, customer service, or official contexts. Additionally, remember that <em>sein</em> is a <strong>copular (linking) verb</strong>: unlike Polish, which uses the instrumental case for professions (<em>Jestem księgowym</em>), German keeps both sides in the <strong>nominative case</strong> (<em>Ich bin Buchhalter</em>, never accusative or dative).</p><ul><li><em><strong>Sind</strong> Sie heute für das Gespräch verfügbar?</em> (formal singular or plural: always capitalized <em>Sie</em> + <em>sind</em>)</li><li><em><strong>Seid</strong> ihr schon in München?</em> (informal plural: <em>ihr</em> + <em>seid</em>)</li><li><em>Das <strong>sind</strong> unsere wichtigsten Kunden.</em> (with <em>das</em> + plural noun, the verb matches the plural: <em>das sind</em>, not <em>das ist</em>!)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: Polish instrumental instinct, dropping pronouns, or confusing seid/seit</strong><p>✗ Bin müde. / Sie sind ein guter Prüfer, oder? → <em>Seid</em> Sie bereit? / Das <em>ist</em> unsere Belege.</p><p>✓ Ich <strong>bin</strong> müde. / <strong>Sind</strong> Sie bereit? / Das <strong>sind</strong> unsere Belege.</p><p>Never omit <em>ich</em>, never use <em>seid</em> with formal <em>Sie</em>, and always match <em>das ist / das sind</em> to whether the noun following it is singular or plural.</p></div>",
+        "<div class='box tip'><strong>Mental checklist before speaking</strong><p>First identify the subject (<em>ich, du, singular noun, wir, ihr, plural/Sie</em>). Second, lock in the matching form (<em>bin, bist, ist, sind, seid</em>). Third, check the sentence type: statement or W-question = verb in Position 2; yes/no question = verb in Position 1 without adding <em>czy</em>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Singular forms</strong><p><em>ich bin</em>, <em>du bist</em>, <em>er/sie/es ist</em></p></div><div class='tile'><strong>Plural &amp; Formal</strong><p><em>wir sind</em>, <em>ihr seid</em>, <em>sie/Sie sind</em></p></div><div class='tile'><strong>Questions</strong><p>Yes/No: <em>Ist das richtig?</em><br>W-word: <em>Wo sind Sie?</em></p></div><div class='tile'><strong>das ist vs. das sind</strong><p><em>Das ist ein Fehler.</em><br><em>Das sind zwei Fehler.</em></p></div></div>"
+      ],
+      "pl": [
+        "<p>Czasownik <strong>sein</strong> (być) jest absolutnie najczęstszym czasownikiem w języku niemieckim i—podobnie jak angielskie <em>to be</em> czy polskie <em>być</em>—odmienia się całkowicie nieregularnie. Używasz go nieustannie, przedstawiając się, opisując cechy, podając narodowość i zawód, określając położenie osób lub biur oraz zadając proste i oficjalne pytania. W przeciwieństwie do regularnych czasowników niemieckich opartych na stałym temacie i końcówce, <em>sein</em> zmienia cały rdzeń w zależności od osoby. Automatyczne opanowanie tych form oraz zrozumienie miejsca czasownika w zdaniu twierdzącym i pytającym tworzy fundament pod każde zdanie po niemiecku.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Formy czasu teraźniejszego czasownika <em>sein</em> to: <strong>ich bin</strong>, <strong>du bist</strong>, <strong>er/sie/es ist</strong>, <strong>wir sind</strong>, <strong>ihr seid</strong> oraz <strong>sie/Sie sind</strong>. W zdaniu twierdzącym odmieniona forma stoi na <strong>2. pozycji</strong>. W pytaniu o rozstrzygnięcie (tak/nie) przesuwa się na <strong>1. pozycję</strong>.</div>",
+        "<h3>1. Dlaczego sein jest nieregularny i jak różni się od polskiego</h3><p>Użytkownicy języka polskiego są przyzwyczajeni do nieregularnej odmiany <em>jestem / jesteś / jest / są</em>. W polskim możemy jednak opuścić zaimek osobowy (<em>Jestem w biurze</em>), natomiast niemiecki <strong>nigdy nie pozwala na pominięcie podmiotu</strong> ani samego czasownika w czasie teraźniejszym. Każdej osobie musi towarzyszyć odpowiedni zaimek lub rzeczownik oraz właściwa forma <em>sein</em>.</p><ul><li><em>Ich <strong>bin</strong> neu in der Abteilung.</em> (zaimek <em>ich</em> + <em>bin</em> nie może zostać opuszczony)</li><li><em>Du <strong>bist</strong> heute sehr pünktlich.</em> (nieformalna 2. os. l. poj. <em>du</em> zawsze łączy się z <em>bist</em>)</li><li><em>Der Bericht <strong>ist</strong> noch nicht vollständig.</em> (każdy rzeczownik w l. poj. zachowuje się jak <em>er/sie/es</em> i przyjmuje <em>ist</em>)</li><li><em>Die Zahlen <strong>sind</strong> für das Quartal stabil.</em> (każdy rzeczownik w l. mn. zachowuje się jak <em>sie</em> i przyjmuje <em>sind</em>)</li></ul><p>Zwróć uwagę na subtelną różnicę pisowni między <strong>ihr seid</strong> (wy jesteście—końcówka <strong>-d</strong>) a <strong>wir/sie/Sie sind</strong> (my/oni/Pan, Pani, Państwo—końcówka <strong>-nd</strong>). Mylenie czasownika <em>seid</em> z przyimkiem <em>seit</em> (od) to klasyczny błąd ortograficzny, dlatego zapamiętaj: czasownik = <em>sei<strong>d</strong></em>, czas = <em>sei<strong>t</strong></em>.</p>",
+        "<table><thead><tr><th>Osoba</th><th>Zaimek</th><th>Forma <em>sein</em></th><th>Polski</th><th>Przykład</th></tr></thead><tbody><tr><td>1. os. l. poj.</td><td class='de'>ich</td><td class='de'><strong>bin</strong></td><td>jestem</td><td class='de'>Ich <strong>bin</strong> Wirtschaftsprüfer.</td></tr><tr><td>2. os. l. poj. (nieform.)</td><td class='de'>du</td><td class='de'><strong>bist</strong></td><td>jesteś</td><td class='de'>Du <strong>bist</strong> sehr hilfsbereit.</td></tr><tr><td>3. os. l. poj.</td><td class='de'>er / sie / es</td><td class='de'><strong>ist</strong></td><td>on / ona / ono jest</td><td class='de'>Es <strong>ist</strong> bereits zwölf Uhr.</td></tr><tr><td>1. os. l. mn.</td><td class='de'>wir</td><td class='de'><strong>sind</strong></td><td>jesteśmy</td><td class='de'>Wir <strong>sind</strong> im Konferenzraum.</td></tr><tr><td>2. os. l. mn. (nieform.)</td><td class='de'>ihr</td><td class='de'><strong>seid</strong></td><td>jesteście</td><td class='de'>Ihr <strong>seid</strong> heute früh hier.</td></tr><tr><td>3. os. l. mn. / Forma grzeczn.</td><td class='de'>sie / Sie</td><td class='de'><strong>sind</strong></td><td>są / Pan, Pani jest</td><td class='de'><strong>Sind</strong> Sie der neue Kollege?</td></tr></tbody></table>",
+        "<h3>2. Szyk zdania w twierdzeniach, pytaniach tak/nie oraz pytaniach szczegółowych</h3><p>Niemiecki szyk wyrazów zależy ściśle od typu zdania, a czasownik <em>sein</em> pokazuje tę regułę wyjątkowo przejrzyście. W zwykłym zdaniu oznajmującym odmieniony czasownik stoi na <strong>2. pozycji</strong>—nawet wtedy, gdy zdanie zaczyna się od okolicznika czasu lub miejsca. Jeśli na początku postawisz <em>Heute</em> lub <em>Im Moment</em>, podmiot wędruje za czasownik, aby <em>ist</em> lub <em>sind</em> pozostało na drugim miejscu.</p><ul><li><em>Der Vertrag <strong>ist</strong> rechtsgültig.</em> (Podmiot na 1. poz. → <em>ist</em> na 2. poz.)</li><li><em>Heute <strong>ist</strong> der Vertrag endlich rechtsgültig.</em> (Czas na 1. poz. → <em>ist</em> nadal na 2. poz., podmiot na 3. poz.)</li><li><em><strong>Ist</strong> der Vertrag rechtsgültig?</em> (Pytanie tak/nie → <em>ist</em> przeskakuje na 1. poz.)</li><li><em>Warum <strong>ist</strong> der Vertrag noch nicht unterschrieben?</em> (Pytanie szczegółowe → zaimek pytający na 1. poz., <em>ist</em> na 2. poz.)</li></ul><p>Zauważ, że niemiecki nigdy nie dodaje słowa odpowiadającego polskiemu <em>czy</em> ani angielskiemu <em>do</em>. Samo przestawienie <em>Sie sind</em> na <em>Sind Sie...?</em> zamienia twierdzenie w bezpośrednie pytanie tak/nie.</p>",
+        "<table><thead><tr><th>Typ zdania</th><th>Pozycja 1</th><th>Pozycja 2</th><th>Reszta zdania</th><th>Przykład</th></tr></thead><tbody><tr><td>Twierdzenie (neutralne)</td><td>Podmiot</td><td class='de'><strong>sein</strong></td><td>Orzecznik / Czas / Miejsce</td><td class='de'>Wir <strong>sind</strong> ein starkes Team.</td></tr><tr><td>Twierdzenie (przestawne)</td><td>Czas / Miejsce</td><td class='de'><strong>sein</strong></td><td>Podmiot + Orzecznik</td><td class='de'>Montags <strong>bin</strong> ich im Büro.</td></tr><tr><td>Pytanie tak/nie</td><td class='de'><strong>sein</strong></td><td>Podmiot</td><td>Orzecznik?</td><td class='de'><strong>Seid</strong> ihr mit dem Plan zufrieden?</td></tr><tr><td>Pytanie z W-</td><td>Zaimek (Wer, Wo, Wie...)</td><td class='de'><strong>sein</strong></td><td>Podmiot (+ Reszta)?</td><td class='de'>Wo <strong>ist</strong> die aktuelle Bilanz?</td></tr></tbody></table>",
+        "<h3>3. Grzecznościowe Sie a wy (ihr) oraz mianownik po sein</h3><p>Uczący się często wahają między <em>ihr seid</em> a <em>Sie sind</em>. Formy <em>ihr</em> używaj, zwracając się swobodnie do dwojga lub większej liczby znajomych, dzieci lub kolegów z zespołu na „ty”. Pisane wielką literą <em>Sie</em> + <em>sind</em> stosuj zawsze w kontaktach oficjalnych i biznesowych—zarówno do jednej osoby (Pan/Pani), jak i do grupy (Państwo). Ponadto pamiętaj, że po <em>sein</em> niemiecki używa zawsze <strong>mianownika</strong>, a nie narzędnika jak po polsku (<em>Jestem księgowym</em> → <em>Ich bin Buchhalter</em>).</p><ul><li><em><strong>Sind</strong> Sie heute für das Gespräch verfügbar?</em> (forma grzecznościowa: zawsze wielkie <em>Sie</em> + <em>sind</em>)</li><li><em><strong>Seid</strong> ihr schon in München?</em> (nieformalna liczba mnoga: <em>ihr</em> + <em>seid</em>)</li><li><em>Das <strong>sind</strong> unsere wichtigsten Kunden.</em> (gdy po <em>das</em> stoi liczba mnoga, czasownik przyjmuje formę mnogą: <em>das sind</em>, a nie <em>das ist</em>!)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: pomijanie zaimka, mylenie seid/seit oraz das ist z liczbą mnogą</strong><p>✗ Bin müde. / <em>Seid</em> Sie bereit? / Das <em>ist</em> unsere Belege.</p><p>✓ Ich <strong>bin</strong> müde. / <strong>Sind</strong> Sie bereit? / Das <strong>sind</strong> unsere Belege.</p><p>Nigdy nie opuszczaj zaimka <em>ich</em>, nie łącz grzecznościowego <em>Sie</em> z <em>seid</em> i zawsze dopasuj <em>das ist / das sind</em> do liczby rzeczownika po czasowniku.</p></div>",
+        "<div class='box tip'><strong>Szybka lista kontrolna przed wypowiedzią</strong><p>Po pierwsze, określ podmiot (<em>ich, du, rzeczownik l. poj., wir, ihr, l. mn./Sie</em>). Po drugie, dobierz właściwą formę (<em>bin, bist, ist, sind, seid</em>). Po trzecie, sprawdź typ zdania: twierdzenie lub pytanie z W- = czasownik na 2. pozycji; pytanie tak/nie = czasownik na 1. pozycji bez dodawania <em>czy</em>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Liczba pojedyncza</strong><p><em>ich bin</em>, <em>du bist</em>, <em>er/sie/es ist</em></p></div><div class='tile'><strong>Liczba mnoga i Sie</strong><p><em>wir sind</em>, <em>ihr seid</em>, <em>sie/Sie sind</em></p></div><div class='tile'><strong>Pytania</strong><p>Tak/Nie: <em>Ist das richtig?</em><br>Szczegółowe: <em>Wo sind Sie?</em></p></div><div class='tile'><strong>das ist a das sind</strong><p><em>Das ist ein Fehler.</em><br><em>Das sind zwei Fehler.</em></p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **bin** zu Hause.",
+      "en": "I am at home.",
+      "pl": "Jestem w domu.",
+      "level": "A1"
+    },
+    {
+      "de": "**Bist** du heute müde?",
+      "en": "Are you tired today? (informal singular)",
+      "pl": "Czy jesteś dziś zmęczony?",
+      "level": "A1"
+    },
+    {
+      "de": "Das **ist** mein neuer Kollege.",
+      "en": "That is my new colleague.",
+      "pl": "To jest mój nowy kolega.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir **sind** schon am Bahnhof.",
+      "en": "We are already at the train station.",
+      "pl": "Jesteśmy już na dworcu.",
+      "level": "A2"
+    },
+    {
+      "de": "**Seid** ihr mit dem Hotel zufrieden?",
+      "en": "Are you satisfied with the hotel? (informal plural)",
+      "pl": "Czy jesteście zadowoleni z hotelu?",
+      "level": "A2"
+    },
+    {
+      "de": "Wo **sind** meine Schlüssel?",
+      "en": "Where are my keys?",
+      "pl": "Gdzie są moje klucze?",
+      "level": "A2"
+    },
+    {
+      "de": "**Sind** Sie für das Treffen um zehn Uhr bereit?",
+      "en": "Are you ready for the meeting at ten o'clock? (formal)",
+      "pl": "Czy jest Pan/Pani gotowy/a na spotkanie o dziesiątej?",
+      "level": "B1"
+    },
+    {
+      "de": "Der neue Mitarbeiter **ist** seit Montag in unserer Abteilung.",
+      "en": "The new employee has been in our department since Monday.",
+      "pl": "Nowy pracownik jest od poniedziałku w naszym dziale.",
+      "level": "B1"
+    },
+    {
+      "de": "Warum **ist** der Zug nach Frankfurt heute verspätet?",
+      "en": "Why is the train to Frankfurt delayed today?",
+      "pl": "Dlaczego pociąg do Frankfurtu jest dziś opóźniony?",
+      "level": "B1"
+    },
+    {
+      "de": "Diese Unterlagen **sind** für den Steuerberater bestimmt.",
+      "en": "These documents are intended for the tax advisor.",
+      "pl": "Te dokumenty są przeznaczone dla doradcy podatkowego.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Energiekosten **sind** in diesem Winter deutlich höher.",
+      "en": "Energy costs are significantly higher this winter.",
+      "pl": "Koszty energii są tej zimy wyraźnie wyższe.",
+      "level": "B2"
+    },
+    {
+      "de": "**Ist** der Jahresabschluss bereits vom Wirtschaftsprüfer bestätigt?",
+      "en": "Is the annual financial statement already confirmed by the statutory auditor?",
+      "pl": "Czy roczne sprawozdanie finansowe jest już potwierdzone przez biegłego rewidenta?",
+      "level": "B2"
+    },
+    {
+      "de": "Die neue Datenschutzrichtlinie **ist** für alle Filialen verbindlich.",
+      "en": "The new data protection directive is binding for all branches.",
+      "pl": "Nowa wytyczna dotycząca ochrony danych jest wiążąca dla wszystkich oddziałów.",
+      "level": "B2"
+    },
+    {
+      "de": "Wie hoch **sind** die erwarteten Rückstellungen für das laufende Quartal?",
+      "en": "How high are the expected provisions for the current quarter?",
+      "pl": "Jak wysokie są oczekiwane rezerwy na bieżący kwartał?",
+      "level": "B2"
+    },
+    {
+      "de": "Die Liquiditätslage des Konzerns **ist** trotz des Zinsanstiegs ausgesprochen stabil.",
+      "en": "The group's liquidity position is remarkably stable despite the rise in interest rates.",
+      "pl": "Sytuacja płynnościowa grupy kapitałowej jest wyjątkowo stabilna mimo wzrostu stóp procentowych.",
+      "level": "C1"
+    },
+    {
+      "de": "**Sind** die im Anhang offengelegten Risiken mit den internen Prüfberichten vereinbar?",
+      "en": "Are the risks disclosed in the notes consistent with the internal audit reports?",
+      "pl": "Czy ryzyka ujawnione w informacji dodatkowej są zgodne z wewnętrznymi raportami z audytu?",
+      "level": "C1"
+    },
+    {
+      "de": "Der Gesetzentwurf zur Digitalisierung der Verwaltung **ist** im Bundestag weiterhin umstritten.",
+      "en": "The draft bill on the digitalisation of public administration remains controversial in the Bundestag.",
+      "pl": "Projekt ustawy o cyfryzacji administracji nadal budzi spory w Bundestagu.",
+      "level": "C1"
+    },
+    {
+      "de": "Inwiefern **ist** die Bilanzierung zum beizulegenden Zeitwert bei illiquiden Vermögenswerten zulässig?",
+      "en": "To what extent is fair-value accounting permissible for illiquid assets?",
+      "pl": "W jakim zakresie wycena według wartości godziwej jest dopuszczalna w przypadku aktywów niepłynnych?",
+      "level": "C2"
+    },
+    {
+      "de": "Die Verfassungsbeschwerde **ist** mangels Ausschöpfung des ordentlichen Rechtswegs unzulässig.",
+      "en": "The constitutional complaint is inadmissible due to failure to exhaust ordinary legal remedies.",
+      "pl": "Skarga konstytucyjna jest niedopuszczalna z powodu niewyczerpania zwykłej drogi prawnej.",
+      "level": "C2"
+    },
+    {
+      "de": "**Sind** sämtliche Wertberichtigungen auf zweifelhafte Forderungen im Konzernabschluss vollständig erfasst?",
+      "en": "Are all valuation allowances on doubtful receivables fully recognised in the consolidated financial statements?",
+      "pl": "Czy wszystkie odpisy aktualizujące na wątpliwe należności są w pełni ujęte w skonsolidowanym sprawozdaniu finansowym?",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I am from Poland.",
+      "pl": "Jestem z Polski.",
+      "de": "Ich bin aus Polen.",
+      "level": "A2"
+    },
+    {
+      "en": "She is a doctor.",
+      "pl": "Ona jest lekarką.",
+      "de": "Sie ist Ärztin.",
+      "level": "A2"
+    },
+    {
+      "en": "Are you (informal singular) at the office today?",
+      "pl": "Czy jesteś dziś w biurze?",
+      "de": "Bist du heute im Büro?",
+      "level": "A2"
+    },
+    {
+      "en": "We are very hungry.",
+      "pl": "Jesteśmy bardzo głodni.",
+      "de": "Wir sind sehr hungrig.",
+      "level": "A2"
+    },
+    {
+      "en": "Where is the supermarket?",
+      "pl": "Gdzie jest supermarket?",
+      "de": "Wo ist der Supermarkt?",
+      "level": "A2"
+    },
+    {
+      "en": "Are you (informal plural) ready now?",
+      "pl": "Czy jesteście już gotowi?",
+      "de": "Seid ihr jetzt bereit?",
+      "level": "A2"
+    },
+    {
+      "en": "The coffee is still hot.",
+      "pl": "Kawa jest jeszcze gorąca.",
+      "de": "Der Kaffee ist noch heiß.",
+      "level": "A2"
+    },
+    {
+      "en": "They are my parents.",
+      "pl": "Oni są moimi rodzicami.",
+      "de": "Sie sind meine Eltern.",
+      "level": "A2"
+    },
+    {
+      "en": "Is the room quiet?",
+      "pl": "Czy ten pokój jest cichy?",
+      "de": "Ist das Zimmer ruhig?",
+      "level": "A2"
+    },
+    {
+      "en": "How old are you (formal)?",
+      "pl": "Ile ma Pan/Pani lat?",
+      "de": "Wie alt sind Sie?",
+      "level": "A2"
+    },
+    {
+      "en": "My brother is an engineer in Berlin.",
+      "pl": "Mój brat jest inżynierem w Berlinie.",
+      "de": "Mein Bruder ist Ingenieur in Berlin.",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (formal) the new project manager?",
+      "pl": "Czy jest Pan/Pani nowym kierownikiem projektu?",
+      "de": "Sind Sie der neue Projektleiter?",
+      "level": "B1"
+    },
+    {
+      "en": "Why is the door still locked?",
+      "pl": "Dlaczego drzwi są jeszcze zamknięte?",
+      "de": "Warum ist die Tür noch abgeschlossen?",
+      "level": "B1"
+    },
+    {
+      "en": "These invoices are already paid.",
+      "pl": "Te faktury są już opłacone.",
+      "de": "Diese Rechnungen sind schon bezahlt.",
+      "level": "B1"
+    },
+    {
+      "en": "We are in the conference room on the second floor.",
+      "pl": "Jesteśmy w sali konferencyjnej na drugim piętrze.",
+      "de": "Wir sind im Konferenzraum im zweiten Stock.",
+      "level": "B1"
+    },
+    {
+      "en": "Is the appointment on Tuesday at nine o'clock?",
+      "pl": "Czy termin jest we wtorek o dziewiątej?",
+      "de": "Ist der Termin am Dienstag um neun Uhr?",
+      "level": "B1"
+    },
+    {
+      "en": "I am responsible for customer service.",
+      "pl": "Jestem odpowiedzialny za obsługę klienta.",
+      "de": "Ich bin für den Kundenservice zuständig.",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (informal plural) satisfied with the solution?",
+      "pl": "Czy jesteście zadowoleni z tego rozwiązania?",
+      "de": "Seid ihr mit der Lösung zufrieden?",
+      "level": "B1"
+    },
+    {
+      "en": "Where are the signed contracts?",
+      "pl": "Gdzie są podpisane umowy?",
+      "de": "Wo sind die unterschriebenen Verträge?",
+      "level": "B1"
+    },
+    {
+      "en": "The weather in Hamburg is often windy.",
+      "pl": "Pogoda w Hamburgu jest często wietrzna.",
+      "de": "Das Wetter in Hamburg ist oft windig.",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (informal singular) sure about the address?",
+      "pl": "Czy jesteś pewien tego adresu?",
+      "de": "Bist du dir bei der Adresse sicher?",
+      "level": "B1"
+    },
+    {
+      "en": "The report is on your desk, Mr. Weber.",
+      "pl": "Raport jest na Pana biurku, panie Weber.",
+      "de": "Der Bericht ist auf Ihrem Schreibtisch, Herr Weber.",
+      "level": "B1"
+    },
+    {
+      "en": "How expensive are the train tickets to Munich?",
+      "pl": "Jak drogie są bilety kolejowe do Monachium?",
+      "de": "Wie teuer sind die Zugtickets nach München?",
+      "level": "B1"
+    },
+    {
+      "en": "This restaurant is famous for its fresh fish.",
+      "pl": "Ta restauracja słynie ze świeżych ryb.",
+      "de": "Dieses Restaurant ist für seinen frischen Fisch bekannt.",
+      "level": "B1"
+    },
+    {
+      "en": "Are the guests already in the lobby?",
+      "pl": "Czy goście są już w holu?",
+      "de": "Sind die Gäste schon in der Lobby?",
+      "level": "B1"
+    },
+    {
+      "en": "Today I am working from home, so I am reachable by phone.",
+      "pl": "Dziś jestem na pracy zdalnej, więc jestem osiągalny telefonicznie.",
+      "de": "Heute bin ich im Homeoffice und telefonisch erreichbar.",
+      "level": "B1"
+    },
+    {
+      "en": "Why are you (informal plural) so late today?",
+      "pl": "Dlaczego jesteście dziś tak późno?",
+      "de": "Warum seid ihr heute so spät?",
+      "level": "B1"
+    },
+    {
+      "en": "The pharmacy is right next to the post office.",
+      "pl": "Apteka jest tuż obok poczty.",
+      "de": "Die Apotheke ist direkt neben der Post.",
+      "level": "B1"
+    },
+    {
+      "en": "Who is responsible for the monthly budget?",
+      "pl": "Kto jest odpowiedzialny za miesięczny budżet?",
+      "de": "Wer ist für das monatliche Budget verantwortlich?",
+      "level": "B1"
+    },
+    {
+      "en": "The instructions are very clear and helpful.",
+      "pl": "Instrukcje są bardzo jasne i pomocne.",
+      "de": "Die Anweisungen sind sehr klar und hilfreich.",
+      "level": "B1"
+    },
+    {
+      "en": "The quarterly figures are above expectations.",
+      "pl": "Wyniki kwartalne są powyżej oczekiwań.",
+      "de": "Die Quartalszahlen sind über den Erwartungen.",
+      "level": "B2"
+    },
+    {
+      "en": "Is the new software compatible with our accounting system?",
+      "pl": "Czy nowe oprogramowanie jest kompatybilne z naszym systemem księgowym?",
+      "de": "Ist die neue Software mit unserem Buchhaltungssystem kompatibel?",
+      "level": "B2"
+    },
+    {
+      "en": "The traffic situation on the motorway is tense again today.",
+      "pl": "Sytuacja drogowa na autostradzie jest dziś znów napięta.",
+      "de": "Die Verkehrslage auf der Autobahn ist heute wieder angespannt.",
+      "level": "B2"
+    },
+    {
+      "en": "Why are the production costs higher than last year?",
+      "pl": "Dlaczego koszty produkcji są wyższe niż w zeszłym roku?",
+      "de": "Warum sind die Produktionskosten höher als im letzten Jahr?",
+      "level": "B2"
+    },
+    {
+      "en": "The city library is closed on public holidays.",
+      "pl": "Biblioteka miejska jest zamknięta w dni świąteczne.",
+      "de": "Die Stadtbibliothek ist an Feiertagen geschlossen.",
+      "level": "B2"
+    },
+    {
+      "en": "Are all supporting documents for the tax audit complete?",
+      "pl": "Czy wszystkie dowody księgowe do kontroli podatkowej są kompletne?",
+      "de": "Sind alle Belege für die Steuerprüfung vollständig?",
+      "level": "B2"
+    },
+    {
+      "en": "The research project is funded by two ministries.",
+      "pl": "Projekt badawczy jest finansowany przez dwa ministerstwa.",
+      "de": "Das Forschungsprojekt ist von zwei Ministerien finanziert.",
+      "level": "B2"
+    },
+    {
+      "en": "How high is the current interest rate for corporate loans?",
+      "pl": "Jak wysoka jest obecna stopa procentowa dla kredytów firmowych?",
+      "de": "Wie hoch ist der aktuelle Zinssatz für Unternehmenskredite?",
+      "level": "B2"
+    },
+    {
+      "en": "These environmental standards are mandatory for all suppliers.",
+      "pl": "Te normy środowiskowe są obowiązkowe dla wszystkich dostawców.",
+      "de": "Diese Umweltstandards sind für alle Lieferanten verbindlich.",
+      "level": "B2"
+    },
+    {
+      "en": "Is the board of directors already informed about the delay?",
+      "pl": "Czy zarząd jest już poinformowany o opóźnieniu?",
+      "de": "Ist der Vorstand bereits über die Verzögerung informiert?",
+      "level": "B2"
+    },
+    {
+      "en": "Our regional trains are mostly powered by green electricity.",
+      "pl": "Nasze pociągi regionalne są w większości zasilane zieloną energią.",
+      "de": "Unsere Regionalzüge sind überwiegend mit Ökostrom betrieben.",
+      "level": "B2"
+    },
+    {
+      "en": "Where is the error in the cash flow calculation?",
+      "pl": "Gdzie jest błąd w kalkulacji przepływów pieniężnych?",
+      "de": "Wo ist der Fehler in der Cashflow-Berechnung?",
+      "level": "B2"
+    },
+    {
+      "en": "The new clinic is equipped with modern diagnostic devices.",
+      "pl": "Nowa klinika jest wyposażona w nowoczesne urządzenia diagnostyczne.",
+      "de": "Die neue Klinik ist mit modernen Diagnosegeräten ausgestattet.",
+      "level": "B2"
+    },
+    {
+      "en": "Are you (formal) aware of the revised deadline?",
+      "pl": "Czy jest Pan/Pani świadomy/a zmienionego terminu?",
+      "de": "Sind Sie sich der geänderten Frist bewusst?",
+      "level": "B2"
+    },
+    {
+      "en": "The profit margin is surprisingly stable despite inflation.",
+      "pl": "Marża zysku jest zaskakująco stabilna mimo inflacji.",
+      "de": "Die Gewinnmarge ist trotz der Inflation überraschend stabil.",
+      "level": "B2"
+    },
+    {
+      "en": "Public debates about energy prices are very emotional.",
+      "pl": "Debaty publiczne na temat cen energii są bardzo emocjonalne.",
+      "de": "Öffentliche Debatten über Energiepreise sind sehr emotional.",
+      "level": "B2"
+    },
+    {
+      "en": "Is the exhibition on modern architecture open on Sundays?",
+      "pl": "Czy wystawa nowoczesnej architektury jest otwarta w niedziele?",
+      "de": "Ist die Ausstellung über moderne Architektur sonntags geöffnet?",
+      "level": "B2"
+    },
+    {
+      "en": "The terms of payment are clearly stated in the contract.",
+      "pl": "Warunki płatności są jasno określone w umowie.",
+      "de": "Die Zahlungsbedingungen sind im Vertrag klar geregelt.",
+      "level": "B2"
+    },
+    {
+      "en": "Who is the contact person for external audits?",
+      "pl": "Kto jest osobą kontaktową do spraw audytów zewnętrznych?",
+      "de": "Wer ist die Ansprechperson für externe Prüfungen?",
+      "level": "B2"
+    },
+    {
+      "en": "Digital signatures are legally equivalent to handwritten signatures.",
+      "pl": "Podpisy cyfrowe są prawnie równoważne podpisom odręcznym.",
+      "de": "Digitale Signaturen sind handschriftlichen Unterschriften rechtlich gleichgestellt.",
+      "level": "B2"
+    },
+    {
+      "en": "Are the server backups protected against external attacks?",
+      "pl": "Czy kopie zapasowe serwera są chronione przed atakami zewnętrznymi?",
+      "de": "Sind die Server-Backups gegen externe Angriffe geschützt?",
+      "level": "B2"
+    },
+    {
+      "en": "The labour market in the technology sector is highly competitive.",
+      "pl": "Rynek pracy w sektorze technologicznym jest wysoce konkurencyjny.",
+      "de": "Der Arbeitsmarkt im Technologiesektor ist hart umkämpft.",
+      "level": "B2"
+    },
+    {
+      "en": "How long is the warranty for this industrial machine?",
+      "pl": "Jak długa jest gwarancja na tę maszynę przemysłową?",
+      "de": "Wie lange ist die Garantie für diese Industriemaschine?",
+      "level": "B2"
+    },
+    {
+      "en": "The credit limit is currently exhausted.",
+      "pl": "Limit kredytowy jest obecnie wyczerpany.",
+      "de": "Der Kreditrahmen ist derzeit ausgeschöpft.",
+      "level": "B2"
+    },
+    {
+      "en": "Are the new safety rules already posted in the warehouse?",
+      "pl": "Czy nowe zasady bezpieczeństwa są już wywieszone w magazynie?",
+      "de": "Sind die neuen Sicherheitsregeln schon im Lager ausgehängt?",
+      "level": "B2"
+    },
+    {
+      "en": "This newspaper article is very critical of municipal debt.",
+      "pl": "Ten artykuł prasowy jest bardzo krytyczny wobec zadłużenia miasta.",
+      "de": "Dieser Zeitungsartikel ist sehr kritisch gegenüber der städtischen Verschuldung.",
+      "level": "B2"
+    },
+    {
+      "en": "Why is the balance sheet total significantly higher this year?",
+      "pl": "Dlaczego suma bilansowa jest w tym roku znacznie wyższa?",
+      "de": "Warum ist die Bilanzsumme in diesem Jahr deutlich höher?",
+      "level": "B2"
+    },
+    {
+      "en": "The museum building is famous for its glass facade.",
+      "pl": "Budynek muzeum słynie ze swojej szklanej fasady.",
+      "de": "Das Museumsgebäude ist für seine Glasfassade berühmt.",
+      "level": "B2"
+    },
+    {
+      "en": "Is the subsidiary in Vienna profitable again?",
+      "pl": "Czy spółka zależna w Wiedniu znów jest rentowna?",
+      "de": "Ist die Tochtergesellschaft in Wien wieder profitabel?",
+      "level": "B2"
+    },
+    {
+      "en": "The travel expenses are already approved by management.",
+      "pl": "Koszty podróży są już zatwierdzone przez kierownictwo.",
+      "de": "Die Reisekosten sind von der Geschäftsleitung bereits genehmigt.",
+      "level": "B2"
+    },
+    {
+      "en": "The water quality in the river is noticeably better today.",
+      "pl": "Jakość wody w rzece jest dziś zauważalnie lepsza.",
+      "de": "Die Wasserqualität im Fluss ist heute spürbar besser.",
+      "level": "B2"
+    },
+    {
+      "en": "Are you (informal plural) involved in the recruitment process?",
+      "pl": "Czy jesteście zaangażowani w proces rekrutacji?",
+      "de": "Seid ihr in den Einstellungsprozess eingebunden?",
+      "level": "B2"
+    },
+    {
+      "en": "The tax rate for small businesses is unchanged.",
+      "pl": "Stawka podatkowa dla małych firm jest niezmieniona.",
+      "de": "Der Steuersatz für kleine Unternehmen ist unverändert.",
+      "level": "B2"
+    },
+    {
+      "en": "Which documents are necessary for opening a business account?",
+      "pl": "Jakie dokumenty są potrzebne do otwarcia konta firmowego?",
+      "de": "Welche Unterlagen sind für die Eröffnung eines Geschäftskontos erforderlich?",
+      "level": "B2"
+    },
+    {
+      "en": "The cultural festival is an important economic factor for the region.",
+      "pl": "Festiwal kultury jest ważnym czynnikiem gospodarczym dla regionu.",
+      "de": "Das Kulturfestival ist ein wichtiger Wirtschaftsfaktor für die Region.",
+      "level": "B2"
+    },
+    {
+      "en": "Is the invoice amount already booked to the correct cost centre?",
+      "pl": "Czy kwota faktury jest już zaksięgowana na właściwym miejscu powstawania kosztów?",
+      "de": "Ist der Rechnungsbetrag bereits auf der richtigen Kostenstelle verbucht?",
+      "level": "B2"
+    },
+    {
+      "en": "The railway bridge is closed due to urgent maintenance work.",
+      "pl": "Most kolejowy jest zamknięty z powodu pilnych prac konserwacyjnych.",
+      "de": "Die Eisenbahnbrücke ist wegen dringender Wartungsarbeiten gesperrt.",
+      "level": "B2"
+    },
+    {
+      "en": "Our internal controls are regularly reviewed by specialists.",
+      "pl": "Nasze kontrole wewnętrzne są regularnie sprawdzane przez specjalistów.",
+      "de": "Unsere internen Kontrollen sind regelmäßig von Fachleuten überprüft.",
+      "level": "B2"
+    },
+    {
+      "en": "When is the next meeting of the works council?",
+      "pl": "Kiedy jest następne posiedzenie rady zakładowej?",
+      "de": "Wann ist die nächste Sitzung des Betriebsrats?",
+      "level": "B2"
+    },
+    {
+      "en": "The customer complaints are significantly lower after the update.",
+      "pl": "Reklamacje klientów są znacznie niższe po aktualizacji.",
+      "de": "Die Kundenbeschwerden sind nach dem Update deutlich geringer.",
+      "level": "B2"
+    },
+    {
+      "en": "The equity ratio of the group is solid by industry standards.",
+      "pl": "Wskaźnik kapitału własnego grupy jest solidny jak na standardy branżowe.",
+      "de": "Die Eigenkapitalquote des Konzerns ist im Branchenvergleich solide.",
+      "level": "C1"
+    },
+    {
+      "en": "Are the deferred tax assets recoverable under the current business plan?",
+      "pl": "Czy aktywa z tytułu odroczonego podatku są możliwe do zrealizowania zgodnie z obecnym biznesplanem?",
+      "de": "Sind die aktiven latenten Steuern nach der aktuellen Unternehmensplanung werthaltig?",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional amendment is dependent on a two-thirds majority.",
+      "pl": "Zmiana konstytucji jest zależna od większości dwóch trzecich głosów.",
+      "de": "Die Verfassungsänderung ist von einer Zweidrittelmehrheit abhängig.",
+      "level": "C1"
+    },
+    {
+      "en": "Why is the new compliance policy not yet translated into Polish?",
+      "pl": "Dlaczego nowa polityka zgodności nie jest jeszcze przetłumaczona na język polski?",
+      "de": "Warum ist die neue Compliance-Richtlinie noch nicht ins Polnische übersetzt?",
+      "level": "C1"
+    },
+    {
+      "en": "The municipal budget is under considerable pressure due to rising social expenditure.",
+      "pl": "Budżet miejski jest pod znaczną presją z powodu rosnących wydatków socjalnych.",
+      "de": "Der kommunale Haushalt ist aufgrund steigender Sozialausgaben erheblich unter Druck.",
+      "level": "C1"
+    },
+    {
+      "en": "Is the syndicated loan subject to strict financial covenants?",
+      "pl": "Czy kredyt konsorcjalny podlega surowym kowenantom finansowym?",
+      "de": "Ist der Konsortialkredit an strenge Finanzkennzahlen gebunden?",
+      "level": "C1"
+    },
+    {
+      "en": "The historical archive is accessible to researchers only by prior appointment.",
+      "pl": "Archiwum historyczne jest dostępne dla badaczy wyłącznie po wcześniejszym umówieniu.",
+      "de": "Das historische Archiv ist für Forschende nur nach vorheriger Anmeldung zugänglich.",
+      "level": "C1"
+    },
+    {
+      "en": "How reliable are the long-term forecasts of the economic institute?",
+      "pl": "Jak wiarygodne są długoterminowe prognozy instytutu ekonomicznego?",
+      "de": "Wie verlässlich sind die langfristigen Prognosen des Wirtschaftsinstituts?",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory board is critical of the planned acquisition.",
+      "pl": "Rada nadzorcza jest krytyczna wobec planowanego przejęcia.",
+      "de": "Der Aufsichtsrat ist gegenüber der geplanten Übernahme kritisch.",
+      "level": "C1"
+    },
+    {
+      "en": "Are all material risks adequately described in the management report?",
+      "pl": "Czy wszystkie istotne ryzyka są odpowiednio opisane w sprawozdaniu z działalności?",
+      "de": "Sind alle wesentlichen Risiken im Lagebericht angemessen dargestellt?",
+      "level": "C1"
+    },
+    {
+      "en": "The administrative court is responsible for disputes regarding building permits.",
+      "pl": "Sąd administracyjny jest właściwy w sprawach sporów o pozwolenia na budowę.",
+      "de": "Das Verwaltungsgericht ist für Streitigkeiten über Baugenehmigungen zuständig.",
+      "level": "C1"
+    },
+    {
+      "en": "Is the impairment test on goodwill plausible and well documented?",
+      "pl": "Czy test na utratę wartości firmy jest wiarygodny i dobrze udokumentowany?",
+      "de": "Ist der Werthaltigkeitstest für den Firmenwert plausibel und gut dokumentiert?",
+      "level": "C1"
+    },
+    {
+      "en": "The energy transition is closely linked to the expansion of the power grid.",
+      "pl": "Transformacja energetyczna jest ściśle powiązana z rozbudową sieci elektroenergetycznej.",
+      "de": "Die Energiewende ist eng mit dem Ausbau des Stromnetzes verknüpft.",
+      "level": "C1"
+    },
+    {
+      "en": "Which regulatory authorities are involved in the approval procedure?",
+      "pl": "Które organy regulacyjne są zaangażowane w procedurę zatwierdzania?",
+      "de": "Welche Aufsichtsbehörden sind an dem Genehmigungsverfahren beteiligt?",
+      "level": "C1"
+    },
+    {
+      "en": "The scientific study is based on empirical data from twelve countries.",
+      "pl": "Badanie naukowe jest oparte na danych empirycznych z dwunastu krajów.",
+      "de": "Die wissenschaftliche Studie ist auf empirische Daten aus zwölf Ländern gestützt.",
+      "level": "C1"
+    },
+    {
+      "en": "Are the pension obligations sufficiently covered by plan assets?",
+      "pl": "Czy zobowiązania emerytalne są wystarczająco pokryte aktywami programu?",
+      "de": "Sind die Pensionsverpflichtungen ausreichend durch Planvermögen gedeckt?",
+      "level": "C1"
+    },
+    {
+      "en": "The coalition agreement is the result of weeks of compromises.",
+      "pl": "Umowa koalicyjna jest wynikiem wielotygodniowych kompromisów.",
+      "de": "Der Koalitionsvertrag ist das Ergebnis wochenlanger Kompromisse.",
+      "level": "C1"
+    },
+    {
+      "en": "Why is the gross margin in the European segment significantly lower?",
+      "pl": "Dlaczego marża brutto w segmencie europejskim jest znacznie niższa?",
+      "de": "Warum ist die Bruttomarge im europäischen Segment deutlich niedriger?",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial commentary is remarkable for its balanced analysis.",
+      "pl": "Komentarz redakcyjny jest godny uwagi ze względu na wyważoną analizę.",
+      "de": "Der Leitartikel ist wegen seiner ausgewogenen Analyse bemerkenswert.",
+      "level": "C1"
+    },
+    {
+      "en": "Is the whistleblower system available anonymously to all employees?",
+      "pl": "Czy system zgłaszania nieprawidłowości jest dostępny anonimowo dla wszystkich pracowników?",
+      "de": "Ist das Hinweisgebersystem für alle Beschäftigten anonym nutzbar?",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory audit opinion is unqualified despite significant estimation uncertainties.",
+      "pl": "Opinia biegłego rewidenta jest opinią bez zastrzeżeń mimo istotnych niepewności szacunków.",
+      "de": "Der Bestätigungsvermerk des Abschlussprüfers ist trotz erheblicher Schätzungsunsicherheiten uneingeschränkt.",
+      "level": "C2"
+    },
+    {
+      "en": "Are the comparative figures from the previous year restated in accordance with international accounting standards?",
+      "pl": "Czy dane porównawcze z poprzedniego roku są przekształcone zgodnie z międzynarodowymi standardami rachunkowości?",
+      "de": "Sind die Vorjahresvergleichszahlen im Einklang mit internationalen Rechnungslegungsstandards angepasst?",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary inquiry is strictly confidential in parts affecting national security.",
+      "pl": "Dochodzenie parlamentarne jest ściśle poufne w częściach dotyczących bezpieczeństwa narodowego.",
+      "de": "Die parlamentarische Untersuchung ist in Teilen, die die nationale Sicherheit betreffen, streng vertraulich.",
+      "level": "C2"
+    },
+    {
+      "en": "To what extent is the contractual penalty clause effective under German commercial law?",
+      "pl": "W jakim stopniu klauzula kary umownej jest skuteczna na gruncie niemieckiego prawa handlowego?",
+      "de": "Inwieweit ist die Vertragsstrafenklausel nach deutschem Handelsrecht wirksam?",
+      "level": "C2"
+    },
+    {
+      "en": "The consolidated cash flow statement is free from material misstatements.",
+      "pl": "Skonsolidowany rachunek przepływów pieniężnych jest wolny od istotnych zniekształceń.",
+      "de": "Die Konzernkapitalflussrechnung ist frei von wesentlichen falschen Darstellungen.",
+      "level": "C2"
+    },
+    {
+      "en": "Is the independence of the external auditor compromised by simultaneous tax consulting?",
+      "pl": "Czy niezależność biegłego rewidenta jest zagrożona przez jednoczesne doradztwo podatkowe?",
+      "de": "Ist die Unabhängigkeit des Abschlussprüfers durch gleichzeitige Steuerberatung beeinträchtigt?",
+      "level": "C2"
+    },
+    {
+      "en": "The diplomatic stalemate is symptomatic of deeply diverging strategic interests.",
+      "pl": "Impas dyplomatyczny jest symptomatyczny dla głęboko rozbieżnych interesów strategicznych.",
+      "de": "Der diplomatische Stillstand ist symptomatisch für tief auseinandergehende strategische Interessen.",
+      "level": "C2"
+    },
+    {
+      "en": "Why are the off-balance-sheet obligations only partially quantified in the notes?",
+      "pl": "Dlaczego zobowiązania pozabilansowe są jedynie częściowo skwantyfikowane w informacji dodatkowej?",
+      "de": "Warum sind die außerbilanziellen Verpflichtungen im Anhang nur teilweise beziffert?",
+      "level": "C2"
+    },
+    {
+      "en": "The philosophical treatise is indispensable for understanding Enlightenment ethics.",
+      "pl": "Traktat filozoficzny jest niezbędny do zrozumienia etyki oświecenia.",
+      "de": "Die philosophische Abhandlung ist für das Verständnis der Aufklärungsethik unverzichtbar.",
+      "level": "C2"
+    },
+    {
+      "en": "Are the liquidity reserves adequate to absorb an unexpected macroeconomic shock?",
+      "pl": "Czy rezerwy płynnościowe są wystarczające do zamortyzowania nieoczekiwanego szoku makroekonomicznego?",
+      "de": "Sind die Liquiditätsreserven ausreichend, um einen unerwarteten makroökonomischen Schock abzufedern?",
+      "level": "C2"
+    }
+  ]
+}

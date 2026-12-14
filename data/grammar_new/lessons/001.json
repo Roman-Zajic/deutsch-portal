@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "001",
+    "code": "001",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Subject Pronouns and Formal vs Informal Address",
+      "pl": "Zaimki osobowe oraz zwroty grzecznościowe i nieformalne"
+    },
+    "subtitle": "Personalpronomen und Anrede (du, ihr, Sie)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, a conjugated verb almost never stands alone without an explicit subject. Unlike Polish, where verb endings clearly signal the person and allow you to drop <em>ja</em>, <em>ty</em>, or <em>my</em>, German requires a <strong>subject pronoun</strong> (<em>Personalpronomen im Nominativ</em>) in virtually every clause without a noun subject. Equally important, German separates social distance into three distinct words for English <em>you</em>: <strong>du</strong>, <strong>ihr</strong>, and <strong>Sie</strong>. Choosing the right pronoun and matching verb ending is the foundation of accurate everyday conversation and professional communication.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Always state the subject pronoun in German (<em>ich, du, er, sie, es, wir, ihr, sie, Sie</em>). Use <strong>du</strong> for one person you know well, <strong>ihr</strong> for two or more people you address informally, and capitalized <strong>Sie</strong> (with the plural verb form) for formal address to one or more people.</div>",
+        "<h3>1. Why German cannot drop subject pronouns</h3><p>In Polish, saying <em>Pracuję w Berlinie</em> is completely natural because <em>-ę</em> already identifies the first person singular. In German, many verb endings look identical across persons—for example, <em>wir arbeiten</em>, <em>sie arbeiten</em>, and <em>Sie arbeiten</em> all end in <strong>-en</strong>, while <em>ihr arbeitet</em> and <em>er arbeitet</em> can share <strong>-t</strong>. Therefore, dropping the pronoun makes the sentence grammatically broken or ambiguous.</p><ul><li><em><strong>Ich</strong> komme heute etwas später.</em> (never <em>Komme heute etwas später</em> in standard German)</li><li><em><strong>Wir</strong> prüfen den Entwurf bis Freitag.</em> (the pronoun <em>wir</em> clarifies who performs the <em>-en</em> verb)</li><li><em><strong>Es</strong> regnet seit gestern Abend.</em> (impersonal <em>es</em> fills the mandatory subject slot)</li></ul><p>Notice also that <strong>ich</strong> is only capitalized at the beginning of a sentence, whereas formal <strong>Sie</strong> is always capitalized regardless of where it appears.</p>",
+        "<table><thead><tr><th>Person</th><th>German Pronoun</th><th>Present Verb Ending</th><th>English</th><th>Example</th></tr></thead><tbody><tr><td>1st sg.</td><td class='de'><strong>ich</strong></td><td class='de'>-e</td><td>I</td><td class='de'><strong>Ich</strong> buche den Flug.</td></tr><tr><td>2nd sg. (inf.)</td><td class='de'><strong>du</strong></td><td class='de'>-st</td><td>you (1 person)</td><td class='de'><strong>Du</strong> liest den Brief.</td></tr><tr><td>3rd sg.</td><td class='de'><strong>er / sie / es</strong></td><td class='de'>-t</td><td>he / she / it</td><td class='de'><strong>Er</strong> arbeitet hier.</td></tr><tr><td>1st pl.</td><td class='de'><strong>wir</strong></td><td class='de'>-en</td><td>we</td><td class='de'><strong>Wir</strong> starten jetzt.</td></tr><tr><td>2nd pl. (inf.)</td><td class='de'><strong>ihr</strong></td><td class='de'>-t</td><td>you (2+ people)</td><td class='de'><strong>Ihr</strong> habt Zeit.</td></tr><tr><td>3rd pl.</td><td class='de'><strong>sie</strong></td><td class='de'>-en</td><td>they</td><td class='de'><strong>Sie</strong> kommen morgen.</td></tr><tr><td>Formal (sg./pl.)</td><td class='de'><strong>Sie</strong></td><td class='de'>-en</td><td>you (formal)</td><td class='de'><strong>Sie</strong> unterschreiben hier.</td></tr></tbody></table>",
+        "<h3>2. Choosing between du, ihr, and Sie</h3><p>English uses <em>you</em> for everyone—your child, a group of friends, or a bank director. German requires a social choice before you even choose the verb form. Use <strong>du</strong> with family members, close friends, children, and colleagues who have agreed to use first names (<em>das Du anbieten</em>). When speaking to two or more people in that same informal circle, switch to <strong>ihr</strong>. In Polish, this mirrors the difference between <em>ty</em>, <em>wy</em>, and <em>Pan/Pani/Państwo</em>—except German uses one single formal pronoun <strong>Sie</strong> for men, women, and mixed groups alike.</p><p>In business, government offices, client meetings, and interactions with strangers, <strong>Sie</strong> remains the safe default. Crucially, <strong>Sie</strong> always takes the <strong>-en</strong> plural verb form (or <em>sind</em> with <em>sein</em>), even when addressing just one person.</p><ul><li><em><strong>Du</strong> hast morgen einen Termin.</em> (one friend or close colleague)</li><li><em><strong>Ihr</strong> habt morgen einen Termin.</em> (two or more friends or close teammates)</li><li><em><strong>Sie</strong> haben morgen einen Termin.</em> (one client or an entire board of directors)</li></ul>",
+        "<table><thead><tr><th>Form of Address</th><th>Audience</th><th>Verb Form</th><th>Typical Context</th><th>Example</th></tr></thead><tbody><tr><td class='de'><strong>du</strong></td><td>1 person (informal)</td><td class='de'>2nd sg. (-st)</td><td>Family, friends, peers</td><td class='de'>Wohnst <strong>du</strong> in Köln?</td></tr><tr><td class='de'><strong>ihr</strong></td><td>2+ people (informal)</td><td class='de'>2nd pl. (-t)</td><td>Friends, teammates, children</td><td class='de'>Habt <strong>ihr</strong> den Schlüssel?</td></tr><tr><td class='de'><strong>Sie</strong></td><td>1 or more (formal)</td><td class='de'>3rd pl. (-en / sind)</td><td>Clients, officials, strangers</td><td class='de'>Haben <strong>Sie</strong> Fragen?</td></tr></tbody></table>",
+        "<h3>3. Grammatical gender and the three faces of sie/Sie</h3><p>When replacing a noun with a third-person singular pronoun, German follows <strong>grammatical gender</strong>, not biological life. A masculine object like <em>der Bericht</em> (the report) becomes <strong>er</strong>, a feminine noun like <em>die Rechnung</em> (the invoice) becomes <strong>sie</strong>, and a neuter noun like <em>das Konto</em> (the account) becomes <strong>es</strong>. Never automatically translate English <em>it</em> as <em>es</em> without checking the noun's gender first.</p><p>Finally, notice that <em>sie</em> appears three times in German: <strong>sie</strong> + <em>-t</em> means <em>she</em>; <strong>sie</strong> + <em>-en</em> means <em>they</em>; and capitalized <strong>Sie</strong> + <em>-en</em> means formal <em>you</em>. Context, verb ending, and capitalization distinguish them cleanly.</p><ul><li><em>Der Vertrag liegt hier. <strong>Er</strong> ist gültig.</em> (masculine object → <em>er</em>, not <em>es</em>)</li><li><em><strong>Sie</strong> prüft die Akte, und <strong>sie</strong> warten draußen.</em> (<em>prüft</em> = she; <em>warten</em> = they)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: dropping pronouns, mixing du/ihr, or using -st with Sie</strong><p>✗ Arbeite bei einer Bank. / Haben du Zeit? / Sie bist sehr freundlich.</p><p>✓ <strong>Ich</strong> arbeite bei einer Bank. / Hast <strong>du</strong> Zeit? / <strong>Sie</strong> sind sehr freundlich.</p><p>Remember: never drop <em>ich</em>, never pair <em>Sie</em> with singular <em>bist/hast</em>, and always match <em>du</em> to <em>-st</em> and <em>ihr</em> to <em>-t</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the two-step pronoun check</strong><p>Before speaking, ask two quick questions: (1) Who is the audience—one friend (<em>du</em>), several friends (<em>ihr</em>), or formal (<em>Sie</em>)? (2) If replacing a thing with a pronoun, is its article <em>der</em> (<em>er</em>), <em>die</em> (<em>sie</em>), or <em>das</em> (<em>es</em>)?</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Never drop subjects</strong><p>Always include <em>ich, du, wir, es</em>—never leave the verb alone.</p></div><div class='tile'><strong>du vs. ihr vs. Sie</strong><p><em>du</em> (1 inf.), <em>ihr</em> (2+ inf.), <em>Sie</em> (1+ formal).</p></div><div class='tile'><strong>Sie takes -en / sind</strong><p><em>Sie arbeiten</em>, <em>Sie sind</em>—even for one person.</p></div><div class='tile'><strong>Three uses of sie/Sie</strong><p><em>sie arbeitet</em> (she), <em>sie arbeiten</em> (they), <em>Sie arbeiten</em> (you).</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim odmieniony czasownik niemal nigdy nie występuje bez wyraźnego podmiotu. W przeciwieństwie do języka polskiego, w którym końcówki czasownika jednoznacznie wskazują osobę i pozwalają pominąć <em>ja</em>, <em>ty</em> czy <em>my</em>, niemiecki wymaga <strong>zaimka osobowego w mianowniku</strong> (<em>Personalpronomen</em>) w prawie każdym zdaniu bez podmiotu rzeczownikowego. Co równie ważne, niemiecki rozróżnia dystans społeczny za pomocą trzech odrębnych form: <strong>du</strong>, <strong>ihr</strong> oraz <strong>Sie</strong>. Dobór właściwego zaimka i końcówki czasownika to fundament poprawnej komunikacji codziennej i zawodowej.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> W języku niemieckim zawsze podawaj zaimek osobowy (<em>ich, du, er, sie, es, wir, ihr, sie, Sie</em>). Używaj <strong>du</strong> wobec jednej znanej osoby, <strong>ihr</strong> wobec co najmniej dwóch osób w relacji nieformalnej oraz pisanego wielką literą <strong>Sie</strong> (z czasownikiem w liczbie mnogiej) w zwrotach grzecznościowych do jednej lub wielu osób.</div>",
+        "<h3>1. Dlaczego w niemieckim nie można pomijać zaimków podmiotu</h3><p>Po polsku zdanie <em>Pracuję w Berlinie</em> jest w pełni naturalne, bo końcówka <em>-ę</em> sama wskazuje pierwszą osobę liczby pojedynczej. W języku niemieckim wiele końcówek czasowników powtarza się w różnych osobach—na przykład <em>wir arbeiten</em>, <em>sie arbeiten</em> i <em>Sie arbeiten</em> kończą się na <strong>-en</strong>, a <em>ihr arbeitet</em> i <em>er arbeitet</em> mogą mieć wspólną końcówkę <strong>-t</strong>. Pominięcie zaimka czyni więc zdanie niepoprawnym lub niejednoznacznym.</p><ul><li><em><strong>Ich</strong> komme heute etwas später.</em> (w standardowym języku nigdy <em>Komme heute etwas später</em>)</li><li><em><strong>Wir</strong> prüfen den Entwurf bis Freitag.</em> (zaimek <em>wir</em> precyzuje, kto wykonuje czynność z końcówką <em>-en</em>)</li><li><em><strong>Es</strong> regnet seit gestern Abend.</em> (bezosobowe <em>es</em> wypełnia obowiązkową pozycję podmiotu)</li></ul><p>Zwróć też uwagę, że <strong>ich</strong> piszemy wielką literą tylko na początku zdania, natomiast grzecznościowe <strong>Sie</strong> zawsze piszemy wielką literą niezależnie od miejsca w zdaniu.</p>",
+        "<table><thead><tr><th>Osoba</th><th>Zaimek niemiecki</th><th>Końcówka w Präsens</th><th>Polski odpowiednik</th><th>Przykład</th></tr></thead><tbody><tr><td>1. os. lp.</td><td class='de'><strong>ich</strong></td><td class='de'>-e</td><td>ja</td><td class='de'><strong>Ich</strong> buche den Flug.</td></tr><tr><td>2. os. lp. (nieform.)</td><td class='de'><strong>du</strong></td><td class='de'>-st</td><td>ty</td><td class='de'><strong>Du</strong> liest den Brief.</td></tr><tr><td>3. os. lp.</td><td class='de'><strong>er / sie / es</strong></td><td class='de'>-t</td><td>on / ona / ono</td><td class='de'><strong>Er</strong> arbeitet hier.</td></tr><tr><td>1. os. lm.</td><td class='de'><strong>wir</strong></td><td class='de'>-en</td><td>my</td><td class='de'><strong>Wir</strong> starten jetzt.</td></tr><tr><td>2. os. lm. (nieform.)</td><td class='de'><strong>ihr</strong></td><td class='de'>-t</td><td>wy</td><td class='de'><strong>Ihr</strong> habt Zeit.</td></tr><tr><td>3. os. lm.</td><td class='de'><strong>sie</strong></td><td class='de'>-en</td><td>oni / one</td><td class='de'><strong>Sie</strong> kommen morgen.</td></tr><tr><td>Forma grzeczn.</td><td class='de'><strong>Sie</strong></td><td class='de'>-en</td><td>Pan / Pani / Państwo</td><td class='de'><strong>Sie</strong> unterschreiben hier.</td></tr></tbody></table>",
+        "<h3>2. Wybór między du, ihr oraz Sie</h3><p>Podczas gdy angielski używa jednego słowa <em>you</em> dla wszystkich, niemiecki przypomina system polski z podziałem na <em>ty</em>, <em>wy</em> i formę oficjalną. Formę <strong>du</strong> stosujemy wobec rodziny, przyjaciół, dzieci oraz współpracowników po przejściu na ty (<em>das Du anbieten</em>). Gdy zwracamy się do co najmniej dwóch osób z tego samego bliskiego kręgu, przechodzimy na <strong>ihr</strong>. Natomiast w miejsce polskich form <em>Pan</em>, <em>Pani</em> i <em>Państwo</em> niemiecki używa jednego wspólnego zaimka <strong>Sie</strong> dla kobiet, mężczyzn i grup mieszanych.</p><p>W biznesie, urzędach, kontaktach z klientami i wobec nieznajomych bezpiecznym standardem jest <strong>Sie</strong>. Co kluczowe, <strong>Sie</strong> zawsze łączy się z czasownikiem w formie liczby mnogiej na <strong>-en</strong> (lub <em>sind</em> przy <em>sein</em>), nawet gdy rozmawiasz tylko z jedną osobą.</p><ul><li><em><strong>Du</strong> hast morgen einen Termin.</em> (jeden przyjaciel lub bliski kolega)</li><li><em><strong>Ihr</strong> habt morgen einen Termin.</em> (dwoje lub więcej znajomych albo członków zespołu)</li><li><em><strong>Sie</strong> haben morgen einen Termin.</em> (jeden klient albo cały zarząd)</li></ul>",
+        "<table><thead><tr><th>Forma zwrotu</th><th>Odbiorca</th><th>Forma czasownika</th><th>Typowy kontekst</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'><strong>du</strong></td><td>1 osoba (nieformalnie)</td><td class='de'>2. os. lp. (-st)</td><td>Rodzina, znajomi, rówieśnicy</td><td class='de'>Wohnst <strong>du</strong> in Köln?</td></tr><tr><td class='de'><strong>ihr</strong></td><td>2+ osób (nieformalnie)</td><td class='de'>2. os. lm. (-t)</td><td>Znajomi, zespół, dzieci</td><td class='de'>Habt <strong>ihr</strong> den Schlüssel?</td></tr><tr><td class='de'><strong>Sie</strong></td><td>1 lub więcej (oficjalnie)</td><td class='de'>3. os. lm. (-en / sind)</td><td>Klienci, urzędnicy, obcy</td><td class='de'>Haben <strong>Sie</strong> Fragen?</td></tr></tbody></table>",
+        "<h3>3. Rodzaj gramatyczny oraz trzy znaczenia sie/Sie</h3><p>Zastępując rzeczownik zaimkiem w trzeciej osobie liczby pojedynczej, niemiecki kieruje się <strong>rodzajem gramatycznym</strong> danego słowa w języku niemieckim, a nie polskim. Rzeczownik męski <em>der Bericht</em> (raport) zastępujemy przez <strong>er</strong>, żeński <em>die Rechnung</em> (faktura) przez <strong>sie</strong>, a nijaki <em>das Konto</em> (konto) przez <strong>es</strong>. Uwaga na różnice między językami: np. <em>das Auto</em> (samochód) ma rodzaj nijaki i wymaga zaimka <em>es</em>, a <em>die Bank</em> (bank) rodzaju żeńskiego wymaga <em>sie</em>.</p><p>Pamiętaj też o trzech funkcjach słowa <em>sie</em>: <strong>sie</strong> + <em>-t</em> oznacza <em>ona</em>; <strong>sie</strong> + <em>-en</em> to <em>oni/one</em>; a pisane wielką literą <strong>Sie</strong> + <em>-en</em> to oficjalne <em>Pan/Pani/Państwo</em>.</p><ul><li><em>Der Vertrag liegt hier. <strong>Er</strong> ist gültig.</em> (rzeczownik rodzaju męskiego → <em>er</em>)</li><li><em><strong>Sie</strong> prüft die Akte, und <strong>sie</strong> warten draußen.</em> (<em>prüft</em> = ona; <em>warten</em> = oni/one)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: pomijanie zaimka, mylenie du/ihr lub użycie -st po Sie</strong><p>✗ Arbeite bei einer Bank. / Haben du Zeit? / Sie bist sehr freundlich.</p><p>✓ <strong>Ich</strong> arbeite bei einer Bank. / Hast <strong>du</strong> Zeit? / <strong>Sie</strong> sind sehr freundlich.</p><p>Zapamiętaj: nigdy nie opuszczaj <em>ich</em>, nie łącz <em>Sie</em> z formami <em>bist/hast</em> i zawsze dopasowuj <em>du</em> do <em>-st</em>, a <em>ihr</em> do <em>-t</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: dwuetapowy test zaimka</strong><p>Przed wypowiedzeniem zdania zadaj sobie dwa szybkie pytania: (1) Do kogo mówię—do jednej bliskiej osoby (<em>du</em>), grupy znajomych (<em>ihr</em>) czy oficjalnie (<em>Sie</em>)? (2) Jeśli zastępuję rzecz zaimkiem, jaki ma rodzajnik: <em>der</em> (<em>er</em>), <em>die</em> (<em>sie</em>) czy <em>das</em> (<em>es</em>)?</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Zawsze podawaj podmiot</strong><p>Używaj <em>ich, du, wir, es</em>—czasownik nie stoi sam.</p></div><div class='tile'><strong>du, ihr oraz Sie</strong><p><em>du</em> (ty), <em>ihr</em> (wy), <em>Sie</em> (Pan/Pani/Państwo).</p></div><div class='tile'><strong>Sie + końcówka -en / sind</strong><p><em>Sie arbeiten</em>, <em>Sie sind</em>—także dla jednej osoby.</p></div><div class='tile'><strong>Trzy oblicza sie/Sie</strong><p><em>sie arbeitet</em> (ona), <em>sie arbeiten</em> (oni/one), <em>Sie arbeiten</em> (Pan/Pani).</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "**Ich** wohne in Berlin.",
+      "en": "I live in Berlin.",
+      "pl": "Mieszkam w Berlinie.",
+      "level": "A1"
+    },
+    {
+      "de": "**Du** trinkst gern Kaffee.",
+      "en": "You (informal, sg.) like drinking coffee.",
+      "pl": "Lubisz pić kawę.",
+      "level": "A1"
+    },
+    {
+      "de": "**Wir** lernen heute Deutsch.",
+      "en": "We are learning German today.",
+      "pl": "Uczymy się dzisiaj niemieckiego.",
+      "level": "A1"
+    },
+    {
+      "de": "Kommt **ihr** morgen ins Büro?",
+      "en": "Are you (informal, pl.) coming to the office tomorrow?",
+      "pl": "Przychodzicie jutro do biura?",
+      "level": "A2"
+    },
+    {
+      "de": "Haben **Sie** heute einen Termin?",
+      "en": "Do you (formal) have an appointment today?",
+      "pl": "Czy ma Pan dzisiaj spotkanie?",
+      "level": "A2"
+    },
+    {
+      "de": "**Es** regnet den ganzen Nachmittag.",
+      "en": "It is raining all afternoon.",
+      "pl": "Pada deszcz przez całe popołudnie.",
+      "level": "A2"
+    },
+    {
+      "de": "**Er** arbeitet seit drei Jahren in der Personalabteilung.",
+      "en": "He has been working in the human resources department for three years.",
+      "pl": "On pracuje od trzech lat w dziale kadr.",
+      "level": "B1"
+    },
+    {
+      "de": "**Sie** schickt den Vertrag noch vor Mittag per E-Mail.",
+      "en": "She is sending the contract by email before noon.",
+      "pl": "Ona wysyła umowę mailem jeszcze przed południem.",
+      "level": "B1"
+    },
+    {
+      "de": "Wann beginnt **ihr** mit der Vorbereitung des Projekts?",
+      "en": "When are you (informal, pl.) starting the preparation of the project?",
+      "pl": "Kiedy zaczynacie przygotowania do projektu?",
+      "level": "B1"
+    },
+    {
+      "de": "Können **Sie** mir bitte die aktuelle Preisliste zusenden?",
+      "en": "Could you (formal) please send me the current price list?",
+      "pl": "Czy może Pani przesłać mi aktualny cennik?",
+      "level": "B1"
+    },
+    {
+      "de": "**Sie** diskutieren im Stadtrat über den Ausbau des Nahverkehrs.",
+      "en": "They are discussing the expansion of local public transport in the city council.",
+      "pl": "Oni dyskutują w radzie miasta nad rozbudową transportu lokalnego.",
+      "level": "B2"
+    },
+    {
+      "de": "**Wir** überprüfen derzeit alle Eingangsrechnungen auf formale Fehler.",
+      "en": "We are currently checking all incoming invoices for formal errors.",
+      "pl": "Sprawdzamy obecnie wszystkie faktury przychodzące pod kątem błędów formalnych.",
+      "level": "B2"
+    },
+    {
+      "de": "Wenn **du** die Frist einhältst, vermeiden **wir** unnötige Verzugszinsen.",
+      "en": "If you (informal, sg.) meet the deadline, we avoid unnecessary default interest.",
+      "pl": "Jeśli dotrzymasz terminu, unikniemy zbędnych odsetek za zwłokę.",
+      "level": "B2"
+    },
+    {
+      "de": "Können **Sie** diese Abweichung im Monatsabschluss kurz erläutern?",
+      "en": "Can you (formal) briefly explain this variance in the monthly closing?",
+      "pl": "Czy może Pan pokrótce wyjaśnić to odchylenie w zamknięciu miesiąca?",
+      "level": "B2"
+    },
+    {
+      "de": "**Sie** veröffentlichen morgen eine ausführliche Stellungnahme zur Steuerreform.",
+      "en": "They are publishing a detailed statement on the tax reform tomorrow.",
+      "pl": "Oni publikują jutro szczegółowe stanowisko w sprawie reformy podatkowej.",
+      "level": "C1"
+    },
+    {
+      "de": "**Er** vertritt den Konzern bei der Anhörung vor dem Finanzausschuss.",
+      "en": "He represents the group at the hearing before the finance committee.",
+      "pl": "On reprezentuje grupę kapitałową podczas wysłuchania przed komisją finansów.",
+      "level": "C1"
+    },
+    {
+      "de": "Verfügen **Sie** bereits über sämtliche Nachweise für die Steuerprüfung?",
+      "en": "Do you (formal) already have all the supporting documents for the tax audit?",
+      "pl": "Czy dysponują już Państwo wszystkimi dowodami do kontroli podatkowej?",
+      "level": "C1"
+    },
+    {
+      "de": "**Es** bleibt abzuwarten, ob das Gericht dieser Auslegung folgt.",
+      "en": "It remains to be seen whether the court follows this interpretation.",
+      "pl": "Pozostaje czekać, czy sąd podąży za tą wykładnią.",
+      "level": "C2"
+    },
+    {
+      "de": "**Sie** unterziehen die Bewertungsmodelle einer strengen Sensitivitätsanalyse.",
+      "en": "They subject the valuation models to a rigorous sensitivity analysis.",
+      "pl": "Poddają oni modele wyceny rygorystycznej analizie wrażliwości.",
+      "level": "C2"
+    },
+    {
+      "de": "Beabsichtigen **Sie**, die Rückstellungen noch im laufenden Geschäftsjahr anzupassen?",
+      "en": "Do you (formal) intend to adjust the provisions within the current financial year?",
+      "pl": "Czy zamierza Pan skorygować rezerwy jeszcze w bieżącym roku obrotowym?",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I work in Munich.",
+      "pl": "Pracuję w Monachium.",
+      "de": "Ich arbeite in München.",
+      "level": "A2"
+    },
+    {
+      "en": "You (informal, sg.) speak German very well.",
+      "pl": "Mówisz bardzo dobrze po niemiecku.",
+      "de": "Du sprichst sehr gut Deutsch.",
+      "level": "A2"
+    },
+    {
+      "en": "He buys a ticket at the station.",
+      "pl": "On kupuje bilet na dworcu.",
+      "de": "Er kauft am Bahnhof ein Ticket.",
+      "level": "A2"
+    },
+    {
+      "en": "She lives near the park.",
+      "pl": "Ona mieszka blisko parku.",
+      "de": "Sie wohnt in der Nähe vom Park.",
+      "level": "A2"
+    },
+    {
+      "en": "It is cold today.",
+      "pl": "Dzisiaj jest zimno.",
+      "de": "Es ist heute kalt.",
+      "level": "A2"
+    },
+    {
+      "en": "We need two cups of coffee.",
+      "pl": "Potrzebujemy dwóch filiżanek kawy.",
+      "de": "Wir brauchen zwei Tassen Kaffee.",
+      "level": "A2"
+    },
+    {
+      "en": "Are you (informal, pl.) staying at home tonight?",
+      "pl": "Zostajecie dzisiaj wieczorem w domu?",
+      "de": "Bleibt ihr heute Abend zu Hause?",
+      "level": "A2"
+    },
+    {
+      "en": "They visit their grandparents on Sunday.",
+      "pl": "Oni odwiedzają w niedzielę swoich dziadków.",
+      "de": "Sie besuchen am Sonntag ihre Großeltern.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (formal) live in Vienna?",
+      "pl": "Czy mieszka Pan w Wiedniu?",
+      "de": "Wohnen Sie in Wien?",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal, sg.) have time tomorrow afternoon?",
+      "pl": "Czy masz jutro po południu czas?",
+      "de": "Hast du morgen Nachmittag Zeit?",
+      "level": "A2"
+    },
+    {
+      "en": "I am writing an email to our landlord.",
+      "pl": "Piszę wiadomość e-mail do naszego wynajmującego.",
+      "de": "Ich schreibe eine E-Mail an unseren Vermieter.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal, sg.) know the password for the Wi-Fi?",
+      "pl": "Znasz hasło do sieci Wi-Fi?",
+      "de": "Kennst du das Passwort für das WLAN?",
+      "level": "B1"
+    },
+    {
+      "en": "He takes the early train to Frankfurt every Monday.",
+      "pl": "On jedzie w każdy poniedziałek wczesnym pociągiem do Frankfurtu.",
+      "de": "Er nimmt jeden Montag den frühen Zug nach Frankfurt.",
+      "level": "B1"
+    },
+    {
+      "en": "She is waiting for an answer from the doctor.",
+      "pl": "Ona czeka na odpowiedź od lekarza.",
+      "de": "Sie wartet auf eine Antwort vom Arzt.",
+      "level": "B1"
+    },
+    {
+      "en": "It works much faster with the new software.",
+      "pl": "To działa znacznie szybciej z nowym oprogramowaniem.",
+      "de": "Es funktioniert mit der neuen Software viel schneller.",
+      "level": "B1"
+    },
+    {
+      "en": "We are planning a short trip to the Baltic Sea.",
+      "pl": "Planujemy krótką podróż nad Morze Bałtyckie.",
+      "de": "Wir planen einen kurzen Ausflug an die Ostsee.",
+      "level": "B1"
+    },
+    {
+      "en": "Why are you (informal, pl.) bringing so many folders?",
+      "pl": "Dlaczego przynosicie tak dużo segregatorów?",
+      "de": "Warum bringt ihr so viele Ordner mit?",
+      "level": "B1"
+    },
+    {
+      "en": "They are renovating the small apartment in the centre.",
+      "pl": "Oni remontują małe mieszkanie w centrum.",
+      "de": "Sie renovieren die kleine Wohnung im Zentrum.",
+      "level": "B1"
+    },
+    {
+      "en": "Could you (formal) please repeat your last name?",
+      "pl": "Czy może Pani powtórzyć swoje nazwisko?",
+      "de": "Können Sie bitte Ihren Nachnamen wiederholen?",
+      "level": "B1"
+    },
+    {
+      "en": "I have to leave the meeting a bit earlier today.",
+      "pl": "Muszę dzisiaj wyjść ze spotkania trochę wcześniej.",
+      "de": "Ich muss die Besprechung heute etwas früher verlassen.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal, sg.) already have the invoice from the workshop?",
+      "pl": "Masz już fakturę z warsztatu?",
+      "de": "Hasst du schon die Rechnung aus der Werkstatt?",
+      "level": "B1"
+    },
+    {
+      "en": "He checks his bank balance every morning.",
+      "pl": "On sprawdza stan swojego konta każdego ranka.",
+      "de": "Er prüft jeden Morgen seinen Kontostand.",
+      "level": "B1"
+    },
+    {
+      "en": "She speaks fluently with all the guests.",
+      "pl": "Ona rozmawia płynnie ze wszystkimi gośćmi.",
+      "de": "Sie spricht fließend mit allen Gästen.",
+      "level": "B1"
+    },
+    {
+      "en": "We receive a confirmation by post next week.",
+      "pl": "Otrzymamy potwierdzenie pocztą w przyszłym tygodniu.",
+      "de": "Wir erhalten nächste Woche eine Bestätigung per Post.",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (informal, pl.) working on the presentation together?",
+      "pl": "Pracujecie razem nad prezentacją?",
+      "de": "Arbeitet ihr gemeinsam an der Präsentation?",
+      "level": "B1"
+    },
+    {
+      "en": "They are booking a conference room for Tuesday morning.",
+      "pl": "Oni rezerwują salę konferencyjną na wtorek rano.",
+      "de": "Sie buchen einen Konferenzraum für Dienstagmorgen.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (formal) need a receipt for the travel expenses?",
+      "pl": "Czy potrzebuje Pan pokwitowania do kosztów podróży?",
+      "de": "Brauchen Sie einen Beleg für die Reisekosten?",
+      "level": "B1"
+    },
+    {
+      "en": "It often snows in the mountains in November.",
+      "pl": "W górach w listopadzie często pada śnieg.",
+      "de": "Es schneit im November oft in den Bergen.",
+      "level": "B1"
+    },
+    {
+      "en": "You (informal, sg.) should check the address once more.",
+      "pl": "Powinieneś sprawdzić ten adres jeszcze raz.",
+      "de": "Du solltest die Adresse noch einmal überprüfen.",
+      "level": "B1"
+    },
+    {
+      "en": "When are you (formal) signing the rental contract?",
+      "pl": "Kiedy podpisuje Pani umowę najmu?",
+      "de": "Wann unterschreiben Sie den Mietvertrag?",
+      "level": "B1"
+    },
+    {
+      "en": "I am comparing the energy prices of several suppliers today.",
+      "pl": "Porównuję dzisiaj ceny energii kilku dostawców.",
+      "de": "Ich vergleiche heute die Energiepreise mehrerer Anbieter.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (informal, sg.) still remember the exact wording of the agreement?",
+      "pl": "Czy pamiętasz jeszcze dokładne brzmienie porozumienia?",
+      "de": "Erinnerst du dich noch an den genauen Wortlaut der Vereinbarung?",
+      "level": "B2"
+    },
+    {
+      "en": "He publishes regular articles on urban mobility.",
+      "pl": "On publikuje regularne artykuły na temat mobilności miejskiej.",
+      "de": "Er veröffentlicht regelmäßig Artikel über städtische Mobilität.",
+      "level": "B2"
+    },
+    {
+      "en": "She coordinates the cooperation with our external suppliers.",
+      "pl": "Ona koordynuje współpracę z naszymi zewnętrznymi dostawcami.",
+      "de": "Sie koordiniert die Zusammenarbeit mit unseren externen Lieferanten.",
+      "level": "B2"
+    },
+    {
+      "en": "It depends mainly on the weather forecast for the weekend.",
+      "pl": "To zależy głównie od prognozy pogody na weekend.",
+      "de": "Es hängt hauptsächlich von der Wettervorhersage für das Wochenende ab.",
+      "level": "B2"
+    },
+    {
+      "en": "We are introducing flexible working hours in all teams.",
+      "pl": "Wprowadzamy elastyczne godziny pracy we wszystkich zespołach.",
+      "de": "Wir führen in allen Teams flexible Arbeitszeiten ein.",
+      "level": "B2"
+    },
+    {
+      "en": "Have you (informal, pl.) already informed the team about the new deadline?",
+      "pl": "Czy poinformowaliście już zespół o nowym terminie?",
+      "de": "Habt ihr das Team schon über die neue Frist informiert?",
+      "level": "B2"
+    },
+    {
+      "en": "They are protesting against the planned closure of the library.",
+      "pl": "Oni protestują przeciwko planowanemu zamknięciu biblioteki.",
+      "de": "Sie protestieren gegen die geplante Schließung der Bibliothek.",
+      "level": "B2"
+    },
+    {
+      "en": "Could you (formal) confirm the delivery date in writing?",
+      "pl": "Czy może Pan potwierdzić termin dostawy na piśmie?",
+      "de": "Können Sie den Liefertermin schriftlich bestätigen?",
+      "level": "B2"
+    },
+    {
+      "en": "We are recording a slight increase in operating expenses.",
+      "pl": "Odnotowujemy niewielki wzrost kosztów operacyjnych.",
+      "de": "Wir verzeichnen einen leichten Anstieg der betrieblichen Aufwendungen.",
+      "level": "B2"
+    },
+    {
+      "en": "He calculates the expected cash flow for the third quarter.",
+      "pl": "On oblicza prognozowane przepływy pieniężne na trzeci kwartał.",
+      "de": "Er berechnet den erwarteten Cashflow für das dritte Quartal.",
+      "level": "B2"
+    },
+    {
+      "en": "She reconciles the bank statements before the end of the month.",
+      "pl": "Ona uzgadnia wyciągi bankowe przed końcem miesiąca.",
+      "de": "Sie stimmt die Kontoauszüge vor dem Monatsende ab.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (formal) accept the revised credit terms?",
+      "pl": "Czy akceptuje Pani zmienione warunki kredytowe?",
+      "de": "Akzeptieren Sie die geänderten Kreditkonditionen?",
+      "level": "B2"
+    },
+    {
+      "en": "I am reviewing the draft of the new data protection policy.",
+      "pl": "Przeglądam projekt nowej polityki ochrony danych.",
+      "de": "Ich prüfe den Entwurf der neuen Datenschutzrichtlinie.",
+      "level": "B2"
+    },
+    {
+      "en": "Why are you (informal, sg.) ignoring the warning message on the screen?",
+      "pl": "Dlaczego ignorujesz komunikat ostrzegawczy na ekranie?",
+      "de": "Warum ignorierst du die Warnmeldung auf dem Bildschirm?",
+      "level": "B2"
+    },
+    {
+      "en": "They are expanding the regional rail network over the next five years.",
+      "pl": "Oni rozbudowują regionalną sieć kolejową w ciągu najbliższych pięciu lat.",
+      "de": "Sie bauen das regionale Schienennetz in den nächsten fünf Jahren aus.",
+      "level": "B2"
+    },
+    {
+      "en": "We have to settle the outstanding balance by Friday.",
+      "pl": "Musimy uregulować zaległe saldo do piątku.",
+      "de": "Wir müssen den offenen Saldo bis Freitag begleichen.",
+      "level": "B2"
+    },
+    {
+      "en": "Are you (informal, pl.) participating in the digital workshop tomorrow?",
+      "pl": "Czy bierzecie jutro udział w warsztatach cyfrowych?",
+      "de": "Nehmt ihr morgen an dem digitalen Workshop teil?",
+      "level": "B2"
+    },
+    {
+      "en": "It remains uncertain whether the exhibition opens on schedule.",
+      "pl": "Pozostaje niepewne, czy wystawa otworzy się zgodnie z planem.",
+      "de": "Es bleibt ungewiss, ob die Ausstellung planmäßig eröffnet.",
+      "level": "B2"
+    },
+    {
+      "en": "She presents the annual budget to the supervisory board.",
+      "pl": "Ona przedstawia roczny budżet radzie nadzorczej.",
+      "de": "Sie präsentiert dem Aufsichtsrat das Jahresbudget.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (formal) require additional documents for the loan application?",
+      "pl": "Czy potrzebuje Pan dodatkowych dokumentów do wniosku kredytowego?",
+      "de": "Benötigen Sie weitere Unterlagen für den Kreditantrag?",
+      "level": "B2"
+    },
+    {
+      "en": "He analyses the causes of the production delay carefully.",
+      "pl": "On dokładnie analizuje przyczyny opóźnienia produkcji.",
+      "de": "Er analysiert die Ursachen der Produktionsverzögerung sorgfältig.",
+      "level": "B2"
+    },
+    {
+      "en": "I am updating the inventory list after the delivery.",
+      "pl": "Aktualizuję listę zapasów po dostawie.",
+      "de": "Ich aktualisiere die Bestandsliste nach der Lieferung.",
+      "level": "B2"
+    },
+    {
+      "en": "They are testing a new encryption standard for internal emails.",
+      "pl": "Oni testują nowy standard szyfrowania wewnętrznych wiadomości e-mail.",
+      "de": "Sie testen einen neuen Verschlüsselungsstandard für interne E-Mails.",
+      "level": "B2"
+    },
+    {
+      "en": "When do you (informal, pl.) hand over the keys to the new tenants?",
+      "pl": "Kiedy przekazujecie klucze nowym najemcom?",
+      "de": "Wann übergebt ihr den neuen Mietern die Schlüssel?",
+      "level": "B2"
+    },
+    {
+      "en": "We are monitoring the exchange rate closely this week.",
+      "pl": "Śledzimy uważnie kurs wymiany walut w tym tygodniu.",
+      "de": "Wir beobachten den Wechselkurs in dieser Woche genau.",
+      "level": "B2"
+    },
+    {
+      "en": "You (informal, sg.) explain complex technical issues very clearly.",
+      "pl": "Wyjaśniasz złożone kwestie techniczne bardzo przejrzyście.",
+      "de": "Du erklärst komplexe technische Fragen sehr verständlich.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (formal) prefer an online meeting or a personal conversation?",
+      "pl": "Czy preferuje Pani spotkanie online czy rozmowę osobistą?",
+      "de": "Bevorzugen Sie ein Online-Treffen oder ein persönliches Gespräch?",
+      "level": "B2"
+    },
+    {
+      "en": "He represents our department at the international trade fair.",
+      "pl": "On reprezentuje nasz dział na międzynarodowych targach.",
+      "de": "Er vertritt unsere Abteilung auf der internationalen Messe.",
+      "level": "B2"
+    },
+    {
+      "en": "She is preparing a detailed report on local water consumption.",
+      "pl": "Ona przygotowuje szczegółowy raport na temat lokalnego zużycia wody.",
+      "de": "Sie bereitet einen ausführlichen Bericht über den lokalen Wasserverbrauch vor.",
+      "level": "B2"
+    },
+    {
+      "en": "They are negotiating a compromise on working hours with the union.",
+      "pl": "Oni negocjują ze związkiem zawodowym kompromis w sprawie czasu pracy.",
+      "de": "Sie verhandeln mit der Gewerkschaft einen Kompromiss über die Arbeitszeiten.",
+      "level": "B2"
+    },
+    {
+      "en": "We approve only documented travel expenses.",
+      "pl": "Zatwierdzamy wyłącznie udokumentowane wydatki na podróże służbowe.",
+      "de": "Wir genehmigen ausschließlich belegte Reisekosten.",
+      "level": "B2"
+    },
+    {
+      "en": "It takes about twenty minutes to configure the user account.",
+      "pl": "Konfiguracja konta użytkownika trwa około dwudziestu minut.",
+      "de": "Es dauert ungefähr zwanzig Minuten, das Benutzerkonto einzurichten.",
+      "level": "B2"
+    },
+    {
+      "en": "Could you (formal) check the tax identification number on this invoice?",
+      "pl": "Czy mógłby Pan sprawdzić numer identyfikacji podatkowej na tej fakturze?",
+      "de": "Könnten Sie die Steuernummer auf dieser Rechnung prüfen?",
+      "level": "B2"
+    },
+    {
+      "en": "I am archiving all signed contracts in the digital system.",
+      "pl": "Archiwizuję wszystkie podpisane umowy w systemie cyfrowym.",
+      "de": "Ich archiviere alle unterschriebenen Verträge im digitalen System.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (informal, pl.) know who is responsible for the safety inspection?",
+      "pl": "Czy wiecie, kto odpowiada za kontrolę bezpieczeństwa?",
+      "de": "Wisst ihr, wer für die Sicherheitsprüfung zuständig ist?",
+      "level": "B2"
+    },
+    {
+      "en": "He writes critical reviews of contemporary theatre productions.",
+      "pl": "On pisze krytyczne recenzje współczesnych inscenizacji teatralnych.",
+      "de": "Er schreibt kritische Rezensionen über zeitgenössische Theaterinszenierungen.",
+      "level": "B2"
+    },
+    {
+      "en": "She transfers the net salary on the last working day of the month.",
+      "pl": "Ona przelewa wynagrodzenie netto w ostatnim dniu roboczym miesiąca.",
+      "de": "Sie überweist das Nettogehalt am letzten Arbeitstag des Monats.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (informal, sg.) support the citizens' initiative for more green spaces?",
+      "pl": "Czy popierasz inicjatywę obywatelską na rzecz większej liczby terenów zielonych?",
+      "de": "Unterstützt du die Bürgerinitiative für mehr Grünflächen?",
+      "level": "B2"
+    },
+    {
+      "en": "They are investing heavily in renewable energy storage.",
+      "pl": "Oni intensywnie inwestują w magazynowanie energii odnawialnej.",
+      "de": "Sie investieren stark in die Speicherung erneuerbarer Energien.",
+      "level": "B2"
+    },
+    {
+      "en": "I reject this interpretation of the contractual clause for legal reasons.",
+      "pl": "Odrzucam taką wykładnię klauzuli umownej ze względów prawnych.",
+      "de": "Ich lehne diese Auslegung der Vertragsklausel aus rechtlichen Gründen ab.",
+      "level": "C1"
+    },
+    {
+      "en": "Do you (formal) consider the proposed capital increase sufficient?",
+      "pl": "Czy uważa Pan proponowane podwyższenie kapitału za wystarczające?",
+      "de": "Halten Sie die vorgeschlagene Kapitalerhöhung für ausreichend?",
+      "level": "C1"
+    },
+    {
+      "en": "He examines the constitutional compatibility of the new ordinance.",
+      "pl": "On bada zgodność nowego rozporządzenia z konstytucją.",
+      "de": "Er prüft die Verfassungsmäßigkeit der neuen Verordnung.",
+      "level": "C1"
+    },
+    {
+      "en": "She discloses all material contingent liabilities in the notes.",
+      "pl": "Ona ujawnia wszystkie istotne zobowiązania warunkowe w informacji dodatkowej.",
+      "de": "Sie legt alle wesentlichen Eventualverbindlichkeiten im Anhang offen.",
+      "level": "C1"
+    },
+    {
+      "en": "It follows from the minutes that the committee voted unanimously.",
+      "pl": "Z protokołu wynika, że komisja głosowała jednomyślnie.",
+      "de": "Es geht aus dem Protokoll hervor, dass der Ausschuss einstimmig abgestimmt hat.",
+      "level": "C1"
+    },
+    {
+      "en": "We attribute the margin improvement primarily to lower procurement costs.",
+      "pl": "Przypisujemy poprawę marży przede wszystkim niższym kosztom zakupu.",
+      "de": "Wir führen die Margenverbesserung vor allem auf niedrigere Beschaffungskosten zurück.",
+      "level": "C1"
+    },
+    {
+      "en": "Have you (informal, pl.) already evaluated the empirical data from the field study?",
+      "pl": "Czy oceniliście już dane empiryczne z badania terenowego?",
+      "de": "Habt ihr die empirischen Daten aus der Feldstudie bereits ausgewertet?",
+      "level": "C1"
+    },
+    {
+      "en": "They are challenging the administrative decision before the higher court.",
+      "pl": "Oni zaskarżają decyzję administracyjną przed sądem wyższej instancji.",
+      "de": "Sie fechten den Verwaltungsbescheid vor dem Obergericht an.",
+      "level": "C1"
+    },
+    {
+      "en": "Could you (formal) outline the key risks of the refinancing strategy?",
+      "pl": "Czy mogłaby Pani nakreślić główne ryzyka strategii refinansowania?",
+      "de": "Könnten Sie die zentralen Risiken der Refinanzierungsstrategie skizzieren?",
+      "level": "C1"
+    },
+    {
+      "en": "Do you (informal, sg.) share the author's scepticism regarding artificial intelligence?",
+      "pl": "Czy podzielasz sceptycyzm autora wobec sztucznej inteligencji?",
+      "de": "Teilst du die Skepsis des Autors gegenüber künstlicher Intelligenz?",
+      "level": "C1"
+    },
+    {
+      "en": "We are harmonising our accounting policies across all European subsidiaries.",
+      "pl": "Harmonizujemy zasady rachunkowości we wszystkich europejskich spółkach zależnych.",
+      "de": "Wir vereinheitlichen unsere Bilanzierungsrichtlinien in allen europäischen Tochtergesellschaften.",
+      "level": "C1"
+    },
+    {
+      "en": "He coordinates the cross-border response to supply chain disruptions.",
+      "pl": "On koordynuje transgraniczną reakcję na zakłócenia w łańcuchach dostaw.",
+      "de": "Er koordiniert die grenzüberschreitende Reaktion auf Störungen der Lieferketten.",
+      "level": "C1"
+    },
+    {
+      "en": "She analyses the demographic shift in rural municipalities.",
+      "pl": "Ona analizuje zmiany demograficzne w gminach wiejskich.",
+      "de": "Sie analysiert den demografischen Wandel in ländlichen Gemeinden.",
+      "level": "C1"
+    },
+    {
+      "en": "They are tightening the internal compliance controls with immediate effect.",
+      "pl": "Oni zaostrzają wewnętrzne kontrole zgodności ze skutkiem natychmiastowym.",
+      "de": "Sie verschärfen die internen Compliance-Kontrollen mit sofortiger Wirkung.",
+      "level": "C1"
+    },
+    {
+      "en": "Do you (formal) anticipate further interest rate adjustments this year?",
+      "pl": "Czy oczekuje Pan dalszych zmian stóp procentowych w tym roku?",
+      "de": "Erwarten Sie in diesem Jahr weitere Zinsanpassungen?",
+      "level": "C1"
+    },
+    {
+      "en": "I am drafting an expert opinion on the environmental impact assessment.",
+      "pl": "Sporządzam ekspertyzę w sprawie oceny oddziaływania na środowisko.",
+      "de": "Ich erstelle ein Gutachten zur Umweltverträglichkeitsprüfung.",
+      "level": "C1"
+    },
+    {
+      "en": "It requires considerable administrative effort to verify every cross-border transfer.",
+      "pl": "Weryfikacja każdego przelewu transgranicznego wymaga znacznego nakładu administracyjnego.",
+      "de": "Es erfordert erheblichen Verwaltungsaufwand, jede grenzüberschreitende Überweisung zu prüfen.",
+      "level": "C1"
+    },
+    {
+      "en": "When do you (informal, pl.) submit the revised research proposal to the foundation?",
+      "pl": "Kiedy składacie fundacji poprawiony projekt badawczy?",
+      "de": "Wann reicht ihr den überarbeiteten Forschungsantrag bei der Stiftung ein?",
+      "level": "C1"
+    },
+    {
+      "en": "We recognise deferred tax assets only to the extent that future profits are probable.",
+      "pl": "Ujmujemy aktywa z tytułu podatku odroczonego wyłącznie w takim zakresie, w jakim przyszłe zyski są prawdopodobne.",
+      "de": "Wir setzen aktive latente Steuern nur insoweit an, als künftige Gewinne wahrscheinlich sind.",
+      "level": "C1"
+    },
+    {
+      "en": "She represents the ministry at the multilateral climate negotiations.",
+      "pl": "Ona reprezentuje ministerstwo podczas wielostronnych negocjacji klimatycznych.",
+      "de": "Sie vertritt das Ministerium bei den multilateralen Klimaverhandlungen.",
+      "level": "C1"
+    },
+    {
+      "en": "We restate the comparative prior-year figures due to a reclassification.",
+      "pl": "Przekształcamy porównawcze dane za rok poprzedni z powodu przeklasyfikowania.",
+      "de": "Wir passen die Vergleichszahlen des Vorjahres aufgrund einer Umgliederung an.",
+      "level": "C2"
+    },
+    {
+      "en": "Do you (formal) endorse the audit committee's recommendation regarding the impairment test?",
+      "pl": "Czy popiera Pan zalecenie komitetu audytu w sprawie testu na utratę wartości?",
+      "de": "Unterstützen Sie die Empfehlung des Prüfungsausschusses zum Wertminderungstest?",
+      "level": "C2"
+    },
+    {
+      "en": "He refutes the prevailing economic thesis with compelling historical evidence.",
+      "pl": "On obala panującą tezę ekonomiczną przekonującymi dowodami historycznymi.",
+      "de": "Er widerlegt die herrschende Wirtschaftsthese mit stichhaltigen historischen Belegen.",
+      "level": "C2"
+    },
+    {
+      "en": "She presides over the arbitration tribunal in a highly complex commercial dispute.",
+      "pl": "Ona przewodniczy trybunałowi arbitrażowemu w wysoce złożonym sporze handlowym.",
+      "de": "Sie führt den Vorsitz des Schiedsgerichts in einem äußerst komplexen Handelsstreit.",
+      "level": "C2"
+    },
+    {
+      "en": "It emerges from the archival sources that the treaty was never ratified.",
+      "pl": "Ze źródeł archiwalnych wynika, że traktat nigdy nie został ratyfikowany.",
+      "de": "Es geht aus den Archivquellen hervor, dass der Vertrag nie ratifiziert wurde.",
+      "level": "C2"
+    },
+    {
+      "en": "They are scrutinising the off-balance-sheet obligations of the holding company.",
+      "pl": "Oni szczegółowo badają zobowiązania pozabilansowe spółki holdingowej.",
+      "de": "Sie durchleuchten die außerbilanziellen Verpflichtungen der Holdinggesellschaft.",
+      "level": "C2"
+    },
+    {
+      "en": "I question the methodological validity of this simplified risk weighting.",
+      "pl": "Kwestionuję metodologiczną zasadność tego uproszczonego ważenia ryzyka.",
+      "de": "Ich bezweifle die methodische Validität dieser vereinfachten Risikogewichtung.",
+      "level": "C2"
+    },
+    {
+      "en": "Do you (informal, sg.) discern a structural shift in the parliamentary debate?",
+      "pl": "Czy dostrzegasz zmianę strukturalną w debacie parlamentarnej?",
+      "de": "Erkennst du einen strukturellen Wandel in der parlamentarischen Debatte?",
+      "level": "C2"
+    },
+    {
+      "en": "Have you (informal, pl.) reconciled the divergent interpretations of the regulatory directive?",
+      "pl": "Czy pogodziliście rozbieżne interpretacje tej dyrektywy nadzorczej?",
+      "de": "Habt ihr die abweichenden Auslegungen der Aufsichtsrichtlinie in Einklang gebracht?",
+      "level": "C2"
+    },
+    {
+      "en": "Could you (formal) substantiate how these liquidity buffers withstand an extreme stress scenario?",
+      "pl": "Czy mógłby Pan wykazać, w jaki sposób te bufory płynności wytrzymują skrajny scenariusz warunków skrajnych?",
+      "de": "Könnten Sie darlegen, wie diese Liquiditätspuffer einem extremen Stressszenario standhalten?",
+      "level": "C2"
+    }
+  ]
+}
