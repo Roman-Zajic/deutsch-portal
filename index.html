@@ -45,10 +45,7 @@ body {
 .nav-brand-text { font-size: 0.95rem; font-weight: 600; color: var(--teal-100); text-decoration: none; white-space: nowrap; }
 @media (max-width: 480px) { .nav-brand-text { font-size: 0.85rem; } .nav-pipe { margin: 0 8px; } }
 
-/* ── GITHUB SYNC ────────────────────────────────────────
-   One token for the whole portal. Repo, branch and file path are
-   fixed constants — only the token is user-configurable.
-──────────────────────────────────────────────────────── */
+/* ── GITHUB SYNC ──────────────────────────────────────── */
 .nav-actions { margin-left: auto; display: flex; align-items: center; gap: 8px; }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
@@ -95,8 +92,6 @@ body {
 .btn-primary:hover { background: var(--teal-900); }
 .btn-ghost { background: transparent; color: var(--muted); }
 .btn-ghost:hover { color: var(--teal-700); }
-.btn-danger { background: transparent; color: #C41E3A; }
-.btn-danger:hover { background: rgba(196,30,58,.08); }
 
 /* ── MODULE GRID ────────────────────────────────────── */
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 24px 16px 40px; width: 100%; flex: 1; }
@@ -112,6 +107,28 @@ body {
 .module-card:hover { border-color: var(--teal-400); box-shadow: var(--shadow-md); }
 .module-card.locked { opacity: .6; cursor: default; }
 .module-card.locked:hover { border-color: var(--border); box-shadow: var(--shadow); }
+
+.module-card.amber {
+  border-color: rgba(225,160,30,.50);
+  border-top: 3px solid var(--amber);
+  background: linear-gradient(180deg, rgba(225,160,30,.08) 0%, #FFFFFF 45%);
+}
+.module-card.amber:hover {
+  border-color: var(--amber);
+  box-shadow: 0 4px 14px rgba(225,160,30,.18);
+}
+.module-card.amber .module-icon {
+  background: rgba(225,160,30,.14);
+  border-color: rgba(225,160,30,.40);
+  color: #9A6700;
+}
+.module-card.amber .module-status.live {
+  background: rgba(225,160,30,.18);
+  color: #8A5D00;
+}
+.module-card.amber .module-go {
+  color: #9A6700;
+}
 
 .module-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
 .module-icon {
@@ -196,11 +213,6 @@ body {
 </footer>
 
 <script>
-/* ── MODULE REGISTRY ─────────────────────────────────────
-   Add an entry to publish a new module. status "live" makes
-   the card clickable; "soon" renders it locked. `path` is
-   relative to this file.
-────────────────────────────────────────────────────────── */
 const MODULES = [
   {
     id: 'vocabulary',
@@ -250,6 +262,15 @@ const MODULES = [
     path: 'modules/grammar/',
     icon: `<svg viewBox="0 0 24 24"><path d="M4 7V4h16v3"></path><path d="M9 20h6"></path><path d="M12 4v16"></path></svg>`
   },
+  {
+    id: 'grammar-new',
+    title: 'Grammar New',
+    accent: 'amber',
+    blurb: 'Structured 300-topic A1 to C1 grammar course with 100 graded exercises per topic (general + business & finance mix).',
+    status: 'live',
+    path: 'modules/grammar-new/',
+    icon: `<svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.2 4.1 1 5.9L12 16.4 6.7 19.2l1-5.9L3.5 9.2l5.9-.9z"></path></svg>`
+  }
 ];
 
 const ARROW = `<svg viewBox="0 0 24 24"><path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.71 12l-7.86-7.86-1.42 1.42L16.86 11H5v2z"/></svg>`;
@@ -260,7 +281,7 @@ function renderModules() {
   MODULES.forEach(m => {
     const live = m.status === 'live';
     const el = document.createElement(live ? 'a' : 'div');
-    el.className = 'module-card' + (live ? '' : ' locked');
+    el.className = 'module-card' + (live ? '' : ' locked') + (m.accent ? ' ' + m.accent : '');
     if (live) el.href = m.path;
     el.innerHTML =
       '<div class="module-top">' +
@@ -275,10 +296,6 @@ function renderModules() {
 
 renderModules();
 
-/* ── KEYS ─────────────────────────────────────────────────
-   One store for the whole portal. Every module reads it, so the
-   GitHub token and the Gemini key are each entered once here.
-──────────────────────────────────────────────────────── */
 const CFG_KEY = 'vs_cfg';
 const REPO = 'Roman-Zajic/deutsch-portal';
 const BRANCH = 'main';
