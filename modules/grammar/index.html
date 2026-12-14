@@ -10,14 +10,13 @@
   --teal-900:#005A5A; --teal-700:#008282; --teal-400:#50C1C1; --teal-100:#95DFDB;
   --amber:#E1A01E; --red:#C41E3A; --ink:#012D2C; --muted:#008282;
   --page:#F0FAFA; --card:#FFF; --in:#F0FAFA; --border:#D0ECEB;
-  --shadow:0 1px 4px rgba(1,45,44,.10); --shadow-md:0 4px 14px rgba(1,45,44,.12);
+  --shadow:0 1px 4px rgba(1,45,44,.10);
   --r:8px;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--font);font-size:16px;color:var(--teal-900);background:var(--page);
   line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:60px}
 
-/* ── NAVBAR (matches the other modules) ── */
 .navbar{display:flex;align-items:center;gap:12px;height:48px;padding:0 14px;
   background:var(--teal-900);border-bottom:1px solid rgba(149,223,219,.15);
   position:sticky;top:0;z-index:100;flex-shrink:0}
@@ -31,10 +30,14 @@ body{font-family:var(--font);font-size:16px;color:var(--teal-900);background:var
 .icon-btn:hover{background:rgba(149,223,219,.24);border-color:rgba(149,223,219,.45)}
 .icon-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;
   stroke-linecap:round;stroke-linejoin:round}
+.btn-nav{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 12px;
+  font-size:.78rem;font-weight:600;font-family:var(--font);color:var(--teal-100);text-decoration:none;
+  background:rgba(149,223,219,.12);border:1px solid rgba(149,223,219,.22);border-radius:4px;
+  transition:130ms;white-space:nowrap;flex-shrink:0}
+.btn-nav:hover{background:rgba(149,223,219,.24);border-color:rgba(149,223,219,.45)}
 @media (max-width:560px){.nav-brand-text{font-size:.85rem}}
 
 .wrap{max-width:1040px;margin:0 auto;padding:16px 16px 0}
-
 h1{font-size:1.5rem;line-height:1.3;margin:6px 0 2px}
 .sub{color:var(--muted);font-size:.92rem;margin-bottom:16px;max-width:70ch}
 
@@ -43,7 +46,6 @@ h1{font-size:1.5rem;line-height:1.3;margin:6px 0 2px}
   padding:3px 9px;border-radius:11px;background:rgba(0,130,130,.10);color:var(--teal-700)}
 .tag.amber{background:rgba(225,160,30,.18);color:#7A5000}
 
-/* ── CONTROLS ── */
 .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:6px}
 .levels{display:flex;gap:6px;flex-wrap:wrap}
 .lvl-btn{font-family:var(--font);font-size:.8rem;font-weight:600;color:var(--teal-700);
@@ -55,9 +57,11 @@ h1{font-size:1.5rem;line-height:1.3;margin:6px 0 2px}
 .search{flex:1;min-width:180px;font-family:var(--font);font-size:.88rem;color:var(--ink);
   background:var(--card);border:1px solid var(--border);border-radius:4px;padding:7px 11px}
 .search:focus{outline:none;border-color:var(--teal-400);box-shadow:0 0 0 3px rgba(80,193,193,.16)}
+.controls2{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.released-toggle[aria-pressed="true"]{background:var(--teal-900);color:#fff;border-color:var(--teal-900)}
+.released-toggle[aria-pressed="true"] .cnt{background:rgba(255,255,255,.20);color:#fff}
 .hint{font-size:.8rem;color:var(--muted);margin:8px 0 16px}
 
-/* ── PROGRESS ── */
 .progress{background:var(--card);border:1px solid var(--border);border-radius:var(--r);
   padding:12px 14px;margin-bottom:18px;box-shadow:var(--shadow)}
 .prow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
@@ -66,7 +70,6 @@ h1{font-size:1.5rem;line-height:1.3;margin:6px 0 2px}
 .pstat{font-size:.82rem;color:var(--muted);white-space:nowrap}
 .pstat b{color:var(--teal-700)}
 
-/* ── LEVEL BLOCK ── */
 .level{margin-bottom:26px}
 .lvl-toggle{all:unset;display:flex;align-items:center;gap:10px;width:100%;
   cursor:pointer;padding:6px 0 7px;border-bottom:2px solid var(--teal-400);
@@ -81,22 +84,20 @@ h1{font-size:1.5rem;line-height:1.3;margin:6px 0 2px}
 .lvl-toggle .n{font-size:.8rem;color:var(--muted);margin-left:auto;white-space:nowrap}
 .lvl-body{padding-top:12px}
 .level:not(.open) .lvl-body{display:none}
-.level-note{font-size:.82rem;color:var(--muted);margin-bottom:12px}
 
-/* ── TOPIC LIST ── */
 .topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
 .topic{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:12px 13px;
-  box-shadow:var(--shadow);position:relative}
+  box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column}
 .topic.done{border-color:rgba(29,122,76,.45);background:rgba(29,122,76,.045)}
 .topic .th{display:flex;gap:9px;align-items:flex-start}
-.num{flex-shrink:0;width:23px;height:23px;border-radius:50%;background:rgba(0,130,130,.10);
+.num{flex-shrink:0;min-width:26px;height:24px;padding:0 5px;border-radius:12px;background:rgba(0,130,130,.10);
   color:var(--teal-700);font-size:.7rem;font-weight:700;display:flex;align-items:center;
   justify-content:center;margin-top:1px}
-.topic.done .num{background:rgba(29,122,76,.16);color:var(--green,#1D7A4C)}
+.topic.done .num{background:rgba(29,122,76,.16);color:#1D7A4C}
 .ename{font-size:.94rem;font-weight:600;color:var(--ink);line-height:1.35}
-.term{display:block;font-size:.82rem;color:var(--teal-700);font-style:italic;margin-top:1px}
-.covers{font-size:.83rem;color:var(--muted);margin-top:6px}
-.foot{display:flex;align-items:center;gap:8px;margin-top:9px;flex-wrap:wrap}
+.term{display:block;font-size:.82rem;color:var(--teal-700);font-style:italic;margin-top:2px}
+.covers{font-size:.82rem;color:var(--muted);margin-top:6px}
+.foot{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
 .pill{font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
   padding:2px 7px;border-radius:10px;white-space:nowrap}
 .pill.soon{background:rgba(225,160,30,.20);color:#7A5000;border:1px solid rgba(225,160,30,.35)}
@@ -109,28 +110,13 @@ h1{font-size:1.5rem;line-height:1.3;margin:6px 0 2px}
   padding:3px 9px;cursor:pointer;transition:130ms;white-space:nowrap}
 .markbtn:hover{border-color:var(--teal-400);color:var(--teal-700)}
 .topic.done .markbtn{color:#1D7A4C;border-color:rgba(29,122,76,.4)}
-.split{margin-top:8px;font-size:.76rem;color:#7A5000;background:rgba(225,160,30,.12);
-  border-left:3px solid var(--amber);border-radius:0 4px 4px 0;padding:6px 9px}
 
 .empty{text-align:center;padding:44px 16px;color:var(--muted)}
 .empty h3{font-size:1rem;margin-bottom:5px}
 
-/* ── SOURCES ── */
-details.sources{background:var(--card);border:1px solid var(--border);border-radius:var(--r);
-  padding:12px 14px;margin-bottom:22px;box-shadow:var(--shadow)}
-details.sources summary{font-weight:600;font-size:.88rem;cursor:pointer;color:var(--teal-900)}
-details.sources .body{padding-top:11px;font-size:.83rem;color:var(--muted)}
-details.sources ul{margin:0 0 11px;padding-left:19px}
-details.sources li{margin-bottom:5px}
-details.sources .cav{border-top:1px dotted var(--border);padding-top:11px}
-details.sources .cav strong{color:#7A5000}
-
 footer{text-align:center;padding:18px 16px;border-top:1px solid var(--border);
-  font-size:.8rem;color:var(--muted)}
+  font-size:.8rem;color:var(--muted);margin-top:32px}
 footer strong{color:var(--teal-700)}
-.controls2{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-.released-toggle[aria-pressed="true"]{background:var(--teal-900);color:#fff;border-color:var(--teal-900)}
-.released-toggle[aria-pressed="true"] .cnt{background:rgba(255,255,255,.20);color:#fff}
 </style>
 </head>
 <body>
@@ -150,8 +136,9 @@ footer strong{color:var(--teal-700)}
     </svg>
   </a>
   <div class="nav-pipe"></div>
-  <a class="nav-brand-text" href="../../">Grammar</a>
+  <a class="nav-brand-text" href="index.html">Grammar</a>
   <div class="nav-actions">
+    <a class="btn-nav" href="../../challenges/challenges.html">Today's Challenge</a>
     <a class="icon-btn" href="../../" title="Back to all modules" aria-label="Back to all modules">
       <svg viewBox="0 0 24 24"><path d="M3 12l9-9 9 9"></path><path d="M5 10v10h14V10"></path></svg>
     </a>
@@ -159,21 +146,18 @@ footer strong{color:var(--teal-700)}
 </nav>
 
 <div class="wrap">
-
   <div class="meta">
     <span class="tag amber" id="tagTotal">— topics</span>
-    <span class="tag">B1 → B2 → C1 → C2</span>
-    <span class="tag">Grammar only</span>
+    <span class="tag">A1 → A2 → B1 → B2</span>
+    <span class="tag">Synced with Challenges</span>
   </div>
 
-  <h1>Grammar Review</h1>
-  <p class="sub">A complete reference of German grammar topics from A1 to C2, ordered so
-     each one builds on the last. Mark a topic done as you work through the grammar module.</p>
+  <h1>Grammar Catalog</h1>
+  <p class="sub">Pick any German grammar topic to study at your own pace. A1 and A2 foundations sit before the 300-day B1–B2 schedule and unlock as lessons are added to Challenges.</p>
 
   <div class="controls">
     <div class="levels" id="levels" role="group" aria-label="Filter by level"></div>
-    <input class="search" id="search" type="search" placeholder="Search topics or German terms…"
-           aria-label="Search grammar topics">
+    <input class="search" id="search" type="search" placeholder="Search topics, days or German terms…" aria-label="Search grammar topics">
   </div>
   <div class="controls2">
     <button class="lvl-btn released-toggle" id="onlyReleased" aria-pressed="false">
@@ -190,19 +174,6 @@ footer strong{color:var(--teal-700)}
   </div>
 
   <div id="out"></div>
-
-  <details class="sources">
-    <summary>Sources and level-placement caveats</summary>
-    <div class="body">
-      <strong>Built from</strong>
-      <ul id="srcList"></ul>
-      <div class="cav">
-        <strong>Read this before trusting a level label.</strong>
-        <ul id="cavList"></ul>
-      </div>
-    </div>
-  </details>
-
 </div>
 
 <footer><strong>Deutsch Lernen</strong> · Roman Zajic</footer>
@@ -210,210 +181,168 @@ footer strong{color:var(--teal-700)}
 <script>
 (function(){
   "use strict";
-  var DATA_URL = "../../data/grammar_topics.json";
+  var CATALOG_URL = "../../data/grammar_catalog.json";
+  var CHALLENGES_URL = "../../challenges/challenges.json";
   var STORE_KEY = "grammar_done_v1";
-  var LEVELS = ["A1","A2","B1","B2","C1","C2"];
+  var LEVELS = ["A1","A2","B1","B2"];
 
-  var data = null, activeLevel = "ALL", query = "", done = {}, open = {};
-  // show only topics that have a dedicated page
-  var onlyReleased = false;
+  var topics = [], releasedById = {}, releasedByDay = {};
+  var activeLevel = "ALL", query = "", done = {}, open = {}, onlyReleased = false;
 
-  function loadDone(){
-    try { done = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch(e){ done = {}; }
+  function loadDone(){ try { done = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch(e){ done = {}; } }
+  function saveDone(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(done)); } catch(e){} }
+  function esc(s){ return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function tr(v){ return (v && typeof v === "object") ? (v.en || v.pl || "") : String(v || ""); }
+
+  function findChallenge(t){
+    if (t.id && releasedById[t.id]) return releasedById[t.id];
+    if (t.day != null && releasedByDay[String(t.day)]) return releasedByDay[String(t.day)];
+    return null;
   }
-  function saveDone(){
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(done)); } catch(e){}
-  }
-  function key(lv,n){ return lv + ":" + n; }
-
-  function esc(s){
-    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-  }
-
-  // a topic counts as released when it has a dedicated page to open
-  function isReleased(t){ return !!(t && t.page); }
-
-  function countReleased(){
-    var n = 0;
-    LEVELS.forEach(function(lv){
-      var L = data.levels[lv]; if(!L) return;
-      L.topics.forEach(function(t){ if(isReleased(t)) n++; });
-    });
-    return n;
-  }
+  function isReleased(t){ return !!findChallenge(t); }
 
   function matches(t){
-    if(onlyReleased && !isReleased(t)) return false;
-    if(!query) return true;
+    if (onlyReleased && !isReleased(t)) return false;
+    if (!query) return true;
     var q = query.toLowerCase();
-    return (t.topic_en + " " + t.term_de + " " + t.covers).toLowerCase().indexOf(q) !== -1;
-  }
-
-  function countAll(){
-    var n = 0;
-    LEVELS.forEach(function(lv){ n += (data.levels[lv] ? data.levels[lv].count : 0); });
-    return n;
+    var ch = findChallenge(t);
+    var subtitle = t.term_de || (ch && ch.lesson ? ch.lesson.subtitle : "") || "";
+    return (t.topic_en + " " + subtitle + " " + t.covers + " " + t.code).toLowerCase().indexOf(q) !== -1;
   }
 
   function renderLevels(){
     var el = document.getElementById("levels");
-    var total = countAll();
     var html = '<button class="lvl-btn" data-lv="ALL" aria-pressed="' + (activeLevel==="ALL") +
-      '">All <span class="cnt">' + total + '</span></button>';
+      '">All <span class="cnt">' + topics.length + '</span></button>';
     LEVELS.forEach(function(lv){
-      var L = data.levels[lv];
-      if(!L) return;
+      var c = topics.filter(function(t){ return t.level === lv; }).length;
+      if (!c) return;
       html += '<button class="lvl-btn" data-lv="' + lv + '" aria-pressed="' + (activeLevel===lv) +
-        '">' + lv + ' <span class="cnt">' + L.count + '</span></button>';
+        '">' + lv + ' <span class="cnt">' + c + '</span></button>';
     });
     el.innerHTML = html;
     Array.prototype.forEach.call(el.querySelectorAll(".lvl-btn"), function(b){
-      b.addEventListener("click", function(){
-        activeLevel = b.getAttribute("data-lv");
-        render();
-      });
+      b.addEventListener("click", function(){ activeLevel = b.getAttribute("data-lv"); render(); });
     });
   }
 
-  function renderProgress(shownTotal){
-    var all = countAll(), doneN = 0;
-    LEVELS.forEach(function(lv){
-      var L = data.levels[lv]; if(!L) return;
-      L.topics.forEach(function(t){ if(done[key(lv,t.n)]) doneN++; });
-    });
+  function renderProgress(shown){
+    var all = topics.length, doneN = 0;
+    topics.forEach(function(t){ if (done[t.id]) doneN++; });
     var pct = all ? Math.round(doneN / all * 100) : 0;
     document.getElementById("barFill").style.width = pct + "%";
-    var stat = doneN === 0
-      ? "Not started · " + all + " topics"
-      : "<b>" + doneN + "</b> of " + all + " marked done · " + pct + "%";
-    if(shownTotal !== all) stat += " · showing " + shownTotal;
+    var stat = doneN === 0 ? "Not started · " + all + " topics" : "<b>" + doneN + "</b> of " + all + " marked done · " + pct + "%";
+    if (shown !== all) stat += " · showing " + shown;
     document.getElementById("pstat").innerHTML = stat;
   }
 
   function renderTopics(){
-    var out = document.getElementById("out");
-    var html = "", shown = 0;
-
+    var out = document.getElementById("out"), html = "", shown = 0;
     LEVELS.forEach(function(lv){
-      if(activeLevel !== "ALL" && activeLevel !== lv) return;
-      var L = data.levels[lv]; if(!L) return;
-      var topics = L.topics.filter(matches);
-      if(!topics.length) return;
-      shown += topics.length;
+      if (activeLevel !== "ALL" && activeLevel !== lv) return;
+      var lvTopics = topics.filter(function(t){ return t.level === lv; });
+      var filtered = lvTopics.filter(matches);
+      if (!filtered.length) return;
+      shown += filtered.length;
 
       var isOpen = open[lv] !== false;
       html += '<section class="level' + (isOpen ? " open" : "") + '" id="lv' + lv + '">';
       html += '<button class="lvl-toggle" data-lv="' + lv + '" aria-expanded="' + isOpen + '">';
-      html += '<span class="chev" aria-hidden="true"></span>';
-      html += '<span class="lv">' + lv + '</span>';
-      html += '<span class="n">' + topics.length + ' of ' + L.count + ' topics</span>';
-      html += '</button>';
+      html += '<span class="chev" aria-hidden="true"></span><span class="lv">' + lv + '</span>';
+      html += '<span class="n">' + filtered.length + ' of ' + lvTopics.length + ' topics</span></button>';
       html += '<div class="lvl-body"><div class="topics">';
-      topics.forEach(function(t){
-        var k = key(lv,t.n), isDone = !!done[k];
-        html += '<article class="topic' + (isDone ? " done" : "") + '" id="t' + esc(k) + '">';
-        html += '<div class="th"><span class="num">' + t.n + '</span><span class="ename">' +
-                esc(t.topic_en) + '<span class="term">' + esc(t.term_de) + '</span></span></div>';
+
+      filtered.forEach(function(t){
+        var ch = findChallenge(t), isDone = !!done[t.id];
+        var sub = t.term_de || (ch && ch.lesson ? ch.lesson.subtitle : "") || "";
+        var title = (ch && ch.lesson ? tr(ch.lesson.title) : "") || t.topic_en;
+        var badge = t.day != null ? t.day : t.code;
+
+        html += '<article class="topic' + (isDone ? " done" : "") + '" id="t-' + esc(t.id) + '">';
+        html += '<div class="th"><span class="num">' + esc(badge) + '</span><span class="ename">' +
+                esc(title) + (sub ? '<span class="term">' + esc(sub) + '</span>' : '') + '</span></div>';
         html += '<p class="covers">' + esc(t.covers) + '</p>';
-        if(t.split_note){
-          html += '<div class="split"><b>Provider split:</b> ' + esc(t.split_note) + '</div>';
-        }
-        var hasPage = !!t.page;
-        html += '<div class="foot"><button class="markbtn" data-k="' + esc(k) + '">' +
-                (isDone ? "✓ Done" : "Mark done") + '</button>';
-        if(hasPage){
+        html += '<div class="foot"><button class="markbtn" data-k="' + esc(t.id) + '">' + (isDone ? "✓ Done" : "Mark done") + '</button>';
+        if (ch) {
+          var targetId = ch.lesson.id || t.id;
           html += '<span class="pill live">Lesson</span>';
-          html += '<a class="topiclink" href="' + esc(t.page) + '">Open lesson →</a>';
+          html += '<a class="topiclink" href="lesson.html?id=' + encodeURIComponent(targetId) + '">Open lesson →</a>';
         } else {
           html += '<span class="pill soon">Soon</span>';
         }
-        html += '</div>';
-        html += '</article>';
+        html += '</div></article>';
       });
       html += '</div></div></section>';
     });
 
-    if(!shown){
-      html = '<div class="empty"><h3>No topics match “' + esc(query) + '”</h3>' +
-             '<p>Try a German term such as Genitiv, Passiv or Konjunktiv.</p></div>';
+    if (!shown) {
+      html = '<div class="empty"><h3>No topics match “' + esc(query) + '”</h3><p>Try a German term, day number or grammar topic.</p></div>';
     }
     out.innerHTML = html;
 
     Array.prototype.forEach.call(out.querySelectorAll(".lvl-toggle"), function(b){
       b.addEventListener("click", function(){
-        var lv = b.getAttribute("data-lv");
-        var sec = document.getElementById("lv" + lv);
+        var lv = b.getAttribute("data-lv"), sec = document.getElementById("lv" + lv);
         var nowOpen = !sec.classList.contains("open");
         sec.classList.toggle("open", nowOpen);
         b.setAttribute("aria-expanded", String(nowOpen));
         open[lv] = nowOpen;
       });
     });
-
     Array.prototype.forEach.call(out.querySelectorAll(".markbtn"), function(b){
       b.addEventListener("click", function(){
         var k = b.getAttribute("data-k");
-        if(done[k]) delete done[k]; else done[k] = Date.now();
-        saveDone();
-        render();
+        if (done[k]) delete done[k]; else done[k] = Date.now();
+        saveDone(); render();
       });
     });
-
     renderProgress(shown);
   }
 
   function renderHint(){
-    var h = document.getElementById("hint");
-    var parts = [];
-    parts.push(activeLevel === "ALL" ? "all levels" : activeLevel);
-    if(onlyReleased) parts.push("released only (" + countReleased() + ")");
-    if(query) parts.push('matching "' + query + '"');
-    h.textContent = "Showing " + parts.join(" · ") + ", in teaching order.";
+    var parts = [activeLevel === "ALL" ? "all levels" : activeLevel];
+    if (onlyReleased) parts.push("released only (" + topics.filter(isReleased).length + ")");
+    if (query) parts.push('matching "' + query + '"');
+    document.getElementById("hint").textContent = "Showing " + parts.join(" · ") + ", in teaching order.";
   }
 
-  function render(){
-    renderLevels();
-    renderHint();
-    renderTopics();
-  }
-
-  function renderSources(){
-    var sl = document.getElementById("srcList"), cl = document.getElementById("cavList");
-    sl.innerHTML = (data.sources || []).map(function(s){
-      return "<li>" + esc(s) + "</li>";
-    }).join("");
-    cl.innerHTML = (data.caveats || []).map(function(c){
-      return "<li>" + esc(c) + "</li>";
-    }).join("");
-  }
-
-  var t;
-  function debouncedFetch(){
-    fetch(DATA_URL + "?cb=" + Date.now())
-      .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function(d){
-        data = d;
-        document.getElementById("tagTotal").textContent = countAll() + " topics";
-        document.getElementById("relCnt").textContent = countReleased();
-        renderSources();
-        render();
-      })
-      .catch(function(e){
-        document.getElementById("out").innerHTML =
-          '<div class="empty"><h3>Could not load the topic list</h3><p>' + esc(e.message) +
-          '</p></div>';
-      });
-  }
+  function render(){ renderLevels(); renderHint(); renderTopics(); }
 
   loadDone();
-  debouncedFetch();
+  Promise.all([
+    fetch(CATALOG_URL + "?cb=" + Date.now()).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }),
+    fetch(CHALLENGES_URL + "?cb=" + Date.now()).then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; })
+  ]).then(function(res){
+    var cat = res[0], chList = Array.isArray(res[1]) ? res[1] : (res[1] && res[1].lessons) || [];
+    topics = (Array.isArray(cat) ? cat : (cat && cat.topics) || []).slice();
 
-  document.getElementById("search").addEventListener("input", function(e){
-    query = e.target.value.trim();
-    renderHint();
-    renderTopics();
+    chList.forEach(function(item){
+      if (!item || !item.lesson) return;
+      if (item.lesson.id) releasedById[item.lesson.id] = item;
+      if (item.lesson.day != null) releasedByDay[String(item.lesson.day)] = item;
+    });
+    chList.forEach(function(item){
+      if (!item || !item.lesson) return;
+      var exists = topics.some(function(t){ return t.id === item.lesson.id || (t.day != null && item.lesson.day === t.day); });
+      if (!exists) {
+        topics.push({
+          id: item.lesson.id, code: item.lesson.day ? ("Day " + item.lesson.day) : item.lesson.id,
+          day: item.lesson.day || null, date: item.lesson.date || null, level: item.lesson.level || "B1",
+          topic_en: tr(item.lesson.title), term_de: item.lesson.subtitle || "",
+          covers: item.lesson.date ? ("Lesson · " + item.lesson.date) : "Released lesson"
+        });
+      }
+    });
+
+    document.getElementById("tagTotal").textContent = topics.length + " topics";
+    document.getElementById("relCnt").textContent = topics.filter(isReleased).length;
+    render();
+  }).catch(function(e){
+    document.getElementById("out").innerHTML =
+      '<div class="empty"><h3>Could not load the grammar catalog</h3><p>' + esc(e.message) + '</p></div>';
   });
 
+  document.getElementById("search").addEventListener("input", function(e){ query = e.target.value.trim(); renderHint(); renderTopics(); });
   document.getElementById("onlyReleased").addEventListener("click", function(){
     onlyReleased = !onlyReleased;
     this.setAttribute("aria-pressed", onlyReleased ? "true" : "false");
