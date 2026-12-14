@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Grammar New — Deutsch Lernen</title>
+<style>
+:root{
+  --font:"Segoe UI",system-ui,-apple-system,sans-serif;
+  --teal-900:#005A5A; --teal-700:#008282; --teal-400:#50C1C1; --teal-100:#95DFDB;
+  --amber:#E1A01E; --red:#C41E3A; --ink:#012D2C; --muted:#008282;
+  --page:#F0FAFA; --card:#FFF; --in:#F0FAFA; --border:#D0ECEB;
+  --shadow:0 1px 4px rgba(1,45,44,.10);
+  --r:8px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);font-size:16px;color:var(--teal-900);background:var(--page);
+  line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:60px}
+
+.navbar{display:flex;align-items:center;gap:12px;height:48px;padding:0 14px;
+  background:var(--teal-900);border-bottom:1px solid rgba(149,223,219,.15);
+  position:sticky;top:0;z-index:100;flex-shrink:0}
+.brand-icon{display:flex;align-items:center;flex-shrink:0}
+.nav-pipe{width:1px;height:16px;background:rgba(149,223,219,.30);flex-shrink:0;margin:0 12px}
+.nav-brand-text{font-size:.95rem;font-weight:600;color:var(--teal-100);text-decoration:none;white-space:nowrap}
+.nav-actions{margin-left:auto;display:flex;align-items:center;gap:8px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;
+  color:var(--teal-100);background:rgba(149,223,219,.12);border:1px solid rgba(149,223,219,.22);
+  border-radius:4px;cursor:pointer;transition:130ms;text-decoration:none;flex-shrink:0}
+.icon-btn:hover{background:rgba(149,223,219,.24);border-color:rgba(149,223,219,.45)}
+.icon-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}
+.btn-nav{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 12px;
+  font-size:.78rem;font-weight:600;font-family:var(--font);color:var(--teal-100);text-decoration:none;
+  background:rgba(149,223,219,.12);border:1px solid rgba(149,223,219,.22);border-radius:4px;
+  transition:130ms;white-space:nowrap;flex-shrink:0}
+.btn-nav:hover{background:rgba(149,223,219,.24);border-color:rgba(149,223,219,.45)}
+@media (max-width:560px){.nav-brand-text{font-size:.85rem}}
+
+.wrap{max-width:1040px;margin:0 auto;padding:16px 16px 0}
+h1{font-size:1.5rem;line-height:1.3;margin:6px 0 2px}
+.sub{color:var(--muted);font-size:.92rem;margin-bottom:16px;max-width:74ch}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.tag{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  padding:3px 9px;border-radius:11px;background:rgba(0,130,130,.10);color:var(--teal-700)}
+.tag.amber{background:rgba(225,160,30,.18);color:#7A5000}
+
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:6px}
+.levels{display:flex;gap:6px;flex-wrap:wrap}
+.lvl-btn{font-family:var(--font);font-size:.8rem;font-weight:600;color:var(--teal-700);
+  background:var(--card);border:1px solid var(--border);border-radius:4px;
+  padding:6px 13px;cursor:pointer;transition:130ms;white-space:nowrap}
+.lvl-btn:hover{border-color:var(--teal-400)}
+.lvl-btn[aria-pressed="true"]{background:var(--teal-900);color:#fff;border-color:var(--teal-900)}
+.lvl-btn .cnt{opacity:.65;font-weight:400;margin-left:5px;font-size:.92em}
+.search{flex:1;min-width:180px;font-family:var(--font);font-size:.88rem;color:var(--ink);
+  background:var(--card);border:1px solid var(--border);border-radius:4px;padding:7px 11px}
+.search:focus{outline:none;border-color:var(--teal-400);box-shadow:0 0 0 3px rgba(80,193,193,.16)}
+.controls2{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.released-toggle[aria-pressed="true"]{background:var(--teal-900);color:#fff;border-color:var(--teal-900)}
+.released-toggle[aria-pressed="true"] .cnt{background:rgba(255,255,255,.20);color:#fff}
+.hint{font-size:.8rem;color:var(--muted);margin:8px 0 16px}
+
+.progress{background:var(--card);border:1px solid var(--border);border-radius:var(--r);
+  padding:12px 14px;margin-bottom:18px;box-shadow:var(--shadow)}
+.prow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.bar{flex:1;min-width:160px;height:7px;background:rgba(0,130,130,.10);border-radius:4px;overflow:hidden}
+.bar > span{display:block;height:100%;background:var(--amber);width:0;transition:width .2s}
+.pstat{font-size:.82rem;color:var(--muted);white-space:nowrap}
+.pstat b{color:var(--teal-700)}
+
+.level{margin-bottom:26px}
+.lvl-toggle{all:unset;display:flex;align-items:center;gap:10px;width:100%;
+  cursor:pointer;padding:6px 0 7px;border-bottom:2px solid var(--amber);
+  box-sizing:border-box;border-radius:3px}
+.lvl-toggle:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.lvl-toggle:hover .lv{color:var(--teal-900)}
+.lvl-toggle .chev{flex-shrink:0;width:9px;height:9px;border-right:2px solid var(--amber);
+  border-bottom:2px solid var(--amber);transform:rotate(45deg);margin-top:-4px;
+  transition:transform .15s}
+.level.open .lvl-toggle .chev{transform:rotate(-135deg);margin-top:2px}
+.lv{font-size:1.05rem;font-weight:700;letter-spacing:.02em;color:var(--teal-700);transition:130ms}
+.lvl-toggle .n{font-size:.8rem;color:var(--muted);margin-left:auto;white-space:nowrap}
+.lvl-body{padding-top:12px}
+.level:not(.open) .lvl-body{display:none}
+
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
+.topic{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:12px 13px;
+  box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column}
+.topic.done{border-color:rgba(29,122,76,.45);background:rgba(29,122,76,.045)}
+.topic .th{display:flex;gap:9px;align-items:flex-start}
+.num{flex-shrink:0;min-width:30px;height:24px;padding:0 6px;border-radius:12px;background:rgba(225,160,30,.18);
+  color:#7A5000;font-size:.7rem;font-weight:700;display:flex;align-items:center;
+  justify-content:center;margin-top:1px}
+.topic.done .num{background:rgba(29,122,76,.16);color:#1D7A4C}
+.ename{font-size:.94rem;font-weight:600;color:var(--ink);line-height:1.35}
+.term{display:block;font-size:.82rem;color:var(--teal-700);font-style:italic;margin-top:2px}
+.foot{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+.pill{font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  padding:2px 7px;border-radius:10px;white-space:nowrap}
+.pill.soon{background:rgba(225,160,30,.20);color:#7A5000;border:1px solid rgba(225,160,30,.35)}
+.pill.live{background:rgba(29,122,76,.14);color:#1D7A4C;border:1px solid rgba(29,122,76,.3)}
+.topiclink{font-size:.72rem;font-weight:600;color:var(--teal-700);text-decoration:none;
+  border:1px solid var(--teal-400);border-radius:4px;padding:3px 9px;white-space:nowrap;transition:130ms}
+.topiclink:hover{background:rgba(80,193,193,.18)}
+.markbtn{font-family:var(--font);font-size:.72rem;font-weight:600;letter-spacing:.02em;
+  color:var(--muted);background:transparent;border:1px solid var(--border);border-radius:4px;
+  padding:3px 9px;cursor:pointer;transition:130ms;white-space:nowrap}
+.markbtn:hover{border-color:var(--teal-400);color:var(--teal-700)}
+.topic.done .markbtn{color:#1D7A4C;border-color:rgba(29,122,76,.4)}
+
+.empty{text-align:center;padding:44px 16px;color:var(--muted)}
+.empty h3{font-size:1rem;margin-bottom:5px}
+
+footer{text-align:center;padding:18px 16px;border-top:1px solid var(--border);
+  font-size:.8rem;color:var(--muted);margin-top:32px}
+footer strong{color:var(--teal-700)}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="brand-icon" href="../../" aria-label="Deutsch Lernen home">
+    <svg width="24" height="17" viewBox="0 0 31 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0"  y="0"  width="9" height="6" rx="1.5" fill="#95DFDB"/>
+      <rect x="11" y="0"  width="9" height="6" rx="1.5" fill="#50C1C1"/>
+      <rect x="22" y="0"  width="9" height="6" rx="1.5" fill="#008282"/>
+      <rect x="0"  y="8"  width="9" height="6" rx="1.5" fill="#95DFDB"/>
+      <rect x="11" y="8"  width="9" height="6" rx="1.5" fill="#50C1C1"/>
+      <rect x="22" y="8"  width="9" height="6" rx="1.5" fill="#008282"/>
+      <rect x="0"  y="16" width="9" height="6" rx="1.5" fill="#95DFDB"/>
+      <rect x="11" y="16" width="9" height="6" rx="1.5" fill="#50C1C1"/>
+      <rect x="22" y="16" width="9" height="6" rx="1.5" fill="#E1A01E"/>
+    </svg>
+  </a>
+  <div class="nav-pipe"></div>
+  <a class="nav-brand-text" href="index.html">Grammar New</a>
+  <div class="nav-actions">
+    <a class="btn-nav" href="../listening/index.html">Listening</a>
+    <a class="icon-btn" href="../../" title="Back to all modules" aria-label="Back to all modules">
+      <svg viewBox="0 0 24 24"><path d="M3 12l9-9 9 9"></path><path d="M5 10v10h14V10"></path></svg>
+    </a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="meta">
+    <span class="tag amber" id="tagTotal">300 topics</span>
+    <span class="tag">A1 → A2 → B1 → B2 → C1</span>
+    <span class="tag" id="tagGen">0 generated</span>
+  </div>
+
+  <h1>Grammar New (A1 → C1)</h1>
+  <p class="sub">A complete, non-overlapping 300-topic progression starting from A1. Each lesson teaches one focused rule, with examples and 100 exercises scaling in vocabulary, sentence length, and register (everyday German + business &amp; finance).</p>
+
+  <div class="controls">
+    <div class="levels" id="levels" role="group" aria-label="Filter by level"></div>
+    <input class="search" id="search" type="search" placeholder="Search topics, numbers or German terms…" aria-label="Search grammar topics">
+  </div>
+  <div class="controls2">
+    <button class="lvl-btn released-toggle" id="onlyReleased" aria-pressed="false">
+      Released only <span class="cnt" id="relCnt">0</span>
+    </button>
+  </div>
+  <p class="hint" id="hint">Showing all levels.</p>
+
+  <div class="progress">
+    <div class="prow">
+      <div class="bar"><span id="barFill"></span></div>
+      <span class="pstat" id="pstat">—</span>
+    </div>
+  </div>
+
+  <div id="out"></div>
+</div>
+
+<footer><strong>Deutsch Lernen</strong> · Roman Zajic</footer>
+
+<script>
+(function(){
+  "use strict";
+  var TOPICS_URL = "../../data/grammar_new/topics.json";
+  var MANIFEST_URL = "../../data/grammar_new/manifest.json";
+  var STORE_KEY = "grammar_new_done_v1";
+  var LEVELS = ["A1","A2","B1","B2","C1"];
+
+  var topics = [], generatedSet = {};
+  var activeLevel = "ALL", query = "", done = {}, open = {}, onlyReleased = false;
+
+  function loadDone(){ try { done = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch(e){ done = {}; } }
+  function saveDone(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(done)); } catch(e){} }
+  function esc(s){ return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function isReleased(t){ return !!generatedSet[t.code]; }
+
+  function matches(t){
+    if (onlyReleased && !isReleased(t)) return false;
+    if (!query) return true;
+    var q = query.toLowerCase();
+    return (t.code + " " + t.topic_en + " " + t.term_de + " " + t.level).toLowerCase().indexOf(q) !== -1;
+  }
+
+  function renderLevels(){
+    var el = document.getElementById("levels");
+    var html = '<button class="lvl-btn" data-lv="ALL" aria-pressed="' + (activeLevel==="ALL") +
+      '">All <span class="cnt">' + topics.length + '</span></button>';
+    LEVELS.forEach(function(lv){
+      var c = topics.filter(function(t){ return t.level === lv; }).length;
+      if (!c) return;
+      html += '<button class="lvl-btn" data-lv="' + lv + '" aria-pressed="' + (activeLevel===lv) +
+        '">' + lv + ' <span class="cnt">' + c + '</span></button>';
+    });
+    el.innerHTML = html;
+    Array.prototype.forEach.call(el.querySelectorAll(".lvl-btn"), function(b){
+      b.addEventListener("click", function(){ activeLevel = b.getAttribute("data-lv"); render(); });
+    });
+  }
+
+  function renderProgress(shown){
+    var all = topics.length, doneN = 0;
+    topics.forEach(function(t){ if (done[t.code]) doneN++; });
+    var pct = all ? Math.round(doneN / all * 100) : 0;
+    document.getElementById("barFill").style.width = pct + "%";
+    var stat = doneN === 0 ? "Not started · " + all + " topics" : "<b>" + doneN + "</b> of " + all + " marked done · " + pct + "%";
+    if (shown !== all) stat += " · showing " + shown;
+    document.getElementById("pstat").innerHTML = stat;
+  }
+
+  function renderTopics(){
+    var out = document.getElementById("out"), html = "", shown = 0;
+    LEVELS.forEach(function(lv){
+      if (activeLevel !== "ALL" && activeLevel !== lv) return;
+      var lvTopics = topics.filter(function(t){ return t.level === lv; });
+      var filtered = lvTopics.filter(matches);
+      if (!filtered.length) return;
+      shown += filtered.length;
+
+      var isOpen = open[lv] !== false;
+      html += '<section class="level' + (isOpen ? " open" : "") + '" id="lv' + lv + '">';
+      html += '<button class="lvl-toggle" data-lv="' + lv + '" aria-expanded="' + isOpen + '">';
+      html += '<span class="chev" aria-hidden="true"></span><span class="lv">' + lv + '</span>';
+      html += '<span class="n">' + filtered.length + ' of ' + lvTopics.length + ' topics</span></button>';
+      html += '<div class="lvl-body"><div class="topics">';
+
+      filtered.forEach(function(t){
+        var isDone = !!done[t.code], live = isReleased(t);
+        html += '<article class="topic' + (isDone ? " done" : "") + '" id="t-' + esc(t.code) + '">';
+        html += '<div class="th"><span class="num">' + esc(t.code) + '</span><span class="ename">' +
+                esc(t.topic_en) + (t.term_de ? '<span class="term">' + esc(t.term_de) + '</span>' : '') + '</span></div>';
+        html += '<div class="foot"><button class="markbtn" data-k="' + esc(t.code) + '">' + (isDone ? "✓ Done" : "Mark done") + '</button>';
+        if (live) {
+          html += '<span class="pill live">Lesson</span>';
+          html += '<a class="topiclink" href="lesson.html?code=' + encodeURIComponent(t.code) + '">Open lesson →</a>';
+        } else {
+          html += '<span class="pill soon">Soon</span>';
+        }
+        html += '</div></article>';
+      });
+      html += '</div></div></section>';
+    });
+
+    if (!shown) {
+      html = '<div class="empty"><h3>No topics match “' + esc(query) + '”</h3><p>Try a German term, number or grammar topic.</p></div>';
+    }
+    out.innerHTML = html;
+
+    Array.prototype.forEach.call(out.querySelectorAll(".lvl-toggle"), function(b){
+      b.addEventListener("click", function(){
+        var lv = b.getAttribute("data-lv"), sec = document.getElementById("lv" + lv);
+        var nowOpen = !sec.classList.contains("open");
+        sec.classList.toggle("open", nowOpen);
+        b.setAttribute("aria-expanded", String(nowOpen));
+        open[lv] = nowOpen;
+      });
+    });
+    Array.prototype.forEach.call(out.querySelectorAll(".markbtn"), function(b){
+      b.addEventListener("click", function(){
+        var k = b.getAttribute("data-k");
+        if (done[k]) delete done[k]; else done[k] = Date.now();
+        saveDone(); render();
+      });
+    });
+    renderProgress(shown);
+  }
+
+  function renderHint(){
+    var parts = [activeLevel === "ALL" ? "all levels" : activeLevel];
+    if (onlyReleased) parts.push("released only (" + topics.filter(isReleased).length + ")");
+    if (query) parts.push('matching "' + query + '"');
+    document.getElementById("hint").textContent = "Showing " + parts.join(" · ") + ", in teaching order.";
+  }
+
+  function render(){ renderLevels(); renderHint(); renderTopics(); }
+
+  loadDone();
+  Promise.all([
+    fetch(TOPICS_URL + "?cb=" + Date.now()).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }),
+    fetch(MANIFEST_URL + "?cb=" + Date.now()).then(function(r){ return r.ok ? r.json() : { generated: [] }; }).catch(function(){ return { generated: [] }; })
+  ]).then(function(res){
+    topics = Array.isArray(res[0]) ? res[0] : [];
+    var genList = (res[1] && Array.isArray(res[1].generated)) ? res[1].generated : [];
+    genList.forEach(function(c){ generatedSet[String(c)] = true; });
+
+    var relCount = topics.filter(isReleased).length;
+    document.getElementById("tagTotal").textContent = topics.length + " topics";
+    document.getElementById("tagGen").textContent = relCount + " generated";
+    document.getElementById("relCnt").textContent = relCount;
+    render();
+  }).catch(function(e){
+    document.getElementById("out").innerHTML =
+      '<div class="empty"><h3>Could not load topics.json</h3><p>' + esc(e.message) + '</p></div>';
+  });
+
+  document.getElementById("search").addEventListener("input", function(e){ query = e.target.value.trim(); renderHint(); renderTopics(); });
+  document.getElementById("onlyReleased").addEventListener("click", function(){
+    onlyReleased = !onlyReleased;
+    this.setAttribute("aria-pressed", onlyReleased ? "true" : "false");
+    render();
+  });
+})();
+</script>
+</body>
+</html>
