@@ -1,0 +1,43 @@
+name: Generate Grammar New Lessons
+
+on:
+  schedule:
+    # 4 times a day evenly spaced (01:00, 07:00, 13:00, 19:00 UTC)
+    - cron: '0 1,7,13,19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-grammar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "google-genai>=2.34.0"
+
+      - name: Generate Batch of Grammar Lessons
+        env:
+          HYDROGEN_API_KEY: ${{ secrets.HYDROGEN_API_KEY }}
+          HYDROGEN_MODEL: gemini-4-hydrogen
+          THINKING_LEVEL: MEDIUM
+          MAX_LESSONS_PER_RUN: "25"
+        run: python scripts/generate_grammar_new.py
+
+      - name: Commit and Push Changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/grammar_new/
+          git diff --staged --quiet || (git commit -m "Auto-generated Grammar New lessons $(date +'%Y-%m-%d %H:%M UTC')" && git push)
