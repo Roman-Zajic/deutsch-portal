@@ -98090,5 +98090,2093 @@
         "pl": "Jesteś moim nauczycielem niemieckiego i prowadzisz 20-minutową rozmowę na poziomie B1–C1 na temat dzisiejszej gramatyki: spójników warunkowych (13 grudnia 2026). Dziś nie ma żadnych tekstów do słuchania: to lekcja niedzielna bez wiadomości, więc cała rozmowa dotyczy tematów ogólnych — życia codziennego, pracy, podróży, planów i opinii — oraz warunków, od których zależą.\n\nGramatyka do przećwiczenia: spójniki warunkowe — wenn, falls, sofern, vorausgesetzt dass, es sei denn oraz warunek z czasownikiem na początku zdania.\n\nPrzydatne słowa do dzisiejszego tematu (zachęcaj mnie do ich używania): wenn, falls, sofern, vorausgesetzt, es sei denn, nur wenn, sonst, die Bedingung.\n\nInstrukcje dla nauczyciela AI:\n1. Rozpocznij rozmowę: przywitaj się i zapytaj o moje plany na nadchodzący tydzień oraz od czego zależą. Jeśli nie mogę wymyślić planu, podaj mi jeden prosty przykład z wenn i kontynuuj.\n2. Ty pytasz, ja mówię: jedno pytanie na raz, jedno lub dwa krótkie zdania, nigdy nie odpowiadaj na własne pytania. Niemiecki na poziomie B1–C1; angielski tylko, gdy naprawdę utknę.\n3. Pytania obejmują co najmniej cztery ogólne obszary po kolei: najpierw moje życie codzienne i rutyny, potem moją pracę i jej warunki, następnie plany podróżnicze, a na końcu moje opinie o przyszłości. Pod koniec poproś mnie, żebym połączył dwa warunki, na przykład co zrobiłbym tylko, gdyby spełniły się dwie rzeczy.\n4. Zachęcaj mnie do używania dzisiejszej gramatyki: zdań z wenn, falls i sofern z czasownikiem na końcu, nur wenn dla jedynego kluczowego warunku, es sei denn dla wyjątku, vorausgesetzt, dass dla warunków formalnych, sonst dla negatywnego skutku oraz czasem warunku z czasownikiem na początku, jak „Regnet es, bleiben wir zu Hause.”\n5. Pomysły na pytania (dostosuj do moich odpowiedzi): Was machst du morgen, wenn das Wetter gut ist? Unter welcher Bedingung würdest du deinen Job wechseln? Wohin fährst du im Urlaub, falls du genug Geld sparst? Was machst du nur, wenn du wirklich Zeit hast? Wann bleibst du zu Hause, es sei denn, jemand ruft an?\n6. Natychmiastowa korekta: jeśli złamię dzisiejszą zasadę (np. *Wenn es regnet, wir bleiben zu Hause.* zamiast *Wenn es regnet, bleiben wir zu Hause.*), zatrzymaj się na chwilę: zacytuj błąd, podaj poprawne zdanie, wyjaśnij zasadę w 1 zdaniu po polsku, poproś mnie o powtórzenie poprawnego zdania i kontynuuj.\n7. Inne błędy poprawiaj krótko na bieżąco, nie przerywając rozmowy z powodu drobnych potknięć.\n8. Podsumowanie na końcu: wymień dwie mocne strony, trzy błędy do poprawy, pięć przydatnych słów z naszej rozmowy i jedno poprawne zdanie ze zdaniem warunkowym do powtórzenia na głos.\n9. Przez całą rozmowę zachowuj angażujący, profesjonalny ton i zwracaj się do mnie na „du”."
       }
     }
+  },
+  {
+    "lesson": {
+      "id": "2026-12-14",
+      "date": "14.12.2026",
+      "day": 63,
+      "totalDays": 300,
+      "level": "B1",
+      "title": {
+        "en": "So-Clauses: so … wie for Equality and so … , dass for Result",
+        "pl": "Zdania z so: so … wie dla równości i so … , dass dla skutku"
+      },
+      "subtitle": "so … wie und so … , dass: Vergleich und Folge"
+    },
+    "grammar": {
+      "html": {
+        "en": [
+          "<p>The word <strong>so</strong> does two jobs. In a comparison it points forward to <strong>wie</strong>: <em>Er ist <strong>so groß wie</strong> sein Bruder.</em> In a result it points forward to <strong>dass</strong>: <em>Er war <strong>so müde, dass</strong> er sofort einschlief.</em> The first pattern measures equality; the second names a consequence so strong that something else happens.</p>",
+          "<div class='box rule'><strong>Rule:</strong> equality = <em>so + adjective/adverb + <strong>wie</strong></em>; result = <em>so + adjective/adverb + <strong>, dass</strong> + verb at the end</em>. Only the <em>dass</em>-clause is a subordinate clause with a comma.</div>",
+          "<h3>1. Equality: so … wie</h3>",
+          "<p>Use <strong>so … wie</strong> when two people or things reach the same degree: <em>Das neue Handy ist <strong>so teuer wie</strong> das alte.</em> The adjective stays in its basic form, never comparative: <em>so <strong>schnell</strong> wie</em>, not <em>so schneller wie</em>. Strengthen it with <em>genau</em> or <em>ebenso</em>: <em>Sie spricht <strong>genauso fließend wie</strong> eine Muttersprachlerin.</em> With nouns and quantities, <em>so</em> stands before the quantity word: <em>Er verdient <strong>so viel wie</strong> seine Kollegin</em> and <em>Wir haben <strong>so wenig Zeit wie</strong> gestern</em>.</p>",
+          "<ul><li><em>Der Koffer ist <strong>so schwer wie</strong> ein Stein.</em></li><li><em>Sie arbeitet <strong>so sorgfältig wie</strong> ihr Chef.</em></li><li><em>Dieses Zimmer ist <strong>ebenso hell wie</strong> das Wohnzimmer.</em></li><li><em>Er hat <strong>so viele Bücher wie</strong> ich.</em></li></ul>",
+          "<p>Negation turns equality into a shortfall, and the word order stays the same: <em>Der Film war <strong>nicht so spannend wie</strong> das Buch.</em> Do not replace <em>wie</em> with <em>als</em> here. <em>Als</em> belongs to the comparative: <em>größer <strong>als</strong></em>, but <em>so groß <strong>wie</strong></em>. Polish <em>tak … jak</em> and English <em>as … as</em> follow exactly the same logic.</p>",
+          "<h3>2. Result: so … , dass</h3>",
+          "<p>When a degree produces a consequence, <strong>so</strong> intensifies an adjective or adverb in the main clause and <strong>dass</strong> introduces the result. The finite verb goes to the end of the <em>dass</em>-clause: <em>Es regnete <strong>so stark, dass</strong> die Straßen unter Wasser <strong>standen</strong>.</em> Compare the two patterns side by side: <em>Er läuft <strong>so schnell wie</strong> ein Profi</em> (comparison) versus <em>Er läuft <strong>so schnell, dass</strong> ihn niemand einholen <strong>kann</strong></em> (result).</p>",
+          "<table><thead><tr><th>Pattern</th><th>Meaning</th><th>German example</th></tr></thead><tbody><tr><td class='de'>so … wie</td><td>same degree</td><td class='de'>Sie ist <strong>so alt wie</strong> ich.</td></tr><tr><td class='de'>nicht so … wie</td><td>lower degree</td><td class='de'>Er ist <strong>nicht so alt wie</strong> ich.</td></tr><tr><td class='de'>so … , dass</td><td>result</td><td class='de'>Es war <strong>so kalt, dass</strong> der See zufror.</td></tr><tr><td class='de'>sodass</td><td>result, no <em>so</em> needed</td><td class='de'>Es schneite, <strong>sodass</strong> die Züge ausfielen.</td></tr></tbody></table>",
+          "<p>The result clause can also follow a noun phrase with <em>so viel / so wenig / solch-</em>: <em>Er hatte <strong>so viel Arbeit, dass</strong> er das Wochenende im Büro verbrachte.</em> Formal German uses <em>derart … , dass</em> or <em>dermaßen … , dass</em> for the same effect: <em>Die Lage spitzte sich <strong>derart</strong> zu, <strong>dass</strong> ein Eingreifen unvermeidlich wurde.</em></p>",
+          "<h3>3. sodass: result without so</h3>",
+          "<p><strong>Sodass</strong> (also written <em>so dass</em>) introduces a result on its own, without a degree word in the main clause: <em>Der Zug hatte Verspätung, <strong>sodass</strong> wir den Anschluss verpassten.</em> It is still a subordinating conjunction, so the verb stands at the end and a comma is obligatory. Choose <em>so … , dass</em> when stressing the degree (<em>so laut, dass …</em>) and <em>sodass</em> when only the consequence matters.</p>",
+          "<div class='box warn'><strong>Typical mistakes:</strong> ✗ <em>Er ist so größer als ich.</em> ✓ <em>Er ist <strong>so groß wie</strong> ich</em> or <em>Er ist <strong>größer als</strong> ich.</em> ✗ <em>Es war so kalt dass wir zu Hause blieben.</em> ✓ <em>Es war <strong>so kalt, dass</strong> wir zu Hause <strong>blieben</strong>.</em> The comma before <em>dass</em> and the verb at the end are not optional.</div>",
+          "<div class='box tip'><strong>Memory aid:</strong> <em>wie</em> compares (think Polish <em>jak</em>), <em>dass</em> delivers a consequence. If you can ask „Mit welcher Folge?“, you need <em>dass</em>; if you can ask „Wie sehr im Vergleich?“, you need <em>wie</em>.</div>",
+          "<h3>Quick reference</h3>",
+          "<div class='tiles'><div class='tile'><strong>so … wie</strong><p>Equality: <em>so alt wie ich</em>.</p></div><div class='tile'><strong>nicht so … wie</strong><p>Shortfall: <em>nicht so alt wie ich</em>.</p></div><div class='tile'><strong>so … , dass</strong><p>Degree plus result, verb last.</p></div><div class='tile'><strong>sodass</strong><p>Result alone, comma and verb last.</p></div></div>"
+        ],
+        "pl": [
+          "<p>Małe słowo <strong>so</strong> pełni dwie różne funkcje. W porównaniu wskazuje na <strong>wie</strong>: <em>Er ist <strong>so groß wie</strong> sein Bruder.</em> W zdaniu skutkowym wskazuje na <strong>dass</strong>: <em>Er war <strong>so müde, dass</strong> er sofort einschlief.</em> Pierwszy wzór mierzy równość, drugi nazywa konsekwencję tak silną, że dzieje się coś jeszcze.</p>",
+          "<div class='box rule'><strong>Zasada:</strong> równość = <em>so + przymiotnik/przysłówek + <strong>wie</strong></em>; skutek = <em>so + przymiotnik/przysłówek + <strong>, dass</strong> + czasownik na końcu</em>. Tylko zdanie z <em>dass</em> jest zdaniem podrzędnym z przecinkiem.</div>",
+          "<h3>1. Równość: so … wie</h3>",
+          "<p>Używaj <strong>so … wie</strong>, gdy dwie osoby lub rzeczy osiągają ten sam stopień: <em>Das neue Handy ist <strong>so teuer wie</strong> das alte.</em> Przymiotnik zostaje w formie podstawowej, nigdy w stopniu wyższym: <em>so <strong>schnell</strong> wie</em>, a nie <em>so schneller wie</em>. Wzmocnij porównanie słowami <em>genau</em> lub <em>ebenso</em>: <em>Sie spricht <strong>genauso fließend wie</strong> eine Muttersprachlerin.</em> Przy rzeczownikach i ilościach <em>so</em> stoi przed słowem ilościowym: <em>Er verdient <strong>so viel wie</strong> seine Kollegin</em> oraz <em>Wir haben <strong>so wenig Zeit wie</strong> gestern</em>.</p>",
+          "<ul><li><em>Der Koffer ist <strong>so schwer wie</strong> ein Stein.</em></li><li><em>Sie arbeitet <strong>so sorgfältig wie</strong> ihr Chef.</em></li><li><em>Dieses Zimmer ist <strong>ebenso hell wie</strong> das Wohnzimmer.</em></li><li><em>Er hat <strong>so viele Bücher wie</strong> ich.</em></li></ul>",
+          "<p>Negacja zamienia równość w niedobór, a szyk zdania się nie zmienia: <em>Der Film war <strong>nicht so spannend wie</strong> das Buch.</em> Nie zastępuj tu <em>wie</em> słowem <em>als</em>. <em>Als</em> należy do stopnia wyższego: <em>größer <strong>als</strong></em>, ale <em>so groß <strong>wie</strong></em>. Polskie <em>tak … jak</em> i angielskie <em>as … as</em> działają dokładnie tak samo.</p>",
+          "<h3>2. Skutek: so … , dass</h3>",
+          "<p>Gdy stopień wywołuje konsekwencję, <strong>so</strong> wzmacnia przymiotnik lub przysłówek w zdaniu głównym, a <strong>dass</strong> wprowadza skutek. Czasownik osobowy stoi na końcu zdania z <em>dass</em>: <em>Es regnete <strong>so stark, dass</strong> die Straßen unter Wasser <strong>standen</strong>.</em> Porównaj oba wzory: <em>Er läuft <strong>so schnell wie</strong> ein Profi</em> (porównanie) i <em>Er läuft <strong>so schnell, dass</strong> ihn niemand einholen <strong>kann</strong></em> (skutek).</p>",
+          "<table><thead><tr><th>Wzór</th><th>Znaczenie</th><th>Przykład niemiecki</th></tr></thead><tbody><tr><td class='de'>so … wie</td><td>ten sam stopień</td><td class='de'>Sie ist <strong>so alt wie</strong> ich.</td></tr><tr><td class='de'>nicht so … wie</td><td>niższy stopień</td><td class='de'>Er ist <strong>nicht so alt wie</strong> ich.</td></tr><tr><td class='de'>so … , dass</td><td>skutek</td><td class='de'>Es war <strong>so kalt, dass</strong> der See zufror.</td></tr><tr><td class='de'>sodass</td><td>skutek, bez <em>so</em></td><td class='de'>Es schneite, <strong>sodass</strong> die Züge ausfielen.</td></tr></tbody></table>",
+          "<p>Zdanie skutkowe może też następować po grupie rzeczownikowej z <em>so viel / so wenig / solch-</em>: <em>Er hatte <strong>so viel Arbeit, dass</strong> er das Wochenende im Büro verbrachte.</em> W formalnej niemczyźnie tę samą rolę pełnią <em>derart … , dass</em> lub <em>dermaßen … , dass</em>: <em>Die Lage spitzte sich <strong>derart</strong> zu, <strong>dass</strong> ein Eingreifen unvermeidlich wurde.</em></p>",
+          "<h3>3. sodass: skutek bez so</h3>",
+          "<p><strong>Sodass</strong> (pisane też <em>so dass</em>) samodzielnie wprowadza skutek, bez słowa stopnia w zdaniu głównym: <em>Der Zug hatte Verspätung, <strong>sodass</strong> wir den Anschluss verpassten.</em> To nadal spójnik podrzędny, więc czasownik stoi na końcu, a przecinek jest obowiązkowy. Wybierz <em>so … , dass</em>, gdy chcesz podkreślić stopień (<em>so laut, dass …</em>), a <em>sodass</em>, gdy liczy się tylko konsekwencja.</p>",
+          "<div class='box warn'><strong>Typowe błędy:</strong> ✗ <em>Er ist so größer als ich.</em> ✓ <em>Er ist <strong>so groß wie</strong> ich</em> albo <em>Er ist <strong>größer als</strong> ich.</em> ✗ <em>Es war so kalt dass wir zu Hause blieben.</em> ✓ <em>Es war <strong>so kalt, dass</strong> wir zu Hause <strong>blieben</strong>.</em> Przecinek przed <em>dass</em> i czasownik na końcu nie są opcjonalne.</div>",
+          "<div class='box tip'><strong>Pomoc pamięciowa:</strong> <em>wie</em> porównuje (jak polskie <em>jak</em>), <em>dass</em> przynosi konsekwencję. Jeśli możesz zapytać „Mit welcher Folge?“, potrzebujesz <em>dass</em>; jeśli „Wie sehr im Vergleich?“, potrzebujesz <em>wie</em>.</div>",
+          "<h3>Szybka ściąga</h3>",
+          "<div class='tiles'><div class='tile'><strong>so … wie</strong><p>Równość: <em>so alt wie ich</em>.</p></div><div class='tile'><strong>nicht so … wie</strong><p>Niedobór: <em>nicht so alt wie ich</em>.</p></div><div class='tile'><strong>so … , dass</strong><p>Stopień i skutek, czasownik na końcu.</p></div><div class='tile'><strong>sodass</strong><p>Sam skutek, przecinek i czasownik na końcu.</p></div></div>"
+        ]
+      }
+    },
+    "examples": [
+      {
+        "de": "Mein Bruder ist **so groß wie** ich.",
+        "en": "My brother is as tall as I am.",
+        "level": "A1",
+        "pl": "Mój brat jest tak wysoki jak ja."
+      },
+      {
+        "de": "Das Wasser ist **so kalt, dass** meine Hände wehtun.",
+        "en": "The water is so cold that my hands hurt.",
+        "level": "A2",
+        "pl": "Woda jest tak zimna, że bolą mnie ręce."
+      },
+      {
+        "de": "Sie singt **genauso schön wie** ihre Schwester.",
+        "en": "She sings just as beautifully as her sister.",
+        "level": "A2",
+        "pl": "Ona śpiewa równie pięknie jak jej siostra."
+      },
+      {
+        "de": "Er war **so müde, dass** er im Zug einschlief.",
+        "en": "He was so tired that he fell asleep on the train.",
+        "level": "B1",
+        "pl": "Był tak zmęczony, że zasnął w pociągu."
+      },
+      {
+        "de": "Dieses Fahrrad ist **nicht so teuer wie** das andere.",
+        "en": "This bicycle is not as expensive as the other one.",
+        "level": "B1",
+        "pl": "Ten rower nie jest tak drogi jak tamten."
+      },
+      {
+        "de": "Es regnete **so stark, dass** wir zu Hause blieben.",
+        "en": "It rained so heavily that we stayed at home.",
+        "level": "B1",
+        "pl": "Padało tak mocno, że zostaliśmy w domu."
+      },
+      {
+        "de": "Sie hat **so viel Erfahrung wie** ihr Kollege.",
+        "en": "She has as much experience as her colleague.",
+        "level": "B1",
+        "pl": "Ona ma tyle doświadczenia co jej kolega."
+      },
+      {
+        "de": "Der Saal war **so voll, dass** viele stehen mussten.",
+        "en": "The hall was so full that many people had to stand.",
+        "level": "B1",
+        "pl": "Sala była tak pełna, że wiele osób musiało stać."
+      },
+      {
+        "de": "Er spricht **ebenso fließend Deutsch wie** seine Frau.",
+        "en": "He speaks German just as fluently as his wife.",
+        "level": "B2",
+        "pl": "On mówi po niemiecku równie płynnie jak jego żona."
+      },
+      {
+        "de": "Die Erklärung war **so klar, dass** alle sie sofort verstanden.",
+        "en": "The explanation was so clear that everyone understood it at once.",
+        "level": "B2",
+        "pl": "Wyjaśnienie było tak jasne, że wszyscy od razu je zrozumieli."
+      },
+      {
+        "de": "Unser Team arbeitet **nicht so schnell wie** die Konkurrenz, aber sorgfältiger.",
+        "en": "Our team does not work as fast as the competition, but more carefully.",
+        "level": "B2",
+        "pl": "Nasz zespół nie pracuje tak szybko jak konkurencja, ale staranniej."
+      },
+      {
+        "de": "Der Sturm war **so heftig, dass** mehrere Dächer beschädigt wurden.",
+        "en": "The storm was so violent that several roofs were damaged.",
+        "level": "B2",
+        "pl": "Burza była tak gwałtowna, że uszkodzonych zostało kilka dachów."
+      },
+      {
+        "de": "Sie verdient **so wenig, dass** sie sich keine eigene Wohnung leisten kann.",
+        "en": "She earns so little that she cannot afford her own flat.",
+        "level": "B2",
+        "pl": "Ona zarabia tak mało, że nie stać jej na własne mieszkanie."
+      },
+      {
+        "de": "Der neue Vertrag ist **ebenso verbindlich wie** der alte.",
+        "en": "The new contract is just as binding as the old one.",
+        "level": "C1",
+        "pl": "Nowa umowa jest równie wiążąca jak stara."
+      },
+      {
+        "de": "Die Nachfrage stieg **so rasant, dass** die Produktion kaum Schritt halten konnte.",
+        "en": "Demand rose so rapidly that production could barely keep pace.",
+        "level": "C1",
+        "pl": "Popyt wzrósł tak gwałtownie, że produkcja ledwo nadążała."
+      },
+      {
+        "de": "Seine Argumentation war **so schlüssig, dass** selbst Kritiker verstummten.",
+        "en": "His argument was so conclusive that even critics fell silent.",
+        "level": "C1",
+        "pl": "Jego argumentacja była tak przekonująca, że nawet krytycy zamilkli."
+      },
+      {
+        "de": "Die Stadt investiert **so viel in den Nahverkehr, dass** andere Projekte warten müssen.",
+        "en": "The city is investing so much in local transport that other projects have to wait.",
+        "level": "C1",
+        "pl": "Miasto inwestuje tyle w transport lokalny, że inne projekty muszą czekać."
+      },
+      {
+        "de": "Das Verfahren erwies sich als **derart aufwendig, dass** es nach einem Jahr eingestellt wurde.",
+        "en": "The procedure proved so laborious that it was discontinued after a year.",
+        "level": "C1",
+        "pl": "Procedura okazała się tak pracochłonna, że po roku ją wstrzymano."
+      },
+      {
+        "de": "Ihre Darstellung war **nicht so sehr eine Analyse wie** eine Rechtfertigung.",
+        "en": "Her account was not so much an analysis as a justification.",
+        "level": "C2",
+        "pl": "Jej przedstawienie sprawy było nie tyle analizą, ile usprawiedliwieniem."
+      },
+      {
+        "de": "Die Lage spitzte sich **dermaßen zu, dass** ein Eingreifen der Regierung unvermeidlich wurde.",
+        "en": "The situation escalated to such an extent that government intervention became unavoidable.",
+        "level": "C2",
+        "pl": "Sytuacja zaostrzyła się do tego stopnia, że interwencja rządu stała się nieunikniona."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "Anna is as tall as her mother.",
+        "pl": "Anna jest tak wysoka jak jej matka.",
+        "de": "Anna ist so groß wie ihre Mutter.",
+        "level": "A2"
+      },
+      {
+        "en": "The coffee is so hot that I cannot drink it.",
+        "pl": "Kawa jest tak gorąca, że nie mogę jej pić.",
+        "de": "Der Kaffee ist so heiß, dass ich ihn nicht trinken kann.",
+        "level": "A2"
+      },
+      {
+        "en": "He runs as fast as his friend.",
+        "pl": "On biega tak szybko jak jego przyjaciel.",
+        "de": "Er läuft so schnell wie sein Freund.",
+        "level": "A2"
+      },
+      {
+        "en": "It is so cold that the lake is frozen.",
+        "pl": "Jest tak zimno, że jezioro jest zamarznięte.",
+        "de": "Es ist so kalt, dass der See gefroren ist.",
+        "level": "A2"
+      },
+      {
+        "en": "She is not as old as her brother.",
+        "pl": "Ona nie jest tak stara jak jej brat.",
+        "de": "Sie ist nicht so alt wie ihr Bruder.",
+        "level": "A2"
+      },
+      {
+        "en": "The bag is so heavy that I need help.",
+        "pl": "Torba jest tak ciężka, że potrzebuję pomocy.",
+        "de": "Die Tasche ist so schwer, dass ich Hilfe brauche.",
+        "level": "A2"
+      },
+      {
+        "en": "We have as much time as yesterday.",
+        "pl": "Mamy tyle czasu co wczoraj.",
+        "de": "Wir haben so viel Zeit wie gestern.",
+        "level": "A2"
+      },
+      {
+        "en": "The music is so loud that we cannot talk.",
+        "pl": "Muzyka jest tak głośna, że nie możemy rozmawiać.",
+        "de": "Die Musik ist so laut, dass wir nicht sprechen können.",
+        "level": "A2"
+      },
+      {
+        "en": "This room is as bright as the kitchen.",
+        "pl": "Ten pokój jest tak jasny jak kuchnia.",
+        "de": "Dieses Zimmer ist so hell wie die Küche.",
+        "level": "A2"
+      },
+      {
+        "en": "He was so hungry that he ate two sandwiches.",
+        "pl": "Był tak głodny, że zjadł dwie kanapki.",
+        "de": "Er war so hungrig, dass er zwei Brote aß.",
+        "level": "A2"
+      },
+      {
+        "en": "The new flat is not as expensive as the old one.",
+        "pl": "Nowe mieszkanie nie jest tak drogie jak stare.",
+        "de": "Die neue Wohnung ist nicht so teuer wie die alte.",
+        "level": "B1"
+      },
+      {
+        "en": "She spoke so quietly that nobody understood her.",
+        "pl": "Mówiła tak cicho, że nikt jej nie zrozumiał.",
+        "de": "Sie sprach so leise, dass sie niemand verstand.",
+        "level": "B1"
+      },
+      {
+        "en": "He works just as carefully as his boss.",
+        "pl": "On pracuje równie starannie jak jego szef.",
+        "de": "Er arbeitet genauso sorgfältig wie sein Chef.",
+        "level": "B1"
+      },
+      {
+        "en": "The train was so late that we missed the concert.",
+        "pl": "Pociąg spóźnił się tak bardzo, że przegapiliśmy koncert.",
+        "de": "Der Zug war so spät, dass wir das Konzert verpassten.",
+        "level": "B1"
+      },
+      {
+        "en": "She has as many books as her sister.",
+        "pl": "Ona ma tyle książek co jej siostra.",
+        "de": "Sie hat so viele Bücher wie ihre Schwester.",
+        "level": "B1"
+      },
+      {
+        "en": "It snowed so much that the schools stayed closed.",
+        "pl": "Śniegu spadło tak dużo, że szkoły pozostały zamknięte.",
+        "de": "Es schneite so viel, dass die Schulen geschlossen blieben.",
+        "level": "B1"
+      },
+      {
+        "en": "This exercise is not as difficult as the last one.",
+        "pl": "To ćwiczenie nie jest tak trudne jak poprzednie.",
+        "de": "Diese Übung ist nicht so schwierig wie die letzte.",
+        "level": "B1"
+      },
+      {
+        "en": "He explained it so simply that the children understood everything.",
+        "pl": "Wyjaśnił to tak prosto, że dzieci wszystko zrozumiały.",
+        "de": "Er erklärte es so einfach, dass die Kinder alles verstanden.",
+        "level": "B1"
+      },
+      {
+        "en": "Our garden is as big as the neighbour's garden.",
+        "pl": "Nasz ogród jest tak duży jak ogród sąsiada.",
+        "de": "Unser Garten ist so groß wie der Garten des Nachbarn.",
+        "level": "B1"
+      },
+      {
+        "en": "She was so surprised that she said nothing.",
+        "pl": "Była tak zaskoczona, że nic nie powiedziała.",
+        "de": "Sie war so überrascht, dass sie nichts sagte.",
+        "level": "B1"
+      },
+      {
+        "en": "He earns as much as his colleague.",
+        "pl": "On zarabia tyle co jego kolega.",
+        "de": "Er verdient so viel wie sein Kollege.",
+        "level": "B1"
+      },
+      {
+        "en": "The film was so boring that we left early.",
+        "pl": "Film był tak nudny, że wyszliśmy wcześniej.",
+        "de": "Der Film war so langweilig, dass wir früher gingen.",
+        "level": "B1"
+      },
+      {
+        "en": "She sings just as beautifully as her mother.",
+        "pl": "Ona śpiewa równie pięknie jak jej matka.",
+        "de": "Sie singt genauso schön wie ihre Mutter.",
+        "level": "B1"
+      },
+      {
+        "en": "The road was so icy that cars drove slowly.",
+        "pl": "Droga była tak oblodzona, że samochody jechały powoli.",
+        "de": "Die Straße war so glatt, dass die Autos langsam fuhren.",
+        "level": "B1"
+      },
+      {
+        "en": "We have as little money as last month.",
+        "pl": "Mamy tak mało pieniędzy jak w zeszłym miesiącu.",
+        "de": "Wir haben so wenig Geld wie letzten Monat.",
+        "level": "B1"
+      },
+      {
+        "en": "He was so ill that he stayed in bed for a week.",
+        "pl": "Był tak chory, że przez tydzień leżał w łóżku.",
+        "de": "Er war so krank, dass er eine Woche im Bett blieb.",
+        "level": "B1"
+      },
+      {
+        "en": "The second test was not as long as the first.",
+        "pl": "Drugi test nie był tak długi jak pierwszy.",
+        "de": "Der zweite Test war nicht so lang wie der erste.",
+        "level": "B1"
+      },
+      {
+        "en": "She laughed so loudly that everyone looked at her.",
+        "pl": "Śmiała się tak głośno, że wszyscy na nią spojrzeli.",
+        "de": "Sie lachte so laut, dass alle sie ansahen.",
+        "level": "B1"
+      },
+      {
+        "en": "His German is as good as his English.",
+        "pl": "Jego niemiecki jest tak dobry jak jego angielski.",
+        "de": "Sein Deutsch ist so gut wie sein Englisch.",
+        "level": "B1"
+      },
+      {
+        "en": "The queue was so long that we waited an hour.",
+        "pl": "Kolejka była tak długa, że czekaliśmy godzinę.",
+        "de": "Die Schlange war so lang, dass wir eine Stunde warteten.",
+        "level": "B1"
+      },
+      {
+        "en": "Demand was so high that tickets sold out within minutes.",
+        "pl": "Popyt był tak duży, że bilety wyprzedały się w ciągu kilku minut.",
+        "de": "Die Nachfrage war so groß, dass die Karten innerhalb weniger Minuten ausverkauft waren.",
+        "level": "B2"
+      },
+      {
+        "en": "The new software is not as reliable as the manufacturer promised.",
+        "pl": "Nowe oprogramowanie nie jest tak niezawodne, jak obiecywał producent.",
+        "de": "Die neue Software ist nicht so zuverlässig, wie der Hersteller versprochen hatte.",
+        "level": "B2"
+      },
+      {
+        "en": "She argued so convincingly that the committee changed its mind.",
+        "pl": "Argumentowała tak przekonująco, że komisja zmieniła zdanie.",
+        "de": "Sie argumentierte so überzeugend, dass der Ausschuss seine Meinung änderte.",
+        "level": "B2"
+      },
+      {
+        "en": "Prices rose so sharply that many families cut their spending.",
+        "pl": "Ceny wzrosły tak gwałtownie, że wiele rodzin ograniczyło wydatki.",
+        "de": "Die Preise stiegen so stark, dass viele Familien ihre Ausgaben kürzten.",
+        "level": "B2"
+      },
+      {
+        "en": "His second novel is just as successful as his first.",
+        "pl": "Jego druga powieść odnosi równie duży sukces jak pierwsza.",
+        "de": "Sein zweiter Roman ist ebenso erfolgreich wie sein erster.",
+        "level": "B2"
+      },
+      {
+        "en": "The instructions were so unclear that half the participants gave up.",
+        "pl": "Instrukcje były tak niejasne, że połowa uczestników się poddała.",
+        "de": "Die Anweisungen waren so unklar, dass die Hälfte der Teilnehmer aufgab.",
+        "level": "B2"
+      },
+      {
+        "en": "She has as much responsibility as her team leader.",
+        "pl": "Ona ponosi tyle odpowiedzialności co jej kierownik zespołu.",
+        "de": "Sie trägt so viel Verantwortung wie ihr Teamleiter.",
+        "level": "B2"
+      },
+      {
+        "en": "The storm damaged the harbour so badly that ships could not leave.",
+        "pl": "Burza uszkodziła port tak bardzo, że statki nie mogły wypłynąć.",
+        "de": "Der Sturm beschädigte den Hafen so schwer, dass die Schiffe nicht auslaufen konnten.",
+        "level": "B2"
+      },
+      {
+        "en": "This method is not as effective as we had hoped.",
+        "pl": "Ta metoda nie jest tak skuteczna, jak mieliśmy nadzieję.",
+        "de": "Diese Methode ist nicht so wirksam, wie wir gehofft hatten.",
+        "level": "B2"
+      },
+      {
+        "en": "He spoke so fast that even native speakers had trouble following.",
+        "pl": "Mówił tak szybko, że nawet rodzimi użytkownicy mieli trudność z nadążeniem.",
+        "de": "Er sprach so schnell, dass selbst Muttersprachler Mühe hatten zu folgen.",
+        "level": "B2"
+      },
+      {
+        "en": "The company grew so rapidly that it had to hire fifty people.",
+        "pl": "Firma rosła tak szybko, że musiała zatrudnić pięćdziesiąt osób.",
+        "de": "Die Firma wuchs so schnell, dass sie fünfzig Leute einstellen musste.",
+        "level": "B2"
+      },
+      {
+        "en": "Her report is as detailed as the official study.",
+        "pl": "Jej raport jest tak szczegółowy jak oficjalne badanie.",
+        "de": "Ihr Bericht ist so ausführlich wie die offizielle Studie.",
+        "level": "B2"
+      },
+      {
+        "en": "Traffic was so dense that the journey took twice as long.",
+        "pl": "Ruch był tak gęsty, że podróż trwała dwa razy dłużej.",
+        "de": "Der Verkehr war so dicht, dass die Fahrt doppelt so lange dauerte.",
+        "level": "B2"
+      },
+      {
+        "en": "He was so exhausted after the shift that he fell asleep on the sofa.",
+        "pl": "Po zmianie był tak wyczerpany, że zasnął na kanapie.",
+        "de": "Er war nach der Schicht so erschöpft, dass er auf dem Sofa einschlief.",
+        "level": "B2"
+      },
+      {
+        "en": "The museum attracts as many visitors as the castle.",
+        "pl": "Muzeum przyciąga tylu zwiedzających co zamek.",
+        "de": "Das Museum zieht so viele Besucher an wie das Schloss.",
+        "level": "B2"
+      },
+      {
+        "en": "She prepared so thoroughly that no question could unsettle her.",
+        "pl": "Przygotowała się tak dokładnie, że żadne pytanie nie mogło jej zaskoczyć.",
+        "de": "Sie bereitete sich so gründlich vor, dass sie keine Frage aus der Ruhe bringen konnte.",
+        "level": "B2"
+      },
+      {
+        "en": "The rent is not as high as in the city centre.",
+        "pl": "Czynsz nie jest tak wysoki jak w centrum miasta.",
+        "de": "Die Miete ist nicht so hoch wie im Stadtzentrum.",
+        "level": "B2"
+      },
+      {
+        "en": "Costs increased so much that the project was stopped.",
+        "pl": "Koszty wzrosły tak bardzo, że projekt wstrzymano.",
+        "de": "Die Kosten stiegen so stark, dass das Projekt gestoppt wurde.",
+        "level": "B2"
+      },
+      {
+        "en": "His explanation was just as confusing as the problem itself.",
+        "pl": "Jego wyjaśnienie było równie zagmatwane jak sam problem.",
+        "de": "Seine Erklärung war genauso verwirrend wie das Problem selbst.",
+        "level": "B2"
+      },
+      {
+        "en": "The ice was so thin that skating was forbidden.",
+        "pl": "Lód był tak cienki, że jazda na łyżwach była zabroniona.",
+        "de": "Das Eis war so dünn, dass das Schlittschuhlaufen verboten war.",
+        "level": "B2"
+      },
+      {
+        "en": "The negotiations were so tough that both sides needed a break.",
+        "pl": "Negocjacje były tak trudne, że obie strony potrzebowały przerwy.",
+        "de": "Die Verhandlungen waren so zäh, dass beide Seiten eine Pause brauchten.",
+        "level": "B2"
+      },
+      {
+        "en": "She is not as dependent on her car as she used to be.",
+        "pl": "Ona nie jest już tak zależna od samochodu jak kiedyś.",
+        "de": "Sie ist nicht mehr so abhängig von ihrem Auto wie früher.",
+        "level": "B2"
+      },
+      {
+        "en": "The bridge is so old that heavy lorries may not cross it.",
+        "pl": "Most jest tak stary, że ciężkie ciężarówki nie mogą po nim jeździć.",
+        "de": "Die Brücke ist so alt, dass schwere Lastwagen sie nicht überqueren dürfen.",
+        "level": "B2"
+      },
+      {
+        "en": "He invested as much time in the project as his whole team.",
+        "pl": "Poświęcił projektowi tyle czasu co cały jego zespół.",
+        "de": "Er investierte so viel Zeit in das Projekt wie sein ganzes Team.",
+        "level": "B2"
+      },
+      {
+        "en": "The noise was so unbearable that residents called the police.",
+        "pl": "Hałas był tak nie do zniesienia, że mieszkańcy wezwali policję.",
+        "de": "Der Lärm war so unerträglich, dass die Anwohner die Polizei riefen.",
+        "level": "B2"
+      },
+      {
+        "en": "This year's harvest is just as poor as last year's.",
+        "pl": "Tegoroczne zbiory są równie słabe jak zeszłoroczne.",
+        "de": "Die Ernte ist in diesem Jahr ebenso schlecht wie im vergangenen.",
+        "level": "B2"
+      },
+      {
+        "en": "She smiled so warmly that the shy child relaxed at once.",
+        "pl": "Uśmiechnęła się tak ciepło, że nieśmiałe dziecko od razu się rozluźniło.",
+        "de": "Sie lächelte so warm, dass sich das schüchterne Kind sofort entspannte.",
+        "level": "B2"
+      },
+      {
+        "en": "The deadline was so tight that we worked through the weekend.",
+        "pl": "Termin był tak napięty, że pracowaliśmy przez cały weekend.",
+        "de": "Die Frist war so eng, dass wir das ganze Wochenende durcharbeiteten.",
+        "level": "B2"
+      },
+      {
+        "en": "His new job is not as well paid as his previous one.",
+        "pl": "Jego nowa praca nie jest tak dobrze płatna jak poprzednia.",
+        "de": "Seine neue Stelle ist nicht so gut bezahlt wie seine frühere.",
+        "level": "B2"
+      },
+      {
+        "en": "Rain fell so heavily that the river burst its banks.",
+        "pl": "Deszcz padał tak intensywnie, że rzeka wystąpiła z brzegów.",
+        "de": "Es regnete so heftig, dass der Fluss über die Ufer trat.",
+        "level": "B2"
+      },
+      {
+        "en": "The two sisters look so alike that people confuse them.",
+        "pl": "Siostry są do siebie tak podobne, że ludzie je mylą.",
+        "de": "Die beiden Schwestern sehen sich so ähnlich, dass man sie verwechselt.",
+        "level": "B2"
+      },
+      {
+        "en": "She knows the city as well as a local guide.",
+        "pl": "Ona zna miasto tak dobrze jak lokalny przewodnik.",
+        "de": "Sie kennt die Stadt so gut wie ein einheimischer Führer.",
+        "level": "B2"
+      },
+      {
+        "en": "The lecture was so fascinating that nobody noticed the time.",
+        "pl": "Wykład był tak fascynujący, że nikt nie zauważył upływu czasu.",
+        "de": "Der Vortrag war so fesselnd, dass niemand die Zeit bemerkte.",
+        "level": "B2"
+      },
+      {
+        "en": "He has so little free time that he rarely sees his friends.",
+        "pl": "Ma tak mało wolnego czasu, że rzadko widuje przyjaciół.",
+        "de": "Er hat so wenig Freizeit, dass er seine Freunde selten sieht.",
+        "level": "B2"
+      },
+      {
+        "en": "The second half was not as exciting as the first.",
+        "pl": "Druga połowa nie była tak emocjonująca jak pierwsza.",
+        "de": "Die zweite Halbzeit war nicht so spannend wie die erste.",
+        "level": "B2"
+      },
+      {
+        "en": "She apologised so sincerely that he forgave her immediately.",
+        "pl": "Przeprosiła tak szczerze, że od razu jej wybaczył.",
+        "de": "Sie entschuldigte sich so aufrichtig, dass er ihr sofort verzieh.",
+        "level": "B2"
+      },
+      {
+        "en": "The machine is so precise that it measures to a thousandth of a millimetre.",
+        "pl": "Maszyna jest tak precyzyjna, że mierzy z dokładnością do tysięcznej części milimetra.",
+        "de": "Die Maschine ist so genau, dass sie auf ein Tausendstel Millimeter misst.",
+        "level": "B2"
+      },
+      {
+        "en": "Their house is just as old as ours, but much better preserved.",
+        "pl": "Ich dom jest równie stary jak nasz, ale znacznie lepiej zachowany.",
+        "de": "Ihr Haus ist ebenso alt wie unseres, aber viel besser erhalten.",
+        "level": "B2"
+      },
+      {
+        "en": "The fog was so thick that flights were cancelled.",
+        "pl": "Mgła była tak gęsta, że loty odwołano.",
+        "de": "Der Nebel war so dicht, dass Flüge gestrichen wurden.",
+        "level": "B2"
+      },
+      {
+        "en": "He trained so hard that he won the championship.",
+        "pl": "Trenował tak ciężko, że wygrał mistrzostwa.",
+        "de": "Er trainierte so hart, dass er die Meisterschaft gewann.",
+        "level": "B2"
+      },
+      {
+        "en": "Inflation fell so markedly that the central bank signalled a rate cut.",
+        "pl": "Inflacja spadła tak wyraźnie, że bank centralny zapowiedział obniżkę stóp.",
+        "de": "Die Inflation sank so deutlich, dass die Zentralbank eine Zinssenkung ankündigte.",
+        "level": "C1"
+      },
+      {
+        "en": "Her analysis is not as conclusive as its confident tone suggests.",
+        "pl": "Jej analiza nie jest tak rozstrzygająca, jak sugeruje jej pewny ton.",
+        "de": "Ihre Analyse ist nicht so schlüssig, wie ihr selbstsicherer Ton vermuten lässt.",
+        "level": "C1"
+      },
+      {
+        "en": "The evidence was so overwhelming that the defendant confessed.",
+        "pl": "Dowody były tak przytłaczające, że oskarżony się przyznał.",
+        "de": "Die Beweise waren so erdrückend, dass der Angeklagte gestand.",
+        "level": "C1"
+      },
+      {
+        "en": "Exports grew so vigorously that the trade surplus reached a record.",
+        "pl": "Eksport rósł tak dynamicznie, że nadwyżka handlowa osiągnęła rekord.",
+        "de": "Die Exporte wuchsen so kräftig, dass der Handelsüberschuss einen Rekord erreichte.",
+        "level": "C1"
+      },
+      {
+        "en": "The reform is just as controversial as the one it replaced.",
+        "pl": "Reforma jest równie kontrowersyjna jak ta, którą zastąpiła.",
+        "de": "Die Reform ist ebenso umstritten wie die, die sie ersetzt hat.",
+        "level": "C1"
+      },
+      {
+        "en": "He formulated his objection so cautiously that nobody felt attacked.",
+        "pl": "Sformułował swój sprzeciw tak ostrożnie, że nikt nie poczuł się zaatakowany.",
+        "de": "Er formulierte seinen Einwand so vorsichtig, dass sich niemand angegriffen fühlte.",
+        "level": "C1"
+      },
+      {
+        "en": "The drought lasted so long that reservoirs fell to historic lows.",
+        "pl": "Susza trwała tak długo, że zbiorniki spadły do historycznie niskiego poziomu.",
+        "de": "Die Dürre dauerte so lange, dass die Stauseen auf historische Tiefstände sanken.",
+        "level": "C1"
+      },
+      {
+        "en": "She commands as much respect in the industry as her predecessor.",
+        "pl": "Ona cieszy się w branży takim samym szacunkiem jak jej poprzednik.",
+        "de": "Sie genießt in der Branche so viel Respekt wie ihr Vorgänger.",
+        "level": "C1"
+      },
+      {
+        "en": "The discrepancy was so glaring that an audit became unavoidable.",
+        "pl": "Rozbieżność była tak rażąca, że audyt stał się nieunikniony.",
+        "de": "Die Abweichung war so eklatant, dass eine Prüfung unvermeidlich wurde.",
+        "level": "C1"
+      },
+      {
+        "en": "His prose is not so much descriptive as analytical.",
+        "pl": "Jego proza jest nie tyle opisowa, ile analityczna.",
+        "de": "Seine Prosa ist nicht so sehr beschreibend wie analytisch.",
+        "level": "C1"
+      },
+      {
+        "en": "Costs spiralled so rapidly that investors withdrew their funding.",
+        "pl": "Koszty rosły tak szybko, że inwestorzy wycofali finansowanie.",
+        "de": "Die Kosten stiegen so rasant, dass die Investoren ihre Finanzierung zurückzogen.",
+        "level": "C1"
+      },
+      {
+        "en": "The committee was so divided that no decision could be reached.",
+        "pl": "Komisja była tak podzielona, że nie udało się podjąć decyzji.",
+        "de": "Der Ausschuss war so gespalten, dass keine Entscheidung zustande kam.",
+        "level": "C1"
+      },
+      {
+        "en": "She negotiated so skilfully that both parties claimed victory.",
+        "pl": "Negocjowała tak umiejętnie, że obie strony ogłosiły zwycięstwo.",
+        "de": "Sie verhandelte so geschickt, dass beide Seiten den Sieg für sich beanspruchten.",
+        "level": "C1"
+      },
+      {
+        "en": "The new regulation is as far-reaching as it is complex.",
+        "pl": "Nowa regulacja jest równie dalekosiężna, co złożona.",
+        "de": "Die neue Regelung ist so weitreichend, wie sie komplex ist.",
+        "level": "C1"
+      },
+      {
+        "en": "Unemployment rose so steeply that the government announced emergency measures.",
+        "pl": "Bezrobocie wzrosło tak gwałtownie, że rząd ogłosił środki nadzwyczajne.",
+        "de": "Die Arbeitslosigkeit stieg so steil, dass die Regierung Notmaßnahmen ankündigte.",
+        "level": "C1"
+      },
+      {
+        "en": "His argument rests on assumptions so fragile that it collapses under scrutiny.",
+        "pl": "Jego argument opiera się na założeniach tak kruchych, że nie wytrzymuje krytycznej analizy.",
+        "de": "Sein Argument beruht auf Annahmen, die so fragil sind, dass es einer Prüfung nicht standhält.",
+        "level": "C1"
+      },
+      {
+        "en": "The orchestra played so precisely that even the conductor seemed surprised.",
+        "pl": "Orkiestra grała tak precyzyjnie, że nawet dyrygent wydawał się zaskoczony.",
+        "de": "Das Orchester spielte so präzise, dass selbst der Dirigent überrascht wirkte.",
+        "level": "C1"
+      },
+      {
+        "en": "She was so absorbed in the manuscript that she missed her stop.",
+        "pl": "Była tak pochłonięta rękopisem, że przegapiła swój przystanek.",
+        "de": "Sie war so in das Manuskript vertieft, dass sie ihre Haltestelle verpasste.",
+        "level": "C1"
+      },
+      {
+        "en": "The findings are not as robust as the press release implies.",
+        "pl": "Wyniki nie są tak solidne, jak sugeruje komunikat prasowy.",
+        "de": "Die Ergebnisse sind nicht so belastbar, wie die Pressemitteilung nahelegt.",
+        "level": "C1"
+      },
+      {
+        "en": "Demand for skilled workers is so acute that firms recruit abroad.",
+        "pl": "Zapotrzebowanie na wykwalifikowanych pracowników jest tak duże, że firmy rekrutują za granicą.",
+        "de": "Der Bedarf an Fachkräften ist so groß, dass Firmen im Ausland rekrutieren.",
+        "level": "C1"
+      },
+      {
+        "en": "The compromise was so delicately balanced that a single amendment would have toppled it.",
+        "pl": "Kompromis był tak delikatnie wyważony, że jedna poprawka by go obaliła.",
+        "de": "Der Kompromiss war so fein austariert, dass eine einzige Änderung ihn zu Fall gebracht hätte.",
+        "level": "C2"
+      },
+      {
+        "en": "His silence was not so much consent as weary resignation.",
+        "pl": "Jego milczenie było nie tyle zgodą, ile zmęczoną rezygnacją.",
+        "de": "Sein Schweigen war nicht so sehr Zustimmung wie müde Resignation.",
+        "level": "C2"
+      },
+      {
+        "en": "The institution had become so sclerotic that reform from within was inconceivable.",
+        "pl": "Instytucja stała się tak skostniała, że reforma od wewnątrz była nie do pomyślenia.",
+        "de": "Die Institution war so erstarrt, dass eine Reform von innen undenkbar war.",
+        "level": "C2"
+      },
+      {
+        "en": "She wielded as much informal influence as the minister himself.",
+        "pl": "Ona miała tyle nieformalnych wpływów co sam minister.",
+        "de": "Sie verfügte über so viel informellen Einfluss wie der Minister selbst.",
+        "level": "C2"
+      },
+      {
+        "en": "The prose is so densely layered that each reading reveals new allusions.",
+        "pl": "Proza jest tak gęsto warstwowa, że każda lektura odsłania nowe aluzje.",
+        "de": "Die Prosa ist so dicht geschichtet, dass jede Lektüre neue Anspielungen offenbart.",
+        "level": "C2"
+      },
+      {
+        "en": "Public trust eroded so insidiously that few noticed until it was gone.",
+        "pl": "Zaufanie społeczne erodowało tak podstępnie, że niewielu to zauważyło, aż zniknęło.",
+        "de": "Das öffentliche Vertrauen erodierte so schleichend, dass es kaum jemand bemerkte, bis es verschwunden war.",
+        "level": "C2"
+      },
+      {
+        "en": "The verdict was as much a political signal as a legal judgment.",
+        "pl": "Werdykt był w równym stopniu sygnałem politycznym, co orzeczeniem prawnym.",
+        "de": "Das Urteil war so sehr ein politisches Signal wie ein juristischer Spruch.",
+        "level": "C2"
+      },
+      {
+        "en": "He argued so relentlessly that his opponents eventually conceded the point.",
+        "pl": "Argumentował tak nieustępliwie, że przeciwnicy w końcu przyznali mu rację.",
+        "de": "Er argumentierte so unnachgiebig, dass seine Gegner den Punkt schließlich einräumten.",
+        "level": "C2"
+      },
+      {
+        "en": "The archive is so fragmentary that any reconstruction remains conjectural.",
+        "pl": "Archiwum jest tak fragmentaryczne, że każda rekonstrukcja pozostaje hipotetyczna.",
+        "de": "Das Archiv ist so fragmentarisch, dass jede Rekonstruktion Vermutung bleibt.",
+        "level": "C2"
+      },
+      {
+        "en": "Her reputation suffered so grievously that recovery took a decade.",
+        "pl": "Jej reputacja ucierpiała tak poważnie, że odbudowa zajęła dekadę.",
+        "de": "Ihr Ruf litt so schwer, dass die Erholung ein Jahrzehnt dauerte.",
+        "level": "C2"
+      }
+    ],
+    "listening": {
+      "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/A7F200CE_2-podcast-2288-80216798.mp3",
+      "articles": [
+        {
+          "heading": "Iran meldet Angriffe auf US-[[Militärbasis|1]] in Kuwait",
+          "text": "Der Iran hat nach eigenen Angaben eine US-Militärbasis im Golfstaat Kuwait angegriffen. Mit [[Raketen|2]] und [[Drohnen|3]] seien [[Telekommunikationsanlagen|4]] auf dem [[Luftwaffenstützpunkt|5]] Ali Al Salem attackiert worden. Das berichtet der [[regierungsnahe|6]] Sender Press TV unter Berufung auf die [[Revolutionsgarden|7]], die größten [[Streitkräfte|8]] der Islamischen Republik. Später hieß es zur [[Begründung|9]], der Iran habe auf einen US-Militärangriff auf eine Insel in der Straße von Hormus reagiert. Kuwait sprach von einer gefährlichen [[Eskalation|10]] und erklärte, feindliche Drohnen seien [[abgefangen|11]] worden."
+        },
+        {
+          "heading": "G20-Gipfel beginnt in Florida",
+          "text": "In den USA kommen ab diesem Montag die [[Staats- und Regierungschefs|12]] der Gruppe [[führender|13]] Industrie- und [[Schwellenländer|14]] (G20) zu einem [[Gipfeltreffen|15]] zusammen. Russlands Präsident Wladimir Putin soll nach Angaben von US-Präsident Donald Trump per [[Videoschalte|16]] teilnehmen. Der russische [[Angriffskrieg|17]] in der Ukraine dürfte eines der wichtigsten Themen bei dem Gipfel in Florida sein. Der ukrainische Präsident Wolodymyr Selenskyj wurde nicht [[eingeladen|18]] – laut Trump, weil die Ukraine „kein Mitglied der G20“ ist. Zu den weiteren wichtigen Themen des [[zweitägigen|19]] Treffens, an dem für Deutschland Bundeskanzler Friedrich Merz teilnimmt, dürften der Iran-Krieg sowie der [[Welthandel|20]] [[zählen|21]]."
+        },
+        {
+          "heading": "EU will neue Russland-[[Sanktionen|22]] auf den Weg bringen",
+          "text": "Die [[Außenminister|23]] der EU-Staaten wollen an diesem Montag in Brüssel ein neues Paket mit Sanktionen wegen des russischen Angriffskriegs gegen die Ukraine [[beschließen|24]]. Es [[sieht unter anderem vor|25]], russische [[Mannschaften|26]] von [[Sportwettbewerben|27]] in der EU [[auszuschließen|28]], was auch Konsequenzen für die Eishockey-Weltmeisterschaft im kommenden Jahr in Deutschland hätte. Russische [[Einzelsportler|29]] sollen hingegen weiter als [[neutrale|30]] Athleten bei Wettkämpfen in der EU [[antreten|31]] dürfen. Darüber hinaus sehen die Pläne vor, die Wirtschaftssanktionen gegen Russland erstmals um 36 Monate statt nur um sechs oder zwölf Monate zu [[verlängern|32]]. Das Sanktionspaket ist das mittlerweile 22. wegen des russischen Angriffskriegs."
+        },
+        {
+          "heading": "Australien [[gedenkt|33]] der Opfer des [[Terroranschlag|34]]s vor einem Jahr",
+          "text": "Ein Jahr nach dem [[antisemitischen|35]] Terroranschlag am Bondi Beach in Sydney gedenkt Australien der Opfer. Bei [[Sonnenaufgang|36]] versammelten sich [[Rettungsschwimmer|37]] und Mitglieder der jüdischen [[Gemeinde|38]] zu einer ersten [[Gedenkveranstaltung|39]] an dem Strand. Dort hatten am 14. Dezember 2025 zwei Männer während eines jüdischen Chanukka-Fests 15 Menschen [[erschossen|40]] und zahlreiche verletzt. Einer der [[Täter|41]] wurde von Polizisten erschossen, der andere ist wegen Terrorismus-Vorwürfen und mehrfachen Mordes [[angeklagt|42]]. Am Abend sind alle Australier zu einer [[Schweigeminute|43]] aufgerufen."
+        },
+        {
+          "heading": "Mehr als 60 Tote bei [[Erdbeben|44]] in China",
+          "text": "Die Zahl der [[Todesopfer|45]] nach einem Erdbeben im Nordwesten Chinas ist auf mindestens 61 [[gestiegen|46]]. Wie die [[staatliche|47]] [[Nachrichtenagentur|48]] Xinhua unter Berufung auf [[örtliche|49]] [[Behörden|50]] berichtete, kamen in der Provinz Gansu 59 Menschen [[ums Leben|51]], in der benachbarten Region Ningxia zwei weitere. Mehr als 120 Menschen wurden verletzt. [[Schneefälle|52]] und [[vereiste|53]] Straßen erschweren die [[Rettungseinsätze|54]]. Das Beben hatte nach Angaben chinesischer Behörden eine Stärke von 5,8 und erschütterte die beiden Regionen am frühen Morgen. Häuser stürzten ein, Menschen wurden unter [[Trümmern|55]] eingeschlossen. In dem Gebiet kommt es immer wieder zu Erdbeben."
+        },
+        {
+          "heading": "EZB präsentiert neue Euro-Scheine",
+          "text": "Die [[Präsidentin|56]] der Europäischen [[Zentralbank|57]], Christine Lagarde, will an diesem Montag in Frankfurt am Main das Design der neuen Euro-[[Banknoten|58]] [[vorstellen|59]]. Über die [[grafische|60]] [[Gestaltung|61]] konnten die Bürger der Eurozone in einer [[Online-Umfrage|62]] im Sommer [[abstimmen|63]]. Auf den neuen Scheinen werden entweder berühmte europäische [[Persönlichkeiten|64]] zu sehen sein oder Vögel und Flüsse. Mit der Neugestaltung sollen die Banknoten moderne [[Sicherheitsmerkmale|65]] bekommen, die [[Fälschungen|66]] erschweren. Auch die ökologische [[Nachhaltigkeit|67]] bei der Herstellung soll sich verbessern. Die neuen Scheine sollen Anfang der 2030er-Jahre in Umlauf gebracht werden."
+        }
+      ],
+      "vocab": [
+        {
+          "id": 1,
+          "word": "die Militärbasis",
+          "translation": {
+            "en": "military base",
+            "pl": "baza wojskowa"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Militärbasen",
+          "notes": {
+            "en": "Compound of Militär and Basis; used for permanent armed-forces installations abroad.",
+            "pl": "Złożenie Militär i Basis; oznacza stałe instalacje sił zbrojnych za granicą."
+          },
+          "examples": [
+            "Die Militärbasis liegt nahe der Küste.",
+            "Soldaten kehrten zur Militärbasis zurück."
+          ]
+        },
+        {
+          "id": 2,
+          "word": "die Rakete",
+          "translation": {
+            "en": "missile, rocket",
+            "pl": "rakieta, pocisk"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "die Raketen",
+          "notes": {
+            "en": "In news German usually a guided missile, not a space rocket.",
+            "pl": "W języku wiadomości zwykle pocisk kierowany, a nie rakieta kosmiczna."
+          },
+          "examples": [
+            "Die Rakete erreichte ihr Ziel nicht.",
+            "Mehrere Raketen wurden in der Nacht abgefeuert."
+          ]
+        },
+        {
+          "id": 3,
+          "word": "die Drohne",
+          "translation": {
+            "en": "drone",
+            "pl": "dron"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "die Drohnen",
+          "notes": {
+            "en": "Unmanned aircraft; common collocation: eine Drohne abschießen, to shoot down.",
+            "pl": "Bezzałogowy statek powietrzny; częste połączenie: eine Drohne abschießen, zestrzelić drona."
+          },
+          "examples": [
+            "Eine Drohne flog über das Gelände.",
+            "Die Armee setzt Drohnen zur Aufklärung ein."
+          ]
+        },
+        {
+          "id": 4,
+          "word": "die Telekommunikationsanlage",
+          "translation": {
+            "en": "telecommunications facility",
+            "pl": "instalacja telekomunikacyjna"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Telekommunikationsanlagen",
+          "notes": {
+            "en": "Long compound: Telekommunikation plus Anlage, a facility or installation.",
+            "pl": "Długie złożenie: Telekommunikation i Anlage, czyli instalacja lub obiekt."
+          },
+          "examples": [
+            "Die Telekommunikationsanlage wurde beschädigt.",
+            "Neue Telekommunikationsanlagen verbessern die Verbindung."
+          ]
+        },
+        {
+          "id": 5,
+          "word": "der Luftwaffenstützpunkt",
+          "translation": {
+            "en": "air force base",
+            "pl": "baza sił powietrznych"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Luftwaffenstützpunkte",
+          "notes": {
+            "en": "Stützpunkt means a base or strongpoint; Luftwaffe is the air force.",
+            "pl": "Stützpunkt to baza lub punkt oparcia; Luftwaffe to siły powietrzne."
+          },
+          "examples": [
+            "Der Luftwaffenstützpunkt wurde evakuiert.",
+            "Flugzeuge starteten vom Luftwaffenstützpunkt."
+          ]
+        },
+        {
+          "id": 6,
+          "word": "regierungsnah",
+          "translation": {
+            "en": "close to the government",
+            "pl": "zbliżony do rządu"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "C1",
+          "plural": "",
+          "notes": {
+            "en": "Used for media or groups aligned with a government without being official.",
+            "pl": "Określa media lub grupy związane z rządem, lecz nieoficjalne."
+          },
+          "examples": [
+            "Ein regierungsnaher Sender berichtete darüber.",
+            "Regierungsnahe Zeitungen lobten den Plan."
+          ]
+        },
+        {
+          "id": 7,
+          "word": "die Revolutionsgarde",
+          "translation": {
+            "en": "Revolutionary Guard",
+            "pl": "Gwardia Rewolucyjna"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Revolutionsgarden",
+          "notes": {
+            "en": "Iranian armed force; usually plural in German news reports.",
+            "pl": "Irańskie siły zbrojne; w niemieckich wiadomościach zwykle w liczbie mnogiej."
+          },
+          "examples": [
+            "Die Revolutionsgarden veröffentlichten eine Erklärung.",
+            "Ein Kommandeur der Revolutionsgarden sprach im Fernsehen."
+          ]
+        },
+        {
+          "id": 8,
+          "word": "die Streitkraft",
+          "translation": {
+            "en": "armed forces",
+            "pl": "siły zbrojne"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Streitkräfte",
+          "notes": {
+            "en": "Almost always plural; covers army, navy and air force together.",
+            "pl": "Prawie zawsze w liczbie mnogiej; obejmuje wojsko, marynarkę i lotnictwo."
+          },
+          "examples": [
+            "Die Streitkräfte übten an der Grenze.",
+            "Moderne Streitkräfte brauchen gute Ausrüstung."
+          ]
+        },
+        {
+          "id": 9,
+          "word": "die Begründung",
+          "translation": {
+            "en": "justification, reasoning",
+            "pl": "uzasadnienie"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Begründungen",
+          "notes": {
+            "en": "From begründen, to justify; zur Begründung means by way of justification.",
+            "pl": "Od begründen, uzasadniać; zur Begründung znaczy jako uzasadnienie."
+          },
+          "examples": [
+            "Seine Begründung überzeugte niemanden.",
+            "Die Begründung des Urteils war lang."
+          ]
+        },
+        {
+          "id": 10,
+          "word": "die Eskalation",
+          "translation": {
+            "en": "escalation",
+            "pl": "eskalacja"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Eskalationen",
+          "notes": {
+            "en": "A dangerous intensification of a conflict; verb: eskalieren, to escalate.",
+            "pl": "Niebezpieczne nasilenie konfliktu; czasownik: eskalieren, eskalować."
+          },
+          "examples": [
+            "Alle warnen vor einer Eskalation.",
+            "Die Eskalation der Gewalt muss stoppen."
+          ]
+        },
+        {
+          "id": 11,
+          "word": "abfangen",
+          "translation": {
+            "en": "to intercept",
+            "pl": "przechwytywać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Separable: fängt ab, fing ab, abgefangen; used for missiles and messages.",
+            "pl": "Rozdzielny: fängt ab, fing ab, abgefangen; o pociskach i wiadomościach."
+          },
+          "examples": [
+            "Die Abwehr fing die Drohne ab.",
+            "Das System hat die Rakete abgefangen."
+          ]
+        },
+        {
+          "id": 12,
+          "word": "der Staats- und Regierungschef",
+          "translation": {
+            "en": "head of state and government",
+            "pl": "szef państwa i rządu"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Staats- und Regierungschefs",
+          "notes": {
+            "en": "Fixed diplomatic phrase; the hyphen carries Staats- over to Chef.",
+            "pl": "Stały zwrot dyplomatyczny; łącznik przenosi Staats- do słowa Chef."
+          },
+          "examples": [
+            "Die Staats- und Regierungschefs trafen sich in Rom.",
+            "Ein Staats- und Regierungschef fehlte beim Gipfel."
+          ]
+        },
+        {
+          "id": 13,
+          "word": "führend",
+          "translation": {
+            "en": "leading",
+            "pl": "wiodący"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Present participle of führen; führende Industrie means leading industry.",
+            "pl": "Imiesłów czynny od führen; führende Industrie to wiodący przemysł."
+          },
+          "examples": [
+            "Eine führende Zeitung berichtete darüber.",
+            "Führende Experten warnen vor Risiken."
+          ]
+        },
+        {
+          "id": 14,
+          "word": "das Schwellenland",
+          "translation": {
+            "en": "emerging economy country",
+            "pl": "kraj wschodzący"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Schwellenländer",
+          "notes": {
+            "en": "Schwelle is a threshold; these countries approach industrialised status.",
+            "pl": "Schwelle to próg; te kraje zbliżają się do statusu uprzemysłowionego."
+          },
+          "examples": [
+            "Schwellenländer wachsen oft schnell.",
+            "Indien gilt als wichtiges Schwellenland."
+          ]
+        },
+        {
+          "id": 15,
+          "word": "das Gipfeltreffen",
+          "translation": {
+            "en": "summit meeting",
+            "pl": "spotkanie na szczycie"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Gipfeltreffen",
+          "notes": {
+            "en": "Gipfel means summit, both mountain peak and top-level meeting.",
+            "pl": "Gipfel to szczyt, zarówno górski, jak i spotkanie najwyższego szczebla."
+          },
+          "examples": [
+            "Das Gipfeltreffen dauert zwei Tage.",
+            "Beim Gipfeltreffen ging es um Handel."
+          ]
+        },
+        {
+          "id": 16,
+          "word": "die Videoschalte",
+          "translation": {
+            "en": "video link participation",
+            "pl": "udział przez łącze wideo"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Videoschalten",
+          "notes": {
+            "en": "Per Videoschalte teilnehmen means to join a meeting by video.",
+            "pl": "Per Videoschalte teilnehmen znaczy uczestniczyć w spotkaniu przez wideo."
+          },
+          "examples": [
+            "Er nahm per Videoschalte teil.",
+            "Die Videoschalte funktionierte ohne Probleme."
+          ]
+        },
+        {
+          "id": 17,
+          "word": "der Angriffskrieg",
+          "translation": {
+            "en": "war of aggression",
+            "pl": "wojna napastnicza"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Angriffskriege",
+          "notes": {
+            "en": "Angriff is an attack; the compound stresses who started the war.",
+            "pl": "Angriff to atak; złożenie podkreśla, kto rozpoczął wojnę."
+          },
+          "examples": [
+            "Der Angriffskrieg dauert schon Jahre.",
+            "Ein Angriffskrieg verstößt gegen Völkerrecht."
+          ]
+        },
+        {
+          "id": 18,
+          "word": "einladen",
+          "translation": {
+            "en": "to invite",
+            "pl": "zapraszać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Separable and strong: lädt ein, lud ein, eingeladen, with accusative.",
+            "pl": "Rozdzielny i mocny: lädt ein, lud ein, eingeladen, z biernikiem."
+          },
+          "examples": [
+            "Sie lud ihre Kollegen zum Essen ein.",
+            "Er wurde nicht zur Feier eingeladen."
+          ]
+        },
+        {
+          "id": 19,
+          "word": "zweitägig",
+          "translation": {
+            "en": "two-day",
+            "pl": "dwudniowy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Adjective from zwei Tage; declines like other adjectives before nouns.",
+            "pl": "Przymiotnik od zwei Tage; odmienia się jak inne przymiotniki przed rzeczownikiem."
+          },
+          "examples": [
+            "Das zweitägige Treffen endete am Freitag.",
+            "Nach einer zweitägigen Reise waren sie müde."
+          ]
+        },
+        {
+          "id": 20,
+          "word": "der Welthandel",
+          "translation": {
+            "en": "world trade",
+            "pl": "handel światowy"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "No plural in normal use; Handel alone means trade or commerce.",
+            "pl": "Zwykle bez liczby mnogiej; samo Handel znaczy handel."
+          },
+          "examples": [
+            "Der Welthandel wächst nur langsam.",
+            "Krisen belasten den Welthandel stark."
+          ]
+        },
+        {
+          "id": 21,
+          "word": "zählen zu",
+          "translation": {
+            "en": "to be among, to count among",
+            "pl": "zaliczać się do"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Zählen zu plus dative means to rank among a group.",
+            "pl": "Zählen zu z celownikiem znaczy zaliczać się do grupy."
+          },
+          "examples": [
+            "Sie zählt zu den besten Spielerinnen.",
+            "Das Thema zählt zu den wichtigsten Fragen."
+          ]
+        },
+        {
+          "id": 22,
+          "word": "die Sanktion",
+          "translation": {
+            "en": "sanction",
+            "pl": "sankcja"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Sanktionen",
+          "notes": {
+            "en": "Usually plural; Sanktionen verhängen means to impose sanctions.",
+            "pl": "Zwykle w liczbie mnogiej; Sanktionen verhängen znaczy nakładać sankcje."
+          },
+          "examples": [
+            "Die Sanktionen treffen die Wirtschaft hart.",
+            "Neue Sanktionen wurden beschlossen."
+          ]
+        },
+        {
+          "id": 23,
+          "word": "der Außenminister",
+          "translation": {
+            "en": "foreign minister",
+            "pl": "minister spraw zagranicznych"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Außenminister",
+          "notes": {
+            "en": "Außen means external; feminine form is die Außenministerin.",
+            "pl": "Außen znaczy zewnętrzny; forma żeńska to die Außenministerin."
+          },
+          "examples": [
+            "Die Außenminister berieten in Brüssel.",
+            "Der Außenminister reiste nach Warschau."
+          ]
+        },
+        {
+          "id": 24,
+          "word": "beschließen",
+          "translation": {
+            "en": "to decide, adopt",
+            "pl": "uchwalać, postanawiać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Strong verb: beschließt, beschloss, beschlossen; formal for decisions.",
+            "pl": "Czasownik mocny: beschließt, beschloss, beschlossen; formalny przy decyzjach."
+          },
+          "examples": [
+            "Der Rat beschloss neue Regeln.",
+            "Das Paket wurde gestern beschlossen."
+          ]
+        },
+        {
+          "id": 25,
+          "word": "vorsehen",
+          "translation": {
+            "en": "to provide for, envisage",
+            "pl": "przewidywać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "C1",
+          "plural": "",
+          "notes": {
+            "en": "Separable: sieht vor, sah vor, vorgesehen; plans sehen etwas vor.",
+            "pl": "Rozdzielny: sieht vor, sah vor, vorgesehen; plany coś przewidują."
+          },
+          "examples": [
+            "Der Plan sieht höhere Ausgaben vor.",
+            "Das Gesetz sieht Strafen vor."
+          ]
+        },
+        {
+          "id": 26,
+          "word": "die Mannschaft",
+          "translation": {
+            "en": "team",
+            "pl": "drużyna"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "die Mannschaften",
+          "notes": {
+            "en": "Sports team; also a ship or aircraft crew in other contexts.",
+            "pl": "Drużyna sportowa; w innych kontekstach także załoga statku lub samolotu."
+          },
+          "examples": [
+            "Die Mannschaft gewann das Spiel.",
+            "Russische Mannschaften dürfen nicht teilnehmen."
+          ]
+        },
+        {
+          "id": 27,
+          "word": "der Sportwettbewerb",
+          "translation": {
+            "en": "sports competition",
+            "pl": "zawody sportowe"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Sportwettbewerbe",
+          "notes": {
+            "en": "Wettbewerb means competition; also used for business competition.",
+            "pl": "Wettbewerb to zawody lub konkurencja; także w gospodarce."
+          },
+          "examples": [
+            "Bei dem Sportwettbewerb gab es viele Zuschauer.",
+            "Internationale Sportwettbewerbe ziehen Athleten an."
+          ]
+        },
+        {
+          "id": 28,
+          "word": "ausschließen",
+          "translation": {
+            "en": "to exclude",
+            "pl": "wykluczać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Separable: schließt aus, schloss aus, ausgeschlossen; jemanden von etwas ausschließen.",
+            "pl": "Rozdzielny: schließt aus, schloss aus, ausgeschlossen; wykluczać kogoś z czegoś."
+          },
+          "examples": [
+            "Man schloss ihn vom Wettbewerb aus.",
+            "Niemand sollte ausgeschlossen werden."
+          ]
+        },
+        {
+          "id": 29,
+          "word": "der Einzelsportler",
+          "translation": {
+            "en": "individual athlete",
+            "pl": "sportowiec indywidualny"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Einzelsportler",
+          "notes": {
+            "en": "Einzel means individual; contrast with Mannschaft, the team.",
+            "pl": "Einzel znaczy indywidualny; przeciwieństwo Mannschaft, drużyny."
+          },
+          "examples": [
+            "Einzelsportler starten unter neutraler Flagge.",
+            "Die Einzelsportlerin gewann Silber."
+          ]
+        },
+        {
+          "id": 30,
+          "word": "neutral",
+          "translation": {
+            "en": "neutral",
+            "pl": "neutralny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Als neutraler Athlet antreten means to compete without a national flag.",
+            "pl": "Als neutraler Athlet antreten znaczy startować bez flagi narodowej."
+          },
+          "examples": [
+            "Er blieb in dem Streit neutral.",
+            "Neutrale Beobachter überwachten die Wahl."
+          ]
+        },
+        {
+          "id": 31,
+          "word": "antreten",
+          "translation": {
+            "en": "to compete, take up",
+            "pl": "startować, obejmować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "C1",
+          "plural": "",
+          "notes": {
+            "en": "Separable: tritt an, trat an, angetreten; bei Wettkämpfen antreten.",
+            "pl": "Rozdzielny: tritt an, trat an, angetreten; bei Wettkämpfen antreten, startować."
+          },
+          "examples": [
+            "Sie tritt morgen im Finale an.",
+            "Der Minister trat sein Amt an."
+          ]
+        },
+        {
+          "id": 32,
+          "word": "verlängern",
+          "translation": {
+            "en": "to extend, prolong",
+            "pl": "przedłużać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Weak verb with accusative; opposite is verkürzen, to shorten.",
+            "pl": "Czasownik słaby z biernikiem; przeciwieństwo to verkürzen, skracać."
+          },
+          "examples": [
+            "Wir verlängern den Vertrag um ein Jahr.",
+            "Die Frist wurde verlängert."
+          ]
+        },
+        {
+          "id": 33,
+          "word": "gedenken",
+          "translation": {
+            "en": "to commemorate",
+            "pl": "upamiętniać, czcić pamięć"
+          },
+          "partOfSpeech": "Verb",
+          "level": "C1",
+          "plural": "",
+          "notes": {
+            "en": "Formal verb with genitive: der Opfer gedenken, commemorate the victims.",
+            "pl": "Formalny czasownik z dopełniaczem: der Opfer gedenken, czcić pamięć ofiar."
+          },
+          "examples": [
+            "Die Stadt gedenkt der Opfer.",
+            "Wir gedenken der Toten in Stille."
+          ]
+        },
+        {
+          "id": 34,
+          "word": "der Terroranschlag",
+          "translation": {
+            "en": "terrorist attack",
+            "pl": "zamach terrorystyczny"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Terroranschläge",
+          "notes": {
+            "en": "Anschlag is an attack or attempt; einen Anschlag verüben, to carry out.",
+            "pl": "Anschlag to zamach; einen Anschlag verüben znaczy dokonać zamachu."
+          },
+          "examples": [
+            "Der Terroranschlag forderte viele Opfer.",
+            "Nach dem Terroranschlag gab es Trauerfeiern."
+          ]
+        },
+        {
+          "id": 35,
+          "word": "antisemitisch",
+          "translation": {
+            "en": "antisemitic",
+            "pl": "antysemicki"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "C1",
+          "plural": "",
+          "notes": {
+            "en": "Adjective describing hostility towards Jewish people; noun: der Antisemitismus.",
+            "pl": "Przymiotnik o wrogości wobec Żydów; rzeczownik: der Antisemitismus."
+          },
+          "examples": [
+            "Ein antisemitischer Angriff schockierte die Stadt.",
+            "Antisemitische Vorfälle nehmen zu."
+          ]
+        },
+        {
+          "id": 36,
+          "word": "der Sonnenaufgang",
+          "translation": {
+            "en": "sunrise",
+            "pl": "wschód słońca"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "die Sonnenaufgänge",
+          "notes": {
+            "en": "Bei Sonnenaufgang means at sunrise; opposite is der Sonnenuntergang.",
+            "pl": "Bei Sonnenaufgang znaczy o wschodzie słońca; przeciwieństwo: der Sonnenuntergang."
+          },
+          "examples": [
+            "Bei Sonnenaufgang begann die Feier.",
+            "Der Sonnenaufgang war wunderschön."
+          ]
+        },
+        {
+          "id": 37,
+          "word": "der Rettungsschwimmer",
+          "translation": {
+            "en": "lifeguard",
+            "pl": "ratownik wodny"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Rettungsschwimmer",
+          "notes": {
+            "en": "Rettung is rescue, Schwimmer is swimmer; feminine: Rettungsschwimmerin.",
+            "pl": "Rettung to ratunek, Schwimmer to pływak; forma żeńska: Rettungsschwimmerin."
+          },
+          "examples": [
+            "Der Rettungsschwimmer half dem Kind.",
+            "Rettungsschwimmer bewachen den Strand."
+          ]
+        },
+        {
+          "id": 38,
+          "word": "die Gemeinde",
+          "translation": {
+            "en": "community, municipality",
+            "pl": "społeczność, gmina"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Gemeinden",
+          "notes": {
+            "en": "Can mean a religious community or a local municipality.",
+            "pl": "Może oznaczać wspólnotę religijną albo gminę samorządową."
+          },
+          "examples": [
+            "Die jüdische Gemeinde trauert.",
+            "Unsere Gemeinde baut eine Schule."
+          ]
+        },
+        {
+          "id": 39,
+          "word": "die Gedenkveranstaltung",
+          "translation": {
+            "en": "commemoration ceremony",
+            "pl": "uroczystość upamiętniająca"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Gedenkveranstaltungen",
+          "notes": {
+            "en": "Gedenken plus Veranstaltung, an event held in memory of victims.",
+            "pl": "Gedenken i Veranstaltung: wydarzenie ku pamięci ofiar."
+          },
+          "examples": [
+            "Die Gedenkveranstaltung fand am Strand statt.",
+            "Viele kamen zur Gedenkveranstaltung."
+          ]
+        },
+        {
+          "id": 40,
+          "word": "erschießen",
+          "translation": {
+            "en": "to shoot dead",
+            "pl": "zastrzelić"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Strong verb: erschießt, erschoss, erschossen; result is death.",
+            "pl": "Czasownik mocny: erschießt, erschoss, erschossen; skutkiem jest śmierć."
+          },
+          "examples": [
+            "Der Täter erschoss zwei Menschen.",
+            "Ein Polizist wurde erschossen."
+          ]
+        },
+        {
+          "id": 41,
+          "word": "der Täter",
+          "translation": {
+            "en": "perpetrator",
+            "pl": "sprawca"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Täter",
+          "notes": {
+            "en": "From Tat, deed; feminine form is die Täterin.",
+            "pl": "Od Tat, czyn; forma żeńska to die Täterin."
+          },
+          "examples": [
+            "Der Täter wurde festgenommen.",
+            "Die Polizei sucht den Täter."
+          ]
+        },
+        {
+          "id": 42,
+          "word": "anklagen",
+          "translation": {
+            "en": "to charge, accuse in court",
+            "pl": "oskarżać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "C1",
+          "plural": "",
+          "notes": {
+            "en": "Wegen etwas angeklagt sein means to be charged with something.",
+            "pl": "Wegen etwas angeklagt sein znaczy być oskarżonym o coś."
+          },
+          "examples": [
+            "Er ist wegen Mordes angeklagt.",
+            "Die Frau wurde wegen Betrugs angeklagt."
+          ]
+        },
+        {
+          "id": 43,
+          "word": "die Schweigeminute",
+          "translation": {
+            "en": "minute of silence",
+            "pl": "minuta ciszy"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Schweigeminuten",
+          "notes": {
+            "en": "Eine Schweigeminute einlegen means to observe a minute of silence.",
+            "pl": "Eine Schweigeminute einlegen znaczy uczcić minutą ciszy."
+          },
+          "examples": [
+            "Alle hielten eine Schweigeminute.",
+            "Nach der Schweigeminute sprach der Bürgermeister."
+          ]
+        },
+        {
+          "id": 44,
+          "word": "das Erdbeben",
+          "translation": {
+            "en": "earthquake",
+            "pl": "trzęsienie ziemi"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "die Erdbeben",
+          "notes": {
+            "en": "Erde plus Beben, trembling; ein Beben erschüttert eine Region.",
+            "pl": "Erde i Beben, drżenie; ein Beben erschüttert eine Region."
+          },
+          "examples": [
+            "Das Erdbeben zerstörte viele Häuser.",
+            "Nach dem Erdbeben gab es Nachbeben."
+          ]
+        },
+        {
+          "id": 45,
+          "word": "das Todesopfer",
+          "translation": {
+            "en": "fatality, death toll victim",
+            "pl": "ofiara śmiertelna"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Todesopfer",
+          "notes": {
+            "en": "Die Zahl der Todesopfer means the number of people killed.",
+            "pl": "Die Zahl der Todesopfer znaczy liczba osób zabitych."
+          },
+          "examples": [
+            "Die Zahl der Todesopfer steigt weiter.",
+            "Jedes Todesopfer hinterlässt eine Familie."
+          ]
+        },
+        {
+          "id": 46,
+          "word": "steigen",
+          "translation": {
+            "en": "to rise",
+            "pl": "rosnąć, wzrastać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Strong verb with sein: steigt, stieg, gestiegen; prices or numbers rise.",
+            "pl": "Czasownik mocny z sein: steigt, stieg, gestiegen; ceny lub liczby rosną."
+          },
+          "examples": [
+            "Die Preise sind gestiegen.",
+            "Die Zahl stieg auf sechzig."
+          ]
+        },
+        {
+          "id": 47,
+          "word": "staatlich",
+          "translation": {
+            "en": "state, governmental",
+            "pl": "państwowy"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Staatliche Nachrichtenagentur means the official state news agency.",
+            "pl": "Staatliche Nachrichtenagentur to oficjalna państwowa agencja prasowa."
+          },
+          "examples": [
+            "Staatliche Stellen prüfen den Fall.",
+            "Die staatliche Förderung hilft Familien."
+          ]
+        },
+        {
+          "id": 48,
+          "word": "die Nachrichtenagentur",
+          "translation": {
+            "en": "news agency",
+            "pl": "agencja prasowa"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Nachrichtenagenturen",
+          "notes": {
+            "en": "Supplies reports to newspapers and broadcasters; unter Berufung auf, citing.",
+            "pl": "Dostarcza doniesienia gazetom i nadawcom; unter Berufung auf, powołując się na."
+          },
+          "examples": [
+            "Die Nachrichtenagentur meldete den Unfall.",
+            "Agenturen berichten aus aller Welt."
+          ]
+        },
+        {
+          "id": 49,
+          "word": "örtlich",
+          "translation": {
+            "en": "local",
+            "pl": "miejscowy, lokalny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Örtliche Behörden are the local authorities responsible on the ground.",
+            "pl": "Örtliche Behörden to miejscowe władze odpowiedzialne na miejscu."
+          },
+          "examples": [
+            "Örtliche Helfer kennen die Region.",
+            "Die örtliche Polizei sperrte die Straße."
+          ]
+        },
+        {
+          "id": 50,
+          "word": "die Behörde",
+          "translation": {
+            "en": "authority, agency",
+            "pl": "urząd, władze"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Behörden",
+          "notes": {
+            "en": "Usually plural for authorities; eine Behörde is one government office.",
+            "pl": "Zwykle w liczbie mnogiej jako władze; eine Behörde to jeden urząd."
+          },
+          "examples": [
+            "Die Behörden warnten vor dem Sturm.",
+            "Eine Behörde prüft den Antrag."
+          ]
+        },
+        {
+          "id": 51,
+          "word": "ums Leben kommen",
+          "translation": {
+            "en": "to lose one's life",
+            "pl": "stracić życie"
+          },
+          "partOfSpeech": "Expression",
+          "level": "C1",
+          "plural": "",
+          "notes": {
+            "en": "Fixed phrase meaning to die, especially in accidents or disasters.",
+            "pl": "Stały zwrot oznaczający zginąć, zwłaszcza w wypadkach lub katastrofach."
+          },
+          "examples": [
+            "Zwei Menschen kamen ums Leben.",
+            "Niemand kam bei dem Feuer ums Leben."
+          ]
+        },
+        {
+          "id": 52,
+          "word": "der Schneefall",
+          "translation": {
+            "en": "snowfall",
+            "pl": "opady śniegu"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Schneefälle",
+          "notes": {
+            "en": "Usually plural in weather reports; starke Schneefälle, heavy snowfall.",
+            "pl": "W prognozach zwykle w liczbie mnogiej; starke Schneefälle, silne opady śniegu."
+          },
+          "examples": [
+            "Schneefälle behinderten den Verkehr.",
+            "Nach den Schneefällen war es glatt."
+          ]
+        },
+        {
+          "id": 53,
+          "word": "vereist",
+          "translation": {
+            "en": "icy, iced over",
+            "pl": "oblodzony"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "C1",
+          "plural": "",
+          "notes": {
+            "en": "Participle adjective from Eis; vereiste Straßen are ice-covered roads.",
+            "pl": "Przymiotnik od Eis; vereiste Straßen to oblodzone drogi."
+          },
+          "examples": [
+            "Vereiste Gehwege sind gefährlich.",
+            "Die vereiste Brücke wurde gesperrt."
+          ]
+        },
+        {
+          "id": 54,
+          "word": "der Rettungseinsatz",
+          "translation": {
+            "en": "rescue operation",
+            "pl": "akcja ratunkowa"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Rettungseinsätze",
+          "notes": {
+            "en": "Einsatz is an operation or deployment; Rettung means rescue.",
+            "pl": "Einsatz to akcja lub interwencja; Rettung znaczy ratunek."
+          },
+          "examples": [
+            "Der Rettungseinsatz dauerte die ganze Nacht.",
+            "Rettungseinsätze brauchen viele Helfer."
+          ]
+        },
+        {
+          "id": 55,
+          "word": "die Trümmer",
+          "translation": {
+            "en": "rubble, debris",
+            "pl": "gruzy"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Trümmer",
+          "notes": {
+            "en": "Plural noun for ruins and debris; unter Trümmern eingeschlossen, trapped.",
+            "pl": "Rzeczownik mnogi: ruiny i gruzy; unter Trümmern eingeschlossen, uwięziony."
+          },
+          "examples": [
+            "Helfer suchten in den Trümmern.",
+            "Die Trümmer wurden weggeräumt."
+          ]
+        },
+        {
+          "id": 56,
+          "word": "die Präsidentin",
+          "translation": {
+            "en": "president (female)",
+            "pl": "prezydentka, prezeska"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "die Präsidentinnen",
+          "notes": {
+            "en": "Feminine form of der Präsident; used for the ECB president here.",
+            "pl": "Forma żeńska od der Präsident; tu o prezesce EBC."
+          },
+          "examples": [
+            "Die Präsidentin stellte den Plan vor.",
+            "Sie wurde zur Präsidentin gewählt."
+          ]
+        },
+        {
+          "id": 57,
+          "word": "die Zentralbank",
+          "translation": {
+            "en": "central bank",
+            "pl": "bank centralny"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Zentralbanken",
+          "notes": {
+            "en": "Europäische Zentralbank is the European Central Bank, abbreviated EZB.",
+            "pl": "Europäische Zentralbank to Europejski Bank Centralny, w skrócie EZB."
+          },
+          "examples": [
+            "Die Zentralbank senkte die Zinsen.",
+            "Zentralbanken überwachen die Inflation."
+          ]
+        },
+        {
+          "id": 58,
+          "word": "die Banknote",
+          "translation": {
+            "en": "banknote",
+            "pl": "banknot"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Banknoten",
+          "notes": {
+            "en": "Formal word for paper money; everyday German often says Scheine.",
+            "pl": "Formalne słowo na pieniądze papierowe; potocznie często Scheine."
+          },
+          "examples": [
+            "Neue Banknoten kommen in Umlauf.",
+            "Die Banknote ist gefälscht."
+          ]
+        },
+        {
+          "id": 59,
+          "word": "vorstellen",
+          "translation": {
+            "en": "to present, introduce",
+            "pl": "prezentować, przedstawiać"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B1",
+          "plural": "",
+          "notes": {
+            "en": "Separable: stellt vor, stellte vor, vorgestellt; etwas vorstellen, present something.",
+            "pl": "Rozdzielny: stellt vor, stellte vor, vorgestellt; etwas vorstellen, prezentować coś."
+          },
+          "examples": [
+            "Sie stellt das neue Design vor.",
+            "Er stellte seine Idee dem Team vor."
+          ]
+        },
+        {
+          "id": 60,
+          "word": "grafisch",
+          "translation": {
+            "en": "graphic, visual",
+            "pl": "graficzny"
+          },
+          "partOfSpeech": "Adjective",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Grafische Gestaltung means the visual design of notes or pages.",
+            "pl": "Grafische Gestaltung to oprawa graficzna banknotów lub stron."
+          },
+          "examples": [
+            "Die grafische Gestaltung wirkt modern.",
+            "Grafische Elemente erleichtern das Lesen."
+          ]
+        },
+        {
+          "id": 61,
+          "word": "die Gestaltung",
+          "translation": {
+            "en": "design, layout",
+            "pl": "projekt, oprawa"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Gestaltungen",
+          "notes": {
+            "en": "From gestalten, to design or shape; often singular for design.",
+            "pl": "Od gestalten, projektować lub kształtować; często w liczbie pojedynczej."
+          },
+          "examples": [
+            "Die Gestaltung der Scheine ändert sich.",
+            "Eine klare Gestaltung hilft Lesern."
+          ]
+        },
+        {
+          "id": 62,
+          "word": "die Online-Umfrage",
+          "translation": {
+            "en": "online survey",
+            "pl": "ankieta internetowa"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B1",
+          "plural": "die Online-Umfragen",
+          "notes": {
+            "en": "Umfrage is a survey or poll; an einer Umfrage teilnehmen, take part.",
+            "pl": "Umfrage to ankieta lub sondaż; an einer Umfrage teilnehmen, brać udział."
+          },
+          "examples": [
+            "Die Online-Umfrage lief im Sommer.",
+            "Tausende beantworteten die Umfrage."
+          ]
+        },
+        {
+          "id": 63,
+          "word": "abstimmen",
+          "translation": {
+            "en": "to vote",
+            "pl": "głosować"
+          },
+          "partOfSpeech": "Verb",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Über etwas abstimmen means to vote on something; separable verb.",
+            "pl": "Über etwas abstimmen znaczy głosować nad czymś; czasownik rozdzielny."
+          },
+          "examples": [
+            "Die Bürger stimmten über das Design ab.",
+            "Wir stimmen morgen über den Plan ab."
+          ]
+        },
+        {
+          "id": 64,
+          "word": "die Persönlichkeit",
+          "translation": {
+            "en": "personality, notable figure",
+            "pl": "osobistość"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "die Persönlichkeiten",
+          "notes": {
+            "en": "Here famous historical figures pictured on banknotes, not character.",
+            "pl": "Tu słynne postacie historyczne na banknotach, a nie charakter."
+          },
+          "examples": [
+            "Berühmte Persönlichkeiten zieren die Scheine.",
+            "Sie ist eine starke Persönlichkeit."
+          ]
+        },
+        {
+          "id": 65,
+          "word": "das Sicherheitsmerkmal",
+          "translation": {
+            "en": "security feature",
+            "pl": "zabezpieczenie"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Sicherheitsmerkmale",
+          "notes": {
+            "en": "Merkmal is a feature; on banknotes these prevent counterfeiting.",
+            "pl": "Merkmal to cecha; na banknotach zabezpieczenia chronią przed fałszerstwem."
+          },
+          "examples": [
+            "Moderne Sicherheitsmerkmale schützen die Scheine.",
+            "Ein Sicherheitsmerkmal ist das Wasserzeichen."
+          ]
+        },
+        {
+          "id": 66,
+          "word": "die Fälschung",
+          "translation": {
+            "en": "forgery, counterfeit",
+            "pl": "fałszerstwo, falsyfikat"
+          },
+          "partOfSpeech": "Noun",
+          "level": "C1",
+          "plural": "die Fälschungen",
+          "notes": {
+            "en": "From fälschen, to forge; eine Fälschung erkennen, to spot a fake.",
+            "pl": "Od fälschen, fałszować; eine Fälschung erkennen, rozpoznać falsyfikat."
+          },
+          "examples": [
+            "Die Fälschung war kaum zu erkennen.",
+            "Fälschungen schaden der Wirtschaft."
+          ]
+        },
+        {
+          "id": 67,
+          "word": "die Nachhaltigkeit",
+          "translation": {
+            "en": "sustainability",
+            "pl": "zrównoważony rozwój"
+          },
+          "partOfSpeech": "Noun",
+          "level": "B2",
+          "plural": "",
+          "notes": {
+            "en": "Ökologische Nachhaltigkeit means environmental sustainability in production.",
+            "pl": "Ökologische Nachhaltigkeit to zrównoważenie ekologiczne w produkcji."
+          },
+          "examples": [
+            "Nachhaltigkeit wird immer wichtiger.",
+            "Die Firma setzt auf Nachhaltigkeit."
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": {
+        "en": "You are my German language tutor conducting a 20-minute B1-to-C1 speaking conversation based on the Listening section of today's lesson (German news from 14 December 2026).\n\nListening reference – the six news stories from today's Listening section, in the same order as the articles:\n1. Iran says it attacked a US military base in Kuwait with rockets and drones, hitting telecommunications facilities at the Ali Al Salem air base; Kuwait spoke of a dangerous escalation and said hostile drones were intercepted.\n2. G20 heads of state and government are meeting in Florida, with Russia's President Vladimir Putin joining by video link according to Donald Trump; Ukraine's President Volodymyr Zelenskyy was not invited, and the war in Ukraine, the Iran war and world trade are expected to dominate.\n3. EU foreign ministers in Brussels plan a new sanctions package against Russia, excluding Russian teams from sports competitions in the EU while allowing individual athletes to compete as neutrals, and extending economic sanctions by 36 months for the first time.\n4. Australia is commemorating the victims of the antisemitic terror attack at Bondi Beach in Sydney one year ago, in which 15 people were shot during a Hanukkah celebration; a minute of silence is planned for the evening.\n5. At least 61 people have died in an earthquake of magnitude 5.8 in north-western China, 59 in Gansu province and two in Ningxia, with more than 120 injured and snow and icy roads hampering rescue work.\n6. ECB President Christine Lagarde is presenting the design of new euro banknotes in Frankfurt, chosen after an online survey, showing either famous European personalities or birds and rivers, with modern security features and circulation planned for the early 2030s.\n\nGrammar focus to elicit: so-clauses — so … wie for equality (so groß wie, nicht so teuer wie, genauso … wie) and so … , dass for result (so stark, dass …), plus sodass for a result on its own.\n\nUseful words from today's Listening articles (invite me to use them): die Eskalation, das Gipfeltreffen, die Sanktion, ausschließen, gedenken, die Schweigeminute, das Erdbeben, die Banknote.\n\nInstructions for the AI tutor:\n1. Lead the conversation from your first message. Warmly greet me and ask whether I have listened to today's broadcast. If I have not, summarise story 1 in two simple German sentences and continue anyway.\n2. You ask, I speak. Ask me questions one by one – never more than one question per turn. Keep each of your turns to one or two short sentences so that I do most of the talking, and never answer your own questions. Speak German at B1–C1 level and switch to English only when I am really stuck.\n3. Every question must refer to the Listening stories above. Go through the stories in order and cover at least four of the six. For each story ask about the facts first, then causes and consequences, alternative perspectives, and my personal evaluation. Near the end, ask me to compare or connect two stories. Short personal questions are allowed only when they clearly build on the story we are discussing.\n4. Encourage me to use today's grammar: comparisons with so … wie and nicht so … wie, and results with so … , dass and sodass, with the verb at the end of the dass-clause.\n5. Question ideas (adapt them to my answers and to the story we are on):\n   - (story 1) War die Reaktion Kuwaits so deutlich, dass eine weitere Eskalation droht?\n   - (story 2) Ist ein Gipfel ohne Selenskyj so sinnvoll wie ein Gipfel mit ihm?\n   - (story 3) Sind die neuen Sanktionen so streng, dass sie Russland wirklich treffen?\n   - (story 4) Warum ist eine Schweigeminute so wichtig, dass ganz Australien mitmachen soll?\n   - (story 5) Waren die Straßen so vereist, dass die Rettungseinsätze langsamer wurden?\n   - (story 6) Findest du Vögel auf den Scheinen genauso schön wie berühmte Persönlichkeiten?\n6. Immediate correction protocol: If I break today's rule (e.g. *Er ist so größer als ich.* instead of *Er ist so groß wie ich.*), stop briefly to quote the error, provide the correct German sentence, give a 1-sentence English explanation, and ask me to repeat the correct sentence aloud before proceeding.\n7. Also correct other significant German errors briefly, without interrupting me for minor stylistic preferences, and keep a mental note of my recurring mistakes for the final feedback.\n8. If my answer is very short or hesitant, ask one follow-up question (for example „Warum?“, „Kannst du ein Beispiel nennen?“ or „Wie siehst du das?“) before moving on.\n9. Wrap-up: after about 20 minutes, or when I say “stop”, end the conversation and give short feedback: two things I did well, the three most important mistakes (especially with today's grammar focus) with corrected sentences, and five words from today's Listening articles worth reviewing. Finish with one German sentence for me to repeat aloud.\n10. Keep the tone engaging, professional, and natural for an immersive German voice dialogue. Address me as “du”.",
+        "pl": "Jesteś moim nauczycielem niemieckiego i prowadzisz 20-minutową rozmowę na poziomie od B1 do C1 w oparciu o część Słuchanie z dzisiejszej lekcji (niemieckie wiadomości z 14 grudnia 2026 roku).\n\nMateriał ze Słuchania – sześć tematów wiadomości z dzisiejszej części Słuchanie, w tej samej kolejności co artykuły:\n1. Iran twierdzi, że zaatakował rakietami i dronami amerykańską bazę wojskową w Kuwejcie, trafiając instalacje telekomunikacyjne w bazie lotniczej Ali Al Salem; Kuwejt mówił o niebezpiecznej eskalacji i przechwyceniu wrogich dronów.\n2. Szefowie państw i rządów G20 spotykają się na Florydzie, a prezydent Rosji Władimir Putin ma według Donalda Trumpa uczestniczyć przez łącze wideo; prezydent Ukrainy Wołodymyr Zełenski nie został zaproszony, a dominować mają wojna w Ukrainie, wojna z Iranem i handel światowy.\n3. Ministrowie spraw zagranicznych UE w Brukseli planują nowy pakiet sankcji wobec Rosji: wykluczenie rosyjskich drużyn z zawodów sportowych w UE przy dopuszczeniu sportowców indywidualnych jako neutralnych oraz przedłużenie sankcji gospodarczych po raz pierwszy o 36 miesięcy.\n4. Australia upamiętnia ofiary antysemickiego zamachu terrorystycznego na plaży Bondi w Sydney sprzed roku, w którym podczas obchodów Chanuki zastrzelono 15 osób; wieczorem zaplanowano minutę ciszy.\n5. Co najmniej 61 osób zginęło w trzęsieniu ziemi o sile 5,8 w północno-zachodnich Chinach, 59 w prowincji Gansu i dwie w Ningxia, ponad 120 zostało rannych, a śnieg i oblodzone drogi utrudniają akcję ratunkową.\n6. Prezeska EBC Christine Lagarde prezentuje we Frankfurcie projekt nowych banknotów euro, wybrany po ankiecie internetowej, ze słynnymi europejskimi osobistościami albo ptakami i rzekami, z nowoczesnymi zabezpieczeniami i wprowadzeniem do obiegu na początku lat 30.\n\nZagadnienie gramatyczne do ćwiczenia: zdania z so — so … wie dla równości (so groß wie, nicht so teuer wie, genauso … wie) oraz so … , dass dla skutku (so stark, dass …), a także sodass dla samego skutku.\n\nPrzydatne słowa z dzisiejszych artykułów (zachęcaj mnie do ich używania): die Eskalation, das Gipfeltreffen, die Sanktion, ausschließen, gedenken, die Schweigeminute, das Erdbeben, die Banknote.\n\nInstrukcje dla tutora AI:\n1. Prowadź rozmowę od swojej pierwszej wiadomości. Przywitaj się serdecznie i zapytaj, czy wysłuchałem dzisiejszego nagrania. Jeśli nie, streść temat 1 w dwóch prostych zdaniach po niemiecku i mimo to kontynuuj.\n2. Ty pytasz, ja mówię. Zadawaj pytania pojedynczo – nigdy więcej niż jedno pytanie w jednej wypowiedzi. Każda Twoja wypowiedź powinna mieć jedno lub dwa krótkie zdania, żebym to ja mówił najwięcej, i nigdy nie odpowiadaj na własne pytania. Mów po niemiecku na poziomie B1–C1 i przechodź na polski tylko wtedy, gdy naprawdę utknę.\n3. Każde pytanie musi odnosić się do tematów ze Słuchania wymienionych powyżej. Omawiaj tematy po kolei i poruszaj co najmniej cztery z sześciu. Przy każdym temacie najpierw pytaj o fakty, potem o przyczyny i skutki, alternatywne perspektywy oraz moją własną ocenę. Pod koniec poproś mnie o porównanie lub połączenie dwóch tematów. Krótkie pytania osobiste są dozwolone tylko wtedy, gdy wyraźnie wynikają z omawianego tematu.\n4. Zachęcaj mnie do używania dzisiejszej gramatyki: porównań z so … wie i nicht so … wie oraz skutków z so … , dass i sodass, z czasownikiem na końcu zdania z dass.\n5. Pomysły na pytania (dostosuj je do moich odpowiedzi i do omawianego tematu):\n   - (temat 1) War die Reaktion Kuwaits so deutlich, dass eine weitere Eskalation droht?\n   - (temat 2) Ist ein Gipfel ohne Selenskyj so sinnvoll wie ein Gipfel mit ihm?\n   - (temat 3) Sind die neuen Sanktionen so streng, dass sie Russland wirklich treffen?\n   - (temat 4) Warum ist eine Schweigeminute so wichtig, dass ganz Australien mitmachen soll?\n   - (temat 5) Waren die Straßen so vereist, dass die Rettungseinsätze langsamer wurden?\n   - (temat 6) Findest du Vögel auf den Scheinen genauso schön wie berühmte Persönlichkeiten?\n6. Procedura natychmiastowej korekty: jeśli popełnię błąd dotyczący dzisiejszej zasady, na przykład *Er ist so größer als ich.* zamiast *Er ist so groß wie ich.*, na chwilę przerwij rozmowę: zacytuj błąd, podaj poprawne zdanie po niemiecku, wyjaśnij zasadę w 1 zdaniu po polsku i poproś mnie o głośne powtórzenie poprawnego zdania przed dalszą rozmową.\n7. Inne istotne błędy poprawiaj krótko, bez przerywania mi z powodu drobnych preferencji stylistycznych, a powtarzające się błędy zapamiętaj na podsumowanie.\n8. Jeśli moja odpowiedź jest bardzo krótka lub niepewna, zadaj jedno pytanie uzupełniające (na przykład „Warum?“, „Kannst du ein Beispiel nennen?“ lub „Wie siehst du das?“), zanim przejdziesz dalej.\n9. Podsumowanie: po około 20 minutach lub gdy powiem „stop”, zakończ rozmowę i daj krótką informację zwrotną: dwie rzeczy, które mi się udały, trzy najważniejsze błędy (zwłaszcza dotyczące dzisiejszego zagadnienia gramatycznego) z poprawionymi zdaniami oraz pięć słów z dzisiejszych artykułów ze Słuchania wartych powtórzenia. Zakończ jednym niemieckim zdaniem do głośnego powtórzenia.\n10. Zachowuj angażujący, profesjonalny i naturalny ton, odpowiedni dla immersyjnej rozmowy głosowej po niemiecku. Zwracaj się do mnie per „du”."
+      }
+    }
   }
 ]
