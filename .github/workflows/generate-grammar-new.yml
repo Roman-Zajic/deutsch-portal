@@ -3,7 +3,7 @@ name: Generate Grammar New Lessons
 on:
   schedule:
     # 4 times a day evenly spaced (01:00, 07:00, 13:00, 19:00 UTC)
-    - cron: '0 1,7,13,19 * * *'
+    - cron: '37 1,7,13,19 * * *'
   workflow_dispatch:
 
 concurrency:
