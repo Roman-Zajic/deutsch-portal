@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "004",
+    "code": "004",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Regular Present-Tense Verb Conjugation",
+      "pl": "Odmiana czasowników regularnych w czasie teraźniejszym"
+    },
+    "subtitle": "Regelmäßige Verben im Präsens"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, grammatical cases are only half of the story; the engine of every sentence is the <strong>verb</strong>, whose ending must match its subject. Unlike English, where most present-tense verbs stay frozen except for a single <em>-s</em> in the third person (<em>I work, you work, he works</em>), German attaches a specific personal ending to every subject. Because regular (weak) verbs follow one predictable pattern without changing their stem vowel, mastering them gives you immediate control over thousands of everyday and professional verbs—from <em>machen</em> and <em>arbeiten</em> to <em>prüfen</em>, <em>buchen</em>, and <em>investieren</em>.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Every German infinitive ends in <strong>-en</strong> (or occasionally <strong>-n</strong>). Remove that ending to reveal the <strong>verb stem</strong>, then attach the present-tense ending: <strong>-e</strong> (<em>ich</em>), <strong>-st</strong> (<em>du</em>), <strong>-t</strong> (<em>er/sie/es</em> and <em>ihr</em>), and <strong>-en</strong> (<em>wir</em>, <em>sie</em> plural, and formal <em>Sie</em>).</div>",
+        "<h3>1. Finding the stem and matching the subject</h3><p>If you speak Polish, changing verb endings for each person feels natural (<em>pracuję, pracujesz, pracuje</em>). The crucial difference is that Polish usually drops the pronoun because the ending alone identifies the speaker, whereas <strong>German always requires an explicit subject</strong>. Two pairs of endings overlap: both <em>er/sie/es</em> and <em>ihr</em> take <strong>-t</strong>, while <em>wir</em>, <em>sie</em> (they), and <em>Sie</em> (formal you) all take <strong>-en</strong>. Strip <em>-en</em> from the infinitive (<em>mach-en → mach-</em>, <em>prüf-en → prüf-</em>) and attach the ending matching the subject.</p><ul><li><em>Ich <strong>buche</strong> heute die Rechnung.</em> (stem <em>buch-</em> + <strong>-e</strong> for first person singular)</li><li><em>Du <strong>prüfst</strong> den Bericht vor dem Termin.</em> (stem <em>prüf-</em> + <strong>-st</strong> for informal singular you)</li><li><em>Die Abteilung <strong>plant</strong> das Budget und wir <strong>finanzieren</strong> das Projekt.</em> (singular noun = <em>sie/es</em> + <strong>-t</strong>; <em>wir</em> + <strong>-en</strong>)</li></ul><p>All verbs ending in <strong>-ieren</strong> (<em>studieren, telefonieren, analysieren, konsolidieren</em>) are 100% regular in the present tense: simply drop <em>-en</em> and attach the standard endings.</p>",
+        "<table><thead><tr><th>Subject Pronoun</th><th>Ending</th><th><em>machen</em> (standard)</th><th><em>arbeiten</em> (-t stem)</th><th><em>reisen</em> (-s stem)</th><th><em>handeln</em> (-eln)</th></tr></thead><tbody><tr><td>ich</td><td class='de'><strong>-e</strong></td><td class='de'>mach<strong>e</strong></td><td class='de'>arbeit<strong>e</strong></td><td class='de'>reis<strong>e</strong></td><td class='de'>handl<strong>e</strong></td></tr><tr><td>du</td><td class='de'><strong>-st</strong></td><td class='de'>mach<strong>st</strong></td><td class='de'>arbeit<strong>est</strong></td><td class='de'>reis<strong>t</strong></td><td class='de'>handel<strong>st</strong></td></tr><tr><td>er / sie / es</td><td class='de'><strong>-t</strong></td><td class='de'>mach<strong>t</strong></td><td class='de'>arbeit<strong>et</strong></td><td class='de'>reis<strong>t</strong></td><td class='de'>handel<strong>t</strong></td></tr><tr><td>wir</td><td class='de'><strong>-en</strong></td><td class='de'>mach<strong>en</strong></td><td class='de'>arbeit<strong>en</strong></td><td class='de'>reis<strong>en</strong></td><td class='de'>handel<strong>n</strong></td></tr><tr><td>ihr</td><td class='de'><strong>-t</strong></td><td class='de'>mach<strong>t</strong></td><td class='de'>arbeit<strong>et</strong></td><td class='de'>reis<strong>t</strong></td><td class='de'>handel<strong>t</strong></td></tr><tr><td>sie / Sie</td><td class='de'><strong>-en</strong></td><td class='de'>mach<strong>en</strong></td><td class='de'>arbeit<strong>en</strong></td><td class='de'>reis<strong>en</strong></td><td class='de'>handel<strong>n</strong></td></tr></tbody></table>",
+        "<h3>2. Three small spelling adjustments to watch for</h3><p>Regular verbs never change their stem vowel, yet three phonetic adjustments keep conjugated forms easy to pronounce. First, when a stem ends in <strong>-d</strong>, <strong>-t</strong>, or a consonant cluster with <strong>-m/-n</strong> (<em>arbeiten, warten, melden, antworten, öffnen, rechnen</em>), German inserts an extra <strong>-e-</strong> before <em>-st</em> and <em>-t</em>: <em>du arbeit<strong>est</strong></em>, <em>er antwort<strong>et</strong></em>, <em>ihr rech<strong>net</strong></em>. Without this buffer vowel, forms like <em>*arbeitt</em> would be nearly impossible to hear.</p><p>Second, when a stem ends in a hissing sound (<strong>-s, -ß, -z, -x</strong>, as in <em>reisen, schätzen, kürzen, nutzen, verzinsen</em>), the <em>du</em> form drops the <em>s</em> of <em>-st</em> and adds only <strong>-t</strong>: <em>du reis<strong>t</strong></em>, <em>du schätz<strong>t</strong></em>. Third, verbs ending in <strong>-eln</strong> or <strong>-ern</strong> (<em>handeln, sammeln, ändern, liefern</em>) drop only <strong>-n</strong> in <em>wir/sie/Sie</em> (<em>wir handeln, sie liefern</em>), and <em>-eln</em> verbs usually drop the unstressed <em>e</em> in the <em>ich</em> form (<em>ich handle</em>).</p>",
+        "<table><thead><tr><th>Stem Type</th><th>Affected Forms</th><th>Infinitive → Conjugated</th><th>Reason</th></tr></thead><tbody><tr><td>Ends in <em>-d, -t, -chn, -ffn</em></td><td class='de'>du, er/sie/es, ihr</td><td class='de'>arbeiten → du arbeit<strong>est</strong>, er arbeit<strong>et</strong></td><td>Buffer <em>-e-</em> keeps ending audible</td></tr><tr><td>Ends in <em>-s, -ß, -z, -x</em></td><td class='de'>du</td><td class='de'>kürzen → du kürz<strong>t</strong> (not <em>*kürzst</em>)</td><td>Avoids double hissing sound</td></tr><tr><td>Infinitive in <em>-eln / -ern</em></td><td class='de'>ich, wir, sie, Sie</td><td class='de'>handeln → ich handl<strong>e</strong>, wir handel<strong>n</strong></td><td>Only <em>-n</em> is removed from infinitive</td></tr></tbody></table>",
+        "<h3>3. One German tense for two English tenses—and the future</h3><p>English separates habitual action (<em>I check</em>) from ongoing action (<em>I am checking</em>). German has <strong>no progressive -ing form</strong>: <em>Ich prüfe die Zahlen</em> means both <em>I check the figures</em> and <em>I am checking the figures</em>. Never translate <em>am</em> literally with <em>bin</em>. Furthermore, German regularly uses the present tense with a time word (<em>morgen, nächste Woche, im Juni</em>) for planned future events, much like Polish imperfective verbs: <em>Wir liefern die Ware morgen</em> (We will deliver the goods tomorrow).</p><ul><li><em>Sie <strong>arbeitet</strong> heute im Büro.</em> (lower-case <em>sie</em> + <strong>-t</strong> = she works / is working)</li><li><em>Sie <strong>arbeiten</strong> morgen am Bericht.</em> (lower-case <em>sie</em> + <strong>-en</strong> = they work / will work)</li><li><em><strong>Sie</strong> <strong>unterschreiben</strong> den Vertrag am Freitag.</em> (capital <em>Sie</em> + <strong>-en</strong> = formal you sign)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: translating English -ing literally, dropping buffer -e-, or adding -s after -z/-s</strong><p>✗ Ich <strong>bin arbeite</strong> heute. / Er <strong>arbeit</strong> bis acht Uhr. / Du <strong>schätzst</strong> das Risiko.</p><p>✓ Ich <strong>arbeite</strong> heute. / Er <strong>arbeitet</strong> bis acht Uhr. / Du <strong>schätzt</strong> das Risiko.</p><p>Check the stem ending before adding <em>-st</em> or <em>-t</em>, and never use <em>sein</em> to express an ongoing action.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the three-step conjugation check</strong><p>Run a quick mental scan: (1) Cut <em>-en</em> (or <em>-n</em>) to isolate the stem; (2) check whether the final letter needs a buffer <em>-e-</em> (<em>-d/-t</em>) or drops <em>-s</em> in <em>du</em> (<em>-s/-ß/-z/-x</em>); (3) lock in the <strong>E-ST-T-EN-T-EN</strong> rhythm.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Core endings</strong><p><em>ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en</em></p></div><div class='tile'><strong>Buffer -e-</strong><p>After <em>-d/-t/-chn/-ffn</em>: <em>du arbeitest, er arbeitet</em></p></div><div class='tile'><strong>Hissing stems</strong><p>After <em>-s/-ß/-z/-x</em>: <em>du reist, du kürzt</em> (no extra <em>s</em>)</p></div><div class='tile'><strong>No -ing form</strong><p><em>Ich buche</em> = I book / I am booking</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim przypadki to tylko połowa sukcesu; silnikiem każdego zdania jest <strong>czasownik</strong>, którego końcówka musi zgadzać się z podmiotem. W przeciwieństwie do angielskiego, gdzie większość czasowników w czasie teraźniejszym pozostaje niezmienna poza jednym <em>-s</em> w trzeciej osobie (<em>I work, he works</em>), niemiecki dopisuje określoną końcówkę osobową do każdego podmiotu. Ponieważ czasowniki regularne (słabe) podlegają jednemu przewidywalnemu wzorowi bez zmiany samogłoski w temacie, ich opanowanie daje natychmiastową kontrolę nad tysiącami słów—od <em>machen</em> i <em>arbeiten</em> po <em>prüfen</em>, <em>buchen</em> oraz <em>investieren</em>.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Każdy niemiecki bezokolicznik kończy się na <strong>-en</strong> (lub rzadziej na <strong>-n</strong>). Odetnij tę końcówkę, aby uzyskać <strong>temat czasownika</strong>, a następnie dodaj końcówkę czasu teraźniejszego: <strong>-e</strong> (<em>ich</em>), <strong>-st</strong> (<em>du</em>), <strong>-t</strong> (<em>er/sie/es</em> oraz <em>ihr</em>) i <strong>-en</strong> (<em>wir</em>, <em>sie</em> l. mn. oraz grzecznościowe <em>Sie</em>).</div>",
+        "<h3>1. Wyznaczanie tematu i dopasowanie do podmiotu</h3><p>Dla użytkowników języka polskiego zmiana końcówek osobowych jest całkowicie naturalna (<em>pracuję, pracujesz, pracuje</em>). Kluczowa różnica polega na tym, że polski zazwyczaj pomija zaimek, ponieważ sama końcówka wskazuje osobę, natomiast <strong>niemiecki zawsze wymaga jawnego podmiotu</strong>. Dwie pary końcówek pokrywają się: zarówno <em>er/sie/es</em>, jak i <em>ihr</em> przyjmują <strong>-t</strong>, a <em>wir</em>, <em>sie</em> (oni/one) oraz <em>Sie</em> (Pan/Pani/Państwo) otrzymują <strong>-en</strong>. Odetnij <em>-en</em> od bezokolicznika (<em>mach-en → mach-</em>, <em>prüf-en → prüf-</em>) i dopasuj końcówkę do podmiotu.</p><ul><li><em>Ich <strong>buche</strong> heute die Rechnung.</em> (temat <em>buch-</em> + <strong>-e</strong> dla 1. os. l. poj.)</li><li><em>Du <strong>prüfst</strong> den Bericht vor dem Termin.</em> (temat <em>prüf-</em> + <strong>-st</strong> dla 2. os. l. poj.)</li><li><em>Die Abteilung <strong>plant</strong> das Budget und wir <strong>finanzieren</strong> das Projekt.</em> (rzeczownik l. poj. = <em>sie/es</em> + <strong>-t</strong>; <em>wir</em> + <strong>-en</strong>)</li></ul><p>Wszystkie czasowniki zakończone na <strong>-ieren</strong> (<em>studieren, telefonieren, analysieren, konsolidieren</em>) są w 100% regularne w czasie teraźniejszym: wystarczy odciąć <em>-en</em> i dodać standardowe końcówki.</p>",
+        "<table><thead><tr><th>Zaimek osobowy</th><th>Końcówka</th><th><em>machen</em> (standard)</th><th><em>arbeiten</em> (temat -t)</th><th><em>reisen</em> (temat -s)</th><th><em>handeln</em> (-eln)</th></tr></thead><tbody><tr><td>ich</td><td class='de'><strong>-e</strong></td><td class='de'>mach<strong>e</strong></td><td class='de'>arbeit<strong>e</strong></td><td class='de'>reis<strong>e</strong></td><td class='de'>handl<strong>e</strong></td></tr><tr><td>du</td><td class='de'><strong>-st</strong></td><td class='de'>mach<strong>st</strong></td><td class='de'>arbeit<strong>est</strong></td><td class='de'>reis<strong>t</strong></td><td class='de'>handel<strong>st</strong></td></tr><tr><td>er / sie / es</td><td class='de'><strong>-t</strong></td><td class='de'>mach<strong>t</strong></td><td class='de'>arbeit<strong>et</strong></td><td class='de'>reis<strong>t</strong></td><td class='de'>handel<strong>t</strong></td></tr><tr><td>wir</td><td class='de'><strong>-en</strong></td><td class='de'>mach<strong>en</strong></td><td class='de'>arbeit<strong>en</strong></td><td class='de'>reis<strong>en</strong></td><td class='de'>handel<strong>n</strong></td></tr><tr><td>ihr</td><td class='de'><strong>-t</strong></td><td class='de'>mach<strong>t</strong></td><td class='de'>arbeit<strong>et</strong></td><td class='de'>reis<strong>t</strong></td><td class='de'>handel<strong>t</strong></td></tr><tr><td>sie / Sie</td><td class='de'><strong>-en</strong></td><td class='de'>mach<strong>en</strong></td><td class='de'>arbeit<strong>en</strong></td><td class='de'>reis<strong>en</strong></td><td class='de'>handel<strong>n</strong></td></tr></tbody></table>",
+        "<h3>2. Trzy drobne korekty pisowni, na które warto uważać</h3><p>Czasowniki regularne nigdy nie zmieniają samogłoski w temacie, lecz trzy drobne zmiany ułatwiają wymowę. Po pierwsze, gdy temat kończy się na <strong>-d</strong>, <strong>-t</strong> lub grupę spółgłosek z <strong>-m/-n</strong> (<em>arbeiten, warten, melden, antworten, öffnen, rechnen</em>), niemiecki wstawia dodatkowe <strong>-e-</strong> przed <em>-st</em> i <em>-t</em>: <em>du arbeit<strong>est</strong></em>, <em>er antwort<strong>et</strong></em>, <em>ihr rech<strong>net</strong></em>. Bez tej samogłoski buforowej formy takie jak <em>*arbeitt</em> byłyby niemal niesłyszalne.</p><p>Po drugie, gdy temat kończy się głoską syczącą (<strong>-s, -ß, -z, -x</strong>, jak w <em>reisen, schätzen, kürzen, nutzen, verzinsen</em>), forma <em>du</em> gubi <em>s</em> z końcówki <em>-st</em> i otrzymuje samo <strong>-t</strong>: <em>du reis<strong>t</strong></em>, <em>du schätz<strong>t</strong></em>. Po trzecie, czasowniki na <strong>-eln</strong> lub <strong>-ern</strong> (<em>handeln, sammeln, ändern, liefern</em>) w formach <em>wir/sie/Sie</em> przyjmują samo <strong>-n</strong> (<em>wir handeln, sie liefern</em>), a czasowniki na <em>-eln</em> w formie <em>ich</em> zwykle tracą nieakcentowane <em>e</em> (<em>ich handle</em>).</p>",
+        "<table><thead><tr><th>Typ tematu</th><th>Objęte osoby</th><th>Bezokolicznik → Forma osobowa</th><th>Powód</th></tr></thead><tbody><tr><td>Zakończony na <em>-d, -t, -chn, -ffn</em></td><td class='de'>du, er/sie/es, ihr</td><td class='de'>arbeiten → du arbeit<strong>est</strong>, er arbeit<strong>et</strong></td><td>Buforowe <em>-e-</em> ułatwia wymowę</td></tr><tr><td>Zakończony na <em>-s, -ß, -z, -x</em></td><td class='de'>du</td><td class='de'>kürzen → du kürz<strong>t</strong> (nie <em>*kürzst</em>)</td><td>Unika podwójnej głoski syczącej</td></tr><tr><td>Bezokolicznik na <em>-eln / -ern</em></td><td class='de'>ich, wir, sie, Sie</td><td class='de'>handeln → ich handl<strong>e</strong>, wir handel<strong>n</strong></td><td>Odcinane jest tylko <em>-n</em></td></tr></tbody></table>",
+        "<h3>3. Jeden niemiecki czas dla czynności stałych, trwających i przyszłych</h3><p>Angielski rozróżnia czynność stałą (<em>I check</em>) i trwającą w tej chwili (<em>I am checking</em>). Niemiecki <strong>nie ma formy ciągłej (-ing)</strong>: <em>Ich prüfe die Zahlen</em> oznacza zarówno <em>Sprawdzam liczby</em> (zazwyczaj), jak i <em>Sprawdzam liczby</em> (właśnie teraz). Nigdy nie tłumacz angielskiego <em>am</em> za pomocą <em>bin</em>. Ponadto niemiecki bardzo często używa czasu teraźniejszego z określeniem czasu (<em>morgen, nächste Woche, im Juni</em>) do wyrażania planowanej przyszłości: <em>Wir liefern die Ware morgen</em> (Dostarczymy towar jutro).</p><ul><li><em>Sie <strong>arbeitet</strong> heute im Büro.</em> (małe <em>sie</em> + <strong>-t</strong> = ona pracuje)</li><li><em>Sie <strong>arbeiten</strong> morgen am Bericht.</em> (małe <em>sie</em> + <strong>-en</strong> = oni/one pracują jutro)</li><li><em><strong>Sie</strong> <strong>unterschreiben</strong> den Vertrag am Freitag.</em> (wielkie <em>Sie</em> + <strong>-en</strong> = Pan/Pani/Państwo podpisują)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: dosłowne tłumaczenie -ing, pomijanie -e- lub dodawanie -s po -z/-s</strong><p>✗ Ich <strong>bin arbeite</strong> heute. / Er <strong>arbeit</strong> bis acht Uhr. / Du <strong>schätzst</strong> das Risiko.</p><p>✓ Ich <strong>arbeite</strong> heute. / Er <strong>arbeitet</strong> bis acht Uhr. / Du <strong>schätzt</strong> das Risiko.</p><p>Sprawdź ostatnią literę tematu przed dodaniem <em>-st</em> lub <em>-t</em> i nigdy nie używaj <em>sein</em> do wyrażania czynności trwającej.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test trzech kroków</strong><p>Przeprowadź szybkie sprawdzenie: (1) Odetnij <em>-en</em> (lub <em>-n</em>), aby wyłonić temat; (2) sprawdź, czy końcowa litera wymaga bufora <em>-e-</em> (<em>-d/-t</em>) lub gubi <em>-s</em> w <em>du</em> (<em>-s/-ß/-z/-x</em>); (3) zastosuj rytm <strong>E-ST-T-EN-T-EN</strong>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Główne końcówki</strong><p><em>ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en</em></p></div><div class='tile'><strong>Buforowe -e-</strong><p>Po <em>-d/-t/-chn/-ffn</em>: <em>du arbeitest, er arbeitet</em></p></div><div class='tile'><strong>Tematy syczące</strong><p>Po <em>-s/-ß/-z/-x</em>: <em>du reist, du kürzt</em> (bez dodatkowego <em>s</em>)</p></div><div class='tile'><strong>Brak formy -ing</strong><p><em>Ich buche</em> = Księguję (teraz i ogólnie)</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **lerne** Deutsch.",
+      "en": "I am learning German.",
+      "pl": "Uczę się niemieckiego.",
+      "level": "A1"
+    },
+    {
+      "de": "Du **wohnst** in Berlin.",
+      "en": "You (singular informal) live in Berlin.",
+      "pl": "Mieszkasz w Berlinie.",
+      "level": "A1"
+    },
+    {
+      "de": "Er **kauft** einen Kaffee.",
+      "en": "He is buying a coffee.",
+      "pl": "On kupuje kawę.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir **warten** auf den Bus.",
+      "en": "We are waiting for the bus.",
+      "pl": "Czekamy na autobus.",
+      "level": "A2"
+    },
+    {
+      "de": "Ihr **spielt** am Wochenende Fußball.",
+      "en": "You (plural informal) play football on the weekend.",
+      "pl": "Gracie w weekend w piłkę nożną.",
+      "level": "A2"
+    },
+    {
+      "de": "Sie **arbeitet** in einer kleinen Apotheke.",
+      "en": "She works in a small pharmacy.",
+      "pl": "Ona pracuje w małej aptece.",
+      "level": "A2"
+    },
+    {
+      "de": "Der Kollege **schickt** die Einladung per E-Mail.",
+      "en": "The colleague sends the invitation by email.",
+      "pl": "Kolega wysyła zaproszenie e-mailem.",
+      "level": "B1"
+    },
+    {
+      "de": "Du **prüfst** die Reisekosten vor der Sitzung.",
+      "en": "You (singular informal) check the travel expenses before the meeting.",
+      "pl": "Sprawdzasz koszty podróży przed spotkaniem.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir **mieten** eine ruhige Wohnung im Zentrum.",
+      "en": "We are renting a quiet flat in the city centre.",
+      "pl": "Wynajmujemy ciche mieszkanie w centrum.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Buchhaltung **bucht** den Betrag noch heute.",
+      "en": "Accounting is booking the amount today.",
+      "pl": "Księgowość zaksięguje tę kwotę jeszcze dziś.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Behörde **veröffentlicht** den neuen Umweltbericht im Juni.",
+      "en": "The authority publishes the new environmental report in June.",
+      "pl": "Urząd publikuje nowy raport środowiskowy w czerwcu.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Konzern **investiert** in erneuerbare Energien.",
+      "en": "The group is investing in renewable energy.",
+      "pl": "Grupa kapitałowa inwestuje w odnawialne źródła energii.",
+      "level": "B2"
+    },
+    {
+      "de": "Ihr **verhandelt** heute über die neuen Lieferbedingungen.",
+      "en": "You (plural informal) are negotiating the new delivery terms today.",
+      "pl": "Negocjujecie dziś nowe warunki dostawy.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Bank **verzinst** das Guthaben mit zwei Prozent.",
+      "en": "The bank pays two percent interest on the balance.",
+      "pl": "Bank oprocentowuje środki na poziomie dwóch procent.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Parlament **ratifiziert** das internationale Handelsabkommen.",
+      "en": "Parliament ratifies the international trade agreement.",
+      "pl": "Parlament ratyfikuje międzynarodową umowę handlową.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Abschlussprüfer **testiert** den Jahresabschluss ohne Einschränkung.",
+      "en": "The statutory auditor certifies the annual financial statements without qualification.",
+      "pl": "Biegły rewident poświadcza roczne sprawozdanie finansowe bez zastrzeżeń.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Forscherin **analysiert** die langfristigen Folgen der Urbanisierung.",
+      "en": "The researcher analyses the long-term consequences of urbanisation.",
+      "pl": "Badaczka analizuje długofalowe skutki urbanizacji.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Vorstand **restrukturiert** die gesamte Lieferkette nach strengen Nachhaltigkeitskriterien.",
+      "en": "The executive board restructures the entire supply chain according to strict sustainability criteria.",
+      "pl": "Zarząd restrukturyzuje cały łańcuch dostaw według surowych kryteriów zrównoważonego rozwoju.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Aufsichtsbehörde **sanktioniert** schwerwiegende Verstöße gegen die Meldepflichten konsequent.",
+      "en": "The supervisory authority consistently penalises serious breaches of reporting obligations.",
+      "pl": "Organ nadzoru konsekwentnie nakłada sankcje za poważne naruszenia obowiązków sprawozdawczych.",
+      "level": "C2"
+    },
+    {
+      "de": "Das Unternehmen **kompensiert** den Umsatzrückgang durch strikte Kostendisziplin.",
+      "en": "The company compensates for the decline in revenue through strict cost discipline.",
+      "pl": "Spółka rekompensuje spadek przychodów poprzez ścisłą dyscyplinę kosztową.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I cook a warm soup.",
+      "pl": "Gotuję ciepłą zupę.",
+      "de": "Ich koche eine warme Suppe.",
+      "level": "A2"
+    },
+    {
+      "en": "You (singular informal) are looking for your key.",
+      "pl": "Szukasz swojego klucza.",
+      "de": "Du suchst deinen Schlüssel.",
+      "level": "A2"
+    },
+    {
+      "en": "She opens the window in the kitchen.",
+      "pl": "Ona otwiera okno w kuchni.",
+      "de": "Sie öffnet das Fenster in der Küche.",
+      "level": "A2"
+    },
+    {
+      "en": "We buy fresh bread at the bakery.",
+      "pl": "Kupujemy świeży chleb w piekarni.",
+      "de": "Wir kaufen frisches Brot in der Bäckerei.",
+      "level": "A2"
+    },
+    {
+      "en": "You (plural informal) listen to music in the evening.",
+      "pl": "Słuchacie muzyki wieczorem.",
+      "de": "Ihr hört am Abend Musik.",
+      "level": "A2"
+    },
+    {
+      "en": "He asks the teacher politely.",
+      "pl": "On uprzejmie pyta nauczyciela.",
+      "de": "Er fragt den Lehrer höflich.",
+      "level": "A2"
+    },
+    {
+      "en": "They live in a small house near Munich.",
+      "pl": "Oni mieszkają w małym domu pod Monachium.",
+      "de": "Sie wohnen in einem kleinen Haus bei München.",
+      "level": "A2"
+    },
+    {
+      "en": "You (formal) pay for the ticket at the counter.",
+      "pl": "Płaci Pan za bilet przy okienku.",
+      "de": "Sie bezahlen das Ticket am Schalter.",
+      "level": "A2"
+    },
+    {
+      "en": "I thank my friend for the help.",
+      "pl": "Dziękuję mojemu przyjacielowi za pomoc.",
+      "de": "Ich danke meinem Freund für die Hilfe.",
+      "level": "A2"
+    },
+    {
+      "en": "The ticket costs twelve euros.",
+      "pl": "Bilet kosztuje dwanaście euro.",
+      "de": "Das Ticket kostet zwölf Euro.",
+      "level": "A2"
+    },
+    {
+      "en": "I am planning a short trip to Vienna.",
+      "pl": "Planuję krótką podróż do Wiednia.",
+      "de": "Ich plane eine kurze Reise nach Wien.",
+      "level": "B1"
+    },
+    {
+      "en": "You (singular informal) work very hard this week.",
+      "pl": "Pracujesz bardzo ciężko w tym tygodniu.",
+      "de": "Du arbeitest diese Woche sehr hart.",
+      "level": "B1"
+    },
+    {
+      "en": "The mechanic repairs our old car today.",
+      "pl": "Mechanik naprawia dziś nasz stary samochód.",
+      "de": "Der Mechaniker repariert heute unser altes Auto.",
+      "level": "B1"
+    },
+    {
+      "en": "We reserve a table for four people.",
+      "pl": "Rezerwujemy stolik dla czterech osób.",
+      "de": "Wir reservieren einen Tisch für vier Personen.",
+      "level": "B1"
+    },
+    {
+      "en": "You (plural informal) are celebrating your birthday in the garden.",
+      "pl": "Świętujecie urodziny w ogrodzie.",
+      "de": "Ihr feiert euren Geburtstag im Garten.",
+      "level": "B1"
+    },
+    {
+      "en": "She answers every message quickly.",
+      "pl": "Ona szybko odpowiada na każdą wiadomość.",
+      "de": "Sie antwortet schnell auf jede Nachricht.",
+      "level": "B1"
+    },
+    {
+      "en": "He earns enough money for his family.",
+      "pl": "On zarabia wystarczająco dużo pieniędzy dla swojej rodziny.",
+      "de": "Er verdient genug Geld für seine Familie.",
+      "level": "B1"
+    },
+    {
+      "en": "You (singular informal) travel often by train.",
+      "pl": "Często podróżujesz pociągiem.",
+      "de": "Du reist oft mit dem Zug.",
+      "level": "B1"
+    },
+    {
+      "en": "The company orders new office chairs.",
+      "pl": "Firma zamawia nowe krzesła biurowe.",
+      "de": "Die Firma bestellt neue Bürostühle.",
+      "level": "B1"
+    },
+    {
+      "en": "I save fifty euros every month.",
+      "pl": "Oszczędzam pięćdziesiąt euro każdego miesiąca.",
+      "de": "Ich spare jeden Monat fünfzig Euro.",
+      "level": "B1"
+    },
+    {
+      "en": "They build a modern school in our district.",
+      "pl": "Oni budują nowoczesną szkołę w naszej dzielnicy.",
+      "de": "Sie bauen eine moderne Schule in unserem Viertel.",
+      "level": "B1"
+    },
+    {
+      "en": "You (formal) explain the new rule very clearly.",
+      "pl": "Wyjaśnia Pani nową zasadę bardzo jasno.",
+      "de": "Sie erklären die neue Regel sehr klar.",
+      "level": "B1"
+    },
+    {
+      "en": "We share the costs for the gift.",
+      "pl": "Dzielimy koszty prezentu.",
+      "de": "Wir teilen die Kosten für das Geschenk.",
+      "level": "B1"
+    },
+    {
+      "en": "The printer works again without problems.",
+      "pl": "Drukarka znowu działa bez problemów.",
+      "de": "Der Drucker funktioniert wieder ohne Probleme.",
+      "level": "B1"
+    },
+    {
+      "en": "You (plural informal) collect old stamps.",
+      "pl": "Zbieracie stare znaczki.",
+      "de": "Ihr sammelt alte Briefmarken.",
+      "level": "B1"
+    },
+    {
+      "en": "He reports the damage to the insurance company.",
+      "pl": "On zgłasza szkodę firmie ubezpieczeniowej.",
+      "de": "Er meldet den Schaden der Versicherung.",
+      "level": "B1"
+    },
+    {
+      "en": "She shows the guests the large meeting room.",
+      "pl": "Ona pokazuje gościom dużą salę konferencyjną.",
+      "de": "Sie zeigt den Gästen den großen Besprechungsraum.",
+      "level": "B1"
+    },
+    {
+      "en": "I pack my suitcase for tomorrow.",
+      "pl": "Pakuję walizkę na jutro.",
+      "de": "Ich packe meinen Koffer für morgen.",
+      "level": "B1"
+    },
+    {
+      "en": "You (singular informal) use this app every day.",
+      "pl": "Korzystasz z tej aplikacji codziennie.",
+      "de": "Du nutzt diese App jeden Tag.",
+      "level": "B1"
+    },
+    {
+      "en": "We hope for good weather on Sunday.",
+      "pl": "Mamy nadzieję na dobrą pogodę w niedzielę.",
+      "de": "Wir hoffen auf gutes Wetter am Sonntag.",
+      "level": "B1"
+    },
+    {
+      "en": "The journalist researches the background of the scandal.",
+      "pl": "Dziennikarz bada tło skandalu.",
+      "de": "Der Journalist recherchiert den Hintergrund des Skandals.",
+      "level": "B2"
+    },
+    {
+      "en": "We check every invoice before payment.",
+      "pl": "Sprawdzamy każdą fakturę przed płatnością.",
+      "de": "Wir prüfen jede Rechnung vor der Zahlung.",
+      "level": "B2"
+    },
+    {
+      "en": "You (singular informal) underestimate the risk of this delay.",
+      "pl": "Nie doceniasz ryzyka tego opóźnienia.",
+      "de": "Du unterschätzt das Risiko dieser Verspätung.",
+      "level": "B2"
+    },
+    {
+      "en": "The software updates the database automatically.",
+      "pl": "Oprogramowanie automatycznie aktualizuje bazę danych.",
+      "de": "Die Software aktualisiert die Datenbank automatisch.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO presents the quarterly figures to the supervisory board.",
+      "pl": "Dyrektor finansowy przedstawia radzie nadzorczej dane kwartalne.",
+      "de": "Der Finanzvorstand präsentiert dem Aufsichtsrat die Quartalszahlen.",
+      "level": "B2"
+    },
+    {
+      "en": "You (plural informal) organize the annual conference this year.",
+      "pl": "Organizujecie w tym roku doroczną konferencję.",
+      "de": "Ihr organisiert dieses Jahr die jährliche Konferenz.",
+      "level": "B2"
+    },
+    {
+      "en": "The city improves public transport in the suburbs.",
+      "pl": "Miasto poprawia transport publiczny na przedmieściach.",
+      "de": "Die Stadt verbessert den öffentlichen Nahverkehr in den Vororten.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting records the travel expenses in March.",
+      "pl": "Księgowość księguje koszty podróży w marcu.",
+      "de": "Die Buchhaltung verbucht die Reisekosten im März.",
+      "level": "B2"
+    },
+    {
+      "en": "I change the contract according to your (formal) wish.",
+      "pl": "Zmieniam umowę zgodnie z Pana życzeniem.",
+      "de": "Ich ändere den Vertrag nach Ihrem Wunsch.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum protects the valuable paintings from humidity.",
+      "pl": "Muzeum chroni cenne obrazy przed wilgocią.",
+      "de": "Das Museum schützt die wertvollen Gemälde vor Feuchtigkeit.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank lowers the interest rates for small businesses.",
+      "pl": "Bank obniża stopy procentowe dla małych firm.",
+      "de": "Die Bank senkt die Zinsen für kleine Unternehmen.",
+      "level": "B2"
+    },
+    {
+      "en": "You (singular informal) calculate the total price without tax.",
+      "pl": "Obliczasz cenę całkowitą bez podatku.",
+      "de": "Du berechnest den Gesamtpreis ohne Steuer.",
+      "level": "B2"
+    },
+    {
+      "en": "The researchers observe a clear change in climate.",
+      "pl": "Badacze obserwują wyraźną zmianę klimatu.",
+      "de": "Die Forscher beobachten eine deutliche Veränderung des Klimas.",
+      "level": "B2"
+    },
+    {
+      "en": "He manages three large residential buildings in Hamburg.",
+      "pl": "On zarządza trzema dużymi budynkami mieszkalnymi w Hamburgu.",
+      "de": "Er verwaltet drei große Wohngebäude in Hamburg.",
+      "level": "B2"
+    },
+    {
+      "en": "We finance the new warehouse with a long-term loan.",
+      "pl": "Finansujemy nowy magazyn długoterminowym kredytem.",
+      "de": "Wir finanzieren das neue Lager mit einem langfristigen Kredit.",
+      "level": "B2"
+    },
+    {
+      "en": "The police secure the area around the main station.",
+      "pl": "Policja zabezpiecza teren wokół dworca głównego.",
+      "de": "Die Polizei sichert das Gebiet rund um den Hauptbahnhof.",
+      "level": "B2"
+    },
+    {
+      "en": "You (formal) confirm the delivery date in writing.",
+      "pl": "Potwierdza Pan termin dostawy na piśmie.",
+      "de": "Sie bestätigen den Liefertermin schriftlich.",
+      "level": "B2"
+    },
+    {
+      "en": "The citizens demand greater transparency from the local council.",
+      "pl": "Obywatele domagają się większej przejrzystości od rady gminy.",
+      "de": "Die Bürger fordern mehr Transparenz vom Gemeinderat.",
+      "level": "B2"
+    },
+    {
+      "en": "She develops an innovative strategy for digital marketing.",
+      "pl": "Ona opracowuje innowacyjną strategię marketingu cyfrowego.",
+      "de": "Sie entwickelt eine innovative Strategie für digitales Marketing.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier delivers the spare parts directly to the factory.",
+      "pl": "Dostawca dostarcza części zamienne bezpośrednio do fabryki.",
+      "de": "Der Lieferant liefert die Ersatzteile direkt ins Werk.",
+      "level": "B2"
+    },
+    {
+      "en": "You (plural informal) test the new security system today.",
+      "pl": "Testujecie dziś nowy system bezpieczeństwa.",
+      "de": "Ihr testet heute das neue Sicherheitssystem.",
+      "level": "B2"
+    },
+    {
+      "en": "The court imposes a strict ban on night flights.",
+      "pl": "Sąd nakłada surowy zakaz lotów nocnych.",
+      "de": "Das Gericht verhängt ein strenges Nachtflugverbot.",
+      "level": "B2"
+    },
+    {
+      "en": "I guarantee fast processing of all customer inquiries.",
+      "pl": "Gwarantuję szybkie rozpatrzenie wszystkich zapytań klientów.",
+      "de": "Ich garantiere eine schnelle Bearbeitung aller Kundenanfragen.",
+      "level": "B2"
+    },
+    {
+      "en": "The company expands its production capacity in Poland.",
+      "pl": "Firma zwiększa swoje moce produkcyjne w Polsce.",
+      "de": "Das Unternehmen erweitert seine Produktionskapazität in Polen.",
+      "level": "B2"
+    },
+    {
+      "en": "You (singular informal) copy the important documents for the archive.",
+      "pl": "Kopiujesz ważne dokumenty do archiwum.",
+      "de": "Du kopierst die wichtigen Dokumente für das Archiv.",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry regulates the use of artificial intelligence in hospitals.",
+      "pl": "Ministerstwo reguluje stosowanie sztucznej inteligencji w szpitalach.",
+      "de": "Das Ministerium reguliert den Einsatz künstlicher Intelligenz in Krankenhäusern.",
+      "level": "B2"
+    },
+    {
+      "en": "We document every step of the internal audit.",
+      "pl": "Dokumentujemy każdy krok audytu wewnętrznego.",
+      "de": "Wir dokumentieren jeden Schritt der internen Prüfung.",
+      "level": "B2"
+    },
+    {
+      "en": "The technician replaces the damaged cable immediately.",
+      "pl": "Technik natychmiast wymienia uszkodzony kabel.",
+      "de": "Der Techniker ersetzt das beschädigte Kabel sofort.",
+      "level": "B2"
+    },
+    {
+      "en": "They reduce electricity consumption by twenty percent.",
+      "pl": "Oni zmniejszają zużycie prądu o dwadzieścia procent.",
+      "de": "Sie reduzieren den Stromverbrauch um zwanzig Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary transmits its annual report to the parent company.",
+      "pl": "Spółka zależna przekazuje swój raport roczny spółce matce.",
+      "de": "Die Tochtergesellschaft übermittelt ihren Jahresbericht an die Muttergesellschaft.",
+      "level": "B2"
+    },
+    {
+      "en": "You (formal) accompany the delegation to the trade fair.",
+      "pl": "Towarzyszy Pani delegacji na targi.",
+      "de": "Sie begleiten die Delegation zur Messe.",
+      "level": "B2"
+    },
+    {
+      "en": "The architect designs a bright library with large windows.",
+      "pl": "Architekt projektuje jasną bibliotekę z dużymi oknami.",
+      "de": "Der Architekt gestaltet eine helle Bibliothek mit großen Fenstern.",
+      "level": "B2"
+    },
+    {
+      "en": "He calculates the net margin for each product line.",
+      "pl": "On kalkuluje marżę netto dla każdej linii produktów.",
+      "de": "Er kalkuliert die Nettomarge für jede Produktlinie.",
+      "level": "B2"
+    },
+    {
+      "en": "We support the regional project with our expertise.",
+      "pl": "Wspieramy projekt regionalny naszą wiedzą ekspercką.",
+      "de": "Wir unterstützen das regionale Projekt mit unserer Expertise.",
+      "level": "B2"
+    },
+    {
+      "en": "The union criticizes the planned cuts in night shifts.",
+      "pl": "Związek zawodowy krytykuje planowane cięcia w zmianach nocnych.",
+      "de": "Die Gewerkschaft kritisiert die geplanten Kürzungen bei den Nachtschichten.",
+      "level": "B2"
+    },
+    {
+      "en": "You (singular informal) react calmly to the unexpected criticism.",
+      "pl": "Reagujesz spokojnie na nieoczekiwaną krytykę.",
+      "de": "Du reagierst ruhig auf die unerwartete Kritik.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee approves the budget for next year.",
+      "pl": "Komitet zatwierdza budżet na przyszły rok.",
+      "de": "Der Ausschuss genehmigt den Haushalt für das nächste Jahr.",
+      "level": "B2"
+    },
+    {
+      "en": "She trains young athletes for the national championship.",
+      "pl": "Ona trenuje młodych sportowców do mistrzostw kraju.",
+      "de": "Sie trainiert junge Sportler für die nationale Meisterschaft.",
+      "level": "B2"
+    },
+    {
+      "en": "The hotel rents out quiet rooms facing the courtyard.",
+      "pl": "Hotel wynajmuje ciche pokoje od strony dziedzińca.",
+      "de": "Das Hotel vermietet ruhige Zimmer zum Innenhof.",
+      "level": "B2"
+    },
+    {
+      "en": "We control the cash flow on a weekly basis.",
+      "pl": "Kontrolujemy przepływy pieniężne co tydzień.",
+      "de": "Wir kontrollieren den Cashflow wöchentlich.",
+      "level": "B2"
+    },
+    {
+      "en": "The central bank stabilizes the currency through targeted interventions.",
+      "pl": "Bank centralny stabilizuje walutę poprzez ukierunkowane interwencje.",
+      "de": "Die Zentralbank stabilisiert die Währung durch gezielte Interventionen.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional court limits the powers of the security agencies.",
+      "pl": "Sąd konstytucyjny ogranicza uprawnienia służb bezpieczeństwa.",
+      "de": "Das Verfassungsgericht begrenzt die Befugnisse der Sicherheitsbehörden.",
+      "level": "C1"
+    },
+    {
+      "en": "We optimize the capital structure before the planned acquisition.",
+      "pl": "Optymalizujemy strukturę kapitałową przed planowanym przejęciem.",
+      "de": "Wir optimieren die Kapitalstruktur vor der geplanten Übernahme.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial board comments on the demographic shift in detail.",
+      "pl": "Redakcja szczegółowo komentuje zmiany demograficzne.",
+      "de": "Die Redaktion kommentiert den demografischen Wandel ausführlich.",
+      "level": "C1"
+    },
+    {
+      "en": "You (singular informal) formulate the legal objection with great precision.",
+      "pl": "Formułujesz zastrzeżenie prawne z dużą precyzją.",
+      "de": "Du formulierst den rechtlichen Einwand mit großer Präzision.",
+      "level": "C1"
+    },
+    {
+      "en": "The group consolidates three foreign subsidiaries into the balance sheet.",
+      "pl": "Grupa konsoliduje w bilansie trzy zagraniczne spółki zależne.",
+      "de": "Der Konzern konsolidiert drei ausländische Tochtergesellschaften in die Bilanz.",
+      "level": "C1"
+    },
+    {
+      "en": "The historians interpret the newly discovered letters differently.",
+      "pl": "Historycy różnie interpretują nowo odkryte listy.",
+      "de": "Die Historiker interpretieren die neu entdeckten Briefe unterschiedlich.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator monitors compliance with strict liquidity ratios.",
+      "pl": "Organ nadzoru monitoruje przestrzeganie surowych wskaźników płynności.",
+      "de": "Die Aufsichtsbehörde überwacht die Einhaltung strenger Liquiditätsquoten.",
+      "level": "C1"
+    },
+    {
+      "en": "You (plural informal) coordinate the cross-border research initiative.",
+      "pl": "Koordynujecie transgraniczną inicjatywę badawczą.",
+      "de": "Ihr koordiniert die grenzüberschreitende Forschungsinitiative.",
+      "level": "C1"
+    },
+    {
+      "en": "The treaty obliges all member states to report emissions annually.",
+      "pl": "Traktat zobowiązuje wszystkie państwa członkowskie do corocznego raportowania emisji.",
+      "de": "Der Vertrag verpflichtet alle Mitgliedstaaten zur jährlichen Meldung der Emissionen.",
+      "level": "C1"
+    },
+    {
+      "en": "The company amortizes the intangible assets over five years.",
+      "pl": "Spółka amortyzuje wartości niematerialne przez pięć lat.",
+      "de": "Das Unternehmen amortisiert die immateriellen Vermögenswerte über fünf Jahre.",
+      "level": "C1"
+    },
+    {
+      "en": "She justifies the controversial measure with urgent security concerns.",
+      "pl": "Ona uzasadnia kontrowersyjny środek pilnymi względami bezpieczeństwa.",
+      "de": "Sie rechtfertigt die umstrittene Maßnahme mit dringenden Sicherheitsbedenken.",
+      "level": "C1"
+    },
+    {
+      "en": "The institute evaluates the long-term effectiveness of the labour market reform.",
+      "pl": "Instytut ocenia długofalową skuteczność reformy rynku pracy.",
+      "de": "Das Institut evaluiert die langfristige Wirksamkeit der Arbeitsmarktreform.",
+      "level": "C1"
+    },
+    {
+      "en": "I verify the accuracy of the consolidated tax calculation.",
+      "pl": "Weryfikuję poprawność skonsolidowanego rozliczenia podatkowego.",
+      "de": "Ich überprüfe die Richtigkeit der konsolidierten Steuerberechnung.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry subsidizes regional rail connections in rural areas.",
+      "pl": "Ministerstwo dotuje regionalne połączenia kolejowe na obszarach wiejskich.",
+      "de": "Das Ministerium subventioniert regionale Bahnverbindungen in ländlichen Gebieten.",
+      "level": "C1"
+    },
+    {
+      "en": "You (formal) represent the association during the parliamentary hearing.",
+      "pl": "Reprezentuje Pan stowarzyszenie podczas wysłuchania parlamentarnego.",
+      "de": "Sie repräsentieren den Verband während der parlamentarischen Anhörung.",
+      "level": "C1"
+    },
+    {
+      "en": "The fund diversifies its portfolio across several defensive sectors.",
+      "pl": "Fundusz dywersyfikuje swój portfel w kilku defensywnych sektorach.",
+      "de": "Der Fonds diversifiziert sein Portfolio über mehrere defensive Branchen.",
+      "level": "C1"
+    },
+    {
+      "en": "The commission investigates possible distortions of competition in the energy sector.",
+      "pl": "Komisja bada możliwe zakłócenia konkurencji w sektorze energetycznym.",
+      "de": "Die Kommission untersucht mögliche Wettbewerbsverzerrungen im Energiesektor.",
+      "level": "C1"
+    },
+    {
+      "en": "He refutes the opposing thesis using empirical data.",
+      "pl": "On obala przeciwstawną tezę za pomocą danych empirycznych.",
+      "de": "Er widerlegt die Gegenthese anhand empirischer Daten.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipality modernizes the aging water supply network.",
+      "pl": "Gmina modernizuje starzejącą się sieć wodociągową.",
+      "de": "Die Kommune modernisiert das veraltete Wasserversorgungsnetz.",
+      "level": "C1"
+    },
+    {
+      "en": "The audit committee scrutinizes every material valuation assumption in the annual report.",
+      "pl": "Komitet audytu dokładnie bada każde istotne założenie wyceny w raporcie rocznym.",
+      "de": "Der Prüfungsausschuss hinterfragt jede wesentliche Bewertungsannahme im Geschäftsbericht.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher systematizes the ethical arguments against unchecked automation.",
+      "pl": "Filozof systematyzuje argumenty etyczne przeciwko niekontrolowanej automatyzacji.",
+      "de": "Der Philosoph systematisiert die ethischen Argumente gegen unkontrollierte Automatisierung.",
+      "level": "C2"
+    },
+    {
+      "en": "The issuer structures the subordinated bond according to institutional demand.",
+      "pl": "Emitent strukturyzuje obligację podporządkowaną zgodnie z popytem instytucjonalnym.",
+      "de": "Der Emittent strukturiert die nachrangige Anleihe gemäß der institutionellen Nachfrage.",
+      "level": "C2"
+    },
+    {
+      "en": "You (singular informal) differentiate precisely between structural deficits and cyclical fluctuations.",
+      "pl": "Precyzyjnie rozróżniasz deficyty strukturalne od wahań koniunkturalnych.",
+      "de": "Du differenzierst präzise zwischen strukturellen Defiziten und konjunkturellen Schwankungen.",
+      "level": "C2"
+    },
+    {
+      "en": "The supreme court harmonizes conflicting interpretations of the procedural code.",
+      "pl": "Sąd Najwyższy harmonizuje sprzeczne wykładnie kodeksu postępowania.",
+      "de": "Der Oberste Gerichtshof harmonisiert widersprüchliche Auslegungen der Prozessordnung.",
+      "level": "C2"
+    },
+    {
+      "en": "We quantify the counterparty default risk using historical stress scenarios.",
+      "pl": "Kwantyfikujemy ryzyko niewypłacalności kontrahenta za pomocą historycznych scenariuszy stresowych.",
+      "de": "Wir quantifizieren das Kontrahentenausfallrisiko anhand historischer Stressszenarien.",
+      "level": "C2"
+    },
+    {
+      "en": "The linguist reconstructs the phonetic evolution of the early medieval dialect.",
+      "pl": "Językoznawca rekonstruuje ewolucję fonetyczną wczesnośredniowiecznego dialektu.",
+      "de": "Der Linguist rekonstruiert die lautliche Entwicklung des frühmittelalterlichen Dialekts.",
+      "level": "C2"
+    },
+    {
+      "en": "The holding company monetizes non-core real estate assets to reduce net debt.",
+      "pl": "Spółka holdingowa spienięża nieruchomości spoza działalności podstawowej w celu obniżenia długu netto.",
+      "de": "Die Holdinggesellschaft monetarisiert nicht betriebsnotwendige Immobilien zur Senkung der Nettoverschuldung.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary report legitimizes a fundamental overhaul of the procurement law.",
+      "pl": "Raport parlamentarny legitymizuje gruntowną reformę prawa zamówień publicznych.",
+      "de": "Der Parlamentsbericht legitimiert eine grundlegende Überarbeitung des Vergaberechts.",
+      "level": "C2"
+    },
+    {
+      "en": "The curators conserve the fragile frescoes without altering the original pigments.",
+      "pl": "Konserwatorzy konserwują kruche freski bez naruszania oryginalnych pigmentów.",
+      "de": "Die Kuratoren konservieren die fragilen Fresken ohne Veränderung der Originalpigmente.",
+      "level": "C2"
+    }
+  ]
+}
