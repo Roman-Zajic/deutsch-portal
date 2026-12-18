@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "007",
+    "code": "007",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Stem-Changing Verbs in the Present: e → i and e → ie",
+      "pl": "Czasowniki ze zmianą samogłoski rdzennej w czasie teraźniejszym: e → i oraz e → ie"
+    },
+    "subtitle": "Stammwechsel e → i / ie (sprechen, lesen, sehen)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>Most German verbs follow a completely predictable present-tense pattern: take the stem and add the personal endings. However, a high-frequency group of <strong>strong verbs</strong> also changes its stem vowel in the present tense. When the infinitive stem contains the vowel <strong>e</strong>, it often shifts to <strong>i</strong> or <strong>ie</strong>—not everywhere, but strictly in the <strong>2nd and 3rd person singular</strong> (<em>du</em> and <em>er / sie / es / man</em>). English speakers are used to changing only the ending (<em>I speak / he speaks</em>), while Polish speakers expect stem shifts across multiple persons (<em>biorę / bierzesz / bierzemy</em>). German sits cleanly in between: the plural forms and <em>ich</em> stay completely untouched.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> In stem-changing verbs with <strong>e → i</strong> or <strong>e → ie</strong>, the vowel changes <strong>only</strong> in <em>du</em> and <em>er / sie / es</em> (including <em>man</em> and singular nouns). <em>ich</em>, <em>wir</em>, <em>ihr</em>, and <em>sie / Sie</em> always keep the original <strong>e</strong> from the infinitive.</div>",
+        "<h3>1. Short vowel shift (e → i) and key spelling adjustments</h3><p>When the stressed <strong>e</strong> in the verb stem is pronounced <strong>short</strong>, it shifts to a short <strong>i</strong> in <em>du</em> and <em>er / sie / es</em>. This group includes everyday and workplace staples such as <em>sprechen</em>, <em>geben</em>, <em>helfen</em>, <em>treffen</em>, <em>essen</em>, <em>vergessen</em>, <em>werfen</em>, and <em>brechen</em>.</p><ul><li><em>sprechen:</em> ich spreche, <strong>du sprichst</strong>, <strong>er spricht</strong>, wir sprechen, ihr sprecht, sie sprechen</li><li><em>geben:</em> ich gebe, <strong>du gibst</strong>, <strong>sie gibt</strong>, wir geben, ihr gebt, sie geben</li><li><em>helfen:</em> ich helfe, <strong>du hilfst</strong>, <strong>es hilft</strong>, wir helfen, ihr helft, sie helfen</li></ul><p>Watch four small spelling adjustments inside this group. First, <em>nehmen</em> drops its <em>h</em> and doubles the <em>m</em> (<strong>du nimmst</strong>, <strong>er nimmt</strong>). Second, stems ending in <em>s</em>, <em>ß</em>, or <em>z</em> (<em>essen</em>, <em>vergessen</em>, <em>messen</em>) merge the <em>s</em> in <em>du</em>, making <em>du</em> and <em>er</em> identical: <strong>du isst / er isst</strong>, <strong>du vergisst / sie vergisst</strong>. Third, stems ending in <em>-t</em> that take a short vowel, such as <em>treten</em> and <em>gelten</em>, do not add an extra <em>-t</em> in the 3rd person singular: <strong>du trittst / er tritt</strong>, <strong>es gilt</strong>. Finally, <em>werden</em> follows the <em>e → i</em> shift with <strong>du wirst</strong> and <strong>er wird</strong>.</p>",
+        "<table><thead><tr><th>Pronoun</th><th>sprechen (e → i)</th><th>nehmen (e → i + mm)</th><th>lesen (e → ie)</th><th>sehen (e → ie)</th></tr></thead><tbody><tr><td>ich</td><td class='de'>spreche</td><td class='de'>nehme</td><td class='de'>lese</td><td class='de'>sehe</td></tr><tr><td><strong>du</strong></td><td class='de'><strong>sprichst</strong></td><td class='de'><strong>nimmst</strong></td><td class='de'><strong>liest</strong></td><td class='de'><strong>siehst</strong></td></tr><tr><td><strong>er / sie / es</strong></td><td class='de'><strong>spricht</strong></td><td class='de'><strong>nimmt</strong></td><td class='de'><strong>liest</strong></td><td class='de'><strong>sieht</strong></td></tr><tr><td>wir</td><td class='de'>sprechen</td><td class='de'>nehmen</td><td class='de'>lesen</td><td class='de'>sehen</td></tr><tr><td>ihr</td><td class='de'>sprecht</td><td class='de'>nehmt</td><td class='de'>lest</td><td class='de'>seht</td></tr><tr><td>sie / Sie</td><td class='de'>sprechen</td><td class='de'>nehmen</td><td class='de'>lesen</td><td class='de'>sehen</td></tr></tbody></table>",
+        "<h3>2. Long vowel shift (e → ie)</h3><p>When the stressed <strong>e</strong> in the infinitive stem is pronounced <strong>long</strong>, German preserves that length by shifting it to <strong>ie</strong> rather than a short <em>i</em>. The core verbs in this smaller group are <em>lesen</em>, <em>sehen</em>, <em>empfehlen</em>, <em>geschehen</em>, <em>befehlen</em>, and <em>stehlen</em>.</p><p>Notice how <em>lesen</em> behaves in the 2nd person singular: because the stem <em>les-</em> already ends in <em>-s</em>, you do not write <em>liesst</em>; instead, <strong>du liest</strong> and <strong>er / sie / es liest</strong> look completely identical. With <em>sehen</em> and <em>empfehlen</em>, the silent lengthening <em>h</em> stays right where it is: <strong>du siehst</strong>, <strong>sie sieht</strong>, <strong>du empfiehlst</strong>, <strong>er empfiehlt</strong>, and <strong>es geschieht</strong>.</p>",
+        "<table><thead><tr><th>Verb Group</th><th>Pattern</th><th>2nd &amp; 3rd Sg. (du / er)</th><th>Plural (wir / ihr)</th></tr></thead><tbody><tr><td>Short vowel stems</td><td class='de'><strong>e → i</strong></td><td class='de'>sprichst / spricht, hilfst / hilft</td><td class='de'>sprechen / sprecht, helfen / helft</td></tr><tr><td>Special <em>e → i</em> spelling</td><td class='de'><strong>e → i</strong></td><td class='de'>nimmst / nimmt, isst / isst, trittst / tritt, gilt</td><td class='de'>nehmen / nehmt, essen / esst, treten / tretet</td></tr><tr><td>Long vowel stems</td><td class='de'><strong>e → ie</strong></td><td class='de'>liest / liest, siehst / sieht, empfiehlst / empfiehlt</td><td class='de'>lesen / lest, sehen / seht, empfehlen / empfehlt</td></tr><tr><td>Regular <em>e</em> look-alikes</td><td class='de'>No change</td><td class='de'>gehst / geht, stehst / steht, verstehst / versteht</td><td class='de'>gehen / geht, stehen / steht, verstehen / versteht</td></tr></tbody></table>",
+        "<h3>3. Prefixed verbs inherit the change—but watch regular look-alikes</h3><p>In both everyday speech and formal business or legal German, stem-changing verbs appear constantly with separable and inseparable prefixes. Whenever you recognise the base verb inside a compound, the exact same vowel shift applies automatically in <em>du</em> and <em>er / sie / es</em>. Separable prefixes move to the end of the clause as usual, while the conjugated verb in position 2 carries the <em>i</em> or <em>ie</em>.</p><ul><li><em>übernehmen / annehmen / teilnehmen:</em> Der Konzern <strong>übernimmt</strong> das Risiko. / Sie <strong>nimmt</strong> am Meeting <strong>teil</strong>.</li><li><em>ausgeben / angeben / übergeben:</em> Die Abteilung <strong>gibt</strong> weniger Geld <strong>aus</strong>. / Der Bericht <strong>gibt</strong> den Betrag <strong>an</strong>.</li><li><em>besprechen / widersprechen / entsprechen:</em> Der Vertrag <strong>entspricht</strong> der Norm. / Er <strong>widerspricht</strong> dem Gutachten.</li><li><em>vorlesen / übersehen / vorsehen:</em> Die Prüferin <strong>liest</strong> den Text <strong>vor</strong>. / Das Gesetz <strong>sieht</strong> eine Frist <strong>vor</strong>.</li></ul><p>Just as important is knowing which common <em>e</em>-verbs are <strong>completely regular</strong> and never change: <em>gehen</em> (er geht), <em>stehen</em> (sie steht), <em>verstehen</em> (er versteht), <em>leben</em> (sie lebt), <em>lernen</em> (er lernt), and <em>stellen</em> (sie stellt).</p>",
+        "<div class='box warn'><strong>Common mistakes: shifting ich/ihr, misspelling nimmt, or changing regular verbs</strong><p>✗ Ich <strong>spriche</strong> Deutsch. / Ihr <strong>liest</strong> den Bericht. / Er <strong>nehmt</strong> das Angebot. / Sie <strong>verstieht</strong> die Regel.</p><p>✓ Ich <strong>spreche</strong> Deutsch. / Ihr <strong>lest</strong> den Bericht. / Er <strong>nimmt</strong> das Angebot. / Sie <strong>versteht</strong> die Regel.</p><p>Never apply the vowel shift to <em>ich</em> or <em>ihr</em>, double the <em>m</em> in <em>nimmt</em>, and keep regular verbs like <em>gehen</em>, <em>stehen</em>, and <em>verstehen</em> strictly unchanged.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the two-question check</strong><p>Before writing the verb, ask two quick questions: (1) Is the subject <strong>du</strong> or <strong>one singular person/thing</strong> (<em>er, sie, es, man, der Prüfer, die Bank</em>)? (2) Is the core verb a stem-changer—even hidden behind a prefix like <em>ver-</em>, <em>über-</em>, <em>aus-</em>, or <em>vor-</em>? If both answers are yes, switch short <em>e → i</em> and long <em>e → ie</em>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Only du &amp; er/sie/es</strong><p><em>ich, wir, ihr, sie/Sie</em> always keep <em>e</em>.</p></div><div class='tile'><strong>Short e → i</strong><p><em>spricht, gibt, hilft, trifft, isst, vergisst</em></p></div><div class='tile'><strong>Long e → ie</strong><p><em>liest, sieht, empfiehlt, geschieht</em></p></div><div class='tile'><strong>Special forms</strong><p><em>nimmt</em> (not <em>nehmt</em>), <em>tritt</em>, <em>gilt</em>, <em>wird</em></p></div></div>"
+      ],
+      "pl": [
+        "<p>Większość niemieckich czasowników odmienia się w czasie teraźniejszym w sposób całkowicie regularny: do tematu dodajemy odpowiednie końcówki osobowe. Jednak bardzo ważna grupa <strong>czasowników mocnych</strong> zmienia dodatkowo samogłoskę rdzenną. Gdy temat bezokolicznika zawiera samogłoskę <strong>e</strong>, często przechodzi ona w <strong>i</strong> lub <strong>ie</strong>—ale nie wszędzie, lecz wyłącznie w <strong>2. i 3. osobie liczby pojedynczej</strong> (<em>du</em> oraz <em>er / sie / es / man</em>). Osoby znające angielski przywykły jedynie do końcówki <em>-s</em>, a użytkownicy języka polskiego spodziewają się oboczności w wielu osobach (<em>biorę / bierzesz / bierzemy</em>). Niemiecki działa prościej: <em>ich</em> oraz cała liczba mnoga pozostają bez zmian.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> W czasownikach ze zmianą <strong>e → i</strong> lub <strong>e → ie</strong> samogłoska zmienia się <strong>wyłącznie</strong> dla <em>du</em> oraz <em>er / sie / es</em> (w tym dla <em>man</em> i rzeczowników w liczbie pojedynczej). Zaimki <em>ich</em>, <em>wir</em>, <em>ihr</em> i <em>sie / Sie</em> zawsze zachowują pierwotne <strong>e</strong> z bezokolicznika.</div>",
+        "<h3>1. Zmiana krótkiej samogłoski (e → i) i ważne niuanse pisowni</h3><p>Gdy akcentowane <strong>e</strong> w temacie jest wymawiane <strong>krótko</strong>, w formach <em>du</em> oraz <em>er / sie / es</em> przechodzi w krótkie <strong>i</strong>. Do tej grupy należą podstawowe czasowniki codzienne i zawodowe, takie jak <em>sprechen</em>, <em>geben</em>, <em>helfen</em>, <em>treffen</em>, <em>essen</em>, <em>vergessen</em>, <em>werfen</em> i <em>brechen</em>.</p><ul><li><em>sprechen:</em> ich spreche, <strong>du sprichst</strong>, <strong>er spricht</strong>, wir sprechen, ihr sprecht, sie sprechen</li><li><em>geben:</em> ich gebe, <strong>du gibst</strong>, <strong>sie gibt</strong>, wir geben, ihr gebt, sie geben</li><li><em>helfen:</em> ich helfe, <strong>du hilfst</strong>, <strong>es hilft</strong>, wir helfen, ihr helft, sie helfen</li></ul><p>Zwróć uwagę na cztery drobne zasady pisowni w tej grupie. Po pierwsze, <em>nehmen</em> traci nieme <em>h</em> i podwaja <em>m</em> (<strong>du nimmst</strong>, <strong>er nimmt</strong>). Po drugie, tematy zakończone na <em>s</em>, <em>ß</em> lub <em>z</em> (<em>essen</em>, <em>vergessen</em>, <em>messen</em>) zlewają <em>s</em> w 2. osobie, przez co <em>du</em> i <em>er</em> wyglądają identycznie: <strong>du isst / er isst</strong>, <strong>du vergisst / sie vergisst</strong>. Po trzecie, tematy na <em>-t</em> z krótką samogłoską, takie jak <em>treten</em> i <em>gelten</em>, nie dodają drugiego <em>-t</em> w 3. os. l. poj.: <strong>du trittst / er tritt</strong>, <strong>es gilt</strong>. Wreszcie <em>werden</em> realizuje zmianę <em>e → i</em> w formach <strong>du wirst</strong> oraz <strong>er wird</strong>.</p>",
+        "<table><thead><tr><th>Zaimek</th><th>sprechen (e → i)</th><th>nehmen (e → i + mm)</th><th>lesen (e → ie)</th><th>sehen (e → ie)</th></tr></thead><tbody><tr><td>ich</td><td class='de'>spreche</td><td class='de'>nehme</td><td class='de'>lese</td><td class='de'>sehe</td></tr><tr><td><strong>du</strong></td><td class='de'><strong>sprichst</strong></td><td class='de'><strong>nimmst</strong></td><td class='de'><strong>liest</strong></td><td class='de'><strong>siehst</strong></td></tr><tr><td><strong>er / sie / es</strong></td><td class='de'><strong>spricht</strong></td><td class='de'><strong>nimmt</strong></td><td class='de'><strong>liest</strong></td><td class='de'><strong>sieht</strong></td></tr><tr><td>wir</td><td class='de'>sprechen</td><td class='de'>nehmen</td><td class='de'>lesen</td><td class='de'>sehen</td></tr><tr><td>ihr</td><td class='de'>sprecht</td><td class='de'>nehmt</td><td class='de'>lest</td><td class='de'>seht</td></tr><tr><td>sie / Sie</td><td class='de'>sprechen</td><td class='de'>nehmen</td><td class='de'>lesen</td><td class='de'>sehen</td></tr></tbody></table>",
+        "<h3>2. Zmiana długiej samogłoski (e → ie)</h3><p>Gdy akcentowane <strong>e</strong> w bezokoliczniku jest wymawiane <strong>długo</strong>, niemiecki zachowuje tę długość, zmieniając je w długie <strong>ie</strong> zamiast krótkiego <em>i</em>. Najważniejsze czasowniki tej mniejszej grupy to <em>lesen</em>, <em>sehen</em>, <em>empfehlen</em>, <em>geschehen</em>, <em>befehlen</em> oraz <em>stehlen</em>.</p><p>Zwróć uwagę na zachowanie czasownika <em>lesen</em> w 2. osobie liczby pojedynczej: ponieważ temat <em>les-</em> kończy się na <em>-s</em>, nie dopisujemy kolejnego <em>s</em>; w efekcie <strong>du liest</strong> oraz <strong>er / sie / es liest</strong> są identyczne. W czasownikach <em>sehen</em> i <em>empfehlen</em> nieme <em>h</em> wydłużające samogłoskę pozostaje na swoim miejscu: <strong>du siehst</strong>, <strong>sie sieht</strong>, <strong>du empfiehlst</strong>, <strong>er empfiehlt</strong> oraz <strong>es geschieht</strong>.</p>",
+        "<table><thead><tr><th>Grupa czasowników</th><th>Wzór</th><th>2. i 3. os. l. poj. (du / er)</th><th>Liczba mnoga (wir / ihr)</th></tr></thead><tbody><tr><td>Krótka samogłoska</td><td class='de'><strong>e → i</strong></td><td class='de'>sprichst / spricht, hilfst / hilft</td><td class='de'>sprechen / sprecht, helfen / helft</td></tr><tr><td>Szczególna pisownia <em>e → i</em></td><td class='de'><strong>e → i</strong></td><td class='de'>nimmst / nimmt, isst / isst, trittst / tritt, gilt</td><td class='de'>nehmen / nehmt, essen / esst, treten / tretet</td></tr><tr><td>Długa samogłoska</td><td class='de'><strong>e → ie</strong></td><td class='de'>liest / liest, siehst / sieht, empfiehlst / empfiehlt</td><td class='de'>lesen / lest, sehen / seht, empfehlen / empfehlt</td></tr><tr><td>Regularne podobne formy</td><td class='de'>Bez zmiany</td><td class='de'>gehst / geht, stehst / steht, verstehst / versteht</td><td class='de'>gehen / geht, stehen / steht, verstehen / versteht</td></tr></tbody></table>",
+        "<h3>3. Czasowniki z przedrostkami dziedziczą zmianę—uwaga na regularne zmyłki</h3><p>Zarówno w codziennych rozmowach, jak i w języku biznesowym czy prawniczym czasowniki te bardzo często występują z przedrostkami rozdzielnymi i nierozdzielnymi. Jeśli rozpoznajesz w wyrazie złożonym czasownik rdzenny ze zmianą samogłoski, ta sama zmiana zachodzi automatycznie dla <em>du</em> oraz <em>er / sie / es</em>. Przedrostek rozdzielny wędruje na koniec zdania, a odmieniany czasownik na drugiej pozycji otrzymuje <em>i</em> lub <em>ie</em>.</p><ul><li><em>übernehmen / annehmen / teilnehmen:</em> Der Konzern <strong>übernimmt</strong> das Risiko. / Sie <strong>nimmt</strong> am Meeting <strong>teil</strong>.</li><li><em>ausgeben / angeben / übergeben:</em> Die Abteilung <strong>gibt</strong> weniger Geld <strong>aus</strong>. / Der Bericht <strong>gibt</strong> den Betrag <strong>an</strong>.</li><li><em>besprechen / widersprechen / entsprechen:</em> Der Vertrag <strong>entspricht</strong> der Norm. / Er <strong>widerspricht</strong> dem Gutachten.</li><li><em>vorlesen / übersehen / vorsehen:</em> Die Prüferin <strong>liest</strong> den Text <strong>vor</strong>. / Das Gesetz <strong>sieht</strong> eine Frist <strong>vor</strong>.</li></ul><p>Równie ważna jest pamięć o popularnych czasownikach z <em>e</em>, które są <strong>całkowicie regularne</strong> i nigdy nie zmieniają samogłoski: <em>gehen</em> (er geht), <em>stehen</em> (sie steht), <em>verstehen</em> (er versteht), <em>leben</em> (sie lebt), <em>lernen</em> (er lernt) oraz <em>stellen</em> (sie stellt).</p>",
+        "<div class='box warn'><strong>Częste błędy: zmiana w ich/ihr, zła pisownia nimmt lub zmienianie czasowników regularnych</strong><p>✗ Ich <strong>spriche</strong> Deutsch. / Ihr <strong>liest</strong> den Bericht. / Er <strong>nehmt</strong> das Angebot. / Sie <strong>verstieht</strong> die Regel.</p><p>✓ Ich <strong>spreche</strong> Deutsch. / Ihr <strong>lest</strong> den Bericht. / Er <strong>nimmt</strong> das Angebot. / Sie <strong>versteht</strong> die Regel.</p><p>Nigdy nie zmieniaj samogłoski w <em>ich</em> ani <em>ihr</em>, pamiętaj o podwójnym <em>m</em> w <em>nimmt</em> i zostawiaj w spokoju czasowniki regularne takie jak <em>gehen</em>, <em>stehen</em> i <em>verstehen</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test dwóch pytań</strong><p>Zanim zapiszesz czasownik, zadaj sobie dwa szybkie pytania: (1) Czy podmiotem jest <strong>du</strong> albo <strong>jedna osoba lub rzecz w liczbie pojedynczej</strong> (<em>er, sie, es, man, der Prüfer, die Bank</em>)? (2) Czy czasownik podstawowy ma zmianę samogłoski—nawet ukrytą za przedrostkiem <em>ver-</em>, <em>über-</em>, <em>aus-</em> lub <em>vor-</em>? Jeśli oba odpowiedzi brzmią tak, zamień krótkie <em>e → i</em>, a długie <em>e → ie</em>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Tylko du i er/sie/es</strong><p><em>ich, wir, ihr, sie/Sie</em> zawsze zachowują <em>e</em>.</p></div><div class='tile'><strong>Krótkie e → i</strong><p><em>spricht, gibt, hilft, trifft, isst, vergisst</em></p></div><div class='tile'><strong>Długie e → ie</strong><p><em>liest, sieht, empfiehlt, geschieht</em></p></div><div class='tile'><strong>Formy specjalne</strong><p><em>nimmt</em> (nie <em>nehmt</em>), <em>tritt</em>, <em>gilt</em>, <em>wird</em></p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Er **spricht** sehr gut Deutsch.",
+      "en": "He speaks German very well.",
+      "pl": "On bardzo dobrze mówi po niemiecku.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie **liest** jeden Morgen ein Buch.",
+      "en": "She reads a book every morning.",
+      "pl": "Ona czyta książkę każdego ranka.",
+      "level": "A1"
+    },
+    {
+      "de": "**Siehst** du das rote Haus dort?",
+      "en": "Do you (informal) see the red house over there?",
+      "pl": "Czy widzisz tamten czerwony dom?",
+      "level": "A1"
+    },
+    {
+      "de": "Das Kind **isst** gern frisches Obst.",
+      "en": "The child likes eating fresh fruit.",
+      "pl": "Dziecko chętnie je świeże owoce.",
+      "level": "A2"
+    },
+    {
+      "de": "Mein Kollege **hilft** mir oft am Computer.",
+      "en": "My colleague often helps me on the computer.",
+      "pl": "Mój kolega często pomaga mi przy komputerze.",
+      "level": "A2"
+    },
+    {
+      "de": "Du **nimmst** heute den frühen Zug nach Berlin.",
+      "en": "You (informal) are taking the early train to Berlin today.",
+      "pl": "Jedziesz dziś wczesnym pociągiem do Berlina.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Ärztin **empfiehlt** dem Patienten viel Ruhe.",
+      "en": "The doctor recommends plenty of rest to the patient.",
+      "pl": "Lekarka zaleca pacjentowi dużo odpoczynku.",
+      "level": "B1"
+    },
+    {
+      "de": "Er **vergisst** leider manchmal seine Termine.",
+      "en": "Unfortunately, he sometimes forgets his appointments.",
+      "pl": "Niestety on czasami zapomina o swoich terminach.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Chefin **trifft** den neuen Kunden um zehn Uhr.",
+      "en": "The boss is meeting the new client at ten o'clock.",
+      "pl": "Szefowa spotyka się z nowym klientem o dziesiątej.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Buchhaltung **gibt** alle Ausgaben genau **an**.",
+      "en": "Accounting specifies all expenses accurately.",
+      "pl": "Księgowość dokładnie wykazuje wszystkie wydatki.",
+      "level": "B1"
+    },
+    {
+      "de": "Der neue Tarifvertrag **gilt** ab dem ersten Januar.",
+      "en": "The new collective agreement applies from the first of January.",
+      "pl": "Nowy układ zbiorowy obowiązuje od pierwszego stycznia.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Finanzvorstand **übernimmt** die Verantwortung für das Budget.",
+      "en": "The CFO assumes responsibility for the budget.",
+      "pl": "Dyrektor finansowy przejmuje odpowiedzialność za budżet.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Behörde **misst** die Luftqualität an zehn Stationen.",
+      "en": "The authority measures air quality at ten stations.",
+      "pl": "Urząd mierzy jakość powietrza w dziesięciu stacjach.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Unternehmen **verspricht** den Aktionären eine stabile Dividende.",
+      "en": "The company promises shareholders a stable dividend.",
+      "pl": "Spółka obiecuje akcjonariuszom stabilną dywidendę.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Bericht **widerspricht** den früheren Prognosen der Analysten.",
+      "en": "The report contradicts the analysts' earlier forecasts.",
+      "pl": "Raport stoi w sprzeczności z wcześniejszymi prognozami analityków.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Konzernmutter **tritt** als alleinige Bürgin für die Kreditlinie ein.",
+      "en": "The parent company steps in as sole guarantor for the credit facility.",
+      "pl": "Spółka dominująca występuje jako jedyny gwarant linii kredytowej.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Gesetzgeber **sieht** bei Verstößen empfindliche Bußgelder **vor**.",
+      "en": "The legislator provides for substantial fines in the event of violations.",
+      "pl": "Ustawodawca przewiduje dotkliwe kary pieniężne w razie naruszeń.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Abschlussprüfer **entnimmt** den Unterlagen einen gravierenden Bewertungsfehler.",
+      "en": "The statutory auditor infers a serious valuation error from the documents.",
+      "pl": "Biegły rewident stwierdza na podstawie dokumentów poważny błąd wyceny.",
+      "level": "C2"
+    },
+    {
+      "de": "Das Verfassungsgericht **verwirft** den Eilantrag wegen formaler Mängel.",
+      "en": "The Constitutional Court dismisses the urgent application due to formal defects.",
+      "pl": "Trybunał Konstytucyjny odrzuca pilny wniosek z powodu braków formalnych.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Ausschuss **spricht** sich einstimmig gegen eine Lockerung der Eigenkapitalregeln aus.",
+      "en": "The committee speaks out unanimously against relaxing the capital rules.",
+      "pl": "Komitet jednogłośnie wypowiada się przeciwko złagodzeniu wymogów kapitałowych.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "She speaks English and Spanish.",
+      "pl": "Ona mówi po angielsku i po hiszpańsku.",
+      "de": "Sie spricht Englisch und Spanisch.",
+      "level": "A2"
+    },
+    {
+      "en": "He reads the newspaper at breakfast.",
+      "pl": "On czyta gazetę przy śniadaniu.",
+      "de": "Er liest beim Frühstück die Zeitung.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal) see the bus over there?",
+      "pl": "Czy widzisz tamten autobus?",
+      "de": "Siehst du den Bus dort?",
+      "level": "A2"
+    },
+    {
+      "en": "He always takes a cup of tea.",
+      "pl": "On zawsze bierze filiżankę herbaty.",
+      "de": "Er nimmt immer eine Tasse Tee.",
+      "level": "A2"
+    },
+    {
+      "en": "She gives her brother the key.",
+      "pl": "Ona daje swojemu bratu klucz.",
+      "de": "Sie gibt ihrem Bruder den Schlüssel.",
+      "level": "A2"
+    },
+    {
+      "en": "He helps his mother in the kitchen.",
+      "pl": "On pomaga swojej mamie w kuchni.",
+      "de": "Er hilft seiner Mutter in der Küche.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal) eat warm soup in the evening?",
+      "pl": "Czy jesz wieczorem ciepłą zupę?",
+      "de": "Isst du am Abend warme Suppe?",
+      "level": "A2"
+    },
+    {
+      "en": "She often meets her friends in the café.",
+      "pl": "Ona często spotyka swoje przyjaciółki w kawiarni.",
+      "de": "Sie trifft oft ihre Freundinnen im Café.",
+      "level": "A2"
+    },
+    {
+      "en": "He forgets his umbrella on the train.",
+      "pl": "On zapomina swojego parasola w pociągu.",
+      "de": "Er vergisst seinen Regenschirm im Zug.",
+      "level": "A2"
+    },
+    {
+      "en": "You (informal) speak very clearly.",
+      "pl": "Mówisz bardzo wyraźnie.",
+      "de": "Du sprichst sehr deutlich.",
+      "level": "A2"
+    },
+    {
+      "en": "The waiter recommends the fresh fish today.",
+      "pl": "Kelner poleca dziś świeżą rybę.",
+      "de": "Der Kellner empfiehlt heute den frischen Fisch.",
+      "level": "B1"
+    },
+    {
+      "en": "She reads the contract carefully before signing.",
+      "pl": "Ona uważnie czyta umowę przed podpisaniem.",
+      "de": "Sie liest den Vertrag vor der Unterschrift sorgfältig.",
+      "level": "B1"
+    },
+    {
+      "en": "He sees his mistake immediately.",
+      "pl": "On natychmiast widzi swój błąd.",
+      "de": "Er sieht seinen Fehler sofort.",
+      "level": "B1"
+    },
+    {
+      "en": "The technician measures the temperature in the room.",
+      "pl": "Technik mierzy temperaturę w pomieszczeniu.",
+      "de": "Der Techniker misst die Temperatur im Raum.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) take part in the workshop tomorrow?",
+      "pl": "Czy bierzesz jutro udział w warsztatach?",
+      "de": "Nimmst du morgen am Workshop teil?",
+      "level": "B1"
+    },
+    {
+      "en": "She spends too much money on clothes.",
+      "pl": "Ona wydaje za dużo pieniędzy na ubrania.",
+      "de": "Sie gibt zu viel Geld für Kleidung aus.",
+      "level": "B1"
+    },
+    {
+      "en": "He meets the project manager at two o'clock.",
+      "pl": "On spotyka kierownika projektu o drugiej.",
+      "de": "Er trifft den Projektleiter um vierzehn Uhr.",
+      "level": "B1"
+    },
+    {
+      "en": "My neighbour throws the old newspapers into the container.",
+      "pl": "Mój sąsiad wrzuca stare gazety do kontenera.",
+      "de": "Mein Nachbar wirft die alten Zeitungen in den Container.",
+      "level": "B1"
+    },
+    {
+      "en": "Nothing happens here without permission.",
+      "pl": "Nic się tu nie dzieje bez pozwolenia.",
+      "de": "Hier geschieht nichts ohne Erlaubnis.",
+      "level": "B1"
+    },
+    {
+      "en": "The grandmother reads a short story aloud to the child.",
+      "pl": "Babcia czyta dziecku na głos krótką historię.",
+      "de": "Die Großmutter liest dem Kind eine kurze Geschichte vor.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) recommend this hotel near the station?",
+      "pl": "Czy polecasz ten hotel blisko dworca?",
+      "de": "Empfiehlst du dieses Hotel am Bahnhof?",
+      "level": "B1"
+    },
+    {
+      "en": "The trainee forgets the password again.",
+      "pl": "Praktykant znowu zapomina hasła.",
+      "de": "Der Praktikant vergisst das Passwort schon wieder.",
+      "level": "B1"
+    },
+    {
+      "en": "She speaks with the supplier on the phone.",
+      "pl": "Ona rozmawia z dostawcą przez telefon.",
+      "de": "Sie spricht mit dem Lieferanten am Telefon.",
+      "level": "B1"
+    },
+    {
+      "en": "The colleague helps me with the table.",
+      "pl": "Kolega pomaga mi z tabelą.",
+      "de": "Der Kollege hilft mir bei der Tabelle.",
+      "level": "B1"
+    },
+    {
+      "en": "He takes three days of holiday in May.",
+      "pl": "On bierze trzy dni urlopu w maju.",
+      "de": "Er nimmt im Mai drei Tage Urlaub.",
+      "level": "B1"
+    },
+    {
+      "en": "This ticket is valid only for the regional train.",
+      "pl": "Ten bilet jest ważny tylko na pociąg regionalny.",
+      "de": "Dieses Ticket gilt nur für den Regionalzug.",
+      "level": "B1"
+    },
+    {
+      "en": "She enters the room quietly.",
+      "pl": "Ona cicho wchodzi do pokoju.",
+      "de": "Sie tritt leise in das Zimmer.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) read the email before the meeting?",
+      "pl": "Czy przeczytasz e-mail przed spotkaniem?",
+      "de": "Liest du die E-Mail vor dem Treffen?",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor gives the patient a new prescription.",
+      "pl": "Lekarz daje pacjentowi nową receptę.",
+      "de": "Der Arzt gibt dem Patienten ein neues Rezept.",
+      "level": "B1"
+    },
+    {
+      "en": "He interrupts the speaker politely.",
+      "pl": "On grzecznie przerywa mówcy.",
+      "de": "Er unterbricht den Redner höflich.",
+      "level": "B1"
+    },
+    {
+      "en": "The CFO speaks openly about the rising costs.",
+      "pl": "Dyrektor finansowy mówi otwarcie o rosnących kosztach.",
+      "de": "Der Finanzvorstand spricht offen über die steigenden Kosten.",
+      "level": "B2"
+    },
+    {
+      "en": "The department takes over the tasks of the Berlin team.",
+      "pl": "Dział przejmuje zadania zespołu z Berlina.",
+      "de": "Die Abteilung übernimmt die Aufgaben des Berliner Teams.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank recommends a diversified investment strategy.",
+      "pl": "Bank zaleca zdywersyfikowaną strategię inwestycyjną.",
+      "de": "Die Bank empfiehlt eine breit gestreute Anlagestrategie.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist sees a clear connection between both cases.",
+      "pl": "Dziennikarz widzi wyraźny związek między obiema sprawami.",
+      "de": "Der Journalist sieht einen klaren Zusammenhang zwischen beiden Fällen.",
+      "level": "B2"
+    },
+    {
+      "en": "The new law applies to all companies in Germany.",
+      "pl": "Nowa ustawa obowiązuje wszystkie firmy w Niemczech.",
+      "de": "Das neue Gesetz gilt für alle Unternehmen in Deutschland.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting checks and reads every invoice twice.",
+      "pl": "Księgowość sprawdza i czyta każdą fakturę dwa razy.",
+      "de": "Die Buchhaltung prüft und liest jede Rechnung zweimal.",
+      "level": "B2"
+    },
+    {
+      "en": "The city spends millions on modernising schools.",
+      "pl": "Miasto wydaje miliony na modernizację szkół.",
+      "de": "Die Stadt gibt Millionen für die Modernisierung der Schulen aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The union criticises and rejects the employer's proposal.",
+      "pl": "Związek zawodowy krytykuje i odrzuca propozycję pracodawcy.",
+      "de": "Die Gewerkschaft kritisiert und verwirft den Vorschlag des Arbeitgebers.",
+      "level": "B2"
+    },
+    {
+      "en": "The architect designs a bright building made of wood and glass.",
+      "pl": "Architekt projektuje jasny budynek z drewna i szkła.",
+      "de": "Der Architekt entwirft ein helles Gebäude aus Holz und Glas.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary reports the figures and states the net profit.",
+      "pl": "Spółka zależna zgłasza dane i podaje zysk netto.",
+      "de": "Die Tochtergesellschaft meldet die Zahlen und gibt den Nettogewinn an.",
+      "level": "B2"
+    },
+    {
+      "en": "This decision affects the entire logistics sector.",
+      "pl": "Ta decyzja dotyczy całego sektora logistycznego.",
+      "de": "Diese Entscheidung betrifft die gesamte Logistikbranche.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller overlooks an important booking in the statement.",
+      "pl": "Kontroler przeocza ważny zapis księgowy w zestawieniu.",
+      "de": "Der Controller übersieht eine wichtige Buchung in der Aufstellung.",
+      "level": "B2"
+    },
+    {
+      "en": "Demand for electric cars is increasing significantly this year.",
+      "pl": "Popyt na samochody elektryczne znacznie rośnie w tym roku.",
+      "de": "Die Nachfrage nach Elektroautos nimmt in diesem Jahr deutlich zu.",
+      "level": "B2"
+    },
+    {
+      "en": "The coach helps the young player improve his technique.",
+      "pl": "Trener pomaga młodemu zawodnikowi poprawić jego technikę.",
+      "de": "Der Trainer hilft dem jungen Spieler bei der Verbesserung seiner Technik.",
+      "level": "B2"
+    },
+    {
+      "en": "The new software meets all security requirements.",
+      "pl": "Nowe oprogramowanie spełnia wszystkie wymogi bezpieczeństwa.",
+      "de": "Die neue Software entspricht allen Sicherheitsanforderungen.",
+      "level": "B2"
+    },
+    {
+      "en": "The speaker forgets his notes on the podium.",
+      "pl": "Mówca zapomina swoich notatek na mównicy.",
+      "de": "Der Redner vergisst seine Notizen auf dem Pult.",
+      "level": "B2"
+    },
+    {
+      "en": "The central bank assumes a slight decline in inflation.",
+      "pl": "Bank centralny zakłada lekki spadek inflacji.",
+      "de": "Die Zentralbank nimmt einen leichten Rückgang der Inflation an.",
+      "level": "B2"
+    },
+    {
+      "en": "The police measure the speed on the motorway.",
+      "pl": "Policja mierzy prędkość na autostradzie.",
+      "de": "Die Polizei misst die Geschwindigkeit auf der Autobahn.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee discusses the quarterly figures with the auditors.",
+      "pl": "Komitet omawia wyniki kwartalne z audytorami.",
+      "de": "Der Ausschuss bespricht die Quartalszahlen mit den Prüfern.",
+      "level": "B2"
+    },
+    {
+      "en": "The company promises faster delivery times from autumn.",
+      "pl": "Firma obiecuje krótsze czasy dostaw od jesieni.",
+      "de": "Das Unternehmen verspricht ab dem Herbst schnellere Lieferzeiten.",
+      "level": "B2"
+    },
+    {
+      "en": "The researcher sees no alternative to renewable energy.",
+      "pl": "Badacz nie widzi żadnej alternatywy dla energii odnawialnej.",
+      "de": "Der Forscher sieht keine Alternative zu erneuerbaren Energien.",
+      "level": "B2"
+    },
+    {
+      "en": "The trainee reads the safety instructions carefully.",
+      "pl": "Stażysta dokładnie czyta instrukcję bezpieczeństwa.",
+      "de": "Der Auszubildende liest die Sicherheitsanweisungen genau durch.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital takes strict hygiene measures in winter.",
+      "pl": "Szpital podejmuje zimą surowe środki higieny.",
+      "de": "Das Krankenhaus ergreift im Winter strenge Hygienemaßnahmen.",
+      "level": "B2"
+    },
+    {
+      "en": "Actually, the bank grants credit only against solid collateral.",
+      "pl": "Bank udziela kredytu tylko pod solidne zabezpieczenie.",
+      "de": "Die Bank vergibt Kredite nur gegen solide Sicherheiten.",
+      "level": "B2"
+    },
+    {
+      "en": "The spokesperson contradicts the rumours in an official interview.",
+      "pl": "Rzecznik zaprzecza plotkom w oficjalnym wywiadzie.",
+      "de": "Der Sprecher widerspricht den Gerüchten in einem offiziellen Interview.",
+      "level": "B2"
+    },
+    {
+      "en": "Weight is decreasing slowly thanks to daily training.",
+      "pl": "Waga powoli spada dzięki codziennemu treningowi.",
+      "de": "Das Gewicht nimmt dank des täglichen Trainings langsam ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The team leader hands over the documents to the legal department.",
+      "pl": "Kierownik zespołu przekazuje dokumenty działowi prawnemu.",
+      "de": "Der Teamleiter übergibt die Unterlagen an die Rechtsabteilung.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (informal) see any risk in this financing model?",
+      "pl": "Czy widzisz jakiekolwiek ryzyko w tym modelu finansowania?",
+      "de": "Siehst du ein Risiko bei diesem Finanzierungsmodell?",
+      "level": "B2"
+    },
+    {
+      "en": "The weather station measures heavy rainfall in the south.",
+      "pl": "Stacja pogodowa mierzy silne opady deszczu na południu.",
+      "de": "Die Wetterstation misst starken Regen im Süden.",
+      "level": "B2"
+    },
+    {
+      "en": "The city council recommends expanding the tram network.",
+      "pl": "Rada miasta zaleca rozbudowę sieci tramwajowej.",
+      "de": "Der Stadtrat empfiehlt den Ausbau des Straßenbahnnetzes.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum breaks a visitor record this summer.",
+      "pl": "Muzeum bije tego lata rekord odwiedzających.",
+      "de": "Das Museum bricht in diesem Sommer einen Besucherrekord.",
+      "level": "B2"
+    },
+    {
+      "en": "The investor reads the annual report before the shareholders' meeting.",
+      "pl": "Inwestor czyta raport roczny przed walnym zgromadzeniem.",
+      "de": "Der Investor liest den Geschäftsbericht vor der Hauptversammlung.",
+      "level": "B2"
+    },
+    {
+      "en": "The judge sees a clear violation of the contract.",
+      "pl": "Sędzia widzi wyraźne naruszenie umowy.",
+      "de": "Der Richter sieht einen klaren Verstoß gegen den Vertrag.",
+      "level": "B2"
+    },
+    {
+      "en": "The energy supplier specifies the exact consumption on the bill.",
+      "pl": "Dostawca energii podaje dokładne zużycie na rachunku.",
+      "de": "Der Energieversorger gibt den genauen Verbrauch auf der Rechnung an.",
+      "level": "B2"
+    },
+    {
+      "en": "The author takes a critical look at modern media.",
+      "pl": "Autor przygląda się krytycznie współczesnym mediom.",
+      "de": "Der Autor wirft einen kritischen Blick auf moderne Medien.",
+      "level": "B2"
+    },
+    {
+      "en": "The manager assumes that the deadline remains unchanged.",
+      "pl": "Menedżer zakłada, że termin pozostaje bez zmian.",
+      "de": "Der Manager nimmt an, dass die Frist unverändert bleibt.",
+      "level": "B2"
+    },
+    {
+      "en": "The new rule takes effect at the beginning of next month.",
+      "pl": "Nowa zasada wchodzi w życie z początkiem przyszłego miesiąca.",
+      "de": "Die neue Regel tritt zu Beginn des nächsten Monats in Kraft.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor inspects the cash register and reads the daily receipts.",
+      "pl": "Audytor sprawdza kasę i odczytuje dzienne paragony.",
+      "de": "Der Prüfer kontrolliert die Kasse und liest die Tagesbelege ab.",
+      "level": "B2"
+    },
+    {
+      "en": "What happens if the customer does not pay on time?",
+      "pl": "Co się dzieje, jeśli klient nie płaci na czas?",
+      "de": "Was geschieht, wenn der Kunde nicht pünktlich zahlt?",
+      "level": "B2"
+    },
+    {
+      "en": "The advisor helps the founder draft a realistic business plan.",
+      "pl": "Doradca pomaga założycielowi stworzyć realistyczny biznesplan.",
+      "de": "Der Berater hilft dem Gründer beim Entwurf eines realistischen Geschäftsplans.",
+      "level": "B2"
+    },
+    {
+      "en": "The statutory auditor recommends an immediate adjustment of the provisions.",
+      "pl": "Biegły rewident zaleca natychmiastową korektę rezerw.",
+      "de": "Der Abschlussprüfer empfiehlt eine sofortige Anpassung der Rückstellungen.",
+      "level": "C1"
+    },
+    {
+      "en": "The group assumes full liability for its foreign subsidiary.",
+      "pl": "Grupa kapitałowa przejmuje pełną odpowiedzialność za swoją zagraniczną spółkę zależną.",
+      "de": "Der Konzern übernimmt die volle Haftung für seine ausländische Tochtergesellschaft.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry drafts a comprehensive strategy for digital administration.",
+      "pl": "Ministerstwo opracowuje kompleksową strategię dla administracji cyfrowej.",
+      "de": "Das Ministerium entwirft eine umfassende Strategie für die digitale Verwaltung.",
+      "level": "C1"
+    },
+    {
+      "en": "This accounting method contradicts the principle of prudence.",
+      "pl": "Ta metoda rachunkowości jest sprzeczna z zasadą ostrożności.",
+      "de": "Diese Bilanzierungsmethode widerspricht dem Vorsichtsprinzip.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulation applies equally to domestic and foreign credit institutions.",
+      "pl": "Rozporządzenie ma zastosowanie w równym stopniu do krajowych i zagranicznych instytucji kredytowych.",
+      "de": "Die Verordnung gilt gleichermaßen für inländische und ausländische Kreditinstitute.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulatory authority sees a need for action regarding liquidity reserves.",
+      "pl": "Organ nadzoru widzi potrzebę działania w odniesieniu do rezerw płynnościowych.",
+      "de": "Die Aufsichtsbehörde sieht Handlungsbedarf bei den Liquiditätsreserven.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial team speaks of a turning point in European industrial policy.",
+      "pl": "Redakcja mówi o punkcie zwrotnym w europejskiej polityce przemysłowej.",
+      "de": "Die Redaktion spricht von einem Wendepunkt in der europäischen Industriepolitik.",
+      "level": "C1"
+    },
+    {
+      "en": "The balance sheet states the intangible assets separately.",
+      "pl": "Bilans wykazuje wartości niematerialne oddzielnie.",
+      "de": "Die Bilanz gibt die immateriellen Vermögenswerte gesondert an.",
+      "level": "C1"
+    },
+    {
+      "en": "The opposition accuses the government of lacking transparency in budget planning.",
+      "pl": "Opozycja zarzuca rządowi brak przejrzystości w planowaniu budżetu.",
+      "de": "Die Opposition wirft der Regierung mangelnde Transparenz bei der Haushaltsplanung vor.",
+      "level": "C1"
+    },
+    {
+      "en": "The court breaks off the hearing after a procedural motion.",
+      "pl": "Sąd przerywa rozprawę po wniosku proceduralnym.",
+      "de": "Das Gericht bricht die Verhandlung nach einem Verfahrensantrag ab.",
+      "level": "C1"
+    },
+    {
+      "en": "The tax advisor derives a clear recommendation from the ruling.",
+      "pl": "Doradca podatkowy wywodzi z orzeczenia jasne zalecenie.",
+      "de": "Der Steuerberater entnimmt dem Urteil eine klare Empfehlung.",
+      "level": "C1"
+    },
+    {
+      "en": "The reform provides for a gradual increase in the retirement age.",
+      "pl": "Reforma przewiduje stopniowe podwyższenie wieku emerytalnego.",
+      "de": "Die Reform sieht eine schrittweise Anhebung des Rentenalters vor.",
+      "level": "C1"
+    },
+    {
+      "en": "The analyst measures the credit risk using historical default rates.",
+      "pl": "Analityk mierzy ryzyko kredytowe za pomocą historycznych wskaźników niewypłacalności.",
+      "de": "Der Analyst misst das Kreditrisiko anhand historischer Ausfallraten.",
+      "level": "C1"
+    },
+    {
+      "en": "The university participates in a European research consortium.",
+      "pl": "Uniwersytet uczestniczy w europejskim konsorcjum badawczym.",
+      "de": "Die Universität nimmt an einem europäischen Forschungskonsortium teil.",
+      "level": "C1"
+    },
+    {
+      "en": "The committee discusses the draft directive behind closed doors.",
+      "pl": "Komisja omawia projekt dyrektywy za zamkniętymi drzwiami.",
+      "de": "Der Ausschuss bespricht den Richtlinienentwurf hinter verschlossenen Türen.",
+      "level": "C1"
+    },
+    {
+      "en": "The restructuring hits the regional supply chain particularly hard.",
+      "pl": "Restrukturyzacja szczególnie mocno dotyka regionalny łańcuch dostaw.",
+      "de": "Die Umstrukturierung trifft die regionale Lieferkette besonders hart.",
+      "level": "C1"
+    },
+    {
+      "en": "The bank cancels the credit line without prior notice.",
+      "pl": "Bank cofa linię kredytową bez uprzedniego wypowiedzenia.",
+      "de": "Die Bank bricht die Kreditlinie ohne vorherige Ankündigung ab.",
+      "level": "C1"
+    },
+    {
+      "en": "The expert reads the clinical data from the long-term study.",
+      "pl": "Ekspert odczytuje dane kliniczne z badania długoterminowego.",
+      "de": "Der Experte liest die klinischen Daten aus der Langzeitstudie ab.",
+      "level": "C1"
+    },
+    {
+      "en": "The company accepts the conditions of the antitrust authority.",
+      "pl": "Spółka przyjmuje warunki urzędu antymonopolowego.",
+      "de": "Das Unternehmen nimmt die Auflagen der Wettbewerbsbehörde an.",
+      "level": "C1"
+    },
+    {
+      "en": "Nothing happens in this merger without the approval of the supervisory board.",
+      "pl": "W tej fuzji nic nie dzieje się bez zgody rady nadzorczej.",
+      "de": "Bei dieser Fusion geschieht nichts ohne die Zustimmung des Aufsichtsrats.",
+      "level": "C1"
+    },
+    {
+      "en": "The Supreme Court rejects the appeal due to a lack of legal standing.",
+      "pl": "Sąd Najwyższy odrzuca rewizję z powodu braku legitymacji procesowej.",
+      "de": "Der Bundesgerichtshof verwirft die Revision mangels Klagebefugnis.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee takes a critical view of the recurring valuation adjustments.",
+      "pl": "Komitet audytu patrzy krytycznie na powtarzające się korekty wyceny.",
+      "de": "Der Prüfungsausschuss wirft einen kritischen Blick auf die wiederkehrenden Wertberichtigungen.",
+      "level": "C2"
+    },
+    {
+      "en": "The consolidated financial statement fully complies with international accounting standards.",
+      "pl": "Skonsolidowane sprawozdanie finansowe w pełni odpowiada międzynarodowym standardom rachunkowości.",
+      "de": "Der Konzernabschluss entspricht vollumfänglich den internationalen Rechnungslegungsstandards.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher contradicts the deterministic thesis with a nuanced counterargument.",
+      "pl": "Filozof przeciwstawia się deterministycznej tezie zniuansowanym kontrargumentem.",
+      "de": "Der Philosoph widerspricht der deterministischen These mit einem differenzierten Gegenargument.",
+      "level": "C2"
+    },
+    {
+      "en": "The regulator imposes a strict ceiling and measures systemic risk quarterly.",
+      "pl": "Organ nadzoru narzuca ścisły limit i kwartalnie mierzy ryzyko systemowe.",
+      "de": "Die Aufsicht setzt eine strikte Obergrenze und misst das systemische Risiko quartalsweise.",
+      "level": "C2"
+    },
+    {
+      "en": "The diplomat sees little room for compromise in the stalled negotiations.",
+      "pl": "Dyplomata widzi niewielkie pole do kompromisu w zablokowanych negocjacjach.",
+      "de": "Der Diplomat sieht kaum Spielraum für einen Kompromiss in den festgefahrenen Verhandlungen.",
+      "level": "C2"
+    },
+    {
+      "en": "The statutory provision enters into force retroactively as of the balance sheet date.",
+      "pl": "Przepis ustawowy wchodzi w życie z mocą wsteczną na dzień bilansowy.",
+      "de": "Die gesetzliche Vorschrift tritt rückwirkend zum Bilanzstichtag in Kraft.",
+      "level": "C2"
+    },
+    {
+      "en": "The historian reads the medieval charter in the original Latin wording.",
+      "pl": "Historyk czyta średniowieczny dokument w oryginalnym brzmieniu łacińskim.",
+      "de": "Der Historiker liest die mittelalterliche Urkunde im lateinischen Originalwortlaut.",
+      "level": "C2"
+    },
+    {
+      "en": "The executive board undertakes extensive structural reforms to restore profitability.",
+      "pl": "Zarząd podejmuje szeroko zakrojone reformy strukturalne w celu przywrócenia rentowności.",
+      "de": "Der Vorstand unternimmt weitreichende Strukturreformen zur Wiederherstellung der Profitabilität.",
+      "level": "C2"
+    },
+    {
+      "en": "The supervisory board recommends a conservative dividend policy in light of geopolitical uncertainty.",
+      "pl": "Rada nadzorcza zaleca ostrożną politykę dywidendową w świetle niepewności geopolitycznej.",
+      "de": "Der Aufsichtsrat empfiehlt angesichts geopolitischer Unsicherheiten eine konservative Dividendenpolitik.",
+      "level": "C2"
+    }
+  ]
+}

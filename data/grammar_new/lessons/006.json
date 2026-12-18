@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "006",
+    "code": "006",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Stem-changing verbs in the present: a → ä",
+      "pl": "Czasowniki z przegłosem w czasie teraźniejszym: a → ä"
+    },
+    "subtitle": "Stammwechsel a → ä (fahren, halten, tragen)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, most present-tense verbs follow a predictable pattern: take the infinitive stem and add <em>-e, -st, -t, -en, -t, -en</em>. However, a core group of high-frequency <strong>strong verbs</strong> with the stem vowel <strong>a</strong> undergoes a vowel shift called an <strong>umlaut</strong> (<em>Stammwechsel</em>). Instead of keeping <strong>a</strong>, the vowel fronts to <strong>ä</strong> in two specific persons: <strong>du</strong> and <strong>er / sie / es</strong> (including every singular noun subject). Because this shift affects everyday verbs like <em>fahren</em>, <em>schlafen</em>, <em>halten</em>, <em>tragen</em>, and <em>lassen</em>—as well as formal compound verbs such as <em>enthalten</em>, <em>vorschlagen</em>, and <em>beitragen</em>—you will encounter it in virtually every conversation, news article, and financial report.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> In strong verbs with the pattern <strong>a → ä</strong>, the stem vowel changes to <strong>ä</strong> only in the <strong>2nd person singular (du)</strong> and <strong>3rd person singular (er / sie / es / singular noun)</strong>. All plural forms (<em>wir, ihr, sie, Sie</em>) and the 1st person singular (<em>ich</em>) keep the original <strong>a</strong>.</div>",
+        "<h3>1. Why only du and er/sie/es change</h3><p>Learners often wonder why German changes the vowel in <em>du fährst</em> and <em>er fährt</em> while leaving <em>ich fahre</em> and <em>ihr fahrt</em> untouched. Historically, the endings for <em>du</em> and <em>er/sie/es</em> contained an <em>-i-</em> sound that pulled the preceding <strong>a</strong> forward toward <strong>ä</strong>. Over centuries that sound vanished, leaving the umlaut as a permanent marker of those two singular forms. Unlike English, which never shifts vowels in the present tense, or Polish, which alters stems across several persons (<em>jadę, jedziesz</em>), German restricts this change strictly to <strong>du</strong> and <strong>er/sie/es</strong>.</p><ul><li><em>ich fahr<strong>e</strong> / wir fahr<strong>en</strong> / ihr fahr<strong>t</strong> / sie fahr<strong>en</strong></em> (stem stays <strong>a</strong>)</li><li><em>du f<strong>ä</strong>hrst / er f<strong>ä</strong>hrt / der Zug f<strong>ä</strong>hrt</em> (stem shifts to <strong>ä</strong>)</li><li><em>du tr<strong>ä</strong>gst / sie tr<strong>ä</strong>gt / das Team tr<strong>ä</strong>gt die Kosten</em> (stem shifts to <strong>ä</strong>)</li></ul>",
+        "<table><thead><tr><th>Pronoun</th><th>fahren (to drive/go)</th><th>halten (to hold/stop)</th><th>tragen (to carry/wear)</th><th>lassen (to let/leave)</th></tr></thead><tbody><tr><td>ich</td><td class='de'>fahre</td><td class='de'>halte</td><td class='de'>trage</td><td class='de'>lasse</td></tr><tr><td>du</td><td class='de'><strong>fährst</strong></td><td class='de'><strong>hältst</strong></td><td class='de'><strong>trägst</strong></td><td class='de'><strong>lässt</strong></td></tr><tr><td>er / sie / es</td><td class='de'><strong>fährt</strong></td><td class='de'><strong>hält</strong></td><td class='de'><strong>trägt</strong></td><td class='de'><strong>lässt</strong></td></tr><tr><td>wir</td><td class='de'>fahren</td><td class='de'>halten</td><td class='de'>tragen</td><td class='de'>lassen</td></tr><tr><td>ihr</td><td class='de'>fahrt</td><td class='de'>haltet</td><td class='de'>tragt</td><td class='de'>lasst</td></tr><tr><td>sie / Sie</td><td class='de'>fahren</td><td class='de'>halten</td><td class='de'>tragen</td><td class='de'>lassen</td></tr></tbody></table>",
+        "<h3>2. Special ending rules on -t, -d, and -s stems</h3><p>Regular verbs ending in <strong>-t</strong> or <strong>-d</strong> insert an extra <strong>-e-</strong> before <em>-st</em> and <em>-t</em> (<em>er arbeitet</em>). Strong verbs with <strong>a → ä</strong> drop this extra <strong>-e-</strong> in the 3rd person singular: <em>halten</em> becomes <em>er <strong>hält</strong></em> (not <em>hältet</em>), <em>raten</em> becomes <em>sie <strong>rät</strong></em>, and <em>braten</em> becomes <em>er <strong>brät</strong></em>. Similarly, <em>laden</em> (to load / invite) contracts to <em>du <strong>lädst</strong></em> and <em>er <strong>lädt</strong></em>.</p><p>When the stem already ends in <strong>-s</strong>, <strong>-ß</strong>, or <strong>-z</strong>—as in <em>lassen</em> or <em>wachsen</em>—the <em>du</em> ending merges with the stem consonant so you add only <strong>-t</strong> instead of <strong>-st</strong>. Consequently, <em>du</em> and <em>er/sie/es</em> look identical: <em>du <strong>lässt</strong> / er <strong>lässt</strong></em> and <em>du <strong>wächst</strong> / es <strong>wächst</strong></em>.</p>",
+        "<table><thead><tr><th>Infinitive</th><th>Meaning</th><th>3rd Sg. (er/sie/es)</th><th>Pattern</th><th>Example</th></tr></thead><tbody><tr><td class='de'>fahren</td><td>to drive / travel</td><td class='de'><strong>fährt</strong></td><td>Strong (a → ä)</td><td class='de'>Der Bus <strong>fährt</strong> pünktlich.</td></tr><tr><td class='de'>halten</td><td>to hold / keep / stop</td><td class='de'><strong>hält</strong></td><td>Strong (a → ä, no -et)</td><td class='de'>Sie <strong>hält</strong> die Frist ein.</td></tr><tr><td class='de'>lassen</td><td>to let / allow</td><td class='de'><strong>lässt</strong></td><td>Strong (a → ä)</td><td class='de'>Das Gesetz <strong>lässt</strong> Ausnahmen zu.</td></tr><tr><td class='de'>fragen</td><td>to ask</td><td class='de'>fragt</td><td>Regular (stays a)</td><td class='de'>Der Prüfer fragt nach dem Beleg.</td></tr><tr><td class='de'>planen / zahlen</td><td>to plan / to pay</td><td class='de'>plant / zahlt</td><td>Regular (stays a)</td><td class='de'>Die Firma zahlt den Betrag.</td></tr></tbody></table>",
+        "<h3>3. Compound verbs and deceptive lookalikes</h3><p>Whenever a strong verb takes a separable or inseparable prefix, it preserves its <strong>a → ä</strong> stem change in <em>du</em> and <em>er/sie/es</em>. This rule is crucial in B2–C2 professional and financial German, where compound verbs dominate formal prose: <em>erhalten</em> (to receive) becomes <em>erhält</em>, <em>enthalten</em> (to contain) becomes <em>enthält</em>, <em>vorschlagen</em> (to propose) becomes <em>schlägt vor</em>, and <em>beitragen</em> (to contribute) becomes <em>trägt bei</em>.</p><ul><li><em>Die Bilanz <strong>enthält</strong> alle Rückstellungen.</em> (from <em>enthalten</em> → <em>a → ä</em>)</li><li><em>Der Vorstand <strong>schlägt</strong> eine Reform <strong>vor</strong>.</em> (separable prefix <em>vor-</em> moves to the end, stem shifts to <em>schlägt</em>)</li><li><em>Die Abteilung <strong>lädt</strong> den Bericht <strong>hoch</strong>.</em> (from <em>hochladen</em> → <em>lädt ... hoch</em>)</li></ul><p>However, watch out for verbs derived from nouns rather than directly from a strong verb. For example, <em>beantragen</em> (to apply for) comes from <em>der Antrag</em>, so it is completely regular: <em>Sie <strong>beantragt</strong> einen Kredit</em> (never <em>beanträgt</em>). Likewise, <em>schaffen</em> is always regular in the present tense (<em>er <strong>schafft</strong></em>).</p>",
+        "<div class='box warn'><strong>Common mistakes: over-applying the umlaut or adding extra -e-</strong><p>✗ Ich <strong>fähre</strong> nach Berlin. / Ihr <strong>fährt</strong> zu schnell. / Er <strong>frägt</strong> den Chef. / Sie <strong>hältet</strong> die Rede.</p><p>✓ Ich <strong>fahre</strong> nach Berlin. / Ihr <strong>fahrt</strong> zu schnell. / Er <strong>fragt</strong> den Chef. / Sie <strong>hält</strong> die Rede.</p><p>Never put an umlaut on <em>ich</em> or <em>ihr</em>, keep regular verbs like <em>fragen</em> and <em>zahlen</em> with <em>a</em>, and omit the extra <em>-e-</em> in <em>hält, rät, lädt</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the two-question check</strong><p>Before conjugating a present-tense verb with <strong>a</strong>, ask two questions: (1) Is the subject <em>du</em> or a single third-person entity (<em>er/sie/es</em> or a singular noun)? (2) Is the base verb one of the core strong <em>a → ä</em> verbs (such as <em>fahren, halten, tragen, lassen, fallen, schlafen, wachsen, raten, laden, schlagen, fangen</em>)? Only when both answers are yes does <strong>a</strong> change to <strong>ä</strong>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Only du &amp; er/sie/es</strong><p><em>du fährst, er fährt</em> — never <em>ich</em> or <em>ihr</em>.</p></div><div class='tile'><strong>No -et on -t/-d stems</strong><p><em>hält, rät, brät, lädt</em> (never <em>hältet</em>).</p></div><div class='tile'><strong>Prefixes keep ä</strong><p><em>erhält, enthält, schlägt vor, lädt ein</em>.</p></div><div class='tile'><strong>Regular verbs stay a</strong><p><em>fragt, macht, plant, zahlt, beantragt</em>.</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim większość czasowników w czasie teraźniejszym odmienia się według przewidywalnego schematu: do tematu bezokolicznika dodajemy końcówki <em>-e, -st, -t, -en, -t, -en</em>. Jednak ważna grupa częstych <strong>czasowników mocnych</strong> z samogłoską tematyczną <strong>a</strong> przechodzi w czasie teraźniejszym wymianę samogłoski zwaną <strong>przegłosem</strong> (<em>Stammwechsel</em>). Zamiast <strong>a</strong> pojawia się <strong>ä</strong> w dwóch osobach: <strong>du</strong> oraz <strong>er / sie / es</strong> (w tym przy każdym rzeczowniku w liczbie pojedynczej). Ponieważ zmiana ta dotyczy codziennych czasowników takich jak <em>fahren</em>, <em>schlafen</em>, <em>halten</em>, <em>tragen</em> i <em>lassen</em>—a także formalnych czasowników złożonych jak <em>enthalten</em>, <em>vorschlagen</em> i <em>beitragen</em>—spotkasz ją niemal w każdej rozmowie, artykule prasowym i raporcie finansowym.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> W czasownikach mocnych ze zmianą <strong>a → ä</strong> samogłoska tematyczna zmienia się na <strong>ä</strong> wyłącznie w <strong>2. osobie l. poj. (du)</strong> oraz <strong>3. osobie l. poj. (er / sie / es / rzeczownik w l. poj.)</strong>. Cała liczba mnoga (<em>wir, ihr, sie, Sie</em>) oraz 1. osoba l. poj. (<em>ich</em>) zachowują pierwotne <strong>a</strong>.</div>",
+        "<h3>1. Dlaczego zmieniają się tylko du oraz er/sie/es</h3><p>Uczący się często pytają, dlaczego niemiecki zmienia samogłoskę w formach <em>du fährst</em> i <em>er fährt</em>, pozostawiając <em>ich fahre</em> oraz <em>ihr fahrt</em> bez zmian. Historycznie końcówki dla <em>du</em> i <em>er/sie/es</em> zawierały dźwięk <em>-i-</em>, który przesuwał poprzedzające <strong>a</strong> do przodu w stronę <strong>ä</strong>. Z biegiem wieków końcówka ta zanikła, ale przegłos pozostał stałym wyróżnikiem tych dwóch form. W przeciwieństwie do angielskiego, który nie zmienia samogłosek w czasie teraźniejszym, i polskiego, który zmienia temat w wielu osobach (<em>jadę, jedziesz</em>), niemiecki ogranicza tę zmianę wyłącznie do <strong>du</strong> i <strong>er/sie/es</strong>.</p><ul><li><em>ich fahr<strong>e</strong> / wir fahr<strong>en</strong> / ihr fahr<strong>t</strong> / sie fahr<strong>en</strong></em> (temat zachowuje <strong>a</strong>)</li><li><em>du f<strong>ä</strong>hrst / er f<strong>ä</strong>hrt / der Zug f<strong>ä</strong>hrt</em> (temat przechodzi w <strong>ä</strong>)</li><li><em>du tr<strong>ä</strong>gst / sie tr<strong>ä</strong>gt / das Team tr<strong>ä</strong>gt die Kosten</em> (temat przechodzi w <strong>ä</strong>)</li></ul>",
+        "<table><thead><tr><th>Zaimek</th><th>fahren (jechać)</th><th>halten (trzymać/stawać)</th><th>tragen (nosić)</th><th>lassen (pozwalać/zostawiać)</th></tr></thead><tbody><tr><td>ich</td><td class='de'>fahre</td><td class='de'>halte</td><td class='de'>trage</td><td class='de'>lasse</td></tr><tr><td>du</td><td class='de'><strong>fährst</strong></td><td class='de'><strong>hältst</strong></td><td class='de'><strong>trägst</strong></td><td class='de'><strong>lässt</strong></td></tr><tr><td>er / sie / es</td><td class='de'><strong>fährt</strong></td><td class='de'><strong>hält</strong></td><td class='de'><strong>trägt</strong></td><td class='de'><strong>lässt</strong></td></tr><tr><td>wir</td><td class='de'>fahren</td><td class='de'>halten</td><td class='de'>tragen</td><td class='de'>lassen</td></tr><tr><td>ihr</td><td class='de'>fahrt</td><td class='de'>haltet</td><td class='de'>tragt</td><td class='de'>lasst</td></tr><tr><td>sie / Sie</td><td class='de'>fahren</td><td class='de'>halten</td><td class='de'>tragen</td><td class='de'>lassen</td></tr></tbody></table>",
+        "<h3>2. Szczególne końcówki przy tematach na -t, -d i -s</h3><p>Czasowniki regularne zakończone na <strong>-t</strong> lub <strong>-d</strong> wstawiają dodatkowe <strong>-e-</strong> przed końcówkami <em>-st</em> i <em>-t</em> (<em>er arbeit<strong>et</strong></em>). Czasowniki mocne ze zmianą <strong>a → ä</strong> opuszczają to dodatkowe <strong>-e-</strong> w 3. osobie liczby pojedynczej: <em>halten</em> daje <em>er <strong>hält</strong></em> (nie <em>hältet</em>), <em>raten</em> daje <em>sie <strong>rät</strong></em>, a <em>braten</em> daje <em>er <strong>brät</strong></em>. Podobnie <em>laden</em> (ładować / zapraszać) skraca się do <em>du <strong>lädst</strong></em> i <em>er <strong>lädt</strong></em>.</p><p>Gdy temat kończy się już na <strong>-s</strong>, <strong>-ß</strong> lub <strong>-z</strong>—jak w <em>lassen</em> czy <em>wachsen</em>—końcówka dla <em>du</em> zlewa się ze spółgłoską tematu, więc dodajemy tylko <strong>-t</strong> zamiast <strong>-st</strong>. W efekcie formy dla <em>du</em> i <em>er/sie/es</em> wyglądają identycznie: <em>du <strong>lässt</strong> / er <strong>lässt</strong></em> oraz <em>du <strong>wächst</strong> / es <strong>wächst</strong></em>.</p>",
+        "<table><thead><tr><th>Bezokolicznik</th><th>Znaczenie</th><th>3. os. l. poj. (er/sie/es)</th><th>Wzór</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>fahren</td><td>jechać / prowadzić</td><td class='de'><strong>fährt</strong></td><td>Mocny (a → ä)</td><td class='de'>Der Bus <strong>fährt</strong> pünktlich.</td></tr><tr><td class='de'>halten</td><td>trzymać / zatrzymywać się</td><td class='de'><strong>hält</strong></td><td>Mocny (a → ä, bez -et)</td><td class='de'>Sie <strong>hält</strong> die Frist ein.</td></tr><tr><td class='de'>lassen</td><td>pozwalać / zostawiać</td><td class='de'><strong>lässt</strong></td><td>Mocny (a → ä)</td><td class='de'>Das Gesetz <strong>lässt</strong> Ausnahmen zu.</td></tr><tr><td class='de'>fragen</td><td>pytać</td><td class='de'>fragt</td><td>Regularny (zostaje a)</td><td class='de'>Der Prüfer fragt nach dem Beleg.</td></tr><tr><td class='de'>planen / zahlen</td><td>planować / płacić</td><td class='de'>plant / zahlt</td><td>Regularny (zostaje a)</td><td class='de'>Die Firma zahlt den Betrag.</td></tr></tbody></table>",
+        "<h3>3. Czasowniki złożone i mylące słowa podobne</h3><p>Gdy czasownik mocny otrzymuje przedrostek rozdzielny lub nierozdzielny, zachowuje zmianę <strong>a → ä</strong> w osobach <em>du</em> i <em>er/sie/es</em>. Zasada ta jest kluczowa na poziomach B2–C2 w języku biznesowym i finansowym, gdzie dominują czasowniki złożone: <em>erhalten</em> (otrzymać) daje <em>erhält</em>, <em>enthalten</em> (zawierać) daje <em>enthält</em>, <em>vorschlagen</em> (proponować) daje <em>schlägt vor</em>, a <em>beitragen</em> (przyczyniać się) daje <em>trägt bei</em>.</p><ul><li><em>Die Bilanz <strong>enthält</strong> alle Rückstellungen.</em> (od <em>enthalten</em> → <em>a → ä</em>)</li><li><em>Der Vorstand <strong>schlägt</strong> eine Reform <strong>vor</strong>.</em> (przedrostek rozdzielny <em>vor-</em> idzie na koniec, temat zmienia się na <em>schlägt</em>)</li><li><em>Die Abteilung <strong>lädt</strong> den Bericht <strong>hoch</strong>.</em> (od <em>hochladen</em> → <em>lädt ... hoch</em>)</li></ul><p>Uważaj jednak na czasowniki utworzone od rzeczowników, a nie bezpośrednio od czasownika mocnego. Przykładowo <em>beantragen</em> (wnioskować o) pochodzi od rzeczownika <em>der Antrag</em>, więc jest całkowicie regularny: <em>Sie <strong>beantragt</strong> einen Kredit</em> (nigdy <em>beanträgt</em>). Również <em>schaffen</em> w czasie teraźniejszym jest zawsze regularny (<em>er <strong>schafft</strong></em>).</p>",
+        "<div class='box warn'><strong>Częste błędy: nadużywanie przegłosu lub dodawanie -e-</strong><p>✗ Ich <strong>fähre</strong> nach Berlin. / Ihr <strong>fährt</strong> zu schnell. / Er <strong>frägt</strong> den Chef. / Sie <strong>hältet</strong> die Rede.</p><p>✓ Ich <strong>fahre</strong> nach Berlin. / Ihr <strong>fahrt</strong> zu schnell. / Er <strong>fragt</strong> den Chef. / Sie <strong>hält</strong> die Rede.</p><p>Nigdy nie dodawaj przegłosu w <em>ich</em> i <em>ihr</em>, zachowaj <em>a</em> w czasownikach regularnych jak <em>fragen</em> i <em>zahlen</em> oraz opuść dodatkowe <em>-e-</em> w <em>hält, rät, lädt</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test dwóch pytań</strong><p>Zanim odmienisz czasownik z <strong>a</strong> w czasie teraźniejszym, zadaj dwa pytania: (1) Czy podmiotem jest <em>du</em> lub pojedyncza osoba trzecia (<em>er/sie/es</em> albo rzeczownik w l. poj.)? (2) Czy rdzeń należy do grupy czasowników mocnych <em>a → ä</em> (jak <em>fahren, halten, tragen, lassen, fallen, schlafen, wachsen, raten, laden, schlagen, fangen</em>)? Tylko gdy obie odpowiedzi brzmią tak, <strong>a</strong> przechodzi w <strong>ä</strong>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Tylko du i er/sie/es</strong><p><em>du fährst, er fährt</em> — nigdy <em>ich</em> ani <em>ihr</em>.</p></div><div class='tile'><strong>Bez -et po -t/-d</strong><p><em>hält, rät, brät, lädt</em> (nigdy <em>hältet</em>).</p></div><div class='tile'><strong>Przedrostki zachowują ä</strong><p><em>erhält, enthält, schlägt vor, lädt ein</em>.</p></div><div class='tile'><strong>Regularne zostają z a</strong><p><em>fragt, macht, plant, zahlt, beantragt</em>.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Er **fährt** mit dem Bus zur Arbeit.",
+      "en": "He goes to work by bus.",
+      "pl": "On jedzie do pracy autobusem.",
+      "level": "A1"
+    },
+    {
+      "de": "Das Kind **schläft** schon.",
+      "en": "The child is already sleeping.",
+      "pl": "Dziecko już śpi.",
+      "level": "A1"
+    },
+    {
+      "de": "**Trägst** du heute eine Brille?",
+      "en": "Are you (informal) wearing glasses today?",
+      "pl": "Czy ty nosisz dziś okulary?",
+      "level": "A1"
+    },
+    {
+      "de": "Der Zug **hält** am Hauptbahnhof.",
+      "en": "The train stops at the main station.",
+      "pl": "Pociąg zatrzymuje się na dworcu głównym.",
+      "level": "A2"
+    },
+    {
+      "de": "Sie **wäscht** die Äpfel vor dem Essen.",
+      "en": "She washes the apples before eating.",
+      "pl": "Ona myje jabłka przed jedzeniem.",
+      "level": "A2"
+    },
+    {
+      "de": "Mein Bruder **lädt** mich zum Abendessen ein.",
+      "en": "My brother invites me to dinner.",
+      "pl": "Mój brat zaprasza mnie na kolację.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Firma **wächst** in diesem Jahr sehr schnell.",
+      "en": "The company is growing very fast this year.",
+      "pl": "Firma rośnie w tym roku bardzo szybko.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Arzt **rät** dem Patienten zu mehr Bewegung.",
+      "en": "The doctor advises the patient to exercise more.",
+      "pl": "Lekarz zaleca pacjentowi więcej ruchu.",
+      "level": "B1"
+    },
+    {
+      "de": "Das Paket **enthält** alle wichtigen Unterlagen.",
+      "en": "The parcel contains all the important documents.",
+      "pl": "Paczka zawiera wszystkie ważne dokumenty.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Kunde **erhält** eine Bestätigung per E-Mail.",
+      "en": "The customer receives a confirmation by email.",
+      "pl": "Klient otrzymuje potwierdzenie e-mailem.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Abteilungsleiter **schlägt** einen realistischen Zeitplan vor.",
+      "en": "The department head proposes a realistic schedule.",
+      "pl": "Kierownik działu proponuje realistyczny harmonogram.",
+      "level": "B2"
+    },
+    {
+      "de": "Die neue Software **lässt** keine manuellen Änderungen zu.",
+      "en": "The new software does not allow any manual changes.",
+      "pl": "Nowe oprogramowanie nie dopuszcza żadnych ręcznych zmian.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Universität **trägt** aktiv zur regionalen Forschung bei.",
+      "en": "The university actively contributes to regional research.",
+      "pl": "Uniwersytet aktywnie przyczynia się do badań regionalnych.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Bank **hält** an ihrem strengen Sparkurs fest.",
+      "en": "The bank sticks to its strict austerity course.",
+      "pl": "Bank trzyma się swojego surowego kursu oszczędnościowego.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Prüfungsbericht **verlässt** die Kanzlei noch vor Fristablauf.",
+      "en": "The audit report leaves the firm before the deadline expires.",
+      "pl": "Raport z badania opuszcza kancelarię jeszcze przed upływem terminu.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Ministerium **fängt** steigende Energiekosten durch gezielte Zuschüsse auf.",
+      "en": "The ministry cushions rising energy costs through targeted subsidies.",
+      "pl": "Ministerstwo łagodzi rosnące koszty energii za pomocą celowych dotacji.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Tochtergesellschaft **überträgt** ihre Anteile an den Mutterkonzern.",
+      "en": "The subsidiary transfers its shares to the parent group.",
+      "pl": "Spółka zależna przenosi swoje udziały na grupę macierzystą.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Jahresabschluss **trägt** den gestiegenen Kreditausfallrisiken angemessen Rechnung.",
+      "en": "The annual financial statements duly take account of the increased credit default risks.",
+      "pl": "Roczne sprawozdanie finansowe należycie uwzględnia zwiększone ryzyko niewypłacalności kredytowej.",
+      "level": "C2"
+    },
+    {
+      "de": "Das Verfassungsgericht **hält** die Übergangsregelung für verfassungswidrig.",
+      "en": "The constitutional court considers the transitional provision unconstitutional.",
+      "pl": "Sąd konstytucyjny uznaje przepis przejściowy za niezgodny z konstytucją.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Abschlussprüfer **rät** dem Aufsichtsrat von einer vorzeitigen Ausschüttung ab.",
+      "en": "The statutory auditor advises the supervisory board against an early distribution.",
+      "pl": "Biegły rewident odradza radzie nadzorczej przedwczesną wypłatę dywidendy.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "She drives to Munich tomorrow.",
+      "pl": "Ona jedzie jutro do Monachium.",
+      "de": "Sie fährt morgen nach München.",
+      "level": "A2"
+    },
+    {
+      "en": "He sleeps eight hours every night.",
+      "pl": "On śpi osiem godzin każdej nocy.",
+      "de": "Er schläft jede Nacht acht Stunden.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal) carry the heavy bag alone?",
+      "pl": "Czy ty niesiesz ciężką torbę sam?",
+      "de": "Trägst du die schwere Tasche allein?",
+      "level": "A2"
+    },
+    {
+      "en": "The bus stops directly in front of the school.",
+      "pl": "Autobus zatrzymuje się bezpośrednio przed szkołą.",
+      "de": "Der Bus hält direkt vor der Schule.",
+      "level": "A2"
+    },
+    {
+      "en": "He leaves his umbrella in the hall.",
+      "pl": "On zostawia swój parasol w przedpokoju.",
+      "de": "Er lässt seinen Regenschirm im Flur.",
+      "level": "A2"
+    },
+    {
+      "en": "The snow falls quietly onto the street.",
+      "pl": "Śnieg spada cicho na ulicę.",
+      "de": "Der Schnee fällt leise auf die Straße.",
+      "level": "A2"
+    },
+    {
+      "en": "Are you (informal) inviting your neighbours on Sunday?",
+      "pl": "Czy ty zapraszasz w niedzielę swoich sąsiadów?",
+      "de": "Lädst du am Sonntag deine Nachbarn ein?",
+      "level": "A2"
+    },
+    {
+      "en": "He washes his car every Saturday.",
+      "pl": "On myje swój samochód w każdą sobotę.",
+      "de": "Er wäscht sein Auto jeden Samstag.",
+      "level": "A2"
+    },
+    {
+      "en": "The small tree grows quickly in the garden.",
+      "pl": "Małe drzewo szybko rośnie w ogrodzie.",
+      "de": "Der kleine Baum wächst schnell im Garten.",
+      "level": "A2"
+    },
+    {
+      "en": "She wears a warm jacket in autumn.",
+      "pl": "Ona nosi jesienią ciepłą kurtkę.",
+      "de": "Sie trägt im Herbst eine warme Jacke.",
+      "level": "A2"
+    },
+    {
+      "en": "The train departs from platform four at nine o'clock.",
+      "pl": "Pociąg odjeżdża z peronu czwartego o dziewiątej.",
+      "de": "Der Zug fährt um neun Uhr von Gleis vier ab.",
+      "level": "B1"
+    },
+    {
+      "en": "She receives an important message from the office.",
+      "pl": "Ona otrzymuje ważną wiadomość z biura.",
+      "de": "Sie erhält eine wichtige Nachricht vom Büro.",
+      "level": "B1"
+    },
+    {
+      "en": "He recommends a good restaurant near the station.",
+      "pl": "On poleca dobrą restaurację w pobliżu dworca.",
+      "de": "Er rät zu einem guten Restaurant in Bahnhofsnähe.",
+      "level": "B1"
+    },
+    {
+      "en": "The colleague proposes a short break after the meeting.",
+      "pl": "Kolega proponuje krótką przerwę po spotkaniu.",
+      "de": "Der Kollege schlägt eine kurze Pause nach dem Treffen vor.",
+      "level": "B1"
+    },
+    {
+      "en": "The course starts at half past eight on Monday.",
+      "pl": "Kurs zaczyna się w poniedziałek o wpół do dziewiątej.",
+      "de": "Der Kurs fängt am Montag um halb neun an.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) leave the window open at night?",
+      "pl": "Czy ty zostawiasz okno otwarte w nocy?",
+      "de": "Lässt du das Fenster nachts offen?",
+      "level": "B1"
+    },
+    {
+      "en": "The new jacket suits her very well.",
+      "pl": "Nowa kurtka bardzo jej się podoba.",
+      "de": "Die neue Jacke gefällt ihr sehr gut.",
+      "level": "B1"
+    },
+    {
+      "en": "He uploads the current photos onto the server.",
+      "pl": "On przesyła aktualne zdjęcia na serwer.",
+      "de": "Er lädt die aktuellen Fotos auf den Server hoch.",
+      "level": "B1"
+    },
+    {
+      "en": "The patient falls asleep quickly after the walk.",
+      "pl": "Pacjent szybko zasypia po spacerze.",
+      "de": "Der Patient schläft nach dem Spaziergang schnell ein.",
+      "level": "B1"
+    },
+    {
+      "en": "She keeps the old receipt in a folder.",
+      "pl": "Ona zachowuje stary paragon w segregatorze.",
+      "de": "Sie behält den alten Beleg in einem Ordner.",
+      "level": "B1"
+    },
+    {
+      "en": "The team sticks to the agreed deadline.",
+      "pl": "Zespół dotrzymuje uzgodnionego terminu.",
+      "de": "Das Team hält den vereinbarten Termin ein.",
+      "level": "B1"
+    },
+    {
+      "en": "He wears a dark suit to the job interview.",
+      "pl": "On zakłada ciemny garnitur na rozmowę kwalifikacyjną.",
+      "de": "Er trägt einen dunklen Anzug zum Vorstellungsgespräch.",
+      "level": "B1"
+    },
+    {
+      "en": "The lecture is cancelled today because of illness.",
+      "pl": "Wykład odpada dziś z powodu choroby.",
+      "de": "Die Vorlesung fällt heute wegen Krankheit aus.",
+      "level": "B1"
+    },
+    {
+      "en": "She downloads the travel itinerary from the portal.",
+      "pl": "Ona pobiera plan podróży z portalu.",
+      "de": "Sie lädt den Reiseplan vom Portal herunter.",
+      "level": "B1"
+    },
+    {
+      "en": "The contract contains clear rules on vacation days.",
+      "pl": "Umowa zawiera jasne zasady dotyczące dni urlopu.",
+      "de": "Der Vertrag enthält klare Regeln zu den Urlaubstagen.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) drive through the city centre in the morning?",
+      "pl": "Czy ty jedziesz rano przez centrum miasta?",
+      "de": "Fährst du morgens durch das Stadtzentrum?",
+      "level": "B1"
+    },
+    {
+      "en": "The chef roasts the meat slowly in the oven.",
+      "pl": "Kucharz piecze mięso powoli w piekarniku.",
+      "de": "Der Koch brät das Fleisch langsam im Ofen.",
+      "level": "B1"
+    },
+    {
+      "en": "He advises his friend against buying the old house.",
+      "pl": "On odradza swojemu przyjacielowi kupno starego domu.",
+      "de": "Er rät seinem Freund vom Kauf des alten Hauses ab.",
+      "level": "B1"
+    },
+    {
+      "en": "The assistant receives the guests at the reception.",
+      "pl": "Asystent wita gości w recepcji.",
+      "de": "Der Assistent empfängt die Gäste an der Rezeption.",
+      "level": "B1"
+    },
+    {
+      "en": "The price drops slightly in the winter months.",
+      "pl": "Cena lekko spada w miesiącach zimowych.",
+      "de": "Der Preis fällt in den Wintermonaten leicht.",
+      "level": "B1"
+    },
+    {
+      "en": "The parliament is holding an extraordinary session today.",
+      "pl": "Parlament odbywa dziś nadzwyczajne posiedzenie.",
+      "de": "Das Parlament hält heute eine Sondersitzung ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The new policy allows flexible working hours in all departments.",
+      "pl": "Nowa polityka dopuszcza elastyczny czas pracy we wszystkich działach.",
+      "de": "Die neue Richtlinie lässt flexible Arbeitszeiten in allen Abteilungen zu.",
+      "level": "B2"
+    },
+    {
+      "en": "Revenue is growing steadily in the European market.",
+      "pl": "Przychód rośnie stabilnie na rynku europejskim.",
+      "de": "Der Umsatz wächst stetig auf dem europäischen Markt.",
+      "level": "B2"
+    },
+    {
+      "en": "The consultant advises the company on tax questions.",
+      "pl": "Doradca doradza spółce w kwestiach podatkowych.",
+      "de": "Der Berater berät das Unternehmen in Steuerfragen.",
+      "level": "B2"
+    },
+    {
+      "en": "The municipality contributes to the financing of the new library.",
+      "pl": "Gmina przyczynia się do finansowania nowej biblioteki.",
+      "de": "Die Gemeinde trägt zur Finanzierung der neuen Bibliothek bei.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor discovers a serious mistake in the calculation.",
+      "pl": "Biegły rewident wykrywa poważny błąd w kalkulacji.",
+      "de": "Der Prüfer erfährt von einem schweren Fehler in der Kalkulation.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee leaves the final decision to the management board.",
+      "pl": "Komisja pozostawia ostateczną decyzję zarządowi.",
+      "de": "Der Ausschuss überlässt die endgültige Entscheidung dem Vorstand.",
+      "level": "B2"
+    },
+    {
+      "en": "The reporter notices an inconsistency in the official statement.",
+      "pl": "Reporter zauważa niespójność w oficjalnym oświadczeniu.",
+      "de": "Der Reporter bemerkt... nein: Der Reporter fällt... -> Dem Reporter fällt eine Unstimmigkeit in der offiziellen Erklärung auf.",
+      "level": "B2"
+    },
+    {
+      "en": "The quarterly report contains a detailed forecast for the second half-year.",
+      "pl": "Raport kwartalny zawiera szczegółową prognozę na drugie półrocze.",
+      "de": "Der Quartalsbericht enthält eine ausführliche Prognose für das zweite Halbjahr.",
+      "level": "B2"
+    },
+    {
+      "en": "The company is dismissing twenty employees in the logistics centre.",
+      "pl": "Spółka zwalnia dwudziestu pracowników w centrum logistycznym.",
+      "de": "Das Unternehmen entlässt zwanzig Mitarbeiter im Logistikzentrum.",
+      "level": "B2"
+    },
+    {
+      "en": "He enters every expense immediately into the accounting system.",
+      "pl": "On wpisuje każdy wydatek natychmiast do systemu księgowego.",
+      "de": "Er trägt jede Ausgabe sofort in das Buchhaltungssystem ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline strictly adheres to all safety regulations.",
+      "pl": "Linia lotnicza ściśle przestrzega wszystkich przepisów bezpieczeństwa.",
+      "de": "Die Fluggesellschaft hält alle Sicherheitsvorschriften streng ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The city council proposes a modern tram line to the airport.",
+      "pl": "Rada miasta proponuje nowoczesną linię tramwajową na lotnisko.",
+      "de": "Der Stadtrat schlägt eine moderne Straßenbahnlinie zum Flughafen vor.",
+      "level": "B2"
+    },
+    {
+      "en": "The option expires at the end of the fiscal year.",
+      "pl": "Opcja wygasa z końcem roku obrotowego.",
+      "de": "Die Option verfällt am Ende des Geschäftsjahres.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist maintains regular contact with independent experts.",
+      "pl": "Dziennikarz utrzymuje regularny kontakt z niezależnymi ekspertami.",
+      "de": "Der Journalist unterhält regelmäßigen Kontakt zu unabhängigen Experten.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank transfers the approved amount directly to the supplier.",
+      "pl": "Bank przelewa zatwierdzoną kwotę bezpośrednio do dostawcy.",
+      "de": "Die Bank überträgt den genehmigten Betrag direkt an den Lieferanten.",
+      "level": "B2"
+    },
+    {
+      "en": "The researcher leaves out irrelevant details in the summary.",
+      "pl": "Badacz pomija nieistotne szczegóły w podsumowaniu.",
+      "de": "Der Forscher lässt unwichtige Details in der Zusammenfassung aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The weather forecast predicts heavy rain, so the open-air concert is cancelled.",
+      "pl": "Prognoza pogody zapowiada ulewny deszcz, więc koncert plenerowy zostaje odwołany.",
+      "de": "Der Wetterbericht kündigt starken Regen an, deshalb fällt das Freiluftkonzert aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary receives an additional credit line from the parent bank.",
+      "pl": "Spółka zależna otrzymuje dodatkową linię kredytową od banku macierzystego.",
+      "de": "Die Tochtergesellschaft erhält eine zusätzliche Kreditlinie von der Mutterbank.",
+      "level": "B2"
+    },
+    {
+      "en": "The system automatically charges the battery during braking.",
+      "pl": "System automatycznie ładuje akumulator podczas hamowania.",
+      "de": "Das System lädt die Batterie beim Bremsen automatisch auf.",
+      "level": "B2"
+    },
+    {
+      "en": "The manager carries full responsibility for the budget overrun.",
+      "pl": "Kierownik ponosi pełną odpowiedzialność za przekroczenie budżetu.",
+      "de": "Der Manager trägt die volle Verantwortung für die Budgetüberschreitung.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum invites international restorers to a symposium in autumn.",
+      "pl": "Muzeum zaprasza międzynarodowych konserwatorów na sympozjum jesienią.",
+      "de": "Das Museum lädt internationale Restauratoren im Herbst zu einem Symposium ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The interest burden grows faster than the operating profit.",
+      "pl": "Obciążenie odsetkowe rośnie szybciej niż zysk operacyjny.",
+      "de": "Die Zinsbelastung wächst schneller als der operative Gewinn.",
+      "level": "B2"
+    },
+    {
+      "en": "The software automatically catches invalid entries before saving.",
+      "pl": "Oprogramowanie automatycznie wyłapuje nieprawidłowe wpisy przed zapisaniem.",
+      "de": "Die Software fängt ungültige Eingaben vor dem Speichern automatisch ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The author leaves behind an unfinished manuscript after his death.",
+      "pl": "Autor pozostawia po swojej śmierci niedokończony rękopis.",
+      "de": "Der Autor hinterlässt nach seinem Tod ein unvollendetes Manuskript.",
+      "level": "B2"
+    },
+    {
+      "en": "The authority stops the construction project due to missing permits.",
+      "pl": "Urząd wstrzymuje projekt budowlany z powodu brakujących pozwoleń.",
+      "de": "Die Behörde hält das Bauprojekt wegen fehlender Genehmigungen auf.",
+      "level": "B2"
+    },
+    {
+      "en": "She presents the new marketing strategy to the executive board.",
+      "pl": "Ona przedstawia zarządowi nową strategię marketingową.",
+      "de": "Sie trägt dem Vorstand die neue Marketingstrategie vor.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital keeps separate records for every clinical study.",
+      "pl": "Szpital prowadzi oddzielną dokumentację dla każdego badania klinicznego.",
+      "de": "Das Krankenhaus behält für jede klinische Studie getrennte Unterlagen.",
+      "level": "B2"
+    },
+    {
+      "en": "The storm leaves deep traces in the entire coastal region.",
+      "pl": "Burza pozostawia głębokie ślady w całym regionie nadmorskim.",
+      "de": "Der Sturm hinterlässt tiefe Spuren in der gesamten Küstenregion.",
+      "level": "B2"
+    },
+    {
+      "en": "The central bank advises commercial banks to build up higher reserves.",
+      "pl": "Bank centralny doradza bankom komercyjnym budowanie wyższych rezerw.",
+      "de": "Die Zentralbank rät den Geschäftsbanken zum Aufbau höherer Rücklagen.",
+      "level": "B2"
+    },
+    {
+      "en": "The demand for electric cars falls noticeably after the subsidy ends.",
+      "pl": "Popyt na samochody elektryczne spada wyraźnie po zakończeniu dopłat.",
+      "de": "Die Nachfrage nach Elektroautos fällt nach dem Ende der Förderung spürbar.",
+      "level": "B2"
+    },
+    {
+      "en": "The engineer detects an unusual vibration in the turbine.",
+      "pl": "Inżynier zauważa nietypowe wibracje w turbinie.",
+      "de": "Dem Ingenieur fällt eine ungewöhnliche Vibration in der Turbine auf.",
+      "level": "B2"
+    },
+    {
+      "en": "The accounting department holds back the final payment until delivery.",
+      "pl": "Dział księgowości wstrzymuje płatność końcową do momentu dostawy.",
+      "de": "Die Buchhaltung hält die Schlusszahlung bis zur Lieferung zurück.",
+      "level": "B2"
+    },
+    {
+      "en": "The professor receives a prestigious award for his climate research.",
+      "pl": "Profesor otrzymuje prestiżową nagrodę za swoje badania nad klimatem.",
+      "de": "Der Professor erhält eine angesehene Auszeichnung für seine Klimaforschung.",
+      "level": "B2"
+    },
+    {
+      "en": "The group rejects the hostile takeover offer immediately.",
+      "pl": "Grupa natychmiast odrzuca ofertę wrogiego przejęcia.",
+      "de": "Der Konzern schlägt das feindliche Übernahmeangebot sofort ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The train leaves the main station every twenty minutes.",
+      "pl": "Pociąg odjeżdża z dworca głównego co dwadzieścia minut.",
+      "de": "Der Zug verlässt den Hauptbahnhof alle zwanzig Minuten.",
+      "level": "B2"
+    },
+    {
+      "en": "The investor bears the full currency risk in this transaction.",
+      "pl": "Inwestor ponosi pełne ryzyko walutowe w tej transakcji.",
+      "de": "Der Investor trägt bei dieser Transaktion das volle Währungsrisiko.",
+      "level": "B2"
+    },
+    {
+      "en": "The union stops the strike after a constructive compromise.",
+      "pl": "Związek zawodowy kończy strajk po konstruktywnym kompromisie.",
+      "de": "Die Gewerkschaft hält den Streik nach einem konstruktiven Kompromiss an.",
+      "level": "B2"
+    },
+    {
+      "en": "The editor omits two sensitive paragraphs from the interview.",
+      "pl": "Redaktor pomija dwa wrażliwe akapity z wywiadu.",
+      "de": "Der Redakteur lässt zwei heikle Absätze aus dem Interview weg.",
+      "level": "B2"
+    },
+    {
+      "en": "The company pays off the remaining loan earlier than planned.",
+      "pl": "Spółka spłaca pozostały kredyt wcześniej niż planowano.",
+      "de": "Das Unternehmen trägt das verbleibende Darlehen früher als geplant ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The constitutional court strikes down the controversial surveillance clause.",
+      "pl": "Sąd konstytucyjny uchyla kontrowersyjny przepis o inwigilacji.",
+      "de": "Das Verfassungsgericht verwirft... -> Das Verfassungsgericht lässt die umstrittene Überwachungsklausel fallen.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor holds a different view regarding the valuation of goodwill.",
+      "pl": "Biegły rewident ma odmienne zdanie w sprawie wyceny wartości firmy.",
+      "de": "Der Abschlussprüfer hält eine abweichende Auffassung bei der Bewertung des Firmenwerts fest.",
+      "level": "C1"
+    },
+    {
+      "en": "The tax exemption does not apply to speculative short-term gains.",
+      "pl": "Zwolnienie podatkowe nie ma zastosowania do spekulacyjnych zysków krótkoterminowych.",
+      "de": "Die Steuerbefreiung entfällt bei spekulativen kurzfristigen Gewinnen.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry proposes a binding upper limit for municipal debt.",
+      "pl": "Ministerstwo proponuje wiążący górny limit zadłużenia gmin.",
+      "de": "Das Ministerium schlägt eine verbindliche Obergrenze für kommunale Schulden vor.",
+      "level": "C1"
+    },
+    {
+      "en": "The balance sheet includes all contingent liabilities from pending lawsuits.",
+      "pl": "Bilans zawiera wszystkie zobowiązania warunkowe z toczących się procesów.",
+      "de": "Die Bilanz enthält alle Eventualverbindlichkeiten aus laufenden Verfahren.",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory authority leaves no room for creative accounting practices.",
+      "pl": "Organ nadzoru nie pozostawia miejsca na kreatywne praktyki księgowe.",
+      "de": "Die Aufsichtsbehörde lässt keinen Spielraum für kreative Bilanzierungspraktiken.",
+      "level": "C1"
+    },
+    {
+      "en": "The historian uncovers a previously unknown treaty in the state archive.",
+      "pl": "Historyk odkrywa wcześniej nieznany traktat w archiwum państwowym.",
+      "de": "Der Historiker gräbt im Staatsarchiv einen bislang unbekannten Vertrag aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The inflation rate drops below the central bank's target corridor.",
+      "pl": "Stopa inflacji spada poniżej korytarza docelowego banku centralnego.",
+      "de": "Die Inflationsrate fällt unter den Zielkorridor der Zentralbank.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulatory framework contributes significantly to financial market stability.",
+      "pl": "Ramy regulacyjne przyczyniają się istotnie do stabilności rynku finansowego.",
+      "de": "Der Regulierungsrahmen trägt wesentlich zur Stabilität des Finanzmarktes bei.",
+      "level": "C1"
+    },
+    {
+      "en": "The board retains the right to adjust the dividend proposal.",
+      "pl": "Zarząd zachowuje prawo do skorygowania propozycji dywidendy.",
+      "de": "Der Vorstand behält sich das Recht vor, den Dividendenvorschlag anzupassen.",
+      "level": "C1"
+    },
+    {
+      "en": "The new law refrains from imposing retroactive penalties on small businesses.",
+      "pl": "Nowa ustawa odstępuje od nakładania wstecznych kar na małe firmy.",
+      "de": "Das neue Gesetz unterlässt rückwirkende Sanktionen gegen kleine Betriebe.",
+      "level": "C1"
+    },
+    {
+      "en": "The research institute receives substantial funding from the European Union.",
+      "pl": "Instytut badawczy otrzymuje znaczące finansowanie z Unii Europejskiej.",
+      "de": "Das Forschungsinstitut erhält erhebliche Fördermittel von der Europäischen Union.",
+      "level": "C1"
+    },
+    {
+      "en": "The debt ratio grows disproportionately due to rising refinancing costs.",
+      "pl": "Wskaźnik zadłużenia rośnie nieproporcjonalnie z powodu rosnących kosztów refinansowania.",
+      "de": "Die Verschuldungsquote wächst aufgrund steigender Refinanzierungskosten überproportional.",
+      "level": "C1"
+    },
+    {
+      "en": "The diplomat advises both delegations to resume confidential talks.",
+      "pl": "Dyplomata radzi obu delegacjom wznowienie poufnych rozmów.",
+      "de": "Der Diplomat rät beiden Delegationen zur Wiederaufnahme vertraulicher Gespräche.",
+      "level": "C1"
+    },
+    {
+      "en": "The group transfers operational control of the plant to a joint venture.",
+      "pl": "Grupa przekazuje kontrolę operacyjną nad zakładem spółce joint venture.",
+      "de": "Der Konzern überträgt die operative Kontrolle über das Werk an ein Gemeinschaftsunternehmen.",
+      "level": "C1"
+    },
+    {
+      "en": "The climate report allows only one conclusion regarding coastal protection.",
+      "pl": "Raport klimatyczny pozwala na tylko jeden wniosek dotyczący ochrony wybrzeża.",
+      "de": "Der Klimabericht lässt hinsichtlich des Küstenschutzes nur einen Schluss zu.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor withholds sensitive witness details until the main hearing.",
+      "pl": "Prokurator zataja wrażliwe dane świadków aż do rozprawy głównej.",
+      "de": "Die Staatsanwaltschaft hält sensible Zeugendaten bis zur Hauptverhandlung zurück.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial team adopts a remarkably critical tone toward the reform.",
+      "pl": "Redakcja przyjmuje wyjątkowo krytyczny ton wobec reformy.",
+      "de": "Die Redaktion schlägt gegenüber der Reform einen bemerkenswert kritischen Ton an.",
+      "level": "C1"
+    },
+    {
+      "en": "The software upgrade eliminates the need for manual reconciliation.",
+      "pl": "Aktualizacja oprogramowania sprawia, że ręczne uzgadnianie staje się zbędne.",
+      "de": "Durch das Software-Upgrade entfällt die Notwendigkeit einer manuellen Abstimmung.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipal utility cushions price spikes through long-term supply contracts.",
+      "pl": "Przedsiębiorstwo komunalne łagodzi skoki cen dzięki długoterminowym umowom na dostawy.",
+      "de": "Der Versorger fängt Preisspitzen durch langfristige Lieferverträge ab.",
+      "level": "C1"
+    },
+    {
+      "en": "The impairment loss is reflected directly in the consolidated income statement.",
+      "pl": "Odpis z tytułu utraty wartości znajduje bezpośrednie odzwierciedlenie w skonsolidowanym rachunku zysków i strat.",
+      "de": "Der Wertminderungsaufwand schlägt sich direkt in der Konzern-Gewinn- und Verlustrechnung nieder.",
+      "level": "C2"
+    },
+    {
+      "en": "The supreme court upholds the lower instance's strict interpretation of liability.",
+      "pl": "Sąd najwyższy podtrzymuje surową wykładnię odpowiedzialności przyjętą przez niższą instancję.",
+      "de": "Der Oberste Gerichtshof hält an der strengen Haftungsauslegung der Vorinstanz fest.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee carries out a thorough reassessment of internal control weaknesses.",
+      "pl": "Komitet audytu przeprowadza gruntowną ponowną ocenę słabości kontroli wewnętrznej.",
+      "de": "Der Prüfungsausschuss trägt zu einer gründlichen Neubewertung interner Kontrollschwächen bei.",
+      "level": "C2"
+    },
+    {
+      "en": "The statutory filing omits any quantitative sensitivity analysis for interest rate shocks.",
+      "pl": "Obowiązkowy raport pomija jakąkolwiek ilościową analizę wrażliwości na szoki stóp procentowych.",
+      "de": "Die Pflichtveröffentlichung lässt jede quantitative Sensitivitätsanalyse für Zinsschocks aus.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher leaves the reader with an unsettling paradox at the end of the treatise.",
+      "pl": "Filozof pozostawia czytelnika z niepokojącym paradoksem na końcu traktatu.",
+      "de": "Der Philosoph entlässt den Leser am Ende der Abhandlung mit einem beunruhigenden Paradoxon.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary inquiry uncovers systemic compliance failures across three ministries.",
+      "pl": "Komisja śledcza ujawnia systemowe uchybienia w zakresie zgodności w trzech ministerstwach.",
+      "de": "Der Untersuchungsausschuss trägt systemische Regelverstöße in drei Ministerien ans Licht.",
+      "level": "C2"
+    },
+    {
+      "en": "The regulator imposes severe capital surcharges whenever risk models fail validation.",
+      "pl": "Organ nadzoru nakłada surowe narzuty kapitałowe, ilekroć modele ryzyka nie przechodzą walidacji.",
+      "de": "Die Aufsichtsbehörde rät... -> Die Aufsichtsbehörde lässt bei mangelhafter Modellvalidierung strenge Kapitalzuschläge folgen.",
+      "level": "C2"
+    },
+    {
+      "en": "The central bank's liquidity facility shields regional banks against sudden deposit outflows.",
+      "pl": "Instrument płynnościowy banku centralnego chroni banki regionalne przed nagłym odpływem depozytów.",
+      "de": "Die Liquiditätsfazilität der Zentralbank fängt plötzliche Einlagenabflüsse bei Regionalbanken ab.",
+      "level": "C2"
+    },
+    {
+      "en": "The linguist rejects the hypothesis of a direct loan translation without archival proof.",
+      "pl": "Językoznawca odrzuca hipotezę bezpośredniej kalki językowej bez dowodów archiwalnych.",
+      "de": "Der Sprachwissenschaftler schlägt die Hypothese einer direkten Lehnübersetzung ohne Archivbelege aus.",
+      "level": "C2"
+    },
+    {
+      "en": "The draft directive leaves member states considerable discretion in penalizing non-disclosure.",
+      "pl": "Projekt dyrektywy pozostawia państwom członkowskim znaczną swobodę w karaniu za brak ujawnienia.",
+      "de": "Der Richtlinienentwurf überlässt den Mitgliedstaaten bei der Ahndung fehlender Offenlegung einen erheblichen Spielraum.",
+      "level": "C2"
+    }
+  ]
+}
