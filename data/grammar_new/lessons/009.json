@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "009",
+    "code": "009",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Indefinite Articles (ein, eine) and the Zero Article",
+      "pl": "Rodzajniki nieokreślone (ein, eine) i rodzajnik zerowy"
+    },
+    "subtitle": "Unbestimmte Artikel und Nullartikel"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>Every time you name a person, object, or concept in German, you have to make a fundamental choice: should you put an article in front of the noun, or leave the space empty? Unlike Polish, which has no articles at all, German requires an explicit signal whenever a singular countable noun is new or non-specific. That signal is the <strong>indefinite article</strong> (<em>ein</em>, <em>eine</em>, <em>einen</em>). Equally important, however, is knowing when German deliberately uses <strong>no article</strong>—the <strong>zero article</strong> (<em>Nullartikel</em>)—because English and German disagree sharply on professions, plural nouns, and abstract concepts.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Use <strong>ein / eine / einen</strong> for one single, countable, unspecified noun (<em>ein Bericht</em>, <em>eine Frage</em>, <em>einen Termin</em>). Use the <strong>zero article</strong> (no article at all) for <strong>indefinite plurals</strong>, <strong>uncountable substances</strong>, <strong>abstract nouns</strong>, and <strong>professions or nationalities</strong> after <em>sein</em>, <em>werden</em>, <em>bleiben</em>, or <em>als</em>.</div>",
+        "<h3>1. The indefinite article: ein, eine, einen</h3><p>The indefinite article introduces something for the first time, names one example of a group, or refers to something whose exact identity does not matter yet. Because English uses <em>a</em> or <em>an</em> and Polish leaves the noun bare, Polish speakers often forget <em>ein</em>/<em>eine</em> in German, while English speakers must remember that German adjusts the form by <strong>gender</strong> and <strong>case</strong>:</p><ul><li><strong>Masculine:</strong> <em>ein</em> in the nominative (<em>Hier liegt <strong>ein</strong> Vertrag.</em>) → <em>einen</em> in the accusative (<em>Wir brauchen <strong>einen</strong> Plan.</em>).</li><li><strong>Feminine:</strong> <em>eine</em> in both nominative and accusative (<em>Das ist <strong>eine</strong> Rechnung. / Sie schreibt <strong>eine</strong> E-Mail.</em>).</li><li><strong>Neuter:</strong> <em>ein</em> in both nominative and accusative (<em>Dort steht <strong>ein</strong> Büro. / Er eröffnet <strong>ein</strong> Konto.</em>).</li></ul><p>Notice one vital rule: <strong>ein has no plural</strong>. The moment a countable noun becomes plural, <em>ein</em> disappears completely and leaves the zero article behind (<em>Ich sehe <strong>einen</strong> Fehler</em> → <em>Ich sehe <strong>Fehler</strong></em>).</p>",
+        "<table><thead><tr><th>Gender / Number</th><th>Nominative</th><th>Accusative</th><th>Plural (Zero Article)</th></tr></thead><tbody><tr><td>Masculine</td><td class='de'><strong>ein</strong> Bericht</td><td class='de'><strong>einen</strong> Bericht</td><td class='de'>Berichte</td></tr><tr><td>Feminine</td><td class='de'><strong>eine</strong> Bilanz</td><td class='de'><strong>eine</strong> Bilanz</td><td class='de'>Bilanzen</td></tr><tr><td>Neuter</td><td class='de'><strong>ein</strong> Konto</td><td class='de'><strong>ein</strong> Konto</td><td class='de'>Konten</td></tr></tbody></table>",
+        "<h3>2. Zero article for plurals, substances, and abstract concepts</h3><p>Whenever you cannot count a noun or do not want to specify a quantity, German uses the <strong>zero article</strong>. This happens automatically in three major situations that appear constantly in everyday speech and business writing:</p><ul><li><strong>Indefinite plural nouns:</strong> Where English often inserts <em>some</em>, German simply uses the bare plural noun: <em>Wir haben <strong>Termine</strong>.</em> (We have appointments / some appointments.) <em>Die Abteilung prüft <strong>Belege</strong>.</em></li><li><strong>Uncountable substances and materials:</strong> Liquids, foods, raw materials, and currencies take no article in general statements: <em>Ich trinke <strong>Wasser</strong>. Das Gerät braucht <strong>Strom</strong>. Wir benötigen <strong>Bargeld</strong>.</em></li><li><strong>Abstract nouns and qualities:</strong> Concepts like time, trust, patience, capital, or risk take the zero article when spoken of in general: <em>Das Projekt erfordert <strong>Geduld</strong> und <strong>Kapital</strong>. Gute Arbeit schafft <strong>Vertrauen</strong>.</em></li></ul>",
+        "<h3>3. Professions, nationalities, and fixed expressions</h3><p>One of the biggest traps for English learners is how German treats <strong>professions, roles, and nationalities</strong>. After the verbs <em>sein</em> (to be), <em>werden</em> (to become), and <em>bleiben</em> (to remain)—as well as after <em>als</em> (as)—German drops the indefinite article completely. Look at the contrast:</p><ul><li><em>Sie ist <strong>Steuerberaterin</strong>.</em> (She is <strong>a</strong> tax advisor—no <em>eine</em> in German!)</li><li><em>Er arbeitet als <strong>Wirtschaftsprüfer</strong>.</em> (He works as <strong>an</strong> auditor.)</li><li><em>Mein Nachbar ist <strong>Österreicher</strong>, und seine Frau wird <strong>Ärztin</strong>.</em></li></ul><p>However, the moment you add a <strong>descriptive adjective</strong> in front of the profession, the indefinite article returns: <em>Sie ist <strong>eine erfahrene</strong> Steuerberaterin.</em> Zero articles also appear in languages and academic subjects (<em>Wir lernen <strong>Deutsch</strong>; sie studiert <strong>BWL</strong></em>) and in compact prepositional phrases (<em>mit <strong>Freude</strong></em>, <em>ohne <strong>Verzögerung</strong></em>, <em>per <strong>E-Mail</strong></em>).</p>",
+        "<table><thead><tr><th>Category</th><th>German (Zero Article)</th><th>English Comparison</th><th>When an article returns</th></tr></thead><tbody><tr><td>Indefinite plural</td><td class='de'>Wir suchen <strong>Lösungen</strong>.</td><td>some solutions / solutions</td><td class='de'>Wir suchen <strong>die</strong> Lösungen. (specific)</td></tr><tr><td>Profession / Role</td><td class='de'>Er ist <strong>Analyst</strong>.</td><td>He is <strong>an</strong> analyst.</td><td class='de'>Er ist <strong>ein guter</strong> Analyst. (+ adj.)</td></tr><tr><td>Uncountable / Abstract</td><td class='de'>Das spart <strong>Zeit</strong>.</td><td>saves time</td><td class='de'><strong>Die</strong> Zeit ist knapp. (specific)</td></tr></tbody></table>",
+        "<div class='box warn'><strong>Common mistakes: translating English 'a' before jobs or dropping 'ein' before single objects</strong><p>✗ Sie ist <strong>eine</strong> Ingenieurin. / Ich habe <strong>Problem</strong>. / Wir kaufen <strong>ein</strong> neue Bücher.</p><p>✓ Sie ist <strong>Ingenieurin</strong>. / Ich habe <strong>ein</strong> Problem. / Wir kaufen <strong>neue</strong> Bücher.</p><p>Do not put <em>ein/eine</em> before a bare profession after <em>sein</em>, do not omit <em>ein/eine</em> before a singular countable noun, and never use <em>ein</em> in the plural.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the Count-and-Describe check</strong><p>Ask two quick questions before any noun: (1) <em>Can I count it as one single item?</em> If yes, use <strong>ein / eine / einen</strong>. (2) <em>Is it plural, uncountable, abstract, or a bare profession after sein/als?</em> If yes, leave the slot empty (zero article).</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Singular countable</strong><p><em>ein</em> (m/n), <em>eine</em> (f), <em>einen</em> (m. Akk.)</p></div><div class='tile'><strong>No plural of ein</strong><p>Plurals drop <em>ein</em>: <em>ein Beleg → Belege</em>.</p></div><div class='tile'><strong>Bare professions</strong><p><em>Sie ist Ärztin.</em> (add <em>eine</em> only with adjective)</p></div><div class='tile'><strong>Substances &amp; abstracts</strong><p><em>Kaffee, Zeit, Geld, Vertrauen</em> take no article.</p></div></div>"
+      ],
+      "pl": [
+        "<p>Za każdym razem, gdy nazywasz w języku niemieckim osobę, przedmiot lub pojęcie, musisz podjąć podstawową decyzję: postawić przed rzeczownikiem rodzajnik czy zostawić puste miejsce? W przeciwieństwie do języka polskiego, który w ogóle nie ma rodzajników, niemiecki wymaga wyraźnego sygnału zawsze wtedy, gdy pojedynczy rzeczownik policzalny jest nowy lub nieokreślony. Tym sygnałem jest <strong>rodzajnik nieokreślony</strong> (<em>ein</em>, <em>eine</em>, <em>einen</em>). Równie ważne jest jednak wiedzieć, kiedy niemiecki celowo nie używa <strong>żadnego rodzajnika</strong>—jest to <strong>rodzajnik zerowy</strong> (<em>Nullartikel</em>)—zwłaszcza przy zawodach, liczbie mnogiej i pojęciach abstrakcyjnych.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Używaj <strong>ein / eine / einen</strong> dla jednego, policzalnego i bliżej nieokreślonego rzeczownika (<em>ein Bericht</em>, <em>eine Frage</em>, <em>einen Termin</em>). Stosuj <strong>rodzajnik zerowy</strong> (brak rodzajnika) dla <strong>nieokreślonej liczby mnogiej</strong>, <strong>substancji niepoliczalnych</strong>, <strong>pojęć abstrakcyjnych</strong> oraz <strong>zawodów i narodowości</strong> po czasownikach <em>sein</em>, <em>werden</em>, <em>bleiben</em> lub po <em>als</em>.</div>",
+        "<h3>1. Rodzajnik nieokreślony: ein, eine, einen</h3><p>Rodzajnik nieokreślony wprowadza coś po raz pierwszy, wskazuje jeden przykład z grupy lub odnosi się do rzeczy, której konkretna tożsamość nie jest jeszcze ważna. Ponieważ język polski pozostawia rzeczownik sam, Polacy często pomijają <em>ein</em> lub <em>eine</em> w niemieckim. Pamiętaj jednak, że niemiecki dopasowuje formę do <strong>rodzaju</strong> i <strong>przypadka</strong>:</p><ul><li><strong>Rodzaj męski:</strong> <em>ein</em> w mianowniku (<em>Hier liegt <strong>ein</strong> Vertrag.</em>) → <em>einen</em> w bierniku (<em>Wir brauchen <strong>einen</strong> Plan.</em>).</li><li><strong>Rodzaj żeński:</strong> <em>eine</em> w mianowniku i bierniku (<em>Das ist <strong>eine</strong> Rechnung. / Sie schreibt <strong>eine</strong> E-Mail.</em>).</li><li><strong>Rodzaj nijaki:</strong> <em>ein</em> w mianowniku i bierniku (<em>Dort steht <strong>ein</strong> Büro. / Er eröffnet <strong>ein</strong> Konto.</em>).</li></ul><p>Zwróć uwagę na kluczową regułę: <strong>ein nie ma liczby mnogiej</strong>. Gdy tylko rzeczownik policzalny przechodzi do liczby mnogiej, <em>ein</em> całkowicie znika i ustępuje miejsca rodzajnikowi zerowemu (<em>Ich sehe <strong>einen</strong> Fehler</em> → <em>Ich sehe <strong>Fehler</strong></em>).</p>",
+        "<table><thead><tr><th>Rodzaj / Liczba</th><th>Mianownik</th><th>Biernik</th><th>Liczba mnoga (Rodzajnik zerowy)</th></tr></thead><tbody><tr><td>Męski</td><td class='de'><strong>ein</strong> Bericht</td><td class='de'><strong>einen</strong> Bericht</td><td class='de'>Berichte</td></tr><tr><td>Żeński</td><td class='de'><strong>eine</strong> Bilanz</td><td class='de'><strong>eine</strong> Bilanz</td><td class='de'>Bilanzen</td></tr><tr><td>Nijaki</td><td class='de'><strong>ein</strong> Konto</td><td class='de'><strong>ein</strong> Konto</td><td class='de'>Konten</td></tr></tbody></table>",
+        "<h3>2. Rodzajnik zerowy w liczbie mnogiej, przy substancjach i pojęciach abstrakcyjnych</h3><p>Ilekroć nie możesz policzyć rzeczownika albo nie chcesz precyzować ilości, niemiecki stosuje <strong>rodzajnik zerowy</strong>. Dzieje się tak automatycznie w trzech głównych sytuacjach, które stale pojawiają się w mowie potocznej i korespondencji biznesowej:</p><ul><li><strong>Nieokreślona liczba mnoga:</strong> W zdaniach o niesprecyzowanych obiektach występuje sam rzeczownik w liczbie mnogiej: <em>Wir haben <strong>Termine</strong>.</em> (Mamy terminy.) <em>Die Abteilung prüft <strong>Belege</strong>.</em></li><li><strong>Substancje i materiały niepoliczalne:</strong> Płyny, produkty spożywcze, surowce i środki płatnicze w uogólnieniach nie mają rodzajnika: <em>Ich trinke <strong>Wasser</strong>. Das Gerät braucht <strong>Strom</strong>. Wir benötigen <strong>Bargeld</strong>.</em></li><li><strong>Rzeczowniki abstrakcyjne i cechy:</strong> Pojęcia takie jak czas, zaufanie, cierpliwość, kapitał czy ryzyko otrzymują rodzajnik zerowy w sensie ogólnym: <em>Das Projekt erfordert <strong>Geduld</strong> und <strong>Kapital</strong>. Gute Arbeit schafft <strong>Vertrauen</strong>.</em></li></ul>",
+        "<h3>3. Zawody, narodowości i utarte wyrażenia</h3><p>Dla osób znających angielski częstą pułapką jest sposób, w jaki niemiecki traktuje <strong>zawody, funkcje i narodowości</strong>. Po czasownikach <em>sein</em> (być), <em>werden</em> (stawać się) i <em>bleiben</em> (pozostawać)—a także po <em>als</em> (jako)—niemiecki całkowicie pomija rodzajnik nieokreślony, podobnie jak polski:</p><ul><li><em>Sie ist <strong>Steuerberaterin</strong>.</em> (Ona jest doradczynią podatkową—bez <em>eine</em>!)</li><li><em>Er arbeitet als <strong>Wirtschaftsprüfer</strong>.</em> (On pracuje jako biegły rewident.)</li><li><em>Mein Nachbar ist <strong>Österreicher</strong>, und seine Frau wird <strong>Ärztin</strong>.</em></li></ul><p>Jeśli jednak przed nazwą zawodu pojawi się <strong>przymiotnik opisujący</strong>, rodzajnik nieokreślony natychmiast wraca: <em>Sie ist <strong>eine erfahrene</strong> Steuerberaterin.</em> Rodzajnik zerowy występuje również przy językach i kierunkach studiów (<em>Wir lernen <strong>Deutsch</strong>; sie studiert <strong>BWL</strong></em>) oraz w zwięzłych wyrażeniach przyimkowych (<em>mit <strong>Freude</strong></em>, <em>ohne <strong>Verzögerung</strong></em>, <em>per <strong>E-Mail</strong></em>).</p>",
+        "<table><thead><tr><th>Kategoria</th><th>Niemiecki (Rodzajnik zerowy)</th><th>Znaczenie polskie</th><th>Kiedy wraca rodzajnik</th></tr></thead><tbody><tr><td>Nieokreślona liczba mnoga</td><td class='de'>Wir suchen <strong>Lösungen</strong>.</td><td>Szukamy rozwiązań.</td><td class='de'>Wir suchen <strong>die</strong> Lösungen. (konkretne)</td></tr><tr><td>Zawód / Funkcja</td><td class='de'>Er ist <strong>Analyst</strong>.</td><td>On jest analitykiem.</td><td class='de'>Er ist <strong>ein guter</strong> Analyst. (+ przym.)</td></tr><tr><td>Niepoliczalne / Abstrakcyjne</td><td class='de'>Das spart <strong>Zeit</strong>.</td><td>To oszczędza czas.</td><td class='de'><strong>Die</strong> Zeit ist knapp. (konkretny)</td></tr></tbody></table>",
+        "<div class='box warn'><strong>Częste błędy: dodawanie 'ein' przy zawodach lub pomijanie go przed pojedynczym przedmiotem</strong><p>✗ Sie ist <strong>eine</strong> Ingenieurin. / Ich habe <strong>Problem</strong>. / Wir kaufen <strong>ein</strong> neue Bücher.</p><p>✓ Sie ist <strong>Ingenieurin</strong>. / Ich habe <strong>ein</strong> Problem. / Wir kaufen <strong>neue</strong> Bücher.</p><p>Nie stawiaj <em>ein/eine</em> przed samym zawodem po <em>sein</em>, nie opuszczaj <em>ein/eine</em> przed pojedynczym rzeczownikiem policzalnym i nigdy nie używaj <em>ein</em> w liczbie mnogiej.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test policzalności i opisu</strong><p>Zadaj sobie dwa szybkie pytania przed rzeczownikiem: (1) <em>Czy mogę to policzyć jako jedną pojedynczą sztukę?</em> Jeśli tak, użyj <strong>ein / eine / einen</strong>. (2) <em>Czy to liczba mnoga, substancja, pojęcie abstrakcyjne albo sam zawód po sein/als?</em> Jeśli tak, zostaw puste miejsce (rodzajnik zerowy).</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Policzalne w l. poj.</strong><p><em>ein</em> (m/n), <em>eine</em> (ż), <em>einen</em> (m. Akk.)</p></div><div class='tile'><strong>Brak l. mn. od ein</strong><p>W l. mn. <em>ein</em> znika: <em>ein Beleg → Belege</em>.</p></div><div class='tile'><strong>Same zawody</strong><p><em>Sie ist Ärztin.</em> (<em>eine</em> tylko z przymiotnikiem)</p></div><div class='tile'><strong>Substancje i abstrakty</strong><p><em>Kaffee, Zeit, Geld, Vertrauen</em> bez rodzajnika.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Das ist **ein** Tisch.",
+      "en": "That is a table.",
+      "pl": "To jest stół.",
+      "level": "A1"
+    },
+    {
+      "de": "Ich trinke gern **Kaffee**.",
+      "en": "I like to drink coffee.",
+      "pl": "Chętnie piję kawę.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie hat **eine** Schwester.",
+      "en": "She has a sister.",
+      "pl": "Ona ma siostrę.",
+      "level": "A1"
+    },
+    {
+      "de": "Er ist **Arzt** in München.",
+      "en": "He is a doctor in Munich.",
+      "pl": "On jest lekarzem w Monachium.",
+      "level": "A2"
+    },
+    {
+      "de": "Wir brauchen **einen** Schlüssel für das Zimmer.",
+      "en": "We need a key for the room.",
+      "pl": "Potrzebujemy klucza do pokoju.",
+      "level": "A2"
+    },
+    {
+      "de": "Sie kauft heute **Obst** und **Gemüse**.",
+      "en": "She is buying fruit and vegetables today.",
+      "pl": "Ona kupuje dziś owoce i warzywa.",
+      "level": "A2"
+    },
+    {
+      "de": "Meine Kollegin arbeitet als **Projektleiterin**.",
+      "en": "My colleague works as a project manager.",
+      "pl": "Moja koleżanka pracuje jako kierowniczka projektu.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir haben morgen **Termine** mit Kunden.",
+      "en": "We have appointments with clients tomorrow.",
+      "pl": "Mamy jutro terminy z klientami.",
+      "level": "B1"
+    },
+    {
+      "de": "Das Team sucht **eine** schnelle Lösung.",
+      "en": "The team is looking for a quick solution.",
+      "pl": "Zespół szuka szybkiego rozwiązania.",
+      "level": "B1"
+    },
+    {
+      "de": "Er benötigt **Geduld** und **Zeit** für die Aufgabe.",
+      "en": "He needs patience and time for the task.",
+      "pl": "On potrzebuje cierpliwości i czasu do tego zadania.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Bank verlangt **einen** aktuellen Nachweis.",
+      "en": "The bank requires an up-to-date proof.",
+      "pl": "Bank wymaga aktualnego zaświadczenia.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Unternehmen investiert **Kapital** in neue Software.",
+      "en": "The company invests capital in new software.",
+      "pl": "Przedsiębiorstwo inwestuje kapitał w nowe oprogramowanie.",
+      "level": "B2"
+    },
+    {
+      "de": "Sie wird nächste Woche **Geschäftsführerin**.",
+      "en": "She is becoming managing director next week.",
+      "pl": "Ona zostaje w przyszłym tygodniu dyrektorką zarządzającą.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Redaktion veröffentlicht **Berichte** über den Klimawandel.",
+      "en": "The editorial team publishes reports on climate change.",
+      "pl": "Redakcja publikuje raporty na temat zmian klimatu.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand erwartet **eine** nachhaltige Steigerung der Marge.",
+      "en": "The management board expects a sustainable increase in the margin.",
+      "pl": "Zarząd oczekuje trwałego wzrostu marży.",
+      "level": "C1"
+    },
+    {
+      "de": "Die neue Richtlinie schafft **Vertrauen** auf den Finanzmärkten.",
+      "en": "The new directive creates trust in the financial markets.",
+      "pl": "Nowa dyrektywa buduje zaufanie na rynkach finansowych.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Konzern bildet **Rückstellungen** für Risiken.",
+      "en": "The group sets aside provisions for risks.",
+      "pl": "Grupa tworzy rezerwy na ryzyka.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Studie liefert **einen** überzeugenden Beleg für diese These.",
+      "en": "The study provides convincing evidence for this thesis.",
+      "pl": "Badanie dostarcza przekonującego dowodu na tę tezę.",
+      "level": "C2"
+    },
+    {
+      "de": "Eine konsequente Bilanzpolitik erfordert **Transparenz** und **Sorgfalt**.",
+      "en": "Consistent accounting policy requires transparency and diligence.",
+      "pl": "Konsekwentna polityka rachunkowości wymaga przejrzystości i staranności.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Abschlussprüfer formuliert **eine** klare Einschränkung im Prüfungsbericht.",
+      "en": "The statutory auditor formulates a clear qualification in the audit report.",
+      "pl": "Biegły rewident formułuje wyraźne zastrzeżenie w sprawozdaniu z badania.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I have a dog.",
+      "pl": "Mam psa.",
+      "de": "Ich habe einen Hund.",
+      "level": "A2"
+    },
+    {
+      "en": "She is a teacher.",
+      "pl": "Ona jest nauczycielką.",
+      "de": "Sie ist Lehrerin.",
+      "level": "A2"
+    },
+    {
+      "en": "He drinks tea in the morning.",
+      "pl": "On pije rano herbatę.",
+      "de": "Er trinkt am Morgen Tee.",
+      "level": "A2"
+    },
+    {
+      "en": "We need a table for the kitchen.",
+      "pl": "Potrzebujemy stołu do kuchni.",
+      "de": "Wir brauchen einen Tisch für die Küche.",
+      "level": "A2"
+    },
+    {
+      "en": "We are buying a lamp.",
+      "pl": "Kupujemy lampę.",
+      "de": "Wir kaufen eine Lampe.",
+      "level": "A2"
+    },
+    {
+      "en": "They are eating bread and cheese.",
+      "pl": "Oni jedzą chleb i ser.",
+      "de": "Sie essen Brot und Käse.",
+      "level": "A2"
+    },
+    {
+      "en": "My brother is an engineer.",
+      "pl": "Mój brat jest inżynierem.",
+      "de": "Mein Bruder ist Ingenieur.",
+      "level": "A2"
+    },
+    {
+      "en": "She is reading a book.",
+      "pl": "Ona czyta książkę.",
+      "de": "Sie liest ein Buch.",
+      "level": "A2"
+    },
+    {
+      "en": "I am buying apples and bananas.",
+      "pl": "Kupuję jabłka i banany.",
+      "de": "Ich kaufe Äpfel und Bananen.",
+      "level": "A2"
+    },
+    {
+      "en": "He has a new bike.",
+      "pl": "On ma nowy rower.",
+      "de": "Er hat ein neues Fahrrad.",
+      "level": "A2"
+    },
+    {
+      "en": "She works as a nurse in Vienna.",
+      "pl": "Ona pracuje jako pielęgniarka w Wiedniu.",
+      "de": "Sie arbeitet als Krankenschwester in Wien.",
+      "level": "B1"
+    },
+    {
+      "en": "We have an important appointment today.",
+      "pl": "Mamy dziś ważny termin.",
+      "de": "Wir haben heute einen wichtigen Termin.",
+      "level": "B1"
+    },
+    {
+      "en": "The hotel serves fresh juice for breakfast.",
+      "pl": "Hotel podaje świeży sok na śniadanie.",
+      "de": "Das Hotel serviert zum Frühstück frischen Saft.",
+      "level": "B1"
+    },
+    {
+      "en": "He needs cash for the bus ticket.",
+      "pl": "On potrzebuje gotówki na bilet autobusowy.",
+      "de": "Er braucht Bargeld für die Fahrkarte.",
+      "level": "B1"
+    },
+    {
+      "en": "The company is looking for new employees.",
+      "pl": "Firma szuka nowych pracowników.",
+      "de": "Das Unternehmen sucht neue Mitarbeiter.",
+      "level": "B1"
+    },
+    {
+      "en": "I am sending an email to the office.",
+      "pl": "Wysyłam e-maila do biura.",
+      "de": "Ich schicke eine E-Mail an das Büro.",
+      "level": "B1"
+    },
+    {
+      "en": "My colleague is a software developer.",
+      "pl": "Mój kolega jest programistą.",
+      "de": "Mein Kollege ist Softwareentwickler.",
+      "level": "B1"
+    },
+    {
+      "en": "The project costs time and money.",
+      "pl": "Projekt kosztuje czas i pieniądze.",
+      "de": "Das Projekt kostet Zeit und Geld.",
+      "level": "B1"
+    },
+    {
+      "en": "She has a good idea for the meeting.",
+      "pl": "Ona ma dobry pomysł na spotkanie.",
+      "de": "Sie hat eine gute Idee für die Besprechung.",
+      "level": "B1"
+    },
+    {
+      "en": "We are booking a quiet room.",
+      "pl": "Rezerwujemy cichy pokój.",
+      "de": "Wir buchen ein ruhiges Zimmer.",
+      "level": "B1"
+    },
+    {
+      "en": "He is drinking mineral water without gas.",
+      "pl": "On pije wodę mineralną bez gazu.",
+      "de": "Er trinkt Mineralwasser ohne Kohlensäure.",
+      "level": "B1"
+    },
+    {
+      "en": "She is writing a long message.",
+      "pl": "Ona pisze długą wiadomość.",
+      "de": "Sie schreibt eine lange Nachricht.",
+      "level": "B1"
+    },
+    {
+      "en": "My neighbour is Polish.",
+      "pl": "Mój sąsiad jest Polakiem.",
+      "de": "Mein Nachbar ist Pole.",
+      "level": "B1"
+    },
+    {
+      "en": "We need paper and pens for the workshop.",
+      "pl": "Potrzebujemy papieru i długopisów na warsztaty.",
+      "de": "Wir brauchen Papier und Stifte für den Workshop.",
+      "level": "B1"
+    },
+    {
+      "en": "He orders a coffee and a croissant.",
+      "pl": "On zamawia kawę i rogalika.",
+      "de": "Er bestellt einen Kaffee und ein Croissant.",
+      "level": "B1"
+    },
+    {
+      "en": "The team receives support from Berlin.",
+      "pl": "Zespół otrzymuje wsparcie z Berlina.",
+      "de": "Das Team erhält Unterstützung aus Berlin.",
+      "level": "B1"
+    },
+    {
+      "en": "She wants to become an architect.",
+      "pl": "Ona chce zostać architektką.",
+      "de": "Sie möchte Architektin werden.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor recommends rest and sleep.",
+      "pl": "Lekarz zaleca odpoczynek i sen.",
+      "de": "Der Arzt empfiehlt Ruhe und Schlaf.",
+      "level": "B1"
+    },
+    {
+      "en": "I am opening a bank account tomorrow.",
+      "pl": "Otwieram jutro konto bankowe.",
+      "de": "Ich eröffne morgen ein Bankkonto.",
+      "level": "B1"
+    },
+    {
+      "en": "They collect stamps and old coins.",
+      "pl": "Oni zbierają znaczki i stare monety.",
+      "de": "Sie sammeln Briefmarken und alte Münzen.",
+      "level": "B1"
+    },
+    {
+      "en": "The institute is conducting a representative survey.",
+      "pl": "Instytut przeprowadza reprezentatywną ankietę.",
+      "de": "Das Institut führt eine repräsentative Umfrage durch.",
+      "level": "B2"
+    },
+    {
+      "en": "Good journalism requires independence and accuracy.",
+      "pl": "Dobre dziennikarstwo wymaga niezależności i dokładności.",
+      "de": "Guter Journalismus erfordert Unabhängigkeit und Genauigkeit.",
+      "level": "B2"
+    },
+    {
+      "en": "She works as a freelance translator in Berlin.",
+      "pl": "Ona pracuje jako niezależna tłumaczka w Berlinie.",
+      "de": "Sie arbeitet als freie Übersetzerin in Berlin.",
+      "level": "B2"
+    },
+    {
+      "en": "The city is planning new cycle paths.",
+      "pl": "Miasto planuje nowe ścieżki rowerowe.",
+      "de": "Die Stadt plant neue Radwege.",
+      "level": "B2"
+    },
+    {
+      "en": "The company needs liquidity for the expansion.",
+      "pl": "Przedsiębiorstwo potrzebuje płynności na ekspansję.",
+      "de": "Das Unternehmen benötigt Liquidität für die Expansion.",
+      "level": "B2"
+    },
+    {
+      "en": "He is an experienced tax advisor.",
+      "pl": "On jest doświadczonym doradcą podatkowym.",
+      "de": "Er ist ein erfahrener Steuerberater.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting is checking open invoices.",
+      "pl": "Księgowość sprawdza otwarte faktury.",
+      "de": "Die Buchhaltung prüft offene Rechnungen.",
+      "level": "B2"
+    },
+    {
+      "en": "Modern medicine needs reliable data.",
+      "pl": "Nowoczesna medycyna potrzebuje rzetelnych danych.",
+      "de": "Moderne Medizin braucht verlässliche Daten.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank is offering a favourable loan.",
+      "pl": "Bank oferuje korzystny kredyt.",
+      "de": "Die Bank bietet einen günstigen Kredit an.",
+      "level": "B2"
+    },
+    {
+      "en": "Climate change causes extreme weather events.",
+      "pl": "Zmiana klimatu powoduje ekstremalne zjawiska pogodowe.",
+      "de": "Der Klimawandel verursacht extreme Wetterereignisse.",
+      "level": "B2"
+    },
+    {
+      "en": "He is becoming head of department next month.",
+      "pl": "On zostaje w przyszłym miesiącu kierownikiem działu.",
+      "de": "Er wird nächsten Monat Abteilungsleiter.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum is showing works by young artists.",
+      "pl": "Muzeum pokazuje prace młodych artystów.",
+      "de": "Das Museum zeigt Werke junger Künstler.",
+      "level": "B2"
+    },
+    {
+      "en": "The software generates a detailed cost overview.",
+      "pl": "Oprogramowanie generuje szczegółowe zestawienie kosztów.",
+      "de": "Die Software erstellt eine detaillierte Kostenübersicht.",
+      "level": "B2"
+    },
+    {
+      "en": "Every contract requires clarity and fairness.",
+      "pl": "Każda umowa wymaga jasności i uczciwości.",
+      "de": "Jeder Vertrag erfordert Klarheit und Fairness.",
+      "level": "B2"
+    },
+    {
+      "en": "The police are collecting evidence at the scene.",
+      "pl": "Policja zbiera dowody na miejscu zdarzenia.",
+      "de": "Die Polizei sammelt Beweise am Tatort.",
+      "level": "B2"
+    },
+    {
+      "en": "She is an ambitious lawyer.",
+      "pl": "Ona jest ambitną prawniczką.",
+      "de": "Sie ist eine ehrgeizige Juristin.",
+      "level": "B2"
+    },
+    {
+      "en": "The group is reporting rising revenues in Europe.",
+      "pl": "Grupa raportuje rosnące przychody w Europie.",
+      "de": "Der Konzern meldet steigende Umsätze in Europa.",
+      "level": "B2"
+    },
+    {
+      "en": "Clean energy reduces emissions.",
+      "pl": "Czysta energia zmniejsza emisje.",
+      "de": "Saubere Energie senkt Emissionen.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller is preparing a monthly forecast.",
+      "pl": "Kontroler przygotowuje miesięczną prognozę.",
+      "de": "Der Controller erstellt eine monatliche Prognose.",
+      "level": "B2"
+    },
+    {
+      "en": "The university offers courses in economics.",
+      "pl": "Uniwersytet oferuje kursy z zakresu ekonomii.",
+      "de": "Die Universität bietet Kurse in Wirtschaftswissenschaften an.",
+      "level": "B2"
+    },
+    {
+      "en": "We need patience during the restructuring.",
+      "pl": "Potrzebujemy cierpliwości podczas restrukturyzacji.",
+      "de": "Wir brauchen Geduld während der Umstrukturierung.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist is interviewing a well-known economist.",
+      "pl": "Dziennikarz przeprowadza wywiad ze znanym ekonomistą.",
+      "de": "Der Journalist interviewt einen bekannten Ökonomen.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary is issuing new shares.",
+      "pl": "Spółka zależna emituje nowe akcje.",
+      "de": "Die Tochtergesellschaft gibt neue Aktien aus.",
+      "level": "B2"
+    },
+    {
+      "en": "Air pollution damages health and nature.",
+      "pl": "Zanieczyszczenie powietrza szkodzi zdrowiu i naturze.",
+      "de": "Luftverschmutzung schadet Gesundheit und Natur.",
+      "level": "B2"
+    },
+    {
+      "en": "She remains a member of the supervisory board.",
+      "pl": "Ona pozostaje członkinią rady nadzorczej.",
+      "de": "Sie bleibt Mitglied des Aufsichtsrats.",
+      "level": "B2"
+    },
+    {
+      "en": "The startup is seeking venture capital.",
+      "pl": "Startup poszukuje kapitału wysokiego ryzyka.",
+      "de": "Das Start-up sucht Risikokapital.",
+      "level": "B2"
+    },
+    {
+      "en": "The library is buying digital textbooks.",
+      "pl": "Biblioteka kupuje cyfrowe podręczniki.",
+      "de": "Die Bibliothek kauft digitale Lehrbücher.",
+      "level": "B2"
+    },
+    {
+      "en": "He gives a clear answer to the question.",
+      "pl": "On udziela jasnej odpowiedzi na to pytanie.",
+      "de": "Er gibt eine klare Antwort auf die Frage.",
+      "level": "B2"
+    },
+    {
+      "en": "International trade promotes prosperity and innovation.",
+      "pl": "Handel międzynarodowy wspiera dobrobyt i innowacje.",
+      "de": "Internationaler Handel fördert Wohlstand und Innovation.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor is requesting missing documents.",
+      "pl": "Audytor prosi o brakujące dokumenty.",
+      "de": "Der Prüfer fordert fehlende Unterlagen an.",
+      "level": "B2"
+    },
+    {
+      "en": "She is a French national.",
+      "pl": "Ona jest Francuzką.",
+      "de": "Sie ist Französin.",
+      "level": "B2"
+    },
+    {
+      "en": "The factory uses recycled steel and aluminium.",
+      "pl": "Fabryka używa przetworzonej stali i aluminium.",
+      "de": "Die Fabrik verwendet recycelten Stahl und Aluminium.",
+      "level": "B2"
+    },
+    {
+      "en": "The management board is presenting a new strategy.",
+      "pl": "Zarząd przedstawia nową strategię.",
+      "de": "Der Vorstand präsentiert eine neue Strategie.",
+      "level": "B2"
+    },
+    {
+      "en": "Scientific research needs freedom and funding.",
+      "pl": "Badania naukowe potrzebują wolności i finansowania.",
+      "de": "Wissenschaftliche Forschung braucht Freiheit und Finanzierung.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier is sending a corrected invoice.",
+      "pl": "Dostawca wysyła skorygowaną fakturę.",
+      "de": "Der Lieferant schickt eine korrigierte Rechnung.",
+      "level": "B2"
+    },
+    {
+      "en": "They are discussing potential risks for the budget.",
+      "pl": "Oni omawiają potencjalne ryzyka dla budżetu.",
+      "de": "Sie besprechen potenzielle Risiken für den Haushalt.",
+      "level": "B2"
+    },
+    {
+      "en": "The restaurant uses regional ingredients.",
+      "pl": "Restauracja używa regionalnych składników.",
+      "de": "Das Restaurant verwendet regionale Zutaten.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank is calculating interest on the balance.",
+      "pl": "Bank nalicza odsetki od salda.",
+      "de": "Die Bank berechnet Zinsen auf den Saldo.",
+      "level": "B2"
+    },
+    {
+      "en": "He has a realistic plan for the quarter.",
+      "pl": "On ma realistyczny plan na ten kwartał.",
+      "de": "Er hat einen realistischen Plan für das Quartal.",
+      "level": "B2"
+    },
+    {
+      "en": "Social media influences public opinion.",
+      "pl": "Media społecznościowe wpływają na opinię publiczną.",
+      "de": "Soziale Medien beeinflussen die öffentliche Meinung.",
+      "level": "B2"
+    },
+    {
+      "en": "The regulatory authority demands transparency and accountability.",
+      "pl": "Organ nadzoru wymaga przejrzystości i rozliczalności.",
+      "de": "Die Aufsichtsbehörde verlangt Transparenz und Rechenschaftspflicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional court is examining a controversial law.",
+      "pl": "Sąd konstytucyjny bada kontrowersyjną ustawę.",
+      "de": "Das Verfassungsgericht prüft ein umstrittenes Gesetz.",
+      "level": "C1"
+    },
+    {
+      "en": "He acts as an external consultant for the ministry.",
+      "pl": "On działa jako zewnętrzny doradca dla ministerstwa.",
+      "de": "Er fungiert als externer Berater für das Ministerium.",
+      "level": "C1"
+    },
+    {
+      "en": "The group is recording impairments on intangible assets.",
+      "pl": "Grupa ujmuje odpisy z tytułu utraty wartości aktywów niematerialnych.",
+      "de": "Der Konzern erfasst Wertminderungen auf immaterielle Vermögenswerte.",
+      "level": "C1"
+    },
+    {
+      "en": "Long-term growth requires stability and legal certainty.",
+      "pl": "Długoterminowy wzrost wymaga stabilności i pewności prawa.",
+      "de": "Langfristiges Wachstum erfordert Stabilität und Rechtssicherheit.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial publishes critical analyses on energy policy.",
+      "pl": "Redakcja publikuje krytyczne analizy dotyczące polityki energetycznej.",
+      "de": "Die Redaktion veröffentlicht kritische Analysen zur Energiepolitik.",
+      "level": "C1"
+    },
+    {
+      "en": "She is becoming Chief Financial Officer of the listed company.",
+      "pl": "Ona zostaje dyrektor finansową spółki giełdowej.",
+      "de": "Sie wird Finanzvorständin des börsennotierten Unternehmens.",
+      "level": "C1"
+    },
+    {
+      "en": "The bank is issuing a green bond for infrastructure projects.",
+      "pl": "Bank emituje zieloną obligację na projekty infrastrukturalne.",
+      "de": "Die Bank begibt eine grüne Anleihe für Infrastrukturprojekte.",
+      "level": "C1"
+    },
+    {
+      "en": "Demographic change poses structural challenges for pension systems.",
+      "pl": "Zmiany demograficzne stawiają wyzwania strukturalne przed systemami emerytalnymi.",
+      "de": "Der demografische Wandel stellt strukturelle Herausforderungen für Rentensysteme dar.",
+      "level": "C1"
+    },
+    {
+      "en": "The engineering firm is developing patents for battery storage.",
+      "pl": "Firma inżynieryjna opracowuje patenty na magazynowanie energii w bateriach.",
+      "de": "Das Ingenieurbüro entwickelt Patente für Batteriespeicher.",
+      "level": "C1"
+    },
+    {
+      "en": "The audit committee expects complete documentation.",
+      "pl": "Komitet audytu oczekuje pełnej dokumentacji.",
+      "de": "Der Prüfungsausschuss erwartet vollständige Dokumentation.",
+      "level": "C1"
+    },
+    {
+      "en": "Artificial intelligence raises complex ethical questions.",
+      "pl": "Sztuczna inteligencja rodzi złożone pytania etyczne.",
+      "de": "Künstliche Intelligenz wirft komplexe ethische Fragen auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The finance team is forecasting stable cash flows.",
+      "pl": "Zespół finansowy prognozuje stabilne przepływy pieniężne.",
+      "de": "Das Finanzteam prognostiziert stabile Zahlungsströme.",
+      "level": "C1"
+    },
+    {
+      "en": "She is a recognised expert in European competition law.",
+      "pl": "Ona jest uznaną ekspertką w dziedzinie europejskiego prawa konkurencji.",
+      "de": "Sie ist eine anerkannte Expertin für europäisches Wettbewerbsrecht.",
+      "level": "C1"
+    },
+    {
+      "en": "The parliament is debating amendments to the tax code.",
+      "pl": "Parlament debatuje nad poprawkami do ordynacji podatkowej.",
+      "de": "Das Parlament debattiert über Änderungen der Abgabenordnung.",
+      "level": "C1"
+    },
+    {
+      "en": "Economic uncertainty often dampens private investment.",
+      "pl": "Niepewność gospodarcza często tłumi prywatne inwestycje.",
+      "de": "Wirtschaftliche Unsicherheit dämpft oft private Investitionen.",
+      "level": "C1"
+    },
+    {
+      "en": "The subsidiary is negotiating a new credit facility.",
+      "pl": "Spółka zależna negocjuje nową linię kredytową.",
+      "de": "Die Tochtergesellschaft verhandelt eine neue Kreditlinie.",
+      "level": "C1"
+    },
+    {
+      "en": "Historical archives preserve valuable sources for researchers.",
+      "pl": "Archiwa historyczne przechowują cenne źródła dla badaczy.",
+      "de": "Historische Archive bewahren wertvolle Quellen für Forscher auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The board is seeking a balanced compromise between growth and debt reduction.",
+      "pl": "Zarząd dąży do zrównoważonego kompromisu między wzrostem a redukcją zadłużenia.",
+      "de": "Der Vorstand sucht einen ausgewogenen Kompromiss zwischen Wachstum und Schuldenabbau.",
+      "level": "C1"
+    },
+    {
+      "en": "Climate policy demands international cooperation.",
+      "pl": "Polityka klimatyczna wymaga współpracy międzynarodowej.",
+      "de": "Klimapolitik erfordert internationale Zusammenarbeit.",
+      "level": "C1"
+    },
+    {
+      "en": "External auditing requires professional scepticism and independence.",
+      "pl": "Rewizja finansowa wymaga zawodowego sceptycyzmu i niezależności.",
+      "de": "Wirtschaftsprüfung erfordert kritische Grundhaltung und Unabhängigkeit.",
+      "level": "C2"
+    },
+    {
+      "en": "The supreme court is issuing a landmark ruling on data sovereignty.",
+      "pl": "Sąd Najwyższy wydaje przełomowe orzeczenie w sprawie suwerenności danych.",
+      "de": "Der Oberste Gerichtshof fällt ein wegweisendes Urteil zur Datensouveränität.",
+      "level": "C2"
+    },
+    {
+      "en": "The group discloses contingent liabilities in the notes.",
+      "pl": "Grupa ujawnia zobowiązania warunkowe w informacji dodatkowej.",
+      "de": "Der Konzern legt Eventualverbindlichkeiten im Anhang offen.",
+      "level": "C2"
+    },
+    {
+      "en": "Empirical linguistics investigates subtle shifts in colloquial usage.",
+      "pl": "Językoznawstwo empiryczne bada subtelne przesunięcia w języku potocznym.",
+      "de": "Empirische Sprachwissenschaft untersucht subtile Verschiebungen im Sprachgebrauch.",
+      "level": "C2"
+    },
+    {
+      "en": "She acts as lead arbitrator in cross-border commercial disputes.",
+      "pl": "Ona działa jako główna arbitra w transgranicznych sporach handlowych.",
+      "de": "Sie fungiert als leitende Schiedsrichterin in grenzüberschreitenden Handelsstreitigkeiten.",
+      "level": "C2"
+    },
+    {
+      "en": "Volatility on bond markets creates refinancing risks for highly leveraged firms.",
+      "pl": "Zmienność na rynkach obligacji stwarza ryzyka refinansowania dla silnie zadłużonych firm.",
+      "de": "Volatilität an Anleihemärkten schafft Refinanzierungsrisiken für hochverschuldete Unternehmen.",
+      "level": "C2"
+    },
+    {
+      "en": "The curator is acquiring rare manuscripts for the national collection.",
+      "pl": "Kurator nabywa rzadkie rękopisy do kolekcji narodowej.",
+      "de": "Der Kurator erwirbt seltene Handschriften für die Nationalsammlung.",
+      "level": "C2"
+    },
+    {
+      "en": "Regulatory arbitrage undermines financial stability across jurisdictions.",
+      "pl": "Arbitraż regulacyjny podważa stabilność finansową między jurysdykcjami.",
+      "de": "Regulierungsarbitrage untergräbt Finanzstabilität über Jurisdiktionen hinweg.",
+      "level": "C2"
+    },
+    {
+      "en": "The committee is drafting binding guidelines for sustainable reporting.",
+      "pl": "Komitet opracowuje wiążące wytyczne dotyczące sprawozdawczości zrównoważonego rozwoju.",
+      "de": "Der Ausschuss erarbeitet verbindliche Leitlinien für nachhaltige Berichterstattung.",
+      "level": "C2"
+    },
+    {
+      "en": "He remains a sharp critic of short-term shareholder activism.",
+      "pl": "On pozostaje ostrym krytykiem krótkoterminowego aktywizmu akcjonariuszy.",
+      "de": "Er bleibt ein scharfer Kritiker von kurzfristigem Aktionärsaktivismus.",
+      "level": "C2"
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "012",
+    "code": "012",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Yes/No Questions with Verb-First (V1) Order",
+      "pl": "Pytania rozstrzygnięcia z czasownikiem na pierwszym miejscu (szyk V1)"
+    },
+    "subtitle": "Entscheidungsfragen (V1-Stellung)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, a yes/no question (<em>Entscheidungsfrage</em>) is a question that expects a clear <em>ja</em>, <em>nein</em>, or <em>doch</em> answer rather than open information like <em>who</em> or <em>where</em>. While English inserts an auxiliary verb (<em>Do you work?</em>) and Polish adds a question particle (<em>Czy pracujesz?</em>), German uses pure word order. You simply move the <strong>conjugated verb</strong> into <strong>Position 1</strong> at the very start of the sentence. Because no extra helper word is needed, mastering this V1 pattern lets you form accurate questions immediately across everyday conversation, emails, and executive meetings.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> In a yes/no question, the <strong>conjugated verb</strong> stands in <strong>Position 1 (V1)</strong> and the <strong>subject</strong> follows immediately in Position 2. Any second verb element—an infinitive, a past participle, or a separable prefix—stays locked at the very end of the clause.</div>",
+        "<h3>1. No \"do\" and no \"czy\": simply front the conjugated verb</h3><p>English learners often look for a German equivalent of <em>do/does/did</em>, and Polish learners instinctively search for a translation of <em>czy</em>. German has neither. Whether the main verb is <em>sein</em>, <em>haben</em>, a modal verb such as <em>können</em>, or an ordinary action verb like <em>prüfen</em>, the mechanism is identical: take the conjugated finite verb out of Position 2 and place it in Position 1. The rest of the sentence stays in its normal order.</p><ul><li><em><strong>Arbeitest du</strong> heute im Büro?</em> (ordinary verb <em>arbeiten</em> moves directly to V1; no helper word)</li><li><em><strong>Haben Sie</strong> den neuen Vertrag schon gelesen?</em> (auxiliary <em>haben</em> in V1; participle <em>gelesen</em> stays at the end)</li><li><em><strong>Können wir</strong> den Termin auf morgen verschieben?</em> (modal <em>können</em> in V1; infinitive <em>verschieben</em> at the end)</li></ul><p>Notice that the verb still agrees in person and number with the subject right behind it (<em>arbeitest du</em>, <em>arbeitet er</em>, <em>arbeiten Sie</em>). In formal business German, remember that the polite pronoun <em>Sie</em> is always capitalised, even when it appears in Position 2 after the verb.</p>",
+        "<table><thead><tr><th>Verb Pattern</th><th>Statement (V2)</th><th>Yes/No Question (V1)</th><th>What Moves to V1</th></tr></thead><tbody><tr><td>Simple present</td><td class='de'>Sie <strong>prüfen</strong> den Beleg.</td><td class='de'><strong>Prüfen</strong> Sie den Beleg?</td><td>Only the finite verb</td></tr><tr><td>Modal + infinitive</td><td class='de'>Wir <strong>können</strong> heute zahlen.</td><td class='de'><strong>Können</strong> wir heute zahlen?</td><td>Modal only; infinitive stays last</td></tr><tr><td>Separable verb</td><td class='de'>Der Zug <strong>fährt</strong> pünktlich <strong>ab</strong>.</td><td class='de'><strong>Fährt</strong> der Zug pünktlich <strong>ab</strong>?</td><td>Stem only; prefix stays last</td></tr><tr><td>Perfekt (past)</td><td class='de'>Er <strong>hat</strong> den Bericht <strong>gesendet</strong>.</td><td class='de'><strong>Hat</strong> er den Bericht <strong>gesendet</strong>?</td><td>Auxiliary only; participle stays last</td></tr></tbody></table>",
+        "<h3>2. Keeping the verb bracket intact in longer sentences</h3><p>As sentences grow longer in B1–C2 contexts, the biggest structural rule is that <strong>only the conjugated verb</strong> moves to Position 1. Everything else—objects, time expressions, adverbs, negation <em>nicht</em>, and the second half of the verb bracket (<em>Satzklammer</em>)—remains anchored in its usual place. This creates a clean frame: the listener hears the tense and person immediately at word one, and receives the core action meaning at the end.</p><p>The same V1 structure is also the standard way to make polite requests in professional emails and calls (<em><strong>Hätten Sie</strong> kurz Zeit?</em> / <em><strong>Würden Sie</strong> mir die Unterlagen schicken?</em>) and to introduce subordinate clauses (<em><strong>Stimmt es</strong>, dass die Bilanz korrigiert wird?</em>).</p>",
+        "<table><thead><tr><th>Question Polarity</th><th>German Question</th><th>Yes / Confirming Answer</th><th>No / Denying Answer</th></tr></thead><tbody><tr><td>Positive question</td><td class='de'><strong>Kommt</strong> der Prüfer heute?</td><td class='de'><strong>Ja</strong>, er kommt heute.</td><td class='de'><strong>Nein</strong>, er kommt morgen.</td></tr><tr><td>Negative question</td><td class='de'><strong>Kommt</strong> der Prüfer <strong>nicht</strong>?</td><td class='de'><strong>Doch</strong>, er kommt gleich!</td><td class='de'><strong>Nein</strong>, er hat abgesagt.</td></tr></tbody></table>",
+        "<h3>3. Negative yes/no questions and the \"doch\" answer</h3><p>German speakers frequently ask negative yes/no questions with <em>nicht</em> or <em>kein</em> to check an assumption, just like Polish <em>Czy nie...?</em> or English <em>Didn't you...?</em>. The trap lies in the answer. If you agree with the negative premise, use <strong>nein</strong>. If you want to contradict the negative question and say that the action actually <em>is</em> happening, you must use <strong>doch</strong> instead of <em>ja</em>.</p><ul><li><em><strong>Haben Sie</strong> die Rechnung <strong>nicht</strong> erhalten? — <strong>Doch</strong>, sie liegt schon auf meinem Tisch.</em> (contradicting the <em>nicht</em> → <em>doch</em>)</li><li><em><strong>Gibt es</strong> hier <strong>keinen</strong> Drucker? — <strong>Doch</strong>, im zweiten Stock steht einer.</em> (contradicting <em>kein</em> → <em>doch</em>)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: translating \"czy\" with ob, keeping V2 order, or moving the whole verb</strong><p>✗ <strong>Ob</strong> Sie haben den Bericht? / <strong>Sie prüfen</strong> die Zahlen heute? / <strong>Haben gesendet</strong> Sie die Mail?</p><p>✓ <strong>Haben</strong> Sie den Bericht? / <strong>Prüfen</strong> Sie die Zahlen heute? / <strong>Haben</strong> Sie die Mail <strong>gesendet</strong>?</p><p>Never put <em>ob</em> at the start of a direct question—<em>ob</em> belongs only in indirect questions (<em>Ich frage, ob...</em>). And never drag a participle or separable prefix into Position 1.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the V2-to-V1 Pivot</strong><p>Build any regular statement in your head first (<em>Der Vorstand genehmigt den Plan heute</em>). Put one finger on the <strong>conjugated verb</strong> in Position 2 (<em>genehmigt</em>), swing it in front of the subject, and raise your voice slightly at the end: <em>Genehmigt der Vorstand den Plan heute?</em></p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Position 1 (V1)</strong><p>Conjugated verb first, subject immediately second.</p></div><div class='tile'><strong>No helper words</strong><p>Never add <em>tun</em> (do) or <em>ob</em> (czy) to direct questions.</p></div><div class='tile'><strong>Bracket stays closed</strong><p>Infinitives, participles, and prefixes stay at the end.</p></div><div class='tile'><strong>Negative questions</strong><p>Use <em>Doch!</em> to contradict <em>nicht</em> or <em>kein</em>.</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim pytanie rozstrzygnięcia (<em>Entscheidungsfrage</em>) to pytanie, na które oczekujemy odpowiedzi <em>ja</em>, <em>nein</em> lub <em>doch</em>, a nie informacji o osobie czy miejscu. Podczas gdy angielski wstawia operator posiłkowy (<em>Do you work?</em>), a polski używa partykuły pytającej (<em>Czy pracujesz?</em>), niemiecki opiera się wyłącznie na szyku wyrazów. Wystarczy przesunąć <strong>odmieniony czasownik</strong> na <strong>pierwszą pozycję (V1)</strong> na samym początku zdania. Dzięki brakowi dodatkowych słówek posiłkowych opanowanie szyku V1 pozwala od razu tworzyć poprawne pytania w rozmowach codziennych, e-mailach i na spotkaniach zarządu.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> W pytaniu rozstrzygnięcia <strong>odmieniony czasownik</strong> stoi na <strong>pierwszej pozycji (V1)</strong>, a <strong>podmiot</strong> następuje bezpośrednio po nim na pozycji drugiej. Drugi człon orzeczenia—bezokolicznik, imiesłów lub przedrostek rozdzielny—pozostaje na samym końcu zdania.</div>",
+        "<h3>1. Bez \"do\" i bez \"czy\": wystarczy przesunąć odmieniony czasownik</h3><p>Osoby znające angielski często szukają odpowiednika <em>do/does/did</em>, a Polacy odruchowo chcą przetłumaczyć słówko <em>czy</em>. W niemieckim pytaniu bezpośrednim nie ma żadnego z nich. Niezależnie od tego, czy używasz czasownika <em>sein</em>, <em>haben</em>, czasownika modalnego (np. <em>können</em>) czy zwykłego czasownika czynnościowego (np. <em>prüfen</em>), mechanizm jest identyczny: zabierasz odmieniony czasownik z drugiej pozycji i stawiasz go na pierwszej. Reszta zdania zachowuje dotychczasowy porządek.</p><ul><li><em><strong>Arbeitest du</strong> heute im Büro?</em> (zwykły czasownik <em>arbeiten</em> przechodzi wprost na V1; brak słowa posiłkowego)</li><li><em><strong>Haben Sie</strong> den neuen Vertrag schon gelesen?</em> (posiłkowy <em>haben</em> na V1; imiesłów <em>gelesen</em> zostaje na końcu)</li><li><em><strong>Können wir</strong> den Termin auf morgen verschieben?</em> (czasownik modalny <em>können</em> na V1; bezokolicznik <em>verschieben</em> na końcu)</li></ul><p>Pamiętaj, że czasownik nadal zgadza się w osobie i liczbie z podmiotem stojącym tuż za nim (<em>arbeitest du</em>, <em>arbeitet er</em>, <em>arbeiten Sie</em>). W oficjalnej niemczyźnie biznesowej grzecznościowy zaimek <em>Sie</em> piszemy zawsze wielką literą, także wtedy, gdy stoi na drugim miejscu po czasowniku.</p>",
+        "<table><thead><tr><th>Typ orzeczenia</th><th>Zdanie oznajmujące (V2)</th><th>Pytanie rozstrzygnięcia (V1)</th><th>Co przechodzi na V1</th></tr></thead><tbody><tr><td>Czas teraźniejszy prosty</td><td class='de'>Sie <strong>prüfen</strong> den Beleg.</td><td class='de'><strong>Prüfen</strong> Sie den Beleg?</td><td>Tylko odmieniony czasownik</td></tr><tr><td>Modalny + bezokolicznik</td><td class='de'>Wir <strong>können</strong> heute zahlen.</td><td class='de'><strong>Können</strong> wir heute zahlen?</td><td>Tylko modalny; bezokolicznik na końcu</td></tr><tr><td>Czasownik rozdzielny</td><td class='de'>Der Zug <strong>fährt</strong> pünktlich <strong>ab</strong>.</td><td class='de'><strong>Fährt</strong> der Zug pünktlich <strong>ab</strong>?</td><td>Tylko rdzeń; przedrostek na końcu</td></tr><tr><td>Perfekt (przeszły)</td><td class='de'>Er <strong>hat</strong> den Bericht <strong>gesendet</strong>.</td><td class='de'><strong>Hat</strong> er den Bericht <strong>gesendet</strong>?</td><td>Tylko posiłkowy; imiesłów na końcu</td></tr></tbody></table>",
+        "<h3>2. Zachowanie ramy zdaniowej w dłuższych wypowiedziach</h3><p>Gdy na poziomach B1–C2 zdania stają się dłuższe, najważniejsza reguła brzmi: na pierwszą pozycję przechodzi <strong>wyłącznie odmieniony czasownik</strong>. Wszystko inne—dopełnienia, określenia czasu, przysłówki, przeczenie <em>nicht</em> oraz druga część ramy czasownikowej (<em>Satzklammer</em>)—zostaje na swoim stałym miejscu. Tworzy to przejrzystą klamrę: odbiorca od pierwszego słowa zna czas i osobę, a właściwe znaczenie czynności dostaje na końcu pytania.</p><p>Ten sam szyk V1 służy też do formułowania uprzejmych próśb w korespondencji i rozmowach telefonicznych (<em><strong>Hätten Sie</strong> kurz Zeit?</em> / <em><strong>Würden Sie</strong> mir die Unterlagen schicken?</em>) oraz do wprowadzania zdań podrzędnych (<em><strong>Stimmt es</strong>, dass die Bilanz korrigiert wird?</em>).</p>",
+        "<table><thead><tr><th>Forma pytania</th><th>Niemieckie pytanie</th><th>Odpowiedź twierdząca</th><th>Odpowiedź przecząca</th></tr></thead><tbody><tr><td>Pytanie twierdzące</td><td class='de'><strong>Kommt</strong> der Prüfer heute?</td><td class='de'><strong>Ja</strong>, er kommt heute.</td><td class='de'><strong>Nein</strong>, er kommt morgen.</td></tr><tr><td>Pytanie przeczące</td><td class='de'><strong>Kommt</strong> der Prüfer <strong>nicht</strong>?</td><td class='de'><strong>Doch</strong>, er kommt gleich!</td><td class='de'><strong>Nein</strong>, er hat abgesagt.</td></tr></tbody></table>",
+        "<h3>3. Pytania przeczące i pułapka ze słówkiem \"doch\"</h3><p>Użytkownicy niemieckiego często zadają pytania przeczące z <em>nicht</em> lub <em>kein</em>, aby upewnić się co do przypuszczenia—podobnie jak polskie <em>Czy nie...?</em>. Pułapka kryje się w odpowiedzi. Jeśli potwierdzasz przeczenie, odpowiadasz <strong>nein</strong>. Jeśli jednak chcesz zaprzeczyć przeczeniu i powiedzieć, że dana rzecz <em>jednak</em> ma miejsce, musisz zamiast <em>ja</em> użyć słówka <strong>doch</strong> (owszem / ależ tak).</p><ul><li><em><strong>Haben Sie</strong> die Rechnung <strong>nicht</strong> erhalten? — <strong>Doch</strong>, sie liegt schon auf meinem Tisch.</em> (zaprzeczenie słówka <em>nicht</em> → <em>doch</em>)</li><li><em><strong>Gibt es</strong> hier <strong>keinen</strong> Drucker? — <strong>Doch</strong>, im zweiten Stock steht einer.</em> (zaprzeczenie słówka <em>kein</em> → <em>doch</em>)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: tłumaczenie \"czy\" jako ob, szyk V2 z pytajnikiem lub przesuwanie całego orzeczenia</strong><p>✗ <strong>Ob</strong> Sie haben den Bericht? / <strong>Sie prüfen</strong> die Zahlen heute? / <strong>Haben gesendet</strong> Sie die Mail?</p><p>✓ <strong>Haben</strong> Sie den Bericht? / <strong>Prüfen</strong> Sie die Zahlen heute? / <strong>Haben</strong> Sie die Mail <strong>gesendet</strong>?</p><p>Nigdy nie stawiaj <em>ob</em> na początku pytania bezpośredniego—<em>ob</em> występuje wyłącznie w pytaniach pośrednich (<em>Ich frage, ob...</em>). Nie przenoś też imiesłowu ani przedrostka na pierwszą pozycję.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: obrót z V2 na V1</strong><p>Ułóż w myślach zwykłe zdanie oznajmujące (<em>Der Vorstand genehmigt den Plan heute</em>). Wskaż <strong>odmieniony czasownik</strong> na drugim miejscu (<em>genehmigt</em>), przenieś go przed podmiot i lekko podnieś intonację na końcu: <em>Genehmigt der Vorstand den Plan heute?</em></p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Pozycja 1 (V1)</strong><p>Najpierw odmieniony czasownik, tuż po nim podmiot.</p></div><div class='tile'><strong>Bez słów posiłkowych</strong><p>Nie dodawaj <em>tun</em> ani <em>ob</em> w pytaniach bezpośrednich.</p></div><div class='tile'><strong>Rama pozostaje zamknięta</strong><p>Bezokoliczniki, imiesłowy i przedrostki zostają na końcu.</p></div><div class='tile'><strong>Pytania przeczące</strong><p>Użyj <em>Doch!</em>, aby zaprzeczyć <em>nicht</em> lub <em>kein</em>.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "**Trinkst du** gern Tee?",
+      "en": "Do you (informal) like drinking tea?",
+      "pl": "Czy lubisz pić herbatę?",
+      "level": "A1"
+    },
+    {
+      "de": "**Haben Sie** heute Zeit?",
+      "en": "Do you (formal) have time today?",
+      "pl": "Czy ma Pan dzisiaj czas?",
+      "level": "A1"
+    },
+    {
+      "de": "**Wohnt er** in Berlin?",
+      "en": "Does he live in Berlin?",
+      "pl": "Czy on mieszka w Berlinie?",
+      "level": "A1"
+    },
+    {
+      "de": "**Kaufst du** am Samstag ein neues Fahrrad?",
+      "en": "Are you (informal) buying a new bicycle on Saturday?",
+      "pl": "Czy kupujesz w sobotę nowy rower?",
+      "level": "A2"
+    },
+    {
+      "de": "**Fährt der Zug** pünktlich um acht Uhr ab?",
+      "en": "Does the train depart on time at eight o'clock?",
+      "pl": "Czy pociąg odjeżdża punktualnie o ósmej?",
+      "level": "A2"
+    },
+    {
+      "de": "**Können wir** morgen zusammen frühstücken?",
+      "en": "Can we have breakfast together tomorrow?",
+      "pl": "Czy możemy jutro zjeść razem śniadanie?",
+      "level": "A2"
+    },
+    {
+      "de": "**Haben Sie** die E-Mail schon gelesen?",
+      "en": "Have you (formal) already read the email?",
+      "pl": "Czy przeczytała Pani już e-maila?",
+      "level": "B1"
+    },
+    {
+      "de": "**Bleibt das Büro** am Freitag geschlossen?",
+      "en": "Does the office stay closed on Friday?",
+      "pl": "Czy biuro pozostaje w piątek zamknięte?",
+      "level": "B1"
+    },
+    {
+      "de": "**Überweist die Firma** das Gehalt noch diese Woche?",
+      "en": "Is the company transferring the salary this week?",
+      "pl": "Czy firma przeleje wynagrodzenie jeszcze w tym tygodniu?",
+      "level": "B1"
+    },
+    {
+      "de": "**Musstest du** gestern lange auf den Arzt warten?",
+      "en": "Did you (informal) have to wait long for the doctor yesterday?",
+      "pl": "Czy musiałeś wczoraj długo czekać na lekarza?",
+      "level": "B1"
+    },
+    {
+      "de": "**Prüft die Buchhaltung** jeden Beleg vor der Zahlung?",
+      "en": "Does accounting check every receipt before payment?",
+      "pl": "Czy księgowość sprawdza każdy dokument przed płatnością?",
+      "level": "B2"
+    },
+    {
+      "de": "**Unterstützt die Stadt** das neue Projekt für Solarenergie?",
+      "en": "Does the city support the new solar energy project?",
+      "pl": "Czy miasto wspiera nowy projekt dotyczący energii słonecznej?",
+      "level": "B2"
+    },
+    {
+      "de": "**Hat der Vorstand** den Haushaltsplan bereits genehmigt?",
+      "en": "Has the executive board already approved the budget?",
+      "pl": "Czy zarząd zatwierdził już plan budżetu?",
+      "level": "B2"
+    },
+    {
+      "de": "**Deckt die Versicherung** auch Schäden im Ausland ab?",
+      "en": "Does the insurance also cover damages abroad?",
+      "pl": "Czy ubezpieczenie obejmuje także szkody za granicą?",
+      "level": "B2"
+    },
+    {
+      "de": "**Entspricht dieser Ansatz** den geltenden Rechnungslegungsvorschriften?",
+      "en": "Does this approach comply with the applicable accounting standards?",
+      "pl": "Czy to podejście jest zgodne z obowiązującymi przepisami rachunkowości?",
+      "level": "C1"
+    },
+    {
+      "de": "**Veröffentlicht das Institut** die vollständigen Studiendaten noch vor der Wahl?",
+      "en": "Will the institute publish the complete study data before the election?",
+      "pl": "Czy instytut opublikuje pełne dane z badania jeszcze przed wyborami?",
+      "level": "C1"
+    },
+    {
+      "de": "**Berücksichtigt die Rückstellung** alle bekannten Prozessrisiken?",
+      "en": "Does the provision take all known litigation risks into account?",
+      "pl": "Czy rezerwa uwzględnia wszystkie znane ryzyka procesowe?",
+      "level": "C1"
+    },
+    {
+      "de": "**Rechtfertigt die wirtschaftliche Lage** eine außerplanmäßige Abschreibung auf den Firmenwert?",
+      "en": "Does the economic situation justify an impairment write-down on goodwill?",
+      "pl": "Czy sytuacja gospodarcza uzasadnia nieplanowy odpis aktualizujący wartość firmy?",
+      "level": "C2"
+    },
+    {
+      "de": "**Verstößt die geplante Verordnung** gegen geltendes Verfassungsrecht?",
+      "en": "Does the planned regulation violate applicable constitutional law?",
+      "pl": "Czy planowane rozporządzenie narusza obowiązujące prawo konstytucyjne?",
+      "level": "C2"
+    },
+    {
+      "de": "**Gewährleistet das interne Kontrollsystem** eine lückenlose Nachvollziehbarkeit aller Buchungen?",
+      "en": "Does the internal control system guarantee complete traceability of all postings?",
+      "pl": "Czy system kontroli wewnętrznej zapewnia pełną identyfikowalność wszystkich księgowań?",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "Are you (informal) hungry?",
+      "pl": "Czy jesteś głodny?",
+      "de": "Bist du hungrig?",
+      "level": "A2"
+    },
+    {
+      "en": "Does he work in Munich?",
+      "pl": "Czy on pracuje w Monachium?",
+      "de": "Arbeitet er in München?",
+      "level": "A2"
+    },
+    {
+      "en": "Do we have enough bread?",
+      "pl": "Czy mamy wystarczająco chleba?",
+      "de": "Haben wir genug Brot?",
+      "level": "A2"
+    },
+    {
+      "en": "Are you (formal) looking for the train station?",
+      "pl": "Czy szuka Pan dworca?",
+      "de": "Suchen Sie den Bahnhof?",
+      "level": "A2"
+    },
+    {
+      "en": "Does she speak German well?",
+      "pl": "Czy ona mówi dobrze po niemiecku?",
+      "de": "Spricht sie gut Deutsch?",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (plural) live near the park?",
+      "pl": "Czy mieszkacie blisko parku?",
+      "de": "Wohnt ihr in der Nähe des Parks?",
+      "level": "A2"
+    },
+    {
+      "en": "Is the supermarket open today?",
+      "pl": "Czy supermarket jest dziś otwarty?",
+      "de": "Ist der Supermarkt heute geöffnet?",
+      "level": "A2"
+    },
+    {
+      "en": "Can I pay by card here?",
+      "pl": "Czy mogę tu zapłacić kartą?",
+      "de": "Kann ich hier mit Karte zahlen?",
+      "level": "A2"
+    },
+    {
+      "en": "Are they travelling to Austria in July?",
+      "pl": "Czy oni jadą w lipcu do Austrii?",
+      "de": "Fahren sie im Juli nach Österreich?",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal) need a receipt?",
+      "pl": "Czy potrzebujesz paragonu?",
+      "de": "Brauchst du einen Kassenbon?",
+      "level": "A2"
+    },
+    {
+      "en": "Did you (informal) already book the hotel?",
+      "pl": "Czy zarezerwowałeś już hotel?",
+      "de": "Hast du das Hotel schon gebucht?",
+      "level": "B1"
+    },
+    {
+      "en": "Does the meeting start at nine o'clock?",
+      "pl": "Czy spotkanie zaczyna się o dziewiątej?",
+      "de": "Beginnt die Besprechung um neun Uhr?",
+      "level": "B1"
+    },
+    {
+      "en": "Can you (formal) send me the invoice today?",
+      "pl": "Czy może mi Pani dziś wysłać fakturę?",
+      "de": "Können Sie mir die Rechnung heute schicken?",
+      "level": "B1"
+    },
+    {
+      "en": "Did he call the customer yesterday?",
+      "pl": "Czy on zadzwonił wczoraj do klienta?",
+      "de": "Hat er gestern den Kunden angerufen?",
+      "level": "B1"
+    },
+    {
+      "en": "Is your (informal) sister coming to the birthday party?",
+      "pl": "Czy twoja siostra przyjdzie na przyjęcie urodzinowe?",
+      "de": "Kommt deine Schwester zur Geburtstagsfeier?",
+      "level": "B1"
+    },
+    {
+      "en": "Do we have to fill out this form?",
+      "pl": "Czy musimy wypełnić ten formularz?",
+      "de": "Müssen wir dieses Formular ausfüllen?",
+      "level": "B1"
+    },
+    {
+      "en": "Did she find her keys in the office?",
+      "pl": "Czy ona znalazła swoje klucze w biurze?",
+      "de": "Hat sie ihre Schlüssel im Büro gefunden?",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (formal) satisfied with the service?",
+      "pl": "Czy jest Pan zadowolony z obsługi?",
+      "de": "Sind Sie mit dem Service zufrieden?",
+      "level": "B1"
+    },
+    {
+      "en": "Does the bus also stop in front of the hospital?",
+      "pl": "Czy autobus zatrzymuje się także przed szpitalem?",
+      "de": "Hält der Bus auch vor dem Krankenhaus?",
+      "level": "B1"
+    },
+    {
+      "en": "May I open the window briefly?",
+      "pl": "Czy mogę na chwilę otworzyć okno?",
+      "de": "Darf ich kurz das Fenster öffnen?",
+      "level": "B1"
+    },
+    {
+      "en": "Did you (plural) receive my message?",
+      "pl": "Czy otrzymaliście moją wiadomość?",
+      "de": "Habt ihr meine Nachricht erhalten?",
+      "level": "B1"
+    },
+    {
+      "en": "Is the team working from home on Wednesday?",
+      "pl": "Czy zespół pracuje w środę z domu?",
+      "de": "Arbeitet das Team am Mittwoch im Homeoffice?",
+      "level": "B1"
+    },
+    {
+      "en": "Did the doctor prescribe a new medicine?",
+      "pl": "Czy lekarz przepisał nowy lek?",
+      "de": "Hat der Arzt ein neues Medikament verschrieben?",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) remember the password?",
+      "pl": "Czy pamiętasz hasło?",
+      "de": "Erinnerst du dich an das Passwort?",
+      "level": "B1"
+    },
+    {
+      "en": "Has the parcel already arrived?",
+      "pl": "Czy paczka już dotarła?",
+      "de": "Ist das Paket schon angekommen?",
+      "level": "B1"
+    },
+    {
+      "en": "Will the weather stay sunny tomorrow?",
+      "pl": "Czy jutro pogoda pozostanie słoneczna?",
+      "de": "Bleibt das Wetter morgen sonnig?",
+      "level": "B1"
+    },
+    {
+      "en": "Can we postpone the appointment to Thursday?",
+      "pl": "Czy możemy przełożyć termin na czwartek?",
+      "de": "Können wir den Termin auf Donnerstag verschieben?",
+      "level": "B1"
+    },
+    {
+      "en": "Did he pay the rent on time?",
+      "pl": "Czy on zapłacił czynsz na czas?",
+      "de": "Hat er die Miete pünktlich bezahlt?",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (formal) flying to Frankfurt next week?",
+      "pl": "Czy leci Pan w przyszłym tygodniu do Frankfurtu?",
+      "de": "Fliegen Sie nächste Woche nach Frankfurt?",
+      "level": "B1"
+    },
+    {
+      "en": "Does the restaurant accept reservations online?",
+      "pl": "Czy restauracja przyjmuje rezerwacje online?",
+      "de": "Nimmt das Restaurant Reservierungen online an?",
+      "level": "B1"
+    },
+    {
+      "en": "Has accounting already reconciled the bank statement?",
+      "pl": "Czy księgowość uzgodniła już wyciąg bankowy?",
+      "de": "Hat die Buchhaltung den Kontoauszug schon abgestimmt?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the new law protect tenants from steep rent increases?",
+      "pl": "Czy nowa ustawa chroni najemców przed gwałtownymi podwyżkami czynszu?",
+      "de": "Schützt das neue Gesetz Mieter vor starken Mieterhöhungen?",
+      "level": "B2"
+    },
+    {
+      "en": "Did the technician fix the error in the network?",
+      "pl": "Czy technik usunął błąd w sieci?",
+      "de": "Hat der Techniker den Fehler im Netzwerk behoben?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the budget allow an additional investment this year?",
+      "pl": "Czy budżet pozwala na dodatkową inwestycję w tym roku?",
+      "de": "Erlaubt der Haushaltsplan in diesem Jahr eine zusätzliche Investition?",
+      "level": "B2"
+    },
+    {
+      "en": "Are many commuters switching to regional trains now?",
+      "pl": "Czy wielu dojeżdżających przesiada się teraz na pociągi regionalne?",
+      "de": "Steigen jetzt viele Pendler auf Regionalzüge um?",
+      "level": "B2"
+    },
+    {
+      "en": "Can this software automatically encrypt sensitive files?",
+      "pl": "Czy to oprogramowanie potrafi automatycznie szyfrować wrażliwe pliki?",
+      "de": "Kann diese Software sensible Dateien automatisch verschlüsseln?",
+      "level": "B2"
+    },
+    {
+      "en": "Did the supplier grant a discount for early payment?",
+      "pl": "Czy dostawca udzielił rabatu za wcześniejszą płatność?",
+      "de": "Hat der Lieferant einen Skonto für die frühe Zahlung gewährt?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the city council plan to expand the cycle network?",
+      "pl": "Czy rada miasta planuje rozbudowę sieci ścieżek rowerowych?",
+      "de": "Plant der Stadtrat den Ausbau des Radwegenetzes?",
+      "level": "B2"
+    },
+    {
+      "en": "Have the researchers published their results in an international journal?",
+      "pl": "Czy badacze opublikowali swoje wyniki w międzynarodowym czasopiśmie?",
+      "de": "Haben die Forscher ihre Ergebnisse in einer internationalen Fachzeitschrift veröffentlicht?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the quarterly report show higher operating costs?",
+      "pl": "Czy raport kwartalny wykazuje wyższe koszty operacyjne?",
+      "de": "Zeigt der Quartalsbericht höhere operative Kosten?",
+      "level": "B2"
+    },
+    {
+      "en": "Did the airline offer compensation for the cancelled flight?",
+      "pl": "Czy linia lotnicza zaoferowała odszkodowanie za odwołany lot?",
+      "de": "Hat die Fluggesellschaft eine Entschädigung für den gestrichenen Flug angeboten?",
+      "level": "B2"
+    },
+    {
+      "en": "Is the museum hosting a lecture on modern architecture tonight?",
+      "pl": "Czy muzeum organizuje dziś wieczorem wykład o nowoczesnej architekturze?",
+      "de": "Veranstaltet das Museum heute Abend einen Vortrag über moderne Architektur?",
+      "level": "B2"
+    },
+    {
+      "en": "Are we booking the travel expenses to the marketing cost centre?",
+      "pl": "Czy księgujemy koszty podróży na miejsce powstawania kosztów marketingu?",
+      "de": "Buchen wir die Reisekosten auf die Kostenstelle Marketing?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the hospital still have free capacity in intensive care?",
+      "pl": "Czy szpital ma jeszcze wolne miejsca na oddziale intensywnej terapii?",
+      "de": "Hat das Krankenhaus noch freie Kapazitäten auf der Intensivstation?",
+      "level": "B2"
+    },
+    {
+      "en": "Did you (formal) discuss the draft contract with the legal department?",
+      "pl": "Czy omówiła Pani projekt umowy z działem prawnym?",
+      "de": "Haben Sie den Vertragsentwurf mit der Rechtsabteilung besprochen?",
+      "level": "B2"
+    },
+    {
+      "en": "Has the bank already approved the credit line?",
+      "pl": "Czy bank zatwierdził już linię kredytową?",
+      "de": "Hat die Bank die Kreditlinie bereits genehmigt?",
+      "level": "B2"
+    },
+    {
+      "en": "Will the power plant switch completely to renewable energy?",
+      "pl": "Czy elektrownia przejdzie całkowicie na energię odnawialną?",
+      "de": "Stellt das Kraftwerk vollständig auf erneuerbare Energie um?",
+      "level": "B2"
+    },
+    {
+      "en": "Did the journalist verify all sources before publication?",
+      "pl": "Czy dziennikarz zweryfikował wszystkie źródła przed publikacją?",
+      "de": "Hat der Journalist vor der Veröffentlichung alle Quellen überprüft?",
+      "level": "B2"
+    },
+    {
+      "en": "Do we need a separate receipt for the value-added tax?",
+      "pl": "Czy potrzebujemy osobnego pokwitowania dla podatku VAT?",
+      "de": "Brauchen wir für die Mehrwertsteuer einen separaten Beleg?",
+      "level": "B2"
+    },
+    {
+      "en": "Are the employees allowed to carry over unused holiday days?",
+      "pl": "Czy pracownicy mogą przenosić niewykorzystane dni urlopu?",
+      "de": "Dürfen die Mitarbeiter nicht genommene Urlaubstage übertragen?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the exhibition run until the end of October?",
+      "pl": "Czy wystawa trwa do końca października?",
+      "de": "Läuft die Ausstellung bis Ende Oktober?",
+      "level": "B2"
+    },
+    {
+      "en": "Did the subsidiary transfer the dividend on schedule?",
+      "pl": "Czy spółka zależna wypłaciła dywidendę zgodnie z harmonogramem?",
+      "de": "Hat die Tochtergesellschaft die Dividende termingerecht überwiesen?",
+      "level": "B2"
+    },
+    {
+      "en": "Has the storm caused serious damage to the railway line?",
+      "pl": "Czy burza spowodowała poważne uszkodzenia linii kolejowej?",
+      "de": "Hat der Sturm schwere Schäden an der Bahnstrecke verursacht?",
+      "level": "B2"
+    },
+    {
+      "en": "Can consumers cancel the subscription with one click?",
+      "pl": "Czy konsumenci mogą anulować subskrypcję jednym kliknięciem?",
+      "de": "Können Verbraucher das Abonnement mit einem Klick kündigen?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the forecast take rising raw material prices into account?",
+      "pl": "Czy prognoza uwzględnia rosnące ceny surowców?",
+      "de": "Berücksichtigt die Prognose steigende Rohstoffpreise?",
+      "level": "B2"
+    },
+    {
+      "en": "Did the university receive additional funding for climate research?",
+      "pl": "Czy uniwersytet otrzymał dodatkowe środki na badania klimatyczne?",
+      "de": "Hat die Universität zusätzliche Mittel für die Klimaforschung erhalten?",
+      "level": "B2"
+    },
+    {
+      "en": "Is the fire brigade inspecting all emergency exits today?",
+      "pl": "Czy straż pożarna kontroluje dziś wszystkie wyjścia ewakuacyjne?",
+      "de": "Kontrolliert die Feuerwehr heute alle Notausgänge?",
+      "level": "B2"
+    },
+    {
+      "en": "Has the controller analysed the deviation in personnel costs?",
+      "pl": "Czy kontroler przeanalizował odchylenie w kosztach osobowych?",
+      "de": "Hat der Controller die Abweichung bei den Personalkosten analysiert?",
+      "level": "B2"
+    },
+    {
+      "en": "Do the new rules apply to all public schools?",
+      "pl": "Czy nowe przepisy obowiązują we wszystkich szkołach publicznych?",
+      "de": "Gelten die neuen Regeln für alle öffentlichen Schulen?",
+      "level": "B2"
+    },
+    {
+      "en": "Did the witness confirm the statement before the court?",
+      "pl": "Czy świadek potwierdził zeznanie przed sądem?",
+      "de": "Hat der Zeuge die Aussage vor Gericht bestätigt?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the client pay all invoices within thirty days?",
+      "pl": "Czy klient opłaca wszystkie faktury w ciągu trzydziestu dni?",
+      "de": "Bezahlt der Kunde alle Rechnungen innerhalb von dreißig Tagen?",
+      "level": "B2"
+    },
+    {
+      "en": "Are the engineers testing the new battery under extreme temperatures?",
+      "pl": "Czy inżynierowie testują nowy akumulator w ekstremalnych temperaturach?",
+      "de": "Testen die Ingenieure die neue Batterie bei extremen Temperaturen?",
+      "level": "B2"
+    },
+    {
+      "en": "Did you (informal) back up the database before the update?",
+      "pl": "Czy zrobiłeś kopię zapasową bazy danych przed aktualizacją?",
+      "de": "Hast du die Datenbank vor dem Update gesichert?",
+      "level": "B2"
+    },
+    {
+      "en": "Will the CFO present the annual targets next Monday?",
+      "pl": "Czy dyrektor finansowy przedstawi cele roczne w przyszły poniedziałek?",
+      "de": "Präsentiert der Finanzvorstand am nächsten Montag die Jahresziele?",
+      "level": "B2"
+    },
+    {
+      "en": "Does the pharmacy deliver urgently needed medication directly to patients?",
+      "pl": "Czy apteka dostarcza pilnie potrzebne leki bezpośrednio do pacjentów?",
+      "de": "Liefert die Apotheke dringend benötigte Medikamente direkt an Patienten?",
+      "level": "B2"
+    },
+    {
+      "en": "Have the neighbours agreed to the renovation schedule?",
+      "pl": "Czy sąsiedzi zgodzili się na harmonogram remontu?",
+      "de": "Haben die Nachbarn dem Renovierungsplan zugestimmt?",
+      "level": "B2"
+    },
+    {
+      "en": "Does this loan carry a fixed interest rate for five years?",
+      "pl": "Czy ten kredyt ma stałe oprocentowanie przez pięć lat?",
+      "de": "Hat dieser Kredit einen festen Zinssatz für fünf Jahre?",
+      "level": "B2"
+    },
+    {
+      "en": "Can the municipality afford the renovation of the swimming pool?",
+      "pl": "Czy gmina może sobie pozwolić na remont basenu?",
+      "de": "Kann sich die Gemeinde die Sanierung des Schwimmbads leisten?",
+      "level": "B2"
+    },
+    {
+      "en": "Did the orchestra cancel the concert due to illness?",
+      "pl": "Czy orkiestra odwołała koncert z powodu choroby?",
+      "de": "Hat das Orchester das Konzert wegen Krankheit abgesagt?",
+      "level": "B2"
+    },
+    {
+      "en": "Are we closing the monthly accounts tomorrow afternoon?",
+      "pl": "Czy zamykamy jutro po południu księgi za miesiąc?",
+      "de": "Schließen wir den Monatsabschluss morgen Nachmittag ab?",
+      "level": "B2"
+    },
+    {
+      "en": "Has the statutory auditor already issued the audit opinion?",
+      "pl": "Czy biegły rewident wydał już opinię z badania?",
+      "de": "Hat der Abschlussprüfer den Bestätigungsvermerk bereits erteilt?",
+      "level": "C1"
+    },
+    {
+      "en": "Does the draft bill violate fundamental data-protection principles?",
+      "pl": "Czy projekt ustawy narusza podstawowe zasady ochrony danych?",
+      "de": "Verstößt der Gesetzentwurf gegen grundlegende Datenschutzprinzipien?",
+      "level": "C1"
+    },
+    {
+      "en": "Did the parliamentary committee summon the minister for a hearing?",
+      "pl": "Czy komisja parlamentarna wezwała ministra na przesłuchanie?",
+      "de": "Hat der Parlamentsausschuss den Minister zu einer Anhörung geladen?",
+      "level": "C1"
+    },
+    {
+      "en": "Does the group recognise deferred tax assets on tax loss carryforwards?",
+      "pl": "Czy grupa ujmuje aktywa z tytułu odroczonego podatku od strat podatkowych z lat ubiegłych?",
+      "de": "Setzt der Konzern aktive latente Steuern auf steuerliche Verlustvorträge an?",
+      "level": "C1"
+    },
+    {
+      "en": "Have the contracting parties agreed on an arbitration clause?",
+      "pl": "Czy strony umowy uzgodniły klauzulę arbitrażową?",
+      "de": "Haben sich die Vertragsparteien auf eine Schiedsklausel geeinigt?",
+      "level": "C1"
+    },
+    {
+      "en": "Does the environmental impact assessment justify delaying the construction project?",
+      "pl": "Czy ocena oddziaływania na środowisko uzasadnia opóźnienie projektu budowlanego?",
+      "de": "Rechtfertigt die Umweltverträglichkeitsprüfung eine Verzögerung des Bauprojekts?",
+      "level": "C1"
+    },
+    {
+      "en": "Did the treasury department hedge the foreign-exchange risk completely?",
+      "pl": "Czy dział skarbu w pełni zabezpieczył ryzyko walutowe?",
+      "de": "Hat die Treasury-Abteilung das Währungsrisiko vollständig abgesichert?",
+      "level": "C1"
+    },
+    {
+      "en": "Can the regulator impose immediate sanctions in the event of non-compliance?",
+      "pl": "Czy organ nadzoru może nałożyć natychmiastowe sankcje w przypadku naruszenia przepisów?",
+      "de": "Kann die Aufsichtsbehörde bei Nichteinhaltung sofortige Sanktionen verhängen?",
+      "level": "C1"
+    },
+    {
+      "en": "Did the constitutional court uphold the disputed provision?",
+      "pl": "Czy sąd konstytucyjny utrzymał w mocy sporny przepis?",
+      "de": "Hat das Verfassungsgericht die umstrittene Vorschrift bestätigt?",
+      "level": "C1"
+    },
+    {
+      "en": "Do the consolidated financial statements reflect all contingent liabilities in the notes?",
+      "pl": "Czy skonsolidowane sprawozdanie finansowe odzwierciedla wszystkie zobowiązania warunkowe w informacji dodatkowej?",
+      "de": "Spiegelt der Konzernabschluss alle Eventualverbindlichkeiten im Anhang wider?",
+      "level": "C1"
+    },
+    {
+      "en": "Does this empirical study establish a causal link between the two factors?",
+      "pl": "Czy to badanie empiryczne dowodzi związku przyczynowego między tymi dwoma czynnikami?",
+      "de": "Belegt diese empirische Studie einen kausalen Zusammenhang zwischen den beiden Faktoren?",
+      "level": "C1"
+    },
+    {
+      "en": "Has the ministry coordinated the emergency measures with all federal states?",
+      "pl": "Czy ministerstwo skoordynowało środki nadzwyczajne ze wszystkimi krajami związkowymi?",
+      "de": "Hat das Ministerium die Notfallmaßnahmen mit allen Bundesländern abgestimmt?",
+      "level": "C1"
+    },
+    {
+      "en": "Did the borrower breach a financial covenant during the reporting period?",
+      "pl": "Czy kredytobiorca naruszył kowenant finansowy w okresie sprawozdawczym?",
+      "de": "Hat der Kreditnehmer im Berichtszeitraum eine Kreditauflage verletzt?",
+      "level": "C1"
+    },
+    {
+      "en": "Are the municipal utilities able to guarantee supply security throughout winter?",
+      "pl": "Czy przedsiębiorstwa komunalne są w stanie zagwarantować bezpieczeństwo dostaw przez całą zimę?",
+      "de": "Können die Stadtwerke die Versorgungssicherheit den ganzen Winter über gewährleisten?",
+      "level": "C1"
+    },
+    {
+      "en": "Did the editorial board publish a correction after the factual error?",
+      "pl": "Czy redakcja opublikowała sprostowanie po błędzie merytorycznym?",
+      "de": "Hat die Redaktion nach dem sachlichen Fehler eine Berichtigung veröffentlicht?",
+      "level": "C1"
+    },
+    {
+      "en": "Does the impairment test confirm the carrying amount of the intangible assets?",
+      "pl": "Czy test na utratę wartości potwierdza wartość bilansową wartości niematerialnych?",
+      "de": "Bestätigt der Werthaltigkeitstest den Buchwert der immateriellen Vermögenswerte?",
+      "level": "C1"
+    },
+    {
+      "en": "Must every public tender comply with European competition law?",
+      "pl": "Czy każdy przetarg publiczny musi być zgodny z europejskim prawem konkurencji?",
+      "de": "Muss jede öffentliche Ausschreibung dem europäischen Wettbewerbsrecht entsprechen?",
+      "level": "C1"
+    },
+    {
+      "en": "Did the diplomat achieve a breakthrough in the deadlocked negotiations?",
+      "pl": "Czy dyplomata osiągnął przełom w impasie negocjacyjnym?",
+      "de": "Hat der Diplomat in den festgefahrenen Verhandlungen einen Durchbruch erzielt?",
+      "level": "C1"
+    },
+    {
+      "en": "Have the analysts revised their earnings forecast for the current fiscal year?",
+      "pl": "Czy analitycy skorygowali swoją prognozę zysków na bieżący rok obrotowy?",
+      "de": "Haben die Analysten ihre Gewinnprognose für das laufende Geschäftsjahr korrigiert?",
+      "level": "C1"
+    },
+    {
+      "en": "Does the research institute grant external scholars access to the archive?",
+      "pl": "Czy instytut badawczy udziela zewnętrznym naukowcom dostępu do archiwum?",
+      "de": "Gewährt das Forschungsinstitut externen Wissenschaftlern Zugang zum Archiv?",
+      "level": "C1"
+    },
+    {
+      "en": "Does the restated cash flow statement eliminate the previous classification error?",
+      "pl": "Czy przekształcony rachunek przepływów pieniężnych eliminuje wcześniejszy błąd klasyfikacji?",
+      "de": "Beseitigt die korrigierte Kapitalflussrechnung den früheren Ausweisfehler?",
+      "level": "C2"
+    },
+    {
+      "en": "Did the Supreme Court clarify the admissibility of circumstantial evidence in its landmark ruling?",
+      "pl": "Czy Sąd Najwyższy wyjaśnił w swoim przełomowym orzeczeniu dopuszczalność dowodów poszlakowych?",
+      "de": "Hat der Oberste Gerichtshof in seinem Grundsatzurteil die Zulässigkeit von Indizienbeweisen geklärt?",
+      "level": "C2"
+    },
+    {
+      "en": "Do the fair-value adjustments on illiquid derivatives comply with regulatory valuation standards?",
+      "pl": "Czy korekty wartości godziwej niepłynnych instrumentów pochodnych spełniają regulacyjne standardy wyceny?",
+      "de": "Entsprechen die Bewertungsanpassungen bei illiquiden Derivaten den aufsichtsrechtlichen Bewertungsstandards?",
+      "level": "C2"
+    },
+    {
+      "en": "Does the philosophical treatise convincingly refute the deterministic counterargument?",
+      "pl": "Czy rozprawa filozoficzna przekonująco obala deterministyczny kontrargument?",
+      "de": "Widerlegt die philosophische Abhandlung das deterministische Gegenargument überzeugend?",
+      "level": "C2"
+    },
+    {
+      "en": "Has the investigative commission uncovered systemic failures in the supervisory framework?",
+      "pl": "Czy komisja śledcza ujawniła systemowe uchybienia w ramach nadzoru?",
+      "de": "Hat der Untersuchungsausschuss systemische Mängel im Aufsichtsrahmen aufgedeckt?",
+      "level": "C2"
+    },
+    {
+      "en": "Did the audit committee demand a comprehensive root-cause analysis from internal audit?",
+      "pl": "Czy komitet audytu zażądał od audytu wewnętrznego kompleksowej analizy przyczyn źródłowych?",
+      "de": "Hat der Prüfungsausschuss von der Innenrevision eine umfassende Ursachenanalyse gefordert?",
+      "level": "C2"
+    },
+    {
+      "en": "Can an administrative decree restrict constitutionally guaranteed freedom of assembly?",
+      "pl": "Czy rozporządzenie administracyjne może ograniczyć konstytucyjnie gwarantowaną wolność zgromadzeń?",
+      "de": "Kann eine behördliche Verfügung die verfassungsrechtlich garantierte Versammlungsfreiheit einschränken?",
+      "level": "C2"
+    },
+    {
+      "en": "Does the newly discovered manuscript corroborate the linguist's hypothesis on early dialect shifts?",
+      "pl": "Czy nowo odkryty rękopis potwierdza hipotezę językoznawcy dotyczącą wczesnych przesunięć dialektalnych?",
+      "de": "Stützt das neu entdeckte Manuskript die Hypothese des Sprachwissenschaftlers zu frühen Dialektverschiebungen?",
+      "level": "C2"
+    },
+    {
+      "en": "Does the statutory filing disclose all material assumptions underlying the going-concern assessment?",
+      "pl": "Czy obowiązkowy raport ujawnia wszystkie istotne założenia leżące u podstaw oceny kontynuacji działalności?",
+      "de": "Legt die Pflichtveröffentlichung alle wesentlichen Annahmen zur Fortführungsprognose offen?",
+      "level": "C2"
+    },
+    {
+      "en": "Have the signatory states ratified the multilateral protocol despite domestic opposition?",
+      "pl": "Czy państwa sygnatariusze ratyfikowały protokół wielostronny mimo sprzeciwu wewnętrznego?",
+      "de": "Haben die Unterzeichnerstaaten das multilaterale Protokoll trotz innenpolitischen Widerstands ratifiziert?",
+      "level": "C2"
+    }
+  ]
+}

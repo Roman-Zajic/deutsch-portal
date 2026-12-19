@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "011",
+    "code": "011",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2) ",
+    "title": {
+      "en": "Verb-Second (V2) Order in Statements and Identifying the Finite Verb",
+      "pl": "Szyk V2 (czasownik na drugim miejscu) w zdaniach twierdzących i rozpoznawanie czasownika osobowego"
+    },
+    "subtitle": "Verbzweitstellung im Aussagesatz"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>If there is one structural rule that unlocks German sentence building from day one, it is <strong>verb-second (V2) order</strong>. In every standard German statement (<em>Aussagesatz</em>), the <strong>conjugated (finite) verb</strong> must stand in <strong>Position 2</strong>—not necessarily as the second <em>word</em>, but as the second <em>grammatical slot</em>. Both English and Polish learners often stumble here because English normally keeps the subject before the verb even after a time phrase (<em>Today I work</em> = V3), while Polish freely shifts words around for rhythm. German locks the finite verb rigidly into slot 2 and adjusts everything else around it.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> In every German declarative main clause, <strong>Position 1</strong> holds exactly <strong>one grammatical constituent</strong> (subject, time phrase, place phrase, object, or whole subordinate clause), and <strong>Position 2</strong> holds the <strong>finite verb</strong>. If Position 1 is anything other than the subject, the subject moves immediately after the verb into <strong>Position 3</strong> (subject–verb inversion).</div>",
+        "<h3>1. Identifying the finite verb vs. infinitives and participles</h3><p>Before you can place the verb in Position 2, you must know which word actually counts as the <strong>finite verb</strong> (<em>finites Verb</em>). The finite verb is the single verb form that is <strong>conjugated</strong> to match the subject in person and number (<em>ich arbeite, er arbeitet, wir arbeiten</em>) and shows the basic tense (present or simple past). All other verb parts—such as infinitives after modal verbs, past participles in the <em>Perfekt</em>, and separated verb prefixes—are <strong>non-finite</strong> or detached and travel to the very end of the clause, forming the classic German <em>Satzklammer</em> (sentence bracket).</p><ul><li><em>Das Team <strong>prüft</strong> heute alle Belege.</em> (only one verb → <em>prüft</em> is finite and stands in Position 2)</li><li><em>Das Team <strong>muss</strong> heute alle Belege <strong>prüfen</strong>.</em> (modal <em>muss</em> is finite in Pos. 2; infinitive <em>prüfen</em> goes to the end)</li><li><em>Die Abteilung <strong>hat</strong> gestern den Entwurf <strong>eingereicht</strong>.</em> (auxiliary <em>hat</em> is finite in Pos. 2; participle <em>eingereicht</em> sits at the end)</li><li><em>Der Zug <strong>kommt</strong> heute pünktlich <strong>an</strong>.</em> (stem <em>kommt</em> is finite in Pos. 2; separable prefix <em>an</em> closes the sentence)</li></ul><p>Why does this distinction matter so much? Because learners frequently put the whole verb cluster together in Position 2, producing ungrammatical sentences like <em>*Wir müssen prüfen den Vertrag</em>. Always split the conjugated anchor (Position 2) from the rest of the verb phrase (end).</p>",
+        "<table><thead><tr><th>Sentence Type</th><th>Pos. 1 (Slot 1)</th><th>Pos. 2 (Finite Verb)</th><th>Middle Field</th><th>End of Clause</th></tr></thead><tbody><tr><td>Simple present</td><td>Die Bank</td><td class='de'><strong>überweist</strong></td><td>den Betrag heute</td><td>—</td></tr><tr><td>Modal verb</td><td>Heute</td><td class='de'><strong>kann</strong></td><td>die Bank den Betrag</td><td class='de'><strong>überweisen</strong>.</td></tr><tr><td>Perfekt tense</td><td>Gestern</td><td class='de'><strong>hat</strong></td><td>die Bank den Betrag</td><td class='de'><strong>überwiesen</strong>.</td></tr><tr><td>Separable verb</td><td>Morgen</td><td class='de'><strong>reicht</strong></td><td>das Team die Unterlagen</td><td class='de'><strong>ein</strong>.</td></tr></tbody></table>",
+        "<h3>2. Counting grammatical slots, not individual words</h3><p>The biggest trap in the V2 rule is counting words instead of syntactic units. Position 1 (the <em>Vorfeld</em>) can be a single short word like <em>heute</em>, a multi-word prepositional phrase like <em>am Ende des dritten Quartals</em>, or even an entire subordinate clause introduced by <em>wenn</em>, <em>weil</em>, or <em>obwohl</em>. No matter how long Position 1 grows, the entire unit counts as <strong>one slot</strong>, so the finite verb still lands immediately after it in Position 2.</p><ul><li><em><strong>Im zweiten Quartal</strong> <strong>stieg</strong> der Umsatz deutlich.</em> (four words = Position 1 → finite verb <em>stieg</em> in Position 2 → subject <em>der Umsatz</em> in Position 3)</li><li><em><strong>Den neuen Vertrag</strong> <strong>unterschreibt</strong> der Vorstand morgen.</em> (accusative object in Position 1 → finite verb <em>unterschreibt</em> in Position 2)</li><li><em><strong>Wenn alle Daten vorliegen,</strong> <strong>erstellt</strong> die Buchhaltung den Bericht.</em> (entire subordinate clause = Position 1 → main-clause finite verb <em>erstellt</em> comes immediately after the comma!)</li></ul><p>Notice that final example carefully: in English you write <em>When all data are ready, accounting prepares the report</em> (comma, then subject, then verb). In German, the subordinate clause fills Position 1, so the main clause must begin right after the comma with its finite verb.</p>",
+        "<table><thead><tr><th>What fills Position 1?</th><th>Pos. 1</th><th>Pos. 2 (Finite Verb)</th><th>Pos. 3 (Subject)</th><th>Rest</th></tr></thead><tbody><tr><td>Subject</td><td>Der Prüfer</td><td class='de'><strong>liest</strong></td><td>—</td><td>den Bericht heute.</td></tr><tr><td>Time phrase</td><td>Am Montag</td><td class='de'><strong>liest</strong></td><td>der Prüfer</td><td>den Bericht.</td></tr><tr><td>Direct object</td><td>Den Bericht</td><td class='de'><strong>liest</strong></td><td>der Prüfer</td><td>am Montag.</td></tr><tr><td>Subordinate clause</td><td>Sobald er Zeit hat,</td><td class='de'><strong>liest</strong></td><td>der Prüfer</td><td>den Bericht.</td></tr></tbody></table>",
+        "<h3>3. Inversion triggers vs. zero-position connectors</h3><p>Adverbs such as <em>deshalb</em> (therefore), <em>allerdings</em> (however), <em>trotzdem</em> (nevertheless), and <em>dann</em> (then) are regular clause elements: when you place them at the start of a sentence, they occupy <strong>Position 1</strong> and force the finite verb into Position 2 before the subject (<em>Deshalb <strong>prüfen</strong> wir den Beleg</em>). By contrast, five classic coordinating conjunctions—<strong>und, aber, oder, denn, sondern</strong> (remember the acronym <strong>ADUSO</strong>)—stand in <strong>Position 0</strong> outside the clause structure. They connect two clauses without taking up Position 1, so normal Subject–Verb2 order continues right after them (<em>... denn wir <strong>prüfen</strong> den Beleg</em>).</p>",
+        "<div class='box warn'><strong>Common mistakes: V3 word order after fronted phrases or keeping the infinitive in Position 2</strong><p>✗ Heute <strong>ich arbeite</strong> im Büro. / Im April <strong>die Bank senkt</strong> den Zins. / Morgen wir <strong>müssen prüfen</strong> die Zahlen.</p><p>✓ Heute <strong>arbeite ich</strong> im Büro. / Im April <strong>senkt die Bank</strong> den Zins. / Morgen <strong>müssen</strong> wir die Zahlen <strong>prüfen</strong>.</p><p>Never place two independent phrases (such as a time expression and the subject) before the finite verb.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the two-step V2 check</strong><p>First, find the <strong>single conjugated verb</strong> and lock it into Position 2. Second, check what stands before it: there may be <strong>only one unit</strong> (subject OR time/place/object/clause). Everything else—including the subject if it did not take Position 1—goes after the finite verb.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Finite verb = Pos. 2</strong><p>Always conjugated for person &amp; tense; never in Pos. 3.</p></div><div class='tile'><strong>Pos. 1 = One slot</strong><p>1 word, 1 phrase, or 1 whole clause before the verb.</p></div><div class='tile'><strong>Inversion</strong><p>Non-subject in Pos. 1 → Subject right after the verb.</p></div><div class='tile'><strong>Pos. 0 (ADUSO)</strong><p><em>aber, denn, und, sondern, oder</em> do not count as Pos. 1.</p></div></div>"
+      ],
+      "pl": [
+        "<p>Jeśli istnieje jedna zasada konstrukcyjna, która od pierwszego dnia otwiera drogę do poprawnego budowania niemieckich zdań, jest nią <strong>szyk V2</strong> (<em>Verbzweitstellung</em>). W każdym standardowym niemieckim zdaniu oznajmującym <strong>czasownik osobowy</strong> musi stać na <strong>drugim miejscu</strong>—nie jako drugie <em>słowo</em>, lecz jako drugi <em>człon zdania</em>. Zarówno osoby znające angielski, jak i użytkownicy języka polskiego często popełniają tu błąd: angielski po okoliczniku czasu nadal stawia podmiot przed czasownikiem (<em>Today I work</em> = V3), a polski swobodnie przestawia wyrazy dla rytmu. Niemiecki sztywno kotwiczy czasownik osobowy na drugiej pozycji.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> W każdym niemieckim zdaniu głównym oznajmującym <strong>pozycję 1</strong> zajmuje dokładnie <strong>jeden człon zdania</strong> (podmiot, określenie czasu, miejsca, dopełnienie lub całe zdanie podrzędne), a <strong>pozycję 2</strong> zajmuje <strong>czasownik osobowy</strong>. Jeśli pozycję 1 zajmuje element inny niż podmiot, podmiot przechodzi bezpośrednio za czasownik na <strong>pozycję 3</strong> (inwersja).</div>",
+        "<h3>1. Rozpoznawanie czasownika osobowego a bezokoliczniki i imiesłowy</h3><p>Zanim ustawisz czasownik na drugiej pozycji, musisz wiedzieć, który wyraz pełni rolę <strong>czasownika osobowego</strong> (<em>finites Verb</em>). Jest to jedyna forma czasownika <strong>odmieniona</strong> przez osobę i liczbę (<em>ich arbeite, er arbeitet, wir arbeiten</em>) oraz wyrażająca czas podstawowy. Wszystkie pozostałe elementy czasownikowe—bezokoliczniki po czasownikach modalnych, imiesłowy w czasie <em>Perfekt</em> oraz oderwane przedrostki czasowników rozdzielnie złożonych—wędrują na sam koniec zdania, tworząc niemiecką ramę zdaniową (<em>Satzklammer</em>).</p><ul><li><em>Das Team <strong>prüft</strong> heute alle Belege.</em> (jeden czasownik → osobowe <em>prüft</em> stoi na pozycji 2)</li><li><em>Das Team <strong>muss</strong> heute alle Belege <strong>prüfen</strong>.</em> (modalne <em>muss</em> stoi na poz. 2; bezokolicznik <em>prüfen</em> idzie na koniec)</li><li><em>Die Abteilung <strong>hat</strong> gestern den Entwurf <strong>eingereicht</strong>.</em> (posiłkowe <em>hat</em> stoi na poz. 2; imiesłów <em>eingereicht</em> zamyka zdanie)</li><li><em>Der Zug <strong>kommt</strong> heute pünktlich <strong>an</strong>.</em> (rdzeń <em>kommt</em> stoi na poz. 2; przedrostek <em>an</em> ląduje na końcu)</li></ul><p>Dlaczego to rozróżnienie jest tak ważne? Uczniowie często stawiają całą grupę czasownikową obok siebie na drugim miejscu, tworząc błędne zdania typu <em>*Wir müssen prüfen den Vertrag</em>. Zawsze oddzielaj odmienioną formę (pozycja 2) od reszty orzeczenia (koniec zdania).</p>",
+        "<table><thead><tr><th>Typ zdania</th><th>Poz. 1 (1. człon)</th><th>Poz. 2 (Czasownik osobowy)</th><th>Środek zdania</th><th>Koniec zdania</th></tr></thead><tbody><tr><td>Czas teraźniejszy prosty</td><td>Die Bank</td><td class='de'><strong>überweist</strong></td><td>den Betrag heute</td><td>—</td></tr><tr><td>Czasownik modalny</td><td>Heute</td><td class='de'><strong>kann</strong></td><td>die Bank den Betrag</td><td class='de'><strong>überweisen</strong>.</td></tr><tr><td>Czas Perfekt</td><td>Gestern</td><td class='de'><strong>hat</strong></td><td>die Bank den Betrag</td><td class='de'><strong>überwiesen</strong>.</td></tr><tr><td>Czasownik rozdzielny</td><td>Morgen</td><td class='de'><strong>reicht</strong></td><td>das Team die Unterlagen</td><td class='de'><strong>ein</strong>.</td></tr></tbody></table>",
+        "<h3>2. Liczenie członów zdania, a nie pojedynczych słów</h3><p>Największą pułapką w regule V2 jest liczenie wyrazów zamiast jednostek składniowych. Pozycję 1 (<em>Vorfeld</em>) może wypełniać jedno krótkie słowo jak <em>heute</em>, rozbudowane wyrażenie przyimkowe jak <em>am Ende des dritten Quartals</em>, a nawet całe zdanie podrzędne zaczynające się od <em>wenn</em>, <em>weil</em> lub <em>obwohl</em>. Niezależnie od tego, jak długa jest pozycja 1, cały ten fragment liczy się jako <strong>jedno miejsce</strong>, więc czasownik osobowy staje zaraz po nim na pozycji 2.</p><ul><li><em><strong>Im zweiten Quartal</strong> <strong>stieg</strong> der Umsatz deutlich.</em> (cztery słowa = pozycja 1 → czasownik <em>stieg</em> na poz. 2 → podmiot <em>der Umsatz</em> na poz. 3)</li><li><em><strong>Den neuen Vertrag</strong> <strong>unterschreibt</strong> der Vorstand morgen.</em> (dopełnienie w bierniku na poz. 1 → czasownik <em>unterschreibt</em> na poz. 2)</li><li><em><strong>Wenn alle Daten vorliegen,</strong> <strong>erstellt</strong> die Buchhaltung den Bericht.</em> (całe zdanie podrzędne = poz. 1 → czasownik zdania głównego <em>erstellt</em> stoi zaraz po przecinku!)</li></ul><p>Zwróć szczególną uwagę na ostatni przykład: po polsku powiesz <em>Gdy wszystkie dane są gotowe, księgowość przygotowuje raport</em> (przecinek, podmiot, orzeczenie). Po niemiecku zdanie podrzędne zajmuje pozycję 1, dlatego zdanie główne musi zacząć się zaraz po przecinku od czasownika osobowego.</p>",
+        "<table><thead><tr><th>Co zajmuje pozycję 1?</th><th>Poz. 1</th><th>Poz. 2 (Czasownik osobowy)</th><th>Poz. 3 (Podmiot)</th><th>Reszta zdania</th></tr></thead><tbody><tr><td>Podmiot</td><td>Der Prüfer</td><td class='de'><strong>liest</strong></td><td>—</td><td>den Bericht heute.</td></tr><tr><td>Okolicznik czasu</td><td>Am Montag</td><td class='de'><strong>liest</strong></td><td>der Prüfer</td><td>den Bericht.</td></tr><tr><td>Dopełnienie bliższe</td><td>Den Bericht</td><td class='de'><strong>liest</strong></td><td>der Prüfer</td><td>am Montag.</td></tr><tr><td>Zdanie podrzędne</td><td>Sobald er Zeit hat,</td><td class='de'><strong>liest</strong></td><td>der Prüfer</td><td>den Bericht.</td></tr></tbody></table>",
+        "<h3>3. Wyrazy powodujące inwersję a spójniki na pozycji zerowej</h3><p>Przysłówki takie jak <em>deshalb</em> (dlatego), <em>allerdings</em> (jednakże), <em>trotzdem</em> (mimo to) oraz <em>dann</em> (następnie) są pełnoprawnymi członami zdania: postawione na początku zajmują <strong>pozycję 1</strong> i wymuszają inwersję (<em>Deshalb <strong>prüfen</strong> wir den Beleg</em>). Natomiast pięć spójników współrzędnych—<strong>und, aber, oder, denn, sondern</strong> (skrót <strong>ADUSO</strong>)—stoi na <strong>pozycji zerowej</strong> poza ramą zdania. Łączą one zdania bez zajmowania pozycji 1, dlatego po nich następuje zwykły szyk Podmiot + Czasownik (<em>... denn wir <strong>prüfen</strong> den Beleg</em>).</p>",
+        "<div class='box warn'><strong>Częste błędy: szyk V3 po okoliczniku lub pozostawienie bezokolicznika na pozycji 2</strong><p>✗ Heute <strong>ich arbeite</strong> im Büro. / Im April <strong>die Bank senkt</strong> den Zins. / Morgen wir <strong>müssen prüfen</strong> die Zahlen.</p><p>✓ Heute <strong>arbeite ich</strong> im Büro. / Im April <strong>senkt die Bank</strong> den Zins. / Morgen <strong>müssen</strong> wir die Zahlen <strong>prüfen</strong>.</p><p>Nigdy nie stawiaj dwóch niezależnych członów (np. określenia czasu i podmiotu) przed czasownikiem osobowym.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: dwuetapowy test V2</strong><p>Najpierw znajdź <strong>jeden czasownik odmieniony przez osobę</strong> i zablokuj go na pozycji 2. Następnie sprawdź, co stoi przed nim: może tam być <strong>tylko jeden człon</strong> (podmiot ALBO czas/miejsce/dopełnienie/zdanie podrzędne). Cała reszta—łącznie z podmiotem, jeśli nie zajął pozycji 1—przechodzi za czasownik.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Osobowy = Poz. 2</strong><p>Zawsze odmieniony przez osobę i czas; nigdy na poz. 3.</p></div><div class='tile'><strong>Poz. 1 = Jeden człon</strong><p>1 słowo, 1 fraza lub 1 zdanie podrzędne przed czasownikiem.</p></div><div class='tile'><strong>Inwersja</strong><p>Nie-podmiot na poz. 1 → podmiot zaraz po czasowniku.</p></div><div class='tile'><strong>Poz. 0 (ADUSO)</strong><p><em>aber, denn, und, sondern, oder</em> nie zajmują poz. 1.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **wohne** in Berlin.",
+      "en": "I live in Berlin.",
+      "pl": "Mieszkam w Berlinie.",
+      "level": "A1"
+    },
+    {
+      "de": "Heute **kauft** Anna frisches Brot.",
+      "en": "Today Anna is buying fresh bread.",
+      "pl": "Dzisiaj Anna kupuje świeży chleb.",
+      "level": "A1"
+    },
+    {
+      "de": "Am Montag **arbeitet** mein Bruder im Büro.",
+      "en": "On Monday my brother works in the office.",
+      "pl": "W poniedziałek mój brat pracuje w biurze.",
+      "level": "A1"
+    },
+    {
+      "de": "Nach dem Frühstück **lesen** wir die Zeitung.",
+      "en": "After breakfast we read the newspaper.",
+      "pl": "Po śniadaniu czytamy gazetę.",
+      "level": "A2"
+    },
+    {
+      "de": "Im Winter **trägt** Lukas einen warmen Mantel.",
+      "en": "In winter Lukas wears a warm coat.",
+      "pl": "Zimą Lukas nosi ciepły płaszcz.",
+      "level": "A2"
+    },
+    {
+      "de": "Dieses Buch **empfiehlt** meine Lehrerin allen Schülern.",
+      "en": "My teacher recommends this book to all students.",
+      "pl": "Tę książkę moja nauczycielka poleca wszystkim uczniom.",
+      "level": "A2"
+    },
+    {
+      "de": "Am Nachmittag **bespricht** das Team die neuen Termine.",
+      "en": "In the afternoon the team discusses the new appointments.",
+      "pl": "Po południu zespół omawia nowe terminy.",
+      "level": "B1"
+    },
+    {
+      "de": "Leider **fällt** der Zug wegen Bauarbeiten aus.",
+      "en": "Unfortunately the train is cancelled due to construction work.",
+      "pl": "Niestety pociąg jest odwołany z powodu prac budowlanych.",
+      "level": "B1"
+    },
+    {
+      "de": "In der Sitzung **stellt** die Kollegin ihren Projektplan vor.",
+      "en": "In the meeting the colleague presents her project plan.",
+      "pl": "Na spotkaniu koleżanka przedstawia swój plan projektu.",
+      "level": "B1"
+    },
+    {
+      "de": "Auf dem Konto **fehlt** noch ein kleiner Betrag.",
+      "en": "A small amount is still missing from the account.",
+      "pl": "Na koncie brakuje jeszcze niewielkiej kwoty.",
+      "level": "B1"
+    },
+    {
+      "de": "Im zweiten Quartal **steigt** der Umsatz des Unternehmens deutlich.",
+      "en": "In the second quarter the company's revenue rises significantly.",
+      "pl": "W drugim kwartale przychody przedsiębiorstwa wyraźnie rosną.",
+      "level": "B2"
+    },
+    {
+      "de": "Trotz der Kritik **hält** der Minister an seinem Zeitplan fest.",
+      "en": "Despite the criticism the minister sticks to his schedule.",
+      "pl": "Mimo krytyki minister trzyma się swojego harmonogramu.",
+      "level": "B2"
+    },
+    {
+      "de": "Für diese Aufgabe **benötigt** die Abteilung zusätzliche Software.",
+      "en": "For this task the department requires additional software.",
+      "pl": "Do tego zadania dział potrzebuje dodatkowego oprogramowania.",
+      "level": "B2"
+    },
+    {
+      "de": "Nach der Prüfung **korrigiert** die Buchhaltung den falschen Posten.",
+      "en": "After the review accounting corrects the incorrect item.",
+      "pl": "Po kontroli księgowość koryguje błędną pozycję.",
+      "level": "B2"
+    },
+    {
+      "de": "Angesichts der steigenden Energiekosten **prüft** der Konzern alternative Standorte.",
+      "en": "In view of rising energy costs the group is examining alternative locations.",
+      "pl": "W obliczu rosnących kosztów energii grupa bada alternatywne lokalizacje.",
+      "level": "C1"
+    },
+    {
+      "de": "Wenn alle Unterlagen vorliegen, **genehmigt** der Ausschuss den Antrag sofort.",
+      "en": "When all documents are available, the committee approves the application immediately.",
+      "pl": "Gdy wszystkie dokumenty są gotowe, komisja natychmiast zatwierdza wniosek.",
+      "level": "C1"
+    },
+    {
+      "de": "Zum Bilanzstichtag **weist** die Tochtergesellschaft eine stabile Liquidität aus.",
+      "en": "As of the balance sheet date the subsidiary reports stable liquidity.",
+      "pl": "Na dzień bilansowy spółka zależna wykazuje stabilną płynność.",
+      "level": "C1"
+    },
+    {
+      "de": "Ungeachtet anhaltender Marktturbulenzen **verzeichnet** der Fonds einen beachtlichen Mittelzufluss.",
+      "en": "Regardless of ongoing market turbulence the fund records substantial capital inflows.",
+      "pl": "Niezależnie od utrzymujących się zawirowań rynkowych fundusz odnotowuje znaczny napływ środków.",
+      "level": "C2"
+    },
+    {
+      "de": "Obwohl der Bericht erhebliche Risiken benennt, **hält** der Vorstand an der Prognose fest.",
+      "en": "Although the report identifies substantial risks, the executive board stands by the forecast.",
+      "pl": "Chociaż raport wskazuje na istotne ryzyka, zarząd podtrzymuje prognozę.",
+      "level": "C2"
+    },
+    {
+      "de": "In seinem Grundsatzurteil **klärt** das Bundesverfassungsgericht eine lange umstrittene Kompetenzfrage.",
+      "en": "In its landmark ruling the Federal Constitutional Court clarifies a long-disputed question of jurisdiction.",
+      "pl": "W swoim przełomowym wyroku Federalny Trybunał Konstytucyjny wyjaśnia długo sporną kwestię kompetencyjną.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "Today I am cooking pasta.",
+      "pl": "Dzisiaj gotuję makaron.",
+      "de": "Heute koche ich Nudeln.",
+      "level": "A2"
+    },
+    {
+      "en": "In the morning she drinks a cup of tea.",
+      "pl": "Rano ona pije filiżankę herbaty.",
+      "de": "Am Morgen trinkt sie eine Tasse Tee.",
+      "level": "A2"
+    },
+    {
+      "en": "On Friday we are visiting our grandparents.",
+      "pl": "W piątek odwiedzamy naszych dziadków.",
+      "de": "Am Freitag besuchen wir unsere Großeltern.",
+      "level": "A2"
+    },
+    {
+      "en": "Unfortunately he has no time today.",
+      "pl": "Niestety on nie ma dziś czasu.",
+      "de": "Leider hat er heute keine Zeit.",
+      "level": "A2"
+    },
+    {
+      "en": "In the evening the children play in the garden.",
+      "pl": "Wieczorem dzieci bawią się w ogrodzie.",
+      "de": "Am Abend spielen die Kinder im Garten.",
+      "level": "A2"
+    },
+    {
+      "en": "Here you (informal) can buy fresh fruit.",
+      "pl": "Tutaj możesz kupić świeże owoce.",
+      "de": "Hier kannst du frisches Obst kaufen.",
+      "level": "A2"
+    },
+    {
+      "en": "Tomorrow morning I am taking the early train.",
+      "pl": "Jutro rano jadę wczesnym pociągiem.",
+      "de": "Morgen früh nehme ich den frühen Zug.",
+      "level": "A2"
+    },
+    {
+      "en": "On the table lies a new key.",
+      "pl": "Na stole leży nowy klucz.",
+      "de": "Auf dem Tisch liegt ein neuer Schlüssel.",
+      "level": "A2"
+    },
+    {
+      "en": "After work she goes to the supermarket.",
+      "pl": "Po pracy ona idzie do supermarketu.",
+      "de": "Nach der Arbeit geht sie in den Supermarkt.",
+      "level": "A2"
+    },
+    {
+      "en": "On the weekend we often stay at home.",
+      "pl": "W weekend często zostajemy w domu.",
+      "de": "Am Wochenende bleiben wir oft zu Hause.",
+      "level": "A2"
+    },
+    {
+      "en": "At nine o'clock the doctor opens the practice.",
+      "pl": "O dziewiątej lekarz otwiera gabinet.",
+      "de": "Um neun Uhr öffnet der Arzt die Praxis.",
+      "level": "B1"
+    },
+    {
+      "en": "Next week our colleague is flying to Munich.",
+      "pl": "W przyszłym tygodniu nasz kolega leci do Monachium.",
+      "de": "Nächste Woche fliegt unser Kollege nach München.",
+      "level": "B1"
+    },
+    {
+      "en": "In this email the manager explains the new rules.",
+      "pl": "W tym e-mailu kierownik wyjaśnia nowe zasady.",
+      "de": "In dieser E-Mail erklärt der Leiter die neuen Regeln.",
+      "level": "B1"
+    },
+    {
+      "en": "Today the team is discussing the holiday schedule.",
+      "pl": "Dzisiaj zespół omawia plan urlopów.",
+      "de": "Heute bespricht das Team den Urlaubsplan.",
+      "level": "B1"
+    },
+    {
+      "en": "On Wednesday evening we are eating at an Italian restaurant.",
+      "pl": "W środę wieczorem jemy we włoskiej restauracji.",
+      "de": "Am Mittwochabend essen wir in einem italienischen Restaurant.",
+      "level": "B1"
+    },
+    {
+      "en": "Fortunately the train arrives on time today.",
+      "pl": "Na szczęście pociąg przyjeżdża dziś punktualnie.",
+      "de": "Zum Glück kommt der Zug heute pünktlich an.",
+      "level": "B1"
+    },
+    {
+      "en": "In the afternoon my sister picks up the parcel from the post office.",
+      "pl": "Po południu moja siostra odbiera paczkę z poczty.",
+      "de": "Am Nachmittag holt meine Schwester das Paket von der Post ab.",
+      "level": "B1"
+    },
+    {
+      "en": "Because of the rain we are cancelling the trip.",
+      "pl": "Z powodu deszczu odwołujemy wycieczkę.",
+      "de": "Wegen des Regens sagen wir den Ausflug ab.",
+      "level": "B1"
+    },
+    {
+      "en": "In the hotel guests receive free breakfast.",
+      "pl": "W hotelu goście otrzymują bezpłatne śniadanie.",
+      "de": "Im Hotel erhalten Gäste ein kostenloses Frühstück.",
+      "level": "B1"
+    },
+    {
+      "en": "Soon the company is moving into a larger office.",
+      "pl": "Wkrótce firma przeprowadza się do większego biura.",
+      "de": "Bald zieht die Firma in ein größeres Büro um.",
+      "level": "B1"
+    },
+    {
+      "en": "Every Tuesday she attends a German course.",
+      "pl": "W każdy wtorek ona uczęszcza na kurs niemieckiego.",
+      "de": "Jeden Dienstag besucht sie einen Deutschkurs.",
+      "level": "B1"
+    },
+    {
+      "en": "Yesterday I sent the signed form by post.",
+      "pl": "Wczoraj wysłałem podpisany formularz pocztą.",
+      "de": "Gestern habe ich das unterschriebene Formular per Post geschickt.",
+      "level": "B1"
+    },
+    {
+      "en": "In the meeting room everyone switches off their mobile phones.",
+      "pl": "W sali konferencyjnej wszyscy wyłączają swoje telefony komórkowe.",
+      "de": "Im Besprechungsraum schalten alle ihre Handys aus.",
+      "level": "B1"
+    },
+    {
+      "en": "At the moment the technician is repairing our printer.",
+      "pl": "W tej chwili technik naprawia naszą drukarkę.",
+      "de": "Im Moment repariert der Techniker unseren Drucker.",
+      "level": "B1"
+    },
+    {
+      "en": "For this trip you (formal) need a valid passport.",
+      "pl": "Na tę podróż potrzebuje Pan ważnego paszportu.",
+      "de": "Für diese Reise brauchen Sie einen gültigen Reisepass.",
+      "level": "B1"
+    },
+    {
+      "en": "After the concert we are taking a taxi home.",
+      "pl": "Po koncercie bierzemy taksówkę do domu.",
+      "de": "Nach dem Konzert nehmen wir ein Taxi nach Hause.",
+      "level": "B1"
+    },
+    {
+      "en": "Next month he is starting his new job in Hamburg.",
+      "pl": "W przyszłym miesiącu on zaczyna swoją nową pracę w Hamburgu.",
+      "de": "Nächsten Monat beginnt er seine neue Stelle in Hamburg.",
+      "level": "B1"
+    },
+    {
+      "en": "In the library students must speak quietly.",
+      "pl": "W bibliotece studenci muszą mówić cicho.",
+      "de": "In der Bibliothek müssen Studierende leise sprechen.",
+      "level": "B1"
+    },
+    {
+      "en": "On the website customers find all opening hours.",
+      "pl": "Na stronie internetowej klienci znajdują wszystkie godziny otwarcia.",
+      "de": "Auf der Website finden Kunden alle Öffnungszeiten.",
+      "level": "B1"
+    },
+    {
+      "en": "Despite the noise she sleeps very well.",
+      "pl": "Mimo hałasu ona śpi bardzo dobrze.",
+      "de": "Trotz des Lärms schläft sie sehr gut.",
+      "level": "B1"
+    },
+    {
+      "en": "In the new study the researchers compare three climate models.",
+      "pl": "W nowym badaniu naukowcy porównują trzy modele klimatyczne.",
+      "de": "In der neuen Studie vergleichen die Forscher drei Klimamodelle.",
+      "level": "B2"
+    },
+    {
+      "en": "In recent months housing prices have risen sharply.",
+      "pl": "W ostatnich miesiącach ceny mieszkań gwałtownie wzrosły.",
+      "de": "In den letzten Monaten sind die Wohnungspreise stark gestiegen.",
+      "level": "B2"
+    },
+    {
+      "en": "By Friday afternoon the department must submit the budget draft.",
+      "pl": "Do piątkowego popołudnia dział musi złożyć projekt budżetu.",
+      "de": "Bis Freitagnachmittag muss die Abteilung den Haushaltsentwurf einreichen.",
+      "level": "B2"
+    },
+    {
+      "en": "During the inspection the auditor checks all travel receipts.",
+      "pl": "Podczas kontroli audytor sprawdza wszystkie rachunki z podróży.",
+      "de": "Während der Prüfung kontrolliert der Prüfer alle Reisebelege.",
+      "level": "B2"
+    },
+    {
+      "en": "Due to a software update the server will remain offline tonight.",
+      "pl": "Z powodu aktualizacji oprogramowania serwer pozostanie dziś w nocy offline.",
+      "de": "Wegen eines Software-Updates bleibt der Server heute Nacht offline.",
+      "level": "B2"
+    },
+    {
+      "en": "Under the new contract the supplier guarantees faster delivery.",
+      "pl": "Zgodnie z nową umową dostawca gwarantuje szybszą dostawę.",
+      "de": "Nach dem neuen Vertrag garantiert der Lieferant eine schnellere Lieferung.",
+      "level": "B2"
+    },
+    {
+      "en": "Every spring the city plants two hundred new trees.",
+      "pl": "Każdej wiosny miasto sadzi dwieście nowych drzew.",
+      "de": "Jeden Frühling pflanzt die Stadt zweihundert neue Bäume.",
+      "level": "B2"
+    },
+    {
+      "en": "In the third quarter revenue grew by eight percent.",
+      "pl": "W trzecim kwartale przychody wzrosły o osiem procent.",
+      "de": "Im dritten Quartal wuchs der Umsatz um acht Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "Without a valid signature accounting cannot process the invoice.",
+      "pl": "Bez ważnego podpisu księgowość nie może przetworzyć faktury.",
+      "de": "Ohne gültige Unterschrift kann die Buchhaltung die Rechnung nicht bearbeiten.",
+      "level": "B2"
+    },
+    {
+      "en": "In this documentary the director portrays everyday life in the Alps.",
+      "pl": "W tym filmie dokumentalnym reżyserka przedstawia codzienność w Alpach.",
+      "de": "In diesem Dokumentarfilm schildert die Regisseurin den Alltag in den Alpen.",
+      "level": "B2"
+    },
+    {
+      "en": "After the storm firefighters cleared dozens of fallen trees.",
+      "pl": "Po burzy strażacy uprzątnęli dziesiątki powalonych drzew.",
+      "de": "Nach dem Sturm räumten Feuerwehrleute Dutzende umgestürzte Bäume weg.",
+      "level": "B2"
+    },
+    {
+      "en": "At the annual conference the CEO presents the new strategy.",
+      "pl": "Na dorocznej konferencji prezes przedstawia nową strategię.",
+      "de": "Auf der Jahreskonferenz stellt der Vorstandsvorsitzende die neue Strategie vor.",
+      "level": "B2"
+    },
+    {
+      "en": "In the morning rush hour many commuters switch to bicycles.",
+      "pl": "W porannym szczycie komunikacyjnym wielu dojeżdżających przesiada się na rower.",
+      "de": "Im morgendlichen Berufsverkehr steigen viele Pendler auf das Fahrrad um.",
+      "level": "B2"
+    },
+    {
+      "en": "For small businesses the bank offers an interest-free loan.",
+      "pl": "Dla małych firm bank oferuje nieoprocentowany kredyt.",
+      "de": "Für kleine Unternehmen bietet die Bank einen zinslosen Kredit an.",
+      "level": "B2"
+    },
+    {
+      "en": "In her speech the mayor emphasized the importance of local schools.",
+      "pl": "W swoim przemówieniu burmistrzyni podkreśliła znaczenie lokalnych szkół.",
+      "de": "In ihrer Rede betonte die Bürgermeisterin die Bedeutung lokaler Schulen.",
+      "level": "B2"
+    },
+    {
+      "en": "Before signing we always verify the payment terms carefully.",
+      "pl": "Przed podpisaniem zawsze dokładnie sprawdzamy warunki płatności.",
+      "de": "Vor der Unterzeichnung prüfen wir die Zahlungsbedingungen immer sorgfältig.",
+      "level": "B2"
+    },
+    {
+      "en": "In the countryside the municipality is expanding the fibre-optic network.",
+      "pl": "Na wsi gmina rozbudowuje sieć światłowodową.",
+      "de": "Auf dem Land baut die Gemeinde das Glasfasernetz aus.",
+      "level": "B2"
+    },
+    {
+      "en": "At the end of the month the finance team reconciles all bank accounts.",
+      "pl": "Na koniec miesiąca zespół finansowy uzgadnia wszystkie rachunki bankowe.",
+      "de": "Am Monatsende stimmt das Finanzteam alle Bankkonten ab.",
+      "level": "B2"
+    },
+    {
+      "en": "Through targeted training the hospital improves patient safety.",
+      "pl": "Poprzez ukierunkowane szkolenia szpital poprawia bezpieczeństwo pacjentów.",
+      "de": "Durch gezielte Schulungen verbessert das Krankenhaus die Patientensicherheit.",
+      "level": "B2"
+    },
+    {
+      "en": "With this investment the group strengthens its European logistics network.",
+      "pl": "Dzięki tej inwestycji grupa wzmacnia swoją europejską sieć logistyczną.",
+      "de": "Mit dieser Investition stärkt der Konzern sein europäisches Logistiknetz.",
+      "level": "B2"
+    },
+    {
+      "en": "In an emergency the system automatically triggers an alarm.",
+      "pl": "W nagłym wypadku system automatycznie uruchamia alarm.",
+      "de": "Im Notfall löst das System automatisch einen Alarm aus.",
+      "level": "B2"
+    },
+    {
+      "en": "On the stock exchange investors reacted calmly to the interest rate decision.",
+      "pl": "Na giełdzie inwestorzy zareagowali spokojnie na decyzję w sprawie stóp procentowych.",
+      "de": "An der Börse reagierten Anleger gelassen auf die Zinsentscheidung.",
+      "level": "B2"
+    },
+    {
+      "en": "Since last year the museum has been offering digital audio guides.",
+      "pl": "Od zeszłego roku muzeum oferuje cyfrowe audioprzewodniki.",
+      "de": "Seit letztem Jahr bietet das Museum digitale Audioguides an.",
+      "level": "B2"
+    },
+    {
+      "en": "After the merger the company consolidated three regional branches.",
+      "pl": "Po fuzji przedsiębiorstwo połączyło trzy regionalne oddziały.",
+      "de": "Nach der Fusion legte das Unternehmen drei regionale Filialen zusammen.",
+      "level": "B2"
+    },
+    {
+      "en": "In the laboratory scientists test the new battery under extreme cold.",
+      "pl": "W laboratorium naukowcy testują nowy akumulator w ekstremalnym zimnie.",
+      "de": "Im Labor testen Wissenschaftler die neue Batterie bei extremer Kälte.",
+      "level": "B2"
+    },
+    {
+      "en": "Because of rising raw material costs the manufacturer adjusted its prices.",
+      "pl": "Z powodu rosnących kosztów surowców producent dostosował swoje ceny.",
+      "de": "Wegen steigender Rohstoffkosten passte der Hersteller seine Preise an.",
+      "level": "B2"
+    },
+    {
+      "en": "During the debate several members of parliament criticized the draft law.",
+      "pl": "Podczas debaty kilku posłów skrytykowało projekt ustawy.",
+      "de": "Während der Debatte kritisierten mehrere Abgeordnete den Gesetzentwurf.",
+      "level": "B2"
+    },
+    {
+      "en": "In the evening news the presenter reports on the election results.",
+      "pl": "W wieczornych wiadomościach prezenter informuje o wynikach wyborów.",
+      "de": "In den Abendnachrichten berichtet der Moderator über die Wahlergebnisse.",
+      "level": "B2"
+    },
+    {
+      "en": "For the fourth quarter management expects stable cash flows.",
+      "pl": "W czwartym kwartale zarząd oczekuje stabilnych przepływów pieniężnych.",
+      "de": "Für das vierte Quartal erwartet das Management stabile Zahlungsströme.",
+      "level": "B2"
+    },
+    {
+      "en": "In the historic centre cars may only drive at walking pace.",
+      "pl": "Na starym mieście samochody mogą jeździć tylko z prędkością pieszego.",
+      "de": "In der Altstadt dürfen Autos nur Schrittgeschwindigkeit fahren.",
+      "level": "B2"
+    },
+    {
+      "en": "After a short break the committee resumed the confidential negotiations.",
+      "pl": "Po krótkiej przerwie komisja wznowiła poufne negocjacje.",
+      "de": "Nach einer kurzen Pause nahm der Ausschuss die vertraulichen Verhandlungen wieder auf.",
+      "level": "B2"
+    },
+    {
+      "en": "In the balance sheet the company separates short-term and long-term liabilities.",
+      "pl": "W bilansie spółka rozdziela zobowiązania krótkoterminowe i długoterminowe.",
+      "de": "In der Bilanz trennt das Unternehmen kurzfristige und langfristige Verbindlichkeiten.",
+      "level": "B2"
+    },
+    {
+      "en": "Every winter the coastal town protects the harbour against storm surges.",
+      "pl": "Każdej zimy nadmorskie miasto chroni port przed sztormowymi wezbraniami.",
+      "de": "Jeden Winter schützt die Küstenstadt den Hafen vor Sturmfluten.",
+      "level": "B2"
+    },
+    {
+      "en": "Without sufficient collateral the lender does not grant credit.",
+      "pl": "Bez wystarczającego zabezpieczenia kredytodawca nie udziela kredytu.",
+      "de": "Ohne ausreichende Sicherheiten gewährt der Kreditgeber keinen Kredit.",
+      "level": "B2"
+    },
+    {
+      "en": "In this article the journalist examines the causes of the water shortage.",
+      "pl": "W tym artykule dziennikarka bada przyczyny niedoboru wody.",
+      "de": "In diesem Artikel untersucht die Journalistin die Ursachen der Wasserknappheit.",
+      "level": "B2"
+    },
+    {
+      "en": "On the German rail network delays frequently occur during heavy snow.",
+      "pl": "W niemieckiej sieci kolejowej podczas obfitych opadów śniegu często występują opóźnienia.",
+      "de": "Im deutschen Schienennetz treten bei starkem Schnee häufig Verspätungen auf.",
+      "level": "B2"
+    },
+    {
+      "en": "In the afternoon the HR department conducts three job interviews.",
+      "pl": "Po południu dział kadr przeprowadza trzy rozmowy kwalifikacyjne.",
+      "de": "Am Nachmittag führt die Personalabteilung drei Vorstellungsgespräche.",
+      "level": "B2"
+    },
+    {
+      "en": "According to the report energy consumption fell by four percent.",
+      "pl": "Według raportu zużycie energii spadło o cztery procent.",
+      "de": "Laut dem Bericht sank der Energieverbrauch um vier Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "In the kitchen garden the restaurant grows fresh herbs for its guests.",
+      "pl": "W przydomowym ogródku restauracja uprawia świeże zioła dla swoich gości.",
+      "de": "Im Küchengarten baut das Restaurant frische Kräuter für seine Gäste an.",
+      "level": "B2"
+    },
+    {
+      "en": "Before the audit closes the controller documents every manual adjustment.",
+      "pl": "Przed zamknięciem audytu kontroler dokumentuje każdą ręczną korektę.",
+      "de": "Vor dem Abschluss der Prüfung dokumentiert der Controller jede manuelle Buchung.",
+      "level": "B2"
+    },
+    {
+      "en": "Against this background the central bank is maintaining its restrictive course.",
+      "pl": "Na tym tle bank centralny utrzymuje swój restrykcyjny kurs.",
+      "de": "Vor diesem Hintergrund behält die Zentralbank ihren restriktiven Kurs bei.",
+      "level": "C1"
+    },
+    {
+      "en": "If the deadline expires unused, the applicant loses the entitlement.",
+      "pl": "Jeśli termin upłynie bezskutecznie, wnioskodawca traci uprawnienie.",
+      "de": "Wenn die Frist ungenutzt verstreicht, verliert der Antragsteller den Anspruch.",
+      "level": "C1"
+    },
+    {
+      "en": "In the notes to the financial statements the group discloses all contingent liabilities.",
+      "pl": "W informacji dodatkowej do sprawozdania finansowego grupa ujawnia wszystkie zobowiązania warunkowe.",
+      "de": "Im Anhang zum Jahresabschluss legt der Konzern alle Eventualverbindlichkeiten offen.",
+      "level": "C1"
+    },
+    {
+      "en": "Only after careful examination did the court approve the urgent application.",
+      "pl": "Dopiero po wnikliwym zbadaniu sąd uwzględnił wniosek o pilne rozpatrzenie.",
+      "de": "Erst nach sorgfältiger Prüfung gab das Gericht dem Eilantrag statt.",
+      "level": "C1"
+    },
+    {
+      "en": "Despite strict data protection rules many platforms collect extensive user profiles.",
+      "pl": "Mimo surowych przepisów o ochronie danych wiele platform gromadzi obszerne profile użytkowników.",
+      "de": "Trotz strenger Datenschutzregeln sammeln viele Plattformen umfangreiche Nutzerprofile.",
+      "level": "C1"
+    },
+    {
+      "en": "Upon completion of the restructuring the subsidiary achieved positive operating earnings again.",
+      "pl": "Po zakończeniu restrukturyzacji spółka zależna ponownie osiągnęła dodatni wynik operacyjny.",
+      "de": "Nach Abschluss der Restrukturierung erzielte die Tochtergesellschaft wieder ein positives Betriebsergebnis.",
+      "level": "C1"
+    },
+    {
+      "en": "In his monograph the historian challenges the established interpretation of the treaty.",
+      "pl": "W swojej monografii historyk podważa utrwaloną interpretację traktatu.",
+      "de": "In seiner Monografie hinterfragt der Historiker die etablierte Deutung des Vertrags.",
+      "level": "C1"
+    },
+    {
+      "en": "Whenever interest rates rise sharply, bond prices fall accordingly.",
+      "pl": "Ilekroć stopy procentowe gwałtownie rosną, ceny obligacji odpowiednio spadają.",
+      "de": "Immer wenn die Zinsen stark steigen, fallen die Anleihekurse entsprechend.",
+      "level": "C1"
+    },
+    {
+      "en": "Without binding international standards effective climate protection remains difficult to enforce.",
+      "pl": "Bez wiążących standardów międzynarodowych skuteczna ochrona klimatu pozostaje trudna do wyegzekwowania.",
+      "de": "Ohne verbindliche internationale Standards bleibt wirksamer Klimaschutz schwer durchsetzbar.",
+      "level": "C1"
+    },
+    {
+      "en": "In the third paragraph the regulation defines the exceptions for municipal utilities.",
+      "pl": "W trzecim ustępie rozporządzenie określa wyjątki dla przedsiębiorstw komunalnych.",
+      "de": "Im dritten Absatz definiert die Verordnung die Ausnahmen für kommunale Versorger.",
+      "level": "C1"
+    },
+    {
+      "en": "By refinancing early the group reduced its annual interest burden noticeably.",
+      "pl": "Poprzez wcześniejsze refinansowanie grupa wyraźnie obniżyła swoje roczne obciążenie odsetkowe.",
+      "de": "Durch die vorzeitige Refinanzierung senkte der Konzern seine jährliche Zinsbelastung spürbar.",
+      "level": "C1"
+    },
+    {
+      "en": "Although the evidence seemed clear, the jury acquitted the defendant.",
+      "pl": "Chociaż materiał dowodowy wydawał się jednoznaczny, ława przysięgłych uniewinniła oskarżonego.",
+      "de": "Obwohl die Beweislage eindeutig schien, sprach die Jury den Angeklagten frei.",
+      "level": "C1"
+    },
+    {
+      "en": "In the commentary section the editorial warns against hasty budget cuts.",
+      "pl": "W dziale komentarzy redakcja ostrzega przed pochopnymi cięciami budżetowymi.",
+      "de": "Im Kommentarbereich warnt die Redaktion vor vorschnellen Haushaltskürzungen.",
+      "level": "C1"
+    },
+    {
+      "en": "At year-end the statutory auditor assesses the recoverability of intangible assets.",
+      "pl": "Na koniec roku biegły rewident ocenia odzyskiwalność wartości niematerialnych.",
+      "de": "Zum Jahresende beurteilt der Abschlussprüfer die Werthaltigkeit immaterieller Vermögenswerte.",
+      "level": "C1"
+    },
+    {
+      "en": "Within a few weeks the research consortium developed a highly sensitive sensor.",
+      "pl": "W ciągu kilku tygodni konsorcjum badawcze opracowało bardzo czuły czujnik.",
+      "de": "Innerhalb weniger Wochen entwickelte das Forschungskonsortium einen hochempfindlichen Sensor.",
+      "level": "C1"
+    },
+    {
+      "en": "Because the supplier went bankrupt, production stalled for several days.",
+      "pl": "Ponieważ poddostawca ogłosił upadłość, produkcja stanęła na kilka dni.",
+      "de": "Weil der Zulieferer Insolvenz anmeldete, stockte die Produktion mehrere Tage lang.",
+      "level": "C1"
+    },
+    {
+      "en": "In accordance with European guidelines the authority monitors compliance with emission limits.",
+      "pl": "Zgodnie z wytycznymi europejskimi urząd nadzoruje przestrzeganie limitów emisji.",
+      "de": "Gemäß europäischen Richtlinien überwacht die Behörde die Einhaltung der Emissionsgrenzwerte.",
+      "level": "C1"
+    },
+    {
+      "en": "Under persistent inflation real household purchasing power declines noticeably.",
+      "pl": "Przy utrzymującej się inflacji realna siła nabywcza gospodarstw domowych wyraźnie spada.",
+      "de": "Bei anhaltender Inflation sinkt die reale Kaufkraft der Haushalte spürbar.",
+      "level": "C1"
+    },
+    {
+      "en": "Since the reform took effect, administrative procedures have accelerated considerably.",
+      "pl": "Odkąd reforma weszła w życie, procedury administracyjne znacznie przyspieszyły.",
+      "de": "Seit die Reform in Kraft trat, haben sich Verwaltungsverfahren erheblich beschleunigt.",
+      "level": "C1"
+    },
+    {
+      "en": "In the closing chapter the author summarizes the central findings of the field study.",
+      "pl": "W rozdziale końcowym autor podsumowuje główne wnioski z badania terenowego.",
+      "de": "Im Schlusskapitel fasst der Autor die zentralen Ergebnisse der Feldstudie zusammen.",
+      "level": "C1"
+    },
+    {
+      "en": "In view of diverging macroeconomic forecasts the supervisory board urges heightened caution.",
+      "pl": "W obliczu rozbieżnych prognoz makroekonomicznych rada nadzorcza wzywa do wzmożonej ostrożności.",
+      "de": "Angesichts auseinanderlaufender Konjunkturprognosen mahnt der Aufsichtsrat zu erhöhter Vorsicht.",
+      "level": "C2"
+    },
+    {
+      "en": "Even when political resistance intensifies, the constitutional court upholds fundamental procedural guarantees.",
+      "pl": "Nawet gdy narasta opór polityczny, trybunał konstytucyjny strzeże podstawowych gwarancji proceduralnych.",
+      "de": "Selbst wenn politischer Widerstand zunimmt, wahrt das Verfassungsgericht grundlegende Verfahrensgarantien.",
+      "level": "C2"
+    },
+    {
+      "en": "Following the unexpected impairment test the parent company adjusted the carrying amount of its equity stake.",
+      "pl": "W następstwie nieplanowanego testu na utratę wartości spółka matka skorygowała wartość bilansową swojego udziału.",
+      "de": "Infolge des außerplanmäßigen Werthaltigkeitstests passte die Muttergesellschaft den Buchwert ihrer Beteiligung an.",
+      "level": "C2"
+    },
+    {
+      "en": "Hardly had the envoy landed when the confidential talks began.",
+      "pl": "Zaledwie wysłannik wylądował, rozpoczęły się poufne rozmowy.",
+      "de": "Kaum war der Gesandte gelandet, begannen die vertraulichen Gespräche.",
+      "level": "C2"
+    },
+    {
+      "en": "In its landmark ruling the Federal Court of Justice tightened liability standards for executive directors.",
+      "pl": "W swoim przełomowym wyroku Federalny Trybunał Sprawiedliwości zaostrzył standardy odpowiedzialności członków zarządu.",
+      "de": "In seinem Grundsatzurteil verschärfte der Bundesgerichtshof die Haftungsmaßstäbe für Geschäftsführer.",
+      "level": "C2"
+    },
+    {
+      "en": "Not until the comparative figures were restated did the structural margin decline become visible.",
+      "pl": "Dopiero po korekcie danych porównawczych uwidocznił się wyraźnie strukturalny spadek marży.",
+      "de": "Erst nach der Korrektur der Vorjahreszahlen trat der strukturelle Margenrückgang deutlich zutage.",
+      "level": "C2"
+    },
+    {
+      "en": "Throughout the entire nineteenth century industrial expansion reshaped urban social structures fundamentally.",
+      "pl": "Przez cały dziewiętnasty wiek ekspansja przemysłowa gruntownie przekształcała miejskie struktury społeczne.",
+      "de": "Über das gesamte neunzehnte Jahrhundert hinweg prägte die industrielle Expansion die städtischen Sozialstrukturen grundlegend.",
+      "level": "C2"
+    },
+    {
+      "en": "Should liquidity reserves fall below the contractual threshold, the syndicate banks will freeze further drawdowns.",
+      "pl": "Gdyby rezerwy płynności spadły poniżej umownego progu, banki konsorcjalne wstrzymają dalsze wypłaty.",
+      "de": "Sollten die Liquiditätsreserven unter die vertragliche Schwelle sinken, frieren die Konsortialbanken weitere Abrufe ein.",
+      "level": "C2"
+    },
+    {
+      "en": "By weaving archival letters into the narrative the biographer illuminates the philosopher's inner contradictions.",
+      "pl": "Wplatając listy archiwalne w narrację, biografka naświetla wewnętrzne sprzeczności filozofa.",
+      "de": "Indem die Biografin Archivbriefe in die Darstellung einwebt, beleuchtet sie die inneren Widersprüche des Philosophen.",
+      "level": "C2"
+    },
+    {
+      "en": "Only under strict regulatory oversight can systemic risks in the clearing sector be contained sustainably.",
+      "pl": "Jedynie pod ścisłym nadzorem regulacyjnym można trwale ograniczyć ryzyka systemowe w sektorze rozliczeń.",
+      "de": "Nur unter strenger behördlicher Aufsicht lassen sich systemische Risiken im Clearingsektor nachhaltig eindämmen.",
+      "level": "C2"
+    }
+  ]
+}

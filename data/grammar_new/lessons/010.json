@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "010",
+    "code": "010",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Everyday Noun Plural Patterns",
+      "pl": "Podstawowe wzory liczby mnogiej rzeczowników"
+    },
+    "subtitle": "Pluralbildung der Nomen"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>If you speak English, you expect almost every noun plural to end in <strong>-s</strong>. If you speak Polish, you are used to distinct plural endings tied closely to grammatical gender (<em>raporty, faktury, pisma</em>). German works differently: it uses <strong>five main plural endings</strong>, sometimes paired with an <strong>umlaut</strong> (<em>ä, ö, ü, äu</em>) on the stressed vowel. Because no single ending covers all nouns, learning every new noun together with its article and plural form (<em>der Vertrag, die Verträge</em>) is essential—yet clear gender and suffix patterns predict around eighty percent of everyday and business words.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Every plural noun in German takes the definite article <strong>die</strong> in the nominative and accusative, regardless of whether the singular is <em>der</em>, <em>die</em>, or <em>das</em>. There is <strong>no plural indefinite article</strong> (<em>ein/eine</em> disappears, replaced by zero article, a number, <em>viele</em>, or <em>keine</em>). Nouns form their plural with <strong>-e</strong>, <strong>-(e)n</strong>, <strong>-er</strong>, <strong>-s</strong>, or <strong>no ending (—)</strong>.</div>",
+        "<h3>1. The two largest groups: -e and -(e)n</h3><p>Most <strong>masculine</strong> and <strong>neuter</strong> nouns add <strong>-e</strong> in the plural. Masculine nouns with a back vowel (<em>a, o, u, au</em>) very often take an umlaut as well, whereas neuter nouns with <strong>-e</strong> almost never take an umlaut. By contrast, the vast majority of <strong>feminine</strong> nouns take <strong>-n</strong> (after <em>-e</em>) or <strong>-en</strong> (after a consonant), and they never add an umlaut in this pattern.</p><ul><li><em>der Tag → die Tag<strong>e</strong></em>, <em>der Vertrag → die Vertr<strong>ä</strong>g<strong>e</strong></em>, <em>der Stuhl → die St<strong>ü</strong>hl<strong>e</strong></em> (masculine + <em>-e</em>, often with umlaut)</li><li><em>das Jahr → die Jahr<strong>e</strong></em>, <em>das Dokument → die Dokument<strong>e</strong></em> (neuter + <em>-e</em>, no umlaut)</li><li><em>die Tasche → die Tasche<strong>n</strong></em>, <em>die Rechnung → die Rechnung<strong>en</strong></em>, <em>die Zahl → die Zahl<strong>en</strong></em> (feminine + <em>-(e)n</em>)</li></ul><p>Watch out for feminine nouns ending in <strong>-in</strong> (professions and roles): they double the <em>n</em> and become <strong>-innen</strong> (<em>die Kollegin → die Kolleginnen</em>).</p>",
+        "<table><thead><tr><th>Plural Pattern</th><th>Typical Gender</th><th>Umlaut?</th><th>Everyday Examples</th><th>Business Examples</th></tr></thead><tbody><tr><td class='de'><strong>-e</strong></td><td>Masculine &amp; Neuter</td><td>Often (m.), rare (n.)</td><td class='de'>die Tische, die Züge</td><td class='de'>die Berichte, die Verträge</td></tr><tr><td class='de'><strong>-(e)n</strong></td><td>Feminine (and n-nouns)</td><td>Never</td><td class='de'>die Tassen, die Fragen</td><td class='de'>die Rechnungen, die Firmen</td></tr><tr><td class='de'><strong>-er</strong></td><td>Neuter (some Masc.)</td><td>Always (if a, o, u, au)</td><td class='de'>die Bücher, die Kinder</td><td class='de'>die Häuser, die Gehälter</td></tr><tr><td class='de'><strong>— (no ending)</strong></td><td>Masc./Neut. (-er/-el/-en)</td><td>Sometimes (m.)</td><td class='de'>die Zimmer, die Äpfel</td><td class='de'>die Prüfer, die Unternehmen</td></tr><tr><td class='de'><strong>-s</strong></td><td>Loanwords &amp; vowels</td><td>Never</td><td class='de'>die Autos, die Hotels</td><td class='de'>die Büros, die E-Mails</td></tr></tbody></table>",
+        "<h3>2. The -er + umlaut group, zero-ending nouns, and -s plurals</h3><p>Many short, high-frequency neuter nouns and a handful of masculine nouns form their plural with <strong>-er</strong>. Whenever the stem contains <em>a, o, u,</em> or <em>au</em>, this pattern <strong>always</strong> forces an umlaut (<em>das Haus → die Häuser</em>, <em>das Land → die Länder</em>, <em>der Mann → die Männer</em>). Conversely, nouns ending in <strong>-er, -el, -en, -chen,</strong> or <strong>-lein</strong> do not add an ending at all; the article <em>die</em> or a stem umlaut signals the plural (<em>der Mitarbeiter → die Mitarbeiter</em>, <em>der Apfel → die Äpfel</em>). Finally, words ending in a full vowel (<em>-a, -i, -o, -u, -y</em>), abbreviations, and modern loanwords take <strong>-s</strong>.</p><ul><li><em>das Buch → die B<strong>ü</strong>ch<strong>er</strong></em>, <em>das Gehalt → die Geh<strong>ä</strong>lt<strong>er</strong></em> (always umlaut if possible)</li><li><em>das Fenster → die Fenster</em>, <em>der Schlüssel → die Schlüssel</em>, <em>der Bruder → die Br<strong>ü</strong>der</em> (zero ending)</li><li><em>das Büro → die Büro<strong>s</strong></em>, <em>das Team → die Team<strong>s</strong></em> (exceptions: <em>das Konto → die Konten</em>, <em>das Risiko → die Risiken</em>)</li></ul>",
+        "<table><thead><tr><th>Singular Suffix</th><th>Guaranteed Plural</th><th>Example</th><th>Note</th></tr></thead><tbody><tr><td class='de'>-ung, -heit, -keit, -schaft, -tion, -tät</td><td class='de'><strong>-en</strong></td><td class='de'>die Prüfung → die Prüfungen</td><td>100% feminine, never umlaut</td></tr><tr><td class='de'>-e (feminine)</td><td class='de'><strong>-n</strong></td><td class='de'>die Frage → die Fragen</td><td>Just add <em>-n</em></td></tr><tr><td class='de'>-chen, -lein</td><td class='de'><strong>— (no change)</strong></td><td class='de'>das Mädchen → die Mädchen</td><td>100% neuter, identical form</td></tr><tr><td class='de'>-nis</td><td class='de'><strong>-nisse</strong></td><td class='de'>das Ergebnis → die Ergebnisse</td><td>Doubles the <em>s</em> before <em>-e</em></td></tr></tbody></table>",
+        "<h3>3. Plural nouns in real sentences: verbs and dative -n</h3><p>Plural subjects always require the <strong>plural verb form</strong> (identical to the infinitive in the present tense): <em>Die Berichte <strong>liegen</strong> vor</em>, <em>Alle Rechnungen <strong>wurden</strong> bezahlt</em>. When you express an indefinite plural quantity, simply omit <em>ein</em> (<em>Wir brauchen <strong>Belege</strong></em>) or use a number, <em>viele</em>, <em>einige</em>, or <em>keine</em> (<em>Es gibt <strong>keine Fehler</strong></em>). Finally, remember one tiny case rule: in the <strong>dative plural</strong> (after <em>mit, aus, in, von, bei</em>), every German noun that does not already end in <em>-n</em> or <em>-s</em> adds an extra <strong>-n</strong>.</p><ul><li><em>Wir arbeiten mit vielen <strong>Kunden</strong></em> (already ends in <em>-n</em>) vs <em>in mehreren <strong>Ländern</strong></em> (<em>die Länder + -n</em>).</li><li><em>Die Zahlen stehen in den <strong>Büchern</strong></em> (<em>die Bücher + -n</em>), but <em>in zwei <strong>Büros</strong></em> (ends in <em>-s</em>, so no extra <em>-n</em>).</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: overusing -s, dropping umlauts, or keeping singular verbs</strong><p>✗ Ich habe zwei <strong>Briefs</strong>. / Die <strong>Hauses</strong> sind alt. / Die Berichte <strong>ist</strong> fertig.</p><p>✓ Ich habe zwei <strong>Briefe</strong>. / Die <strong>Häuser</strong> sind alt. / Die Berichte <strong>sind</strong> fertig.</p><p>Never attach English <em>-s</em> to native German nouns, always apply the umlaut in <em>-er</em> plurals, and match the verb to the plural subject.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the 3-step plural check</strong><p>First, check the ending: does it end in <em>-ung/-tion/-heit</em> (always <em>-en</em>), <em>-er/-el/-en</em> (zero ending), or a vowel (usually <em>-s</em>)? Second, check the gender: feminine nouns almost always take <em>-(e)n</em>, while masculine and neuter nouns prefer <em>-e</em> or <em>-er</em>. Third, confirm the article is <strong>die</strong> and the verb is plural.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>One plural article</strong><p>Every plural uses <strong>die</strong> (nom./acc.), never <em>der</em> or <em>das</em>.</p></div><div class='tile'><strong>No plural of ein</strong><p>Use zero article, numbers, <em>viele</em>, or <em>keine</em>.</p></div><div class='tile'><strong>5 core endings</strong><p><em>-e</em>, <em>-(e)n</em>, <em>-er</em> (with umlaut), <em>—</em>, and <em>-s</em>.</p></div><div class='tile'><strong>Dative plural +n</strong><p>Add <em>-n</em> in dative unless ending in <em>-n/-s</em>.</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku polskim końcówki liczby mnogiej łączą się dość przewidywalnie z rodzajem gramatycznym (<em>raporty, faktury, pisma</em>), a w angielskim niemal każdy rzeczownik przyjmuje <strong>-s</strong>. Język niemiecki działa inaczej: wykorzystuje <strong>pięć głównych końcówek liczby mnogiej</strong>, czasem połączonych z <strong>przegłosem (umlautem)</strong> samogłoski rdzennej (<em>ä, ö, ü, äu</em>). Ponieważ żadna pojedyncza końcówka nie obejmuje wszystkich słów, każdy nowy rzeczownik warto poznawać od razu z rodzajnikiem i formą liczby mnogiej (<em>der Vertrag, die Verträge</em>)—jednak rodzaj i końcówka wyrazu pozwalają trafnie przewidzieć około osiemdziesięciu procent słów.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Każdy rzeczownik w liczbie mnogiej otrzymuje w mianowniku i bierniku rodzajnik określony <strong>die</strong>, niezależnie od tego, czy w liczbie pojedynczej ma <em>der</em>, <em>die</em>, czy <em>das</em>. W liczbie mnogiej <strong>nie ma rodzajnika nieokreślonego</strong> (<em>ein/eine</em> znika, zastąpione formą bez rodzajnika, liczebnikiem, <em>viele</em> lub <em>keine</em>). Liczbę mnogą tworzą końcówki <strong>-e</strong>, <strong>-(e)n</strong>, <strong>-er</strong>, <strong>-s</strong> lub <strong>brak końcówki (—)</strong>.</div>",
+        "<h3>1. Dwie największe grupy: -e oraz -(e)n</h3><p>Większość rzeczowników rodzaju <strong>męskiego</strong> i <strong>nijakiego</strong> dodaje w liczbie mnogiej <strong>-e</strong>. Rzeczowniki męskie z samogłoską <em>a, o, u, au</em> bardzo często otrzymują przy tym przegłos, natomiast rzeczowniki nijakie z końcówką <strong>-e</strong> nie przyjmują go niemal nigdy. Z kolei zdecydowana większość rzeczowników rodzaju <strong>żeńskiego</strong> otrzymuje <strong>-n</strong> (po <em>-e</em>) lub <strong>-en</strong> (po spółgłosce) i nigdy nie przybiera umlautu w tym wzorze.</p><ul><li><em>der Tag → die Tag<strong>e</strong></em>, <em>der Vertrag → die Vertr<strong>ä</strong>g<strong>e</strong></em>, <em>der Stuhl → die St<strong>ü</strong>hl<strong>e</strong></em> (męskie + <em>-e</em>, często z przegłosem)</li><li><em>das Jahr → die Jahr<strong>e</strong></em>, <em>das Dokument → die Dokument<strong>e</strong></em> (nijakie + <em>-e</em>, bez przegłosu)</li><li><em>die Tasche → die Tasche<strong>n</strong></em>, <em>die Rechnung → die Rechnung<strong>en</strong></em>, <em>die Zahl → die Zahl<strong>en</strong></em> (żeńskie + <em>-(e)n</em>)</li></ul><p>Zwróć uwagę na żeńskie nazwy zawodów i ról zakończone na <strong>-in</strong>: podwajają one <em>n</em> i tworzą końcówkę <strong>-innen</strong> (<em>die Kollegin → die Kolleginnen</em>).</p>",
+        "<table><thead><tr><th>Wzór l. mnogiej</th><th>Typowy rodzaj</th><th>Przegłos?</th><th>Przykłady codzienne</th><th>Przykłady biznesowe</th></tr></thead><tbody><tr><td class='de'><strong>-e</strong></td><td>Męski i nijaki</td><td>Często (m.), rzadko (n.)</td><td class='de'>die Tische, die Züge</td><td class='de'>die Berichte, die Verträge</td></tr><tr><td class='de'><strong>-(e)n</strong></td><td>Żeński (i n-Nomen)</td><td>Nigdy</td><td class='de'>die Tassen, die Fragen</td><td class='de'>die Rechnungen, die Firmen</td></tr><tr><td class='de'><strong>-er</strong></td><td>Nijaki (część męskich)</td><td>Zawsze (gdy a, o, u, au)</td><td class='de'>die Bücher, die Kinder</td><td class='de'>die Häuser, die Gehälter</td></tr><tr><td class='de'><strong>— (bez końcówki)</strong></td><td>Męski/Nijaki (-er/-el/-en)</td><td>Czasem (m.)</td><td class='de'>die Zimmer, die Äpfel</td><td class='de'>die Prüfer, die Unternehmen</td></tr><tr><td class='de'><strong>-s</strong></td><td>Zapożyczenia i samogłoski</td><td>Nigdy</td><td class='de'>die Autos, die Hotels</td><td class='de'>die Büros, die E-Mails</td></tr></tbody></table>",
+        "<h3>2. Grupa z -er i przegłosem, brak końcówki oraz -s</h3><p>Wiele krótkich rzeczowników rodzaju nijakiego oraz część męskich tworzy liczbę mnogą przez <strong>-er</strong>. Jeśli rdzeń zawiera <em>a, o, u</em> lub <em>au</em>, ten wzór <strong>zawsze</strong> wymusza umlaut (<em>das Haus → die Häuser</em>, <em>das Land → die Länder</em>, <em>der Mann → die Männer</em>). Natomiast rzeczowniki zakończone na <strong>-er, -el, -en, -chen</strong> lub <strong>-lein</strong> nie dodają żadnej końcówki; liczbę mnogą sygnalizuje rodzajnik <em>die</em> lub przegłos (<em>der Mitarbeiter → die Mitarbeiter</em>, <em>der Apfel → die Äpfel</em>). Słowa zakończone na pełną samogłoskę (<em>-a, -i, -o, -u, -y</em>), skrótowce oraz współczesne zapożyczenia otrzymują <strong>-s</strong>.</p><ul><li><em>das Buch → die B<strong>ü</strong>ch<strong>er</strong></em>, <em>das Gehalt → die Geh<strong>ä</strong>lt<strong>er</strong></em> (zawsze przegłos, jeśli to możliwe)</li><li><em>das Fenster → die Fenster</em>, <em>der Schlüssel → die Schlüssel</em>, <em>der Bruder → die Br<strong>ü</strong>der</em> (bez końcówki)</li><li><em>das Büro → die Büro<strong>s</strong></em>, <em>das Team → die Team<strong>s</strong></em> (wyjątki: <em>das Konto → die Konten</em>, <em>das Risiko → die Risiken</em>)</li></ul>",
+        "<table><thead><tr><th>Przyrostek w l. poj.</th><th>Pewna l. mnoga</th><th>Przykład</th><th>Uwaga</th></tr></thead><tbody><tr><td class='de'>-ung, -heit, -keit, -schaft, -tion, -tät</td><td class='de'><strong>-en</strong></td><td class='de'>die Prüfung → die Prüfungen</td><td>100% żeńskie, bez przegłosu</td></tr><tr><td class='de'>-e (rodzaj żeński)</td><td class='de'><strong>-n</strong></td><td class='de'>die Frage → die Fragen</td><td>Dodaj samo <em>-n</em></td></tr><tr><td class='de'>-chen, -lein</td><td class='de'><strong>— (bez zmian)</strong></td><td class='de'>das Mädchen → die Mädchen</td><td>100% nijakie, identyczna forma</td></tr><tr><td class='de'>-nis</td><td class='de'><strong>-nisse</strong></td><td class='de'>das Ergebnis → die Ergebnisse</td><td>Podwaja <em>s</em> przed <em>-e</em></td></tr></tbody></table>",
+        "<h3>3. Liczba mnoga w zdaniu: czasownik i końcówka -n w celowniku</h3><p>Podmiot w liczbie mnogiej zawsze wymaga <strong>czasownika w liczbie mnogiej</strong> (w czasie teraźniejszym równego bezokolicznikowi): <em>Die Berichte <strong>liegen</strong> vor</em>, <em>Alle Rechnungen <strong>wurden</strong> bezahlt</em>. Aby wyrazić nieokreśloną liczbę, pomijamy <em>ein</em> (<em>Wir brauchen <strong>Belege</strong></em>) lub używamy liczebnika, <em>viele</em>, <em>einige</em> czy <em>keine</em> (<em>Es gibt <strong>keine Fehler</strong></em>). Pamiętaj też o jednej ważnej zasadzie w <strong>celowniku liczby mnogiej</strong> (np. po <em>mit, aus, in, von, bei</em>): każdy rzeczownik, który nie kończy się już na <em>-n</em> ani <em>-s</em>, otrzymuje dodatkowe <strong>-n</strong>.</p><ul><li><em>Wir arbeiten mit vielen <strong>Kunden</strong></em> (już ma <em>-n</em>), ale <em>in mehreren <strong>Ländern</strong></em> (<em>die Länder + -n</em>).</li><li><em>Die Zahlen stehen in den <strong>Büchern</strong></em> (<em>die Bücher + -n</em>), ale <em>in zwei <strong>Büros</strong></em> (kończy się na <em>-s</em>, więc bez dodatkowego <em>-n</em>).</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: nadużywanie -s, pomijanie przegłosu lub czasownik w l. poj.</strong><p>✗ Ich habe zwei <strong>Briefs</strong>. / Die <strong>Hauses</strong> sind alt. / Die Berichte <strong>ist</strong> fertig.</p><p>✓ Ich habe zwei <strong>Briefe</strong>. / Die <strong>Häuser</strong> sind alt. / Die Berichte <strong>sind</strong> fertig.</p><p>Nie dodawaj angielskiego <em>-s</em> do rodzimych słów niemieckich, zawsze stosuj przegłos przy końcówce <em>-er</em> oraz dopasowuj czasownik do liczby mnogiej podmiotu.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test 3 kroków</strong><p>Najpierw spójrz na końcówkę wyrazu: <em>-ung/-tion/-heit</em> daje zawsze <em>-en</em>, <em>-er/-el/-en</em> oznacza brak końcówki, a pełna samogłoska zwykle daje <em>-s</em>. Następnie sprawdź rodzaj: żeńskie wolą <em>-(e)n</em>, a męskie i nijakie <em>-e</em> lub <em>-er</em>. Na koniec upewnij się, że używasz rodzajnika <strong>die</strong> i czasownika w liczbie mnogiej.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Jeden rodzajnik</strong><p>Każda l. mnoga ma <strong>die</strong> (mian./biern.), nigdy <em>der</em> ani <em>das</em>.</p></div><div class='tile'><strong>Brak l. mn. od ein</strong><p>Użyj formy bez rodzajnika, liczby, <em>viele</em> lub <em>keine</em>.</p></div><div class='tile'><strong>5 głównych końcówek</strong><p><em>-e</em>, <em>-(e)n</em>, <em>-er</em> (z przegłosem), <em>—</em> oraz <em>-s</em>.</p></div><div class='tile'><strong>Celownik l. mn. +n</strong><p>Dodaj <em>-n</em> w celowniku, chyba że słowo ma już <em>-n/-s</em>.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich kaufe **zwei Äpfel** und **drei Bananen**.",
+      "en": "I am buying two apples and three bananas.",
+      "pl": "Kupuję dwa jabłka i trzy banany.",
+      "level": "A1"
+    },
+    {
+      "de": "**Die Kinder** spielen im Garten.",
+      "en": "The children are playing in the garden.",
+      "pl": "Dzieci bawią się w ogrodzie.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir haben **viele Bücher** zu Hause.",
+      "en": "We have many books at home.",
+      "pl": "Mamy w domu dużo książek.",
+      "level": "A1"
+    },
+    {
+      "de": "Im Büro stehen **vier Tische** und **acht Stühle**.",
+      "en": "There are four tables and eight chairs in the office.",
+      "pl": "W biurze stoją cztery stoły i osiem krzeseł.",
+      "level": "A2"
+    },
+    {
+      "de": "Er schreibt am Wochenende **alle E-Mails**.",
+      "en": "He writes all emails on the weekend.",
+      "pl": "On pisze w weekend wszystkie e-maile.",
+      "level": "A2"
+    },
+    {
+      "de": "**Die Häuser** in dieser Straße sind sehr alt.",
+      "en": "The houses on this street are very old.",
+      "pl": "Domy na tej ulicy są bardzo stare.",
+      "level": "A2"
+    },
+    {
+      "de": "Unsere Abteilung sucht **neue Mitarbeiter** für das Projekt.",
+      "en": "Our department is looking for new employees for the project.",
+      "pl": "Nasz dział szuka nowych pracowników do tego projektu.",
+      "level": "B1"
+    },
+    {
+      "de": "Ich muss heute noch **drei Rechnungen** bezahlen.",
+      "en": "I still have to pay three invoices today.",
+      "pl": "Muszę jeszcze dzisiaj zapłacić trzy faktury.",
+      "level": "B1"
+    },
+    {
+      "de": "**Die Züge** nach München haben heute Verspätung.",
+      "en": "The trains to Munich are delayed today.",
+      "pl": "Pociągi do Monachium mają dziś opóźnienie.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir haben **wichtige Termine** mit unseren Kunden vereinbart.",
+      "en": "We have arranged important appointments with our clients.",
+      "pl": "Umówiliśmy ważne spotkania z naszymi klientami.",
+      "level": "B1"
+    },
+    {
+      "de": "**Die Verträge** werden vor der Unterzeichnung genau geprüft.",
+      "en": "The contracts are checked carefully before signing.",
+      "pl": "Umowy są dokładnie sprawdzane przed podpisaniem.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Stadt investiert in **moderne Krankenhäuser** und **neue Schulen**.",
+      "en": "The city is investing in modern hospitals and new schools.",
+      "pl": "Miasto inwestuje w nowoczesne szpitale i nowe szkoły.",
+      "level": "B2"
+    },
+    {
+      "de": "In der Bilanz stehen **alle Vermögenswerte** und **Verbindlichkeiten**.",
+      "en": "All assets and liabilities are listed on the balance sheet.",
+      "pl": "W bilansie wykazane są wszystkie aktywa i zobowiązania.",
+      "level": "B2"
+    },
+    {
+      "de": "**Die Ergebnisse** der Umfrage überraschen viele Experten.",
+      "en": "The results of the survey surprise many experts.",
+      "pl": "Wyniki ankiety zaskakują wielu ekspertów.",
+      "level": "B2"
+    },
+    {
+      "de": "**Die Wirtschaftswissenschaftler** diskutieren über **steigende Zinssätze**.",
+      "en": "The economists are discussing rising interest rates.",
+      "pl": "Ekonomiści dyskutują o rosnących stopach procentowych.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Unternehmen bildet **ausreichende Rückstellungen** für **mögliche Risiken**.",
+      "en": "The company recognises sufficient provisions for potential risks.",
+      "pl": "Spółka tworzy wystarczające rezerwy na ewentualne ryzyka.",
+      "level": "C1"
+    },
+    {
+      "de": "**Die Behörden** erlassen **strengere Vorschriften** für **digitale Plattformen**.",
+      "en": "The authorities are issuing stricter regulations for digital platforms.",
+      "pl": "Organy wydają surowsze przepisy dla platform cyfrowych.",
+      "level": "C1"
+    },
+    {
+      "de": "**Die Abschlussprüfer** beanstanden **mehrere Unstimmigkeiten** in **den Konzernabschlüssen**.",
+      "en": "The statutory auditors object to several discrepancies in the consolidated financial statements.",
+      "pl": "Biegli rewidenci kwestionują szereg niezgodności w skonsolidowanych sprawozdaniach finansowych.",
+      "level": "C2"
+    },
+    {
+      "de": "**Langfristige Strukturreformen** erfordern **tragfähige Kompromisse** zwischen **allen Interessengruppen**.",
+      "en": "Long-term structural reforms require viable compromises among all stakeholder groups.",
+      "pl": "Długoterminowe reformy strukturalne wymagają trwałych kompromisów między wszystkimi grupami interesariuszy.",
+      "level": "C2"
+    },
+    {
+      "de": "**Die Aufsichtsräte** genehmigen **die überarbeiteten Vergütungsberichte** für **die Vorstandsmitglieder**.",
+      "en": "The supervisory boards approve the revised remuneration reports for the management board members.",
+      "pl": "Rady nadzorcze zatwierdzają zaktualizowane sprawozdania o wynagrodzeniach członków zarządu.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I have two brothers and two sisters.",
+      "pl": "Mam dwóch braci i dwie siostry.",
+      "de": "Ich habe zwei Brüder und zwei Schwestern.",
+      "level": "A2"
+    },
+    {
+      "en": "The chairs in the kitchen are new.",
+      "pl": "Krzesła w kuchni są nowe.",
+      "de": "Die Stühle in der Küche sind neu.",
+      "level": "A2"
+    },
+    {
+      "en": "She buys fresh apples and oranges.",
+      "pl": "Ona kupuje świeże jabłka i pomarańcze.",
+      "de": "Sie kauft frische Äpfel und Orangen.",
+      "level": "A2"
+    },
+    {
+      "en": "We need three tickets for the train.",
+      "pl": "Potrzebujemy trzech biletów na pociąg.",
+      "de": "Wir brauchen drei Tickets für den Zug.",
+      "level": "A2"
+    },
+    {
+      "en": "The children are reading interesting books.",
+      "pl": "Dzieci czytają ciekawe książki.",
+      "de": "Die Kinder lesen interessante Bücher.",
+      "level": "A2"
+    },
+    {
+      "en": "He writes many letters to his friends.",
+      "pl": "On pisze dużo listów do swoich przyjaciół.",
+      "de": "Er schreibt viele Briefe an seine Freunde.",
+      "level": "A2"
+    },
+    {
+      "en": "There are five hotels near the station.",
+      "pl": "W pobliżu dworca jest pięć hoteli.",
+      "de": "Es gibt fünf Hotels in der Nähe des Bahnhofs.",
+      "level": "A2"
+    },
+    {
+      "en": "The cups and plates are on the table.",
+      "pl": "Filiżanki i talerze stoją na stole.",
+      "de": "Die Tassen und Teller stehen auf dem Tisch.",
+      "level": "A2"
+    },
+    {
+      "en": "We are visiting old cities in Germany.",
+      "pl": "Odwiedzamy stare miasta w Niemczech.",
+      "de": "Wir besuchen alte Städte in Deutschland.",
+      "level": "A2"
+    },
+    {
+      "en": "My colleagues are working in two offices today.",
+      "pl": "Moi koledzy pracują dziś w dwóch biurach.",
+      "de": "Meine Kollegen arbeiten heute in zwei Büros.",
+      "level": "A2"
+    },
+    {
+      "en": "The apartments in the city centre are expensive.",
+      "pl": "Mieszkania w centrum miasta są drogie.",
+      "de": "Die Wohnungen im Stadtzentrum sind teuer.",
+      "level": "B1"
+    },
+    {
+      "en": "We are comparing the prices of different suppliers.",
+      "pl": "Porównujemy ceny różnych dostawców.",
+      "de": "Wir vergleichen die Preise verschiedener Lieferanten.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctors examine the patients in the morning.",
+      "pl": "Lekarze badają pacjentów rano.",
+      "de": "Die Ärzte untersuchen die Patienten am Morgen.",
+      "level": "B1"
+    },
+    {
+      "en": "She collects all receipts for her business trip.",
+      "pl": "Ona zbiera wszystkie pokwitowania ze swojej podróży służbowej.",
+      "de": "Sie sammelt alle Belege für ihre Dienstreise.",
+      "level": "B1"
+    },
+    {
+      "en": "The trains arrive on different platforms today.",
+      "pl": "Pociągi przyjeżdżają dziś na różne perony.",
+      "de": "Die Züge kommen heute auf verschiedenen Gleisen an.",
+      "level": "B1"
+    },
+    {
+      "en": "Our guests stay for three nights.",
+      "pl": "Nasi goście zostają na trzy noce.",
+      "de": "Unsere Gäste bleiben drei Nächte.",
+      "level": "B1"
+    },
+    {
+      "en": "The students are preparing long presentations.",
+      "pl": "Studenci przygotowują długie prezentacje.",
+      "de": "Die Studenten bereiten lange Präsentationen vor.",
+      "level": "B1"
+    },
+    {
+      "en": "He repairs old bicycles and motorcycles.",
+      "pl": "On naprawia stare rowery i motocykle.",
+      "de": "Er repariert alte Fahrräder und Motorräder.",
+      "level": "B1"
+    },
+    {
+      "en": "We receive many questions about the new rules.",
+      "pl": "Otrzymujemy wiele pytań dotyczących nowych zasad.",
+      "de": "Wir erhalten viele Fragen zu den neuen Regeln.",
+      "level": "B1"
+    },
+    {
+      "en": "The banks open their branches at nine o'clock.",
+      "pl": "Banki otwierają swoje oddziały o dziewiątej.",
+      "de": "Die Banken öffnen ihre Filialen um neun Uhr.",
+      "level": "B1"
+    },
+    {
+      "en": "There are clear differences between the two offers.",
+      "pl": "Istnieją wyraźne różnice między obiema ofertami.",
+      "de": "Es gibt klare Unterschiede zwischen den beiden Angeboten.",
+      "level": "B1"
+    },
+    {
+      "en": "She sends the documents to all participants.",
+      "pl": "Ona wysyła dokumenty do wszystkich uczestników.",
+      "de": "Sie schickt die Dokumente an alle Teilnehmer.",
+      "level": "B1"
+    },
+    {
+      "en": "The restaurants in this neighbourhood serve regional dishes.",
+      "pl": "Restauracje w tej dzielnicy serwują dania regionalne.",
+      "de": "Die Restaurants in diesem Viertel servieren regionale Gerichte.",
+      "level": "B1"
+    },
+    {
+      "en": "We check all numbers in the tables carefully.",
+      "pl": "Dokładnie sprawdzamy wszystkie liczby w tabelach.",
+      "de": "Wir prüfen alle Zahlen in den Tabellen sorgfältig.",
+      "level": "B1"
+    },
+    {
+      "en": "The employees attend regular training courses.",
+      "pl": "Pracownicy uczestniczą w regularnych szkoleniach.",
+      "de": "Die Mitarbeiter besuchen regelmäßige Schulungen.",
+      "level": "B1"
+    },
+    {
+      "en": "Many tourists take photos of the historic castles.",
+      "pl": "Wielu turystów robi zdjęcia zabytkowym zamkom.",
+      "de": "Viele Touristen machen Fotos von den historischen Schlössern.",
+      "level": "B1"
+    },
+    {
+      "en": "The keys to the conference rooms lie on the desk.",
+      "pl": "Klucze do sal konferencyjnych leżą na biurku.",
+      "de": "Die Schlüssel für die Konferenzräume liegen auf dem Schreibtisch.",
+      "level": "B1"
+    },
+    {
+      "en": "We need valid passports for all flights.",
+      "pl": "Potrzebujemy ważnych paszportów na wszystkie loty.",
+      "de": "Wir benötigen gültige Pässe für alle Flüge.",
+      "level": "B1"
+    },
+    {
+      "en": "The newspapers report on severe storms in the south.",
+      "pl": "Gazety informują o silnych burzach na południu.",
+      "de": "Die Zeitungen berichten über schwere Stürme im Süden.",
+      "level": "B1"
+    },
+    {
+      "en": "He pays all monthly invoices on time.",
+      "pl": "On opłaca wszystkie miesięczne faktury na czas.",
+      "de": "Er bezahlt alle monatlichen Rechnungen pünktlich.",
+      "level": "B1"
+    },
+    {
+      "en": "The ministries are drafting new laws for environmental protection.",
+      "pl": "Ministerstwa opracowują nowe ustawy na rzecz ochrony środowiska.",
+      "de": "Die Ministerien entwerfen neue Gesetze für den Umweltschutz.",
+      "level": "B2"
+    },
+    {
+      "en": "Researchers are analysing data from several hospitals.",
+      "pl": "Badacze analizują dane z kilku szpitali.",
+      "de": "Forscher analysieren Daten aus mehreren Krankenhäusern.",
+      "level": "B2"
+    },
+    {
+      "en": "The museums are opening special exhibitions in the autumn.",
+      "pl": "Muzea otwierają jesienią wystawy specjalne.",
+      "de": "Die Museen eröffnen im Herbst Sonderausstellungen.",
+      "level": "B2"
+    },
+    {
+      "en": "Local authorities are expanding cycle paths and bridges.",
+      "pl": "Samorządy rozbudowują ścieżki rowerowe i mosty.",
+      "de": "Die Kommunen bauen Radwege und Brücken aus.",
+      "level": "B2"
+    },
+    {
+      "en": "Many universities offer digital degree programmes today.",
+      "pl": "Wiele uniwersytetów oferuje dziś cyfrowe kierunki studiów.",
+      "de": "Viele Universitäten bieten heute digitale Studiengänge an.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalists are interviewing witnesses of the accident.",
+      "pl": "Dziennikarze przeprowadzają wywiady ze świadkami wypadku.",
+      "de": "Die Journalisten befragen Zeugen des Unfalls.",
+      "level": "B2"
+    },
+    {
+      "en": "Strict measures protect rare forests and rivers.",
+      "pl": "Surowe środki chronią rzadkie lasy i rzeki.",
+      "de": "Strenge Maßnahmen schützen seltene Wälder und Flüsse.",
+      "level": "B2"
+    },
+    {
+      "en": "The architects are designing energy-efficient buildings for families.",
+      "pl": "Architekci projektują energooszczędne budynki dla rodzin.",
+      "de": "Die Architekten entwerfen energieeffiziente Gebäude für Familien.",
+      "level": "B2"
+    },
+    {
+      "en": "Modern satellites transmit precise images from space.",
+      "pl": "Nowoczesne satelity przesyłają precyzyjne obrazy z kosmosu.",
+      "de": "Moderne Satelliten senden präzise Bilder aus dem All.",
+      "level": "B2"
+    },
+    {
+      "en": "The courts are reviewing several complaints from citizens.",
+      "pl": "Sądy rozpatrują kilka skarg obywateli.",
+      "de": "Die Gerichte prüfen mehrere Beschwerden von Bürgern.",
+      "level": "B2"
+    },
+    {
+      "en": "The libraries are digitising historical manuscripts and maps.",
+      "pl": "Biblioteki digitalizują historyczne rękopisy i mapy.",
+      "de": "Die Bibliotheken digitalisieren historische Handschriften und Karten.",
+      "level": "B2"
+    },
+    {
+      "en": "Regional theatres are planning new productions for the spring.",
+      "pl": "Teatry regionalne planują nowe inscenizacje na wiosnę.",
+      "de": "Regionale Theater planen neue Inszenierungen für den Frühling.",
+      "level": "B2"
+    },
+    {
+      "en": "Heavy rains caused significant damage in several villages.",
+      "pl": "Ulewne deszcze spowodowały znaczne szkody w kilku wsiach.",
+      "de": "Starke Regenfälle verursachten erhebliche Schäden in mehreren Dörfern.",
+      "level": "B2"
+    },
+    {
+      "en": "The engineers are testing new engines under extreme temperatures.",
+      "pl": "Inżynierowie testują nowe silniki w ekstremalnych temperaturach.",
+      "de": "Die Ingenieure testen neue Motoren unter extremen Temperaturen.",
+      "level": "B2"
+    },
+    {
+      "en": "Experts warn against security gaps in outdated systems.",
+      "pl": "Eksperci ostrzegają przed lukami bezpieczeństwa w przestarzałych systemach.",
+      "de": "Experten warnen vor Sicherheitslücken in veralteten Systemen.",
+      "level": "B2"
+    },
+    {
+      "en": "The airlines are cancelling numerous connections due to strikes.",
+      "pl": "Linie lotnicze odwołują liczne połączenia z powodu strajków.",
+      "de": "Die Fluggesellschaften streichen zahlreiche Verbindungen wegen der Streiks.",
+      "level": "B2"
+    },
+    {
+      "en": "Teachers are discussing new teaching methods at workshops.",
+      "pl": "Nauczyciele omawiają podczas warsztatów nowe metody nauczania.",
+      "de": "Lehrkräfte diskutieren bei Workshops über neue Lehrmethoden.",
+      "level": "B2"
+    },
+    {
+      "en": "The laboratories are developing effective vaccines against viruses.",
+      "pl": "Laboratoria opracowują skuteczne szczepionki przeciw wirusom.",
+      "de": "Die Labore entwickeln wirksame Impfstoffe gegen Viren.",
+      "level": "B2"
+    },
+    {
+      "en": "Citizens are submitting constructive proposals during the hearings.",
+      "pl": "Obywatele składają konstruktywne wnioski podczas wysłuchań.",
+      "de": "Bürger reichen während der Anhörungen konstruktive Vorschläge ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The mountains and lakes attract millions of visitors every year.",
+      "pl": "Góry i jeziora przyciągają co roku miliony odwiedzających.",
+      "de": "Die Berge und Seen ziehen jedes Jahr Millionen von Besuchern an.",
+      "level": "B2"
+    },
+    {
+      "en": "Social networks influence political debates and elections.",
+      "pl": "Sieci społecznościowe wpływają na debaty polityczne i wybory.",
+      "de": "Soziale Netzwerke beeinflussen politische Debatten und Wahlen.",
+      "level": "B2"
+    },
+    {
+      "en": "Police officers are checking vehicles at the border crossings.",
+      "pl": "Policjanci kontrolują pojazdy na przejściach granicznych.",
+      "de": "Polizisten kontrollieren Fahrzeuge an den Grenzübergängen.",
+      "level": "B2"
+    },
+    {
+      "en": "The publishers are releasing new editions of classic novels.",
+      "pl": "Wydawnictwa publikują nowe wydania klasycznych powieści.",
+      "de": "Die Verlage veröffentlichen neue Ausgaben klassischer Romane.",
+      "level": "B2"
+    },
+    {
+      "en": "Doctors recommend regular breaks during long working hours.",
+      "pl": "Lekarze zalecają regularne przerwy przy długich godzinach pracy.",
+      "de": "Ärzte empfehlen regelmäßige Pausen bei langen Arbeitszeiten.",
+      "level": "B2"
+    },
+    {
+      "en": "The parks in the metropolis offer quiet retreats for residents.",
+      "pl": "Parki w metropolii oferują mieszkańcom spokojne miejsca wypoczynku.",
+      "de": "Die Parks in der Metropole bieten ruhige Rückzugsorte für Bewohner.",
+      "level": "B2"
+    },
+    {
+      "en": "Scientists are observing rapid changes in the glaciers.",
+      "pl": "Naukowcy obserwują szybkie zmiany na lodowcach.",
+      "de": "Wissenschaftler beobachten schnelle Veränderungen an den Gletschern.",
+      "level": "B2"
+    },
+    {
+      "en": "The accountants are checking all bank statements and receipts.",
+      "pl": "Księgowi sprawdzają wszystkie wyciągi bankowe i dowody księgowe.",
+      "de": "Die Buchhalter prüfen alle Kontoauszüge und Belege.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiaries transfer their profits to the parent company.",
+      "pl": "Spółki zależne przekazują swoje zyski spółce dominującej.",
+      "de": "Die Tochtergesellschaften führen ihre Gewinne an die Muttergesellschaft ab.",
+      "level": "B2"
+    },
+    {
+      "en": "Investors demand transparent reports and reliable forecasts.",
+      "pl": "Inwestorzy żądają przejrzystych raportów i rzetelnych prognoz.",
+      "de": "Investoren fordern transparente Berichte und verlässliche Prognosen.",
+      "level": "B2"
+    },
+    {
+      "en": "The banks are adjusting interest rates for long-term loans.",
+      "pl": "Banki dostosowują stopy procentowe dla kredytów długoterminowych.",
+      "de": "Die Banken passen die Zinssätze für langfristige Kredite an.",
+      "level": "B2"
+    },
+    {
+      "en": "Rising energy costs are squeezing corporate profit margins.",
+      "pl": "Rosnące koszty energii obciążają marże zysku przedsiębiorstw.",
+      "de": "Steigende Energiekosten belasten die Gewinnmargen der Unternehmen.",
+      "level": "B2"
+    },
+    {
+      "en": "The departments are submitting their annual budgets on Friday.",
+      "pl": "Działy składają w piątek swoje budżety roczne.",
+      "de": "Die Abteilungen reichen am Freitag ihre Jahresbudgets ein.",
+      "level": "B2"
+    },
+    {
+      "en": "Suppliers are offering higher discounts for larger order volumes.",
+      "pl": "Dostawcy udzielają wyższych rabatów przy większych wolumenach zamówień.",
+      "de": "Lieferanten gewähren höhere Rabatte bei größeren Bestellmengen.",
+      "level": "B2"
+    },
+    {
+      "en": "The managers are negotiating new terms with international partners.",
+      "pl": "Menedżerowie negocjują nowe warunki z partnerami międzynarodowymi.",
+      "de": "Die Manager verhandeln neue Konditionen mit internationalen Partnern.",
+      "level": "B2"
+    },
+    {
+      "en": "Shareholders receive higher dividends after two successful years.",
+      "pl": "Akcjonariusze otrzymują wyższe dywidendy po dwóch udanych latach.",
+      "de": "Aktionäre erhalten nach zwei erfolgreichen Jahren höhere Dividenden.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditors are reviewing the inventories in all warehouses.",
+      "pl": "Kontrolerzy sprawdzają stany magazynowe we wszystkich magazynach.",
+      "de": "Die Prüfer kontrollieren die Bestände in allen Lagern.",
+      "level": "B2"
+    },
+    {
+      "en": "The companies are reducing administrative expenses and travel budgets.",
+      "pl": "Przedsiębiorstwa obniżają koszty administracyjne i budżety podróżne.",
+      "de": "Die Unternehmen senken Verwaltungskosten und Reisebudgets.",
+      "level": "B2"
+    },
+    {
+      "en": "Financial advisors explain tax advantages to private clients.",
+      "pl": "Doradcy finansowi wyjaśniają klientom prywatnym korzyści podatkowe.",
+      "de": "Finanzberater erklären Privatkunden steuerliche Vorteile.",
+      "level": "B2"
+    },
+    {
+      "en": "Export-oriented businesses benefit from stable exchange rates.",
+      "pl": "Przedsiębiorstwa zorientowane na eksport korzystają ze stabilnych kursów wymiany.",
+      "de": "Exportorientierte Betriebe profitieren von stabilen Wechselkursen.",
+      "level": "B2"
+    },
+    {
+      "en": "The committees are approving higher investments in modern machinery.",
+      "pl": "Komitety zatwierdzają wyższe inwestycje w nowoczesne maszyny.",
+      "de": "Die Ausschüsse genehmigen höhere Investitionen in moderne Maschinen.",
+      "level": "B2"
+    },
+    {
+      "en": "Constitutional judges are examining controversial clauses in the treaties.",
+      "pl": "Sędziowie konstytucyjni badają sporne klauzule w traktatach.",
+      "de": "Verfassungsrichter prüfen umstrittene Klauseln in den Verträgen.",
+      "level": "C1"
+    },
+    {
+      "en": "Historians are reconstructing forgotten events from official archives.",
+      "pl": "Historycy rekonstruują zapomniane wydarzenia z archiwów państwowych.",
+      "de": "Historiker rekonstruieren vergessene Ereignisse aus amtlichen Archiven.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipalities are introducing stricter guidelines for public tenders.",
+      "pl": "Gminy wprowadzają surowsze wytyczne dotyczące przetargów publicznych.",
+      "de": "Die Kommunen führen strengere Richtlinien für öffentliche Ausschreibungen ein.",
+      "level": "C1"
+    },
+    {
+      "en": "Clinical studies demonstrate significant improvements in survival rates.",
+      "pl": "Badania kliniczne wykazują wyraźną poprawę wskaźników przeżywalności.",
+      "de": "Klinische Studien belegen deutliche Verbesserungen bei den Überlebensraten.",
+      "level": "C1"
+    },
+    {
+      "en": "Environmental agencies are monitoring emissions from industrial plants.",
+      "pl": "Urzędy ochrony środowiska monitorują emisje z zakładów przemysłowych.",
+      "de": "Umweltbehörden überwachen die Emissionen von Industrieanlagen.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial boards are publishing critical analyses of the reforms.",
+      "pl": "Redakcje publikują krytyczne analizy reform.",
+      "de": "Die Redaktionen veröffentlichen kritische Analysen der Reformen.",
+      "level": "C1"
+    },
+    {
+      "en": "Diplomatic representatives are seeking viable solutions in protracted conflicts.",
+      "pl": "Przedstawiciele dyplomatyczni poszukują trwałych rozwiązań w długotrwałych konfliktach.",
+      "de": "Diplomatische Vertreter suchen tragfähige Lösungen in langwierigen Konflikten.",
+      "level": "C1"
+    },
+    {
+      "en": "Research institutes are receiving additional grants for fundamental studies.",
+      "pl": "Instytuty badawcze otrzymują dodatkowe dotacje na badania podstawowe.",
+      "de": "Forschungsinstitute erhalten zusätzliche Fördermittel für Grundlagenstudien.",
+      "level": "C1"
+    },
+    {
+      "en": "Legal scholars are debating the limits of state interventions.",
+      "pl": "Prawnicy naukowcy debatują nad granicami ingerencji państwa.",
+      "de": "Rechtswissenschaftler debattieren über die Grenzen staatlicher Eingriffe.",
+      "level": "C1"
+    },
+    {
+      "en": "The statistical offices are revising the figures for previous quarters.",
+      "pl": "Urzędy statystyczne korygują dane za wcześniejsze kwartały.",
+      "de": "Die statistischen Ämter korrigieren die Zahlen für frühere Quartale.",
+      "level": "C1"
+    },
+    {
+      "en": "Sociologists are investigating demographic trends in rural regions.",
+      "pl": "Socjologowie badają trendy demograficzne w regionach wiejskich.",
+      "de": "Soziologen untersuchen demografische Entwicklungen in ländlichen Regionen.",
+      "level": "C1"
+    },
+    {
+      "en": "Public prosecutors are filing charges against several suspects.",
+      "pl": "Prokuratorzy wnoszą akty oskarżenia przeciwko kilku podejrzanym.",
+      "de": "Staatsanwälte erheben Anklagen gegen mehrere Verdächtige.",
+      "level": "C1"
+    },
+    {
+      "en": "Energy providers are expanding storage capacities for renewable sources.",
+      "pl": "Dostawcy energii zwiększają zdolności magazynowania energii odnawialnej.",
+      "de": "Energieversorger erweitern die Speicherkapazitäten für erneuerbare Energien.",
+      "level": "C1"
+    },
+    {
+      "en": "The groups are recognising impairment losses on intangible assets.",
+      "pl": "Grupy kapitałowe ujmują odpisy z tytułu utraty wartości aktywów niematerialnych.",
+      "de": "Die Konzerne erfassen Wertminderungen auf immaterielle Vermögenswerte.",
+      "level": "C1"
+    },
+    {
+      "en": "Regulatory authorities are scrutinising capital buffers at major banks.",
+      "pl": "Organy nadzoru badają bufory kapitałowe w dużych bankach.",
+      "de": "Aufsichtsbehörden prüfen die Kapitalpuffer bei Großbanken.",
+      "level": "C1"
+    },
+    {
+      "en": "The treasury teams are hedging currency risks with financial instruments.",
+      "pl": "Zespoły skarbu zabezpieczają ryzyka walutowe instrumentami finansowymi.",
+      "de": "Die Treasury-Teams sichern Währungsrisiken mit Finanzinstrumenten ab.",
+      "level": "C1"
+    },
+    {
+      "en": "Listed corporations must publish quarterly statements and risk reports.",
+      "pl": "Spółki giełdowe muszą publikować raporty kwartalne oraz raporty o ryzykach.",
+      "de": "Börsennotierte Aktiengesellschaften müssen Quartalsberichte und Risikoberichte veröffentlichen.",
+      "level": "C1"
+    },
+    {
+      "en": "The analysts are adjusting their valuation models after the mergers.",
+      "pl": "Analitycy dostosowują swoje modele wyceny po fuzjach.",
+      "de": "Die Analysten passen ihre Bewertungsmodelle nach den Fusionen an.",
+      "level": "C1"
+    },
+    {
+      "en": "Institutional investors are shifting funds into government bonds.",
+      "pl": "Inwestorzy instytucjonalni przesuwają środki w obligacje skarbowe.",
+      "de": "Institutionelle Anleger schichten Gelder in Staatsanleihen um.",
+      "level": "C1"
+    },
+    {
+      "en": "The credit committees are imposing stricter covenants on borrowers.",
+      "pl": "Komitety kredytowe nakładają na kredytobiorców surowsze wymogi.",
+      "de": "Die Kreditausschüsse erlegen Kreditnehmern strengere Auflagen auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The highest courts are clarifying fundamental principles regarding data retention.",
+      "pl": "Najwyższe sądy wyjaśniają podstawowe zasady dotyczące retencji danych.",
+      "de": "Die obersten Gerichte klären grundlegende Prinzipien zur Vorratsdatenspeicherung.",
+      "level": "C2"
+    },
+    {
+      "en": "Parliamentary committees are questioning senior officials behind closed doors.",
+      "pl": "Parlamentarne komisje śledcze przesłuchują wysokich urzędników za zamkniętymi drzwiami.",
+      "de": "Parlamentarische Untersuchungsausschüsse befragen leitende Beamte hinter verschlossenen Türen.",
+      "level": "C2"
+    },
+    {
+      "en": "Linguists are documenting endangered dialects across remote valleys.",
+      "pl": "Językoznawcy dokumentują zagrożone dialekty w odległych dolinach.",
+      "de": "Sprachwissenschaftler dokumentieren bedrohte Dialekte in abgelegenen Tälern.",
+      "level": "C2"
+    },
+    {
+      "en": "Philosophers are questioning traditional assumptions about moral duties.",
+      "pl": "Filozofowie kwestionują tradycyjne założenia dotyczące obowiązków moralnych.",
+      "de": "Philosophen hinterfragen traditionelle Annahmen über moralische Pflichten.",
+      "level": "C2"
+    },
+    {
+      "en": "Negotiators are bridging deep divisions between competing coalitions.",
+      "pl": "Negocjatorzy zasypują głębokie podziały między konkurującymi koalicjami.",
+      "de": "Unterhändler überbrücken tiefe Gräben zwischen konkurrierenden Koalitionen.",
+      "level": "C2"
+    },
+    {
+      "en": "Museum curators are restoring fragile artifacts from ancient excavations.",
+      "pl": "Kustosze muzealni odrestaurowują kruche artefakty ze starożytnych wykopalisk.",
+      "de": "Museumskuratoren restaurieren fragile Artefakte aus antiken Ausgrabungen.",
+      "level": "C2"
+    },
+    {
+      "en": "Statutory auditors are reviewing complex disclosures in the notes to the financial statements.",
+      "pl": "Biegli rewidenci oceniają złożone ujawnienia w informacji dodatkowej rocznych sprawozdań finansowych.",
+      "de": "Abschlussprüfer begutachten komplexe Angaben im Anhang der Jahresabschlüsse.",
+      "level": "C2"
+    },
+    {
+      "en": "Multinational conglomerates are restructuring cross-border tax arrangements.",
+      "pl": "Międzynarodowe konglomeraty restrukturyzują transgraniczne struktury podatkowe.",
+      "de": "Multinationale Mischkonzerne strukturieren grenzüberschreitende Steuergestaltungen um.",
+      "level": "C2"
+    },
+    {
+      "en": "Central banks are recalibrating monetary instruments amidst persistent price increases.",
+      "pl": "Banki centralne dostosowują instrumenty polityki pieniężnej w obliczu utrzymujących się wzrostów cen.",
+      "de": "Zentralbanken justieren geldpolitische Instrumente angesichts anhaltender Preissteigerungen neu.",
+      "level": "C2"
+    },
+    {
+      "en": "Audit committees are demanding root-cause analyses after repeated control deficiencies.",
+      "pl": "Komitety audytu żądają analiz przyczyn źródłowych po powtarzających się brakach w kontroli.",
+      "de": "Prüfungsausschüsse verlangen Ursachenanalysen nach wiederholten Kontrollmängeln.",
+      "level": "C2"
+    }
+  ]
+}
