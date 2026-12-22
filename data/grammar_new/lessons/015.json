@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "015",
+    "code": "015",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Accusative Case Basics: den and einen for Masculine Nouns",
+      "pl": "Podstawy biernika: den i einen dla rzeczowników rodzaju męskiego"
+    },
+    "subtitle": "Akkusativ: bestimmte und unbestimmte Artikel"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, cases indicate the grammatical role of each noun phrase inside a clause—most importantly, <strong>who performs the action</strong> and <strong>who or what receives it</strong>. Whereas English relies on fixed subject-verb-object word order to keep those roles apart, German attaches visible case signals directly to the article before the noun. The <strong>accusative case</strong> (<em>Akkusativ</em>) marks the <strong>direct object</strong>: the person, item, document, or figure directly targeted by a transitive verb. Learning this system accurately from the start is vital because German routinely shifts objects to the front of a sentence for emphasis in conversation, journalism, and corporate reporting.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> The subject stands in the nominative (<em>der / ein / kein / mein</em>). The direct object stands in the accusative, where <strong>only masculine singular</strong> changes form: <em>der → den</em>, <em>ein → einen</em>, <em>kein → keinen</em>, <em>mein → meinen</em>. Feminine, neuter, and all plural forms remain identical to the nominative.</div>",
+        "<h3>1. Why masculine singular stands alone in the accusative</h3><p>Speakers of Polish expect distinct accusative endings across multiple genders, because nouns and adjectives shift differently in feminine, masculine animate, and neuter phrases. German streamlines this dramatically: <strong>feminine singular</strong> (<em>die / eine</em>), <strong>neuter singular</strong> (<em>das / ein</em>), and <strong>plural</strong> (<em>die</em>) look completely identical in nominative and accusative. Only <strong>masculine singular</strong> carries a dedicated accusative marker—the final <strong>-n</strong> on the article or determiner.</p><ul><li><em><strong>Der</strong> Vorstand genehmigt <strong>den</strong> Finanzplan.</em> (masculine subject <em>der Vorstand</em> → masculine direct object <em>den Finanzplan</em>)</li><li><em>Unsere Abteilung erstellt <strong>einen</strong> klaren Zeitplan.</em> (feminine subject unchanged → masculine indefinite object becomes <em>einen</em>)</li><li><em>Wir prüfen <strong>die</strong> Bilanz, <strong>das</strong> Budget und <strong>die</strong> Belege.</em> (feminine, neuter, and plural objects show zero change)</li></ul><p>Every <em>ein</em>-word behaves identically: the negative article <em>kein</em> and possessive determiners such as <em>mein</em>, <em>dein</em>, <em>sein</em>, <em>ihr</em>, and <em>unser</em> all add <strong>-en</strong> in masculine singular accusative (<em>keinen</em>, <em>meinen</em>, <em>unseren</em>). Any adjective sitting between the determiner and a masculine accusative noun also takes <strong>-en</strong> (<em>den neuen Vertrag</em>, <em>einen stabilen Gewinn</em>).</p>",
+        "<table><thead><tr><th>Gender / Number</th><th>Nominative (Subject)</th><th>Accusative (Direct Object)</th><th>Negative / Possessive (Akk.)</th><th>Example</th></tr></thead><tbody><tr><td>Masculine</td><td class='de'>der / ein</td><td class='de'><strong>den / einen</strong></td><td class='de'><strong>keinen / meinen</strong></td><td class='de'>Ich lese <strong>den</strong> Roman.</td></tr><tr><td>Feminine</td><td class='de'>die / eine</td><td class='de'>die / eine</td><td class='de'>keine / meine</td><td class='de'>Sie prüft <strong>die</strong> Rechnung.</td></tr><tr><td>Neuter</td><td class='de'>das / ein</td><td class='de'>das / ein</td><td class='de'>kein / mein</td><td class='de'>Er öffnet <strong>das</strong> Paket.</td></tr><tr><td>Plural</td><td class='de'>die / —</td><td class='de'>die / —</td><td class='de'>keine / meine</td><td class='de'>Wir buchen <strong>die</strong> Beträge.</td></tr></tbody></table>",
+        "<h3>2. Transitive verbs, es gibt, and common case traps</h3><p>The vast majority of everyday and professional action verbs govern a direct accusative object: <em>haben</em>, <em>brauchen</em>, <em>kaufen</em>, <em>trinken</em>, <em>essen</em>, <em>lesen</em>, <em>schreiben</em>, <em>sehen</em>, <em>suchen</em>, <em>finden</em>, <em>bestellen</em>, <em>prüfen</em>, <em>genehmigen</em>, <em>verbuchen</em>, and <em>unterschreiben</em>. In addition, the impersonal existential structure <strong>es gibt</strong> (there is / there are) always forces the accusative, never the nominative.</p><ul><li><em>Es gibt <strong>einen</strong> wichtigen Grund für die Verzögerung.</em> (<em>es gibt</em> triggers masculine accusative <em>einen</em>)</li><li><em>Das ist <strong>ein</strong> guter Vorschlag für den Ausschuss.</em> (copular verb <em>sein</em> keeps both sides in the nominative)</li><li><em>Wir danken <strong>dem</strong> Prüfer für den schnellen Bericht.</em> (<em>danken</em> is a dative verb, not an accusative verb)</li></ul><p>Keep two exceptions firmly in mind. First, linking verbs—<strong>sein</strong> (to be), <strong>werden</strong> (to become), and <strong>bleiben</strong> (to remain)—equate the noun after the verb with the subject, so both stay in the nominative. Second, a small set of verbs including <em>helfen</em>, <em>danken</em>, <em>gehören</em>, <em>gefallen</em>, and <em>folgen</em> require the dative (<em>dem / einem</em>) instead of the accusative.</p>",
+        "<table><thead><tr><th>Verb Group</th><th>Case Required</th><th>Correct Sentence</th><th>Reason</th></tr></thead><tbody><tr><td>Transitive verbs &amp; <em>es gibt</em></td><td class='de'><strong>Accusative</strong></td><td class='de'>Sie sucht <strong>einen</strong> Schlüssel. / Es gibt <strong>den</strong> Beleg.</td><td>Verb or existential clause takes a direct object</td></tr><tr><td><em>sein, werden, bleiben</em></td><td class='de'>Nominative</td><td class='de'>Er bleibt <strong>ein</strong> verlässlicher Partner.</td><td>Predicate noun describes the subject itself</td></tr><tr><td><em>helfen, danken, gehören</em></td><td class='de'>Dative</td><td class='de'>Ich helfe <strong>dem</strong> Kollegen.</td><td>Verb governs a dative recipient</td></tr></tbody></table>",
+        "<h3>3. Word order flexibility and compound nouns</h3><p>Because <em>den</em> and <em>einen</em> unambiguously flag the object, German speakers often place the accusative phrase in Position 1 before the conjugated verb to create contrast or link back to a previous sentence. Moreover, in compound nouns—such as <em>der Jahresabschluss</em>, <em>der Zahlungseingang</em>, or <em>das Klimaschutzpaket</em>—only the <strong>final component</strong> determines the grammatical gender and therefore whether you need <em>den/einen</em> or <em>das/ein</em>.</p><ul><li><em><strong>Den</strong> Quartalsbericht präsentiert <strong>der</strong> Finanzvorstand am Freitag.</em> (<em>den</em> shows the report is being presented, even in Position 1)</li><li><em>Der Konzern veröffentlicht <strong>einen</strong> ausführlichen Lagebericht.</em> (<em>Bericht</em> is masculine, so the entire compound takes <em>einen</em>)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: omitting -en after action verbs or using accusative after sein</strong><p>✗ Ich kaufe <strong>ein</strong> neuen Rucksack. / Es gibt <strong>ein</strong> Fehler im System. / Das ist <strong>einen</strong> klaren Vorteil.</p><p>✓ Ich kaufe <strong>einen</strong> neuen Rucksack. / Es gibt <strong>einen</strong> Fehler im System. / Das ist <strong>ein</strong> klarer Vorteil.</p><p>Always check both questions together: is the noun masculine singular, and does the verb truly govern a direct object rather than <em>sein</em>?</p></div>",
+        "<div class='box tip'><strong>Memory aid: the two-step Wen-oder-was test</strong><p>Replace the noun phrase with the question <em>Wen oder was?</em> (Whom or what?). If the verb answers that question, check the gender of the noun (or the last element of a compound noun). Whenever it is masculine singular, lock in the <strong>-n</strong> ending: <em>den</em>, <em>einen</em>, <em>keinen</em>, <em>meinen</em>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Only masculine changes</strong><p><em>der → den</em>, <em>ein → einen</em>, <em>kein → keinen</em></p></div><div class='tile'><strong>Other forms stay identical</strong><p><em>die</em>, <em>das</em>, and plural <em>die</em> never change.</p></div><div class='tile'><strong>es gibt + Accusative</strong><p><em>Es gibt einen Plan / keinen Ausweg.</em></p></div><div class='tile'><strong>sein + Nominative</strong><p><em>Das ist ein Vertrag</em> (never <em>einen</em>).</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim przypadki wskazują rolę gramatyczną każdej grupy rzeczownikowej w zdaniu—przede wszystkim to, <strong>kto wykonuje czynność</strong>, a <strong>kogo lub czego ona dotyczy</strong>. Podczas gdy angielski polega na sztywnym szyku podmiot–orzeczenie–dopełnienie, niemiecki umieszcza wyraźne znaczniki przypadka bezpośrednio na rodzajniku przed rzeczownikiem. <strong>Biernik</strong> (<em>Akkusativ</em>) oznacza <strong>dopełnienie bliższe</strong>: osobę, przedmiot, dokument lub kwotę objętą działaniem czasownika przechodniego. Opanowanie tej zasady od początku jest kluczowe, ponieważ niemiecki bardzo często przesuwa dopełnienie na początek zdania dla podkreślenia sensu w mowie, prasie i raportach biznesowych.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Podmiot stoi w mianowniku (<em>der / ein / kein / mein</em>). Dopełnienie bliższe stoi w bierniku, gdzie formę zmienia <strong>wyłącznie rodzaj męski w liczbie pojedynczej</strong>: <em>der → den</em>, <em>ein → einen</em>, <em>kein → keinen</em>, <em>mein → meinen</em>. Rodzaj żeński, nijaki oraz liczba mnoga pozostają identyczne jak w mianowniku.</div>",
+        "<h3>1. Dlaczego tylko rodzaj męski wyróżnia się w bierniku</h3><p>Użytkownicy języka polskiego są przyzwyczajeni do odrębnych końcówek biernika w wielu rodzajach, ponieważ rzeczowniki i przymiotniki odmieniają się inaczej w rodzaju żeńskim, męskożywotnym czy nijakim. Niemiecki znacznie to upraszcza: <strong>rodzaj żeński l. poj.</strong> (<em>die / eine</em>), <strong>rodzaj nijaki l. poj.</strong> (<em>das / ein</em>) oraz <strong>liczba mnoga</strong> (<em>die</em>) wyglądają dokładnie tak samo w mianowniku i bierniku. Wyraźny wyróżnik biernika nosi jedynie <strong>rodzaj męski w liczbie pojedynczej</strong>—końcowe <strong>-n</strong> na rodzajniku lub określniku.</p><ul><li><em><strong>Der</strong> Vorstand genehmigt <strong>den</strong> Finanzplan.</em> (podmiot męski <em>der Vorstand</em> → dopełnienie męskie <em>den Finanzplan</em>)</li><li><em>Unsere Abteilung erstellt <strong>einen</strong> klaren Zeitplan.</em> (podmiot żeński bez zmian → męskie dopełnienie nieokreślone przechodzi w <em>einen</em>)</li><li><em>Wir prüfen <strong>die</strong> Bilanz, <strong>das</strong> Budget und <strong>die</strong> Belege.</em> (dopełnienia żeńskie, nijakie i w liczbie mnogiej nie ulegają żadnej zmianie)</li></ul><p>Każde słowo typu <em>ein</em> zachowuje się tak samo: przeczenie <em>kein</em> oraz zaimki dzierżawcze <em>mein</em>, <em>dein</em>, <em>sein</em>, <em>ihr</em> i <em>unser</em> otrzymują w bierniku rodzaju męskiego l. poj. końcówkę <strong>-en</strong> (<em>keinen</em>, <em>meinen</em>, <em>unseren</em>). Również przymiotnik stojący po takim określniku przyjmuje końcówkę <strong>-en</strong> (<em>den neuen Vertrag</em>, <em>einen stabilen Gewinn</em>).</p>",
+        "<table><thead><tr><th>Rodzaj / Liczba</th><th>Mianownik (Podmiot)</th><th>Biernik (Dopełnienie)</th><th>Przeczenie / Dzierżawczy (Akk.)</th><th>Przykład</th></tr></thead><tbody><tr><td>Męski</td><td class='de'>der / ein</td><td class='de'><strong>den / einen</strong></td><td class='de'><strong>keinen / meinen</strong></td><td class='de'>Ich lese <strong>den</strong> Roman.</td></tr><tr><td>Żeński</td><td class='de'>die / eine</td><td class='de'>die / eine</td><td class='de'>keine / meine</td><td class='de'>Sie prüft <strong>die</strong> Rechnung.</td></tr><tr><td>Nijaki</td><td class='de'>das / ein</td><td class='de'>das / ein</td><td class='de'>kein / mein</td><td class='de'>Er öffnet <strong>das</strong> Paket.</td></tr><tr><td>Liczba mnoga</td><td class='de'>die / —</td><td class='de'>die / —</td><td class='de'>keine / meine</td><td class='de'>Wir buchen <strong>die</strong> Beträge.</td></tr></tbody></table>",
+        "<h3>2. Czasowniki przechodnie, es gibt i częste pułapki</h3><p>Zdecydowana większość codziennych i zawodowych czasowników czynnościowych rządzi biernikiem: <em>haben</em>, <em>brauchen</em>, <em>kaufen</em>, <em>trinken</em>, <em>essen</em>, <em>lesen</em>, <em>schreiben</em>, <em>sehen</em>, <em>suchen</em>, <em>finden</em>, <em>bestellen</em>, <em>prüfen</em>, <em>genehmigen</em>, <em>verbuchen</em> oraz <em>unterschreiben</em>. Ponadto bezosobowa konstrukcja <strong>es gibt</strong> (jest / są / istnieje) zawsze wymusza biernik, nigdy mianownik.</p><ul><li><em>Es gibt <strong>einen</strong> wichtigen Grund für die Verzögerung.</em> (<em>es gibt</em> narzuca biernik męski <em>einen</em>)</li><li><em>Das ist <strong>ein</strong> guter Vorschlag für den Ausschuss.</em> (czasownik łącznikowy <em>sein</em> zachowuje mianownik po obu stronach)</li><li><em>Wir danken <strong>dem</strong> Prüfer für den schnellen Bericht.</em> (<em>danken</em> to czasownik celownikowy, nie biernikowy)</li></ul><p>Należy stale pamiętać o dwóch wyjątkach. Po pierwsze, czasowniki łącznikowe—<strong>sein</strong> (być), <strong>werden</strong> (stawać się) i <strong>bleiben</strong> (pozostawać)—utożsamiają rzeczownik po czasowniku z podmiotem, więc oba człony stoją w mianowniku. Po drugie, niewielka grupa czasowników, m.in. <em>helfen</em>, <em>danken</em>, <em>gehören</em>, <em>gefallen</em> i <em>folgen</em>, wymaga celownika (<em>dem / einem</em>) zamiast biernika.</p>",
+        "<table><thead><tr><th>Grupa czasowników</th><th>Wymagany przypadek</th><th>Poprawne zdanie</th><th>Powód</th></tr></thead><tbody><tr><td>Czasowniki przechodnie i <em>es gibt</em></td><td class='de'><strong>Biernik (Akkusativ)</strong></td><td class='de'>Sie sucht <strong>einen</strong> Schlüssel. / Es gibt <strong>den</strong> Beleg.</td><td>Czasownik lub zwrot istnienia wymaga dopełnienia bliższego</td></tr><tr><td><em>sein, werden, bleiben</em></td><td class='de'>Mianownik (Nominativ)</td><td class='de'>Er bleibt <strong>ein</strong> verlässlicher Partner.</td><td>Orzecznik opisuje ten sam podmiot</td></tr><tr><td><em>helfen, danken, gehören</em></td><td class='de'>Celownik (Dativ)</td><td class='de'>Ich helfe <strong>dem</strong> Kollegen.</td><td>Czasownik rządzi celownikiem odbiorcy</td></tr></tbody></table>",
+        "<h3>3. Elastyczność szyku wyrazów i rzeczowniki złożone</h3><p>Ponieważ <em>den</em> i <em>einen</em> jednoznacznie sygnalizują dopełnienie, w języku niemieckim frazę w bierniku często umieszcza się na pierwszej pozycji przed orzeczeniem dla podkreślenia kontrastu lub nawiązania do poprzedniego zdania. Co więcej, w rzeczownikach złożonych—takich jak <em>der Jahresabschluss</em>, <em>der Zahlungseingang</em> czy <em>das Klimaschutzpaket</em>—wyłącznie <strong>ostatni człon</strong> decyduje o rodzaju gramatycznym, a tym samym o wyborze <em>den/einen</em> albo <em>das/ein</em>.</p><ul><li><em><strong>Den</strong> Quartalsbericht präsentiert <strong>der</strong> Finanzvorstand am Freitag.</em> (<em>den</em> pokazuje, że raport jest prezentowany, nawet na początku zdania)</li><li><em>Der Konzern veröffentlicht <strong>einen</strong> ausführlichen Lagebericht.</em> (<em>Bericht</em> jest rodzaju męskiego, więc całe złożenie otrzymuje <em>einen</em>)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: pominięcie -en po czasownikach czynnościowych lub użycie biernika po sein</strong><p>✗ Ich kaufe <strong>ein</strong> neuen Rucksack. / Es gibt <strong>ein</strong> Fehler im System. / Das ist <strong>einen</strong> klaren Vorteil.</p><p>✓ Ich kaufe <strong>einen</strong> neuen Rucksack. / Es gibt <strong>einen</strong> Fehler im System. / Das ist <strong>ein</strong> klarer Vorteil.</p><p>Zawsze sprawdzaj oba pytania naraz: czy rzeczownik jest rodzaju męskiego l. poj. oraz czy czasownik naprawdę łączy się z biernikiem zamiast <em>sein</em>?</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: dwuetapowy test Wen oder was?</strong><p>Zastąp frazę rzeczownikową pytaniem <em>Wen oder was?</em> (Kogo lub co?). Jeśli czasownik odpowiada na to pytanie, sprawdź rodzaj rzeczownika (lub ostatniego członu złożenia). Gdy jest to rodzaj męski l. poj., wybierz końcówkę <strong>-n</strong>: <em>den</em>, <em>einen</em>, <em>keinen</em>, <em>meinen</em>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Zmienia się tylko męski</strong><p><em>der → den</em>, <em>ein → einen</em>, <em>kein → keinen</em></p></div><div class='tile'><strong>Pozostałe formy bez zmian</strong><p><em>die</em>, <em>das</em> i l. mn. <em>die</em> nie zmieniają się nigdy.</p></div><div class='tile'><strong>es gibt + Biernik</strong><p><em>Es gibt einen Plan / keinen Ausweg.</em></p></div><div class='tile'><strong>sein + Mianownik</strong><p><em>Das ist ein Vertrag</em> (nigdy <em>einen</em>).</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Er trinkt **einen** Tee.",
+      "en": "He drinks a tea.",
+      "pl": "On pije herbatę.",
+      "level": "A1"
+    },
+    {
+      "de": "Ich suche **den** Bahnhof.",
+      "en": "I am looking for the train station.",
+      "pl": "Szukam dworca.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie kauft **einen** Apfel.",
+      "en": "She buys an apple.",
+      "pl": "Ona kupuje jabłko.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir mieten **einen** kleinen Wagen für das Wochenende.",
+      "en": "We are renting a small car for the weekend.",
+      "pl": "Wynajmujemy mały samochód na weekend.",
+      "level": "A2"
+    },
+    {
+      "de": "Der Kellner bringt **den** heißen Kaffee sofort.",
+      "en": "The waiter brings the hot coffee immediately.",
+      "pl": "Kelner przynosi gorącą kawę od razu.",
+      "level": "A2"
+    },
+    {
+      "de": "Ich habe heute **keinen** Termin beim Zahnarzt.",
+      "en": "I have no appointment at the dentist today.",
+      "pl": "Nie mam dziś wizyty u dentysty.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Personalabteilung lädt **einen** qualifizierten Bewerber zum Gespräch ein.",
+      "en": "The HR department invites a qualified applicant to an interview.",
+      "pl": "Dział kadr zaprasza wykwalifikowanego kandydata na rozmowę.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir unterschreiben **den** Mietvertrag am Montagvormittag.",
+      "en": "We are signing the rental contract on Monday morning.",
+      "pl": "Podpisujemy umowę najmu w poniedziałek przed południem.",
+      "level": "B1"
+    },
+    {
+      "de": "Er vergleicht **den** aktuellen Strompreis mit dem alten Tarif.",
+      "en": "He compares the current electricity price with the old tariff.",
+      "pl": "On porównuje obecną cenę prądu ze starą taryfą.",
+      "level": "B1"
+    },
+    {
+      "de": "Unsere Firma eröffnet **einen** zweiten Standort in München.",
+      "en": "Our company is opening a second location in Munich.",
+      "pl": "Nasza firma otwiera drugą lokalizację w Monachium.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Projektleiter erstellt **einen** detaillierten Zeitplan für den Umzug.",
+      "en": "The project manager draws up a detailed schedule for the relocation.",
+      "pl": "Kierownik projektu sporządza szczegółowy harmonogram przeprowadzki.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Redaktion korrigiert **den** sachlichen Fehler in der Online-Ausgabe.",
+      "en": "The editorial team corrects the factual error in the online edition.",
+      "pl": "Redakcja poprawia błąd merytoryczny w wydaniu internetowym.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Finanzteam überwacht **den** monatlichen Zahlungseingang sehr genau.",
+      "en": "The finance team monitors the monthly incoming payments very closely.",
+      "pl": "Zespół finansowy bardzo dokładnie monitoruje miesięczne wpływy pieniężne.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Hausbank bewilligt **einen** kurzfristigen Überziehungskredit für das Unternehmen.",
+      "en": "The principal bank approves a short-term overdraft facility for the company.",
+      "pl": "Bank główny przyznaje spółce krótkoterminowy kredyt w rachunku bieżącym.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Bundesrat billigt **den** überarbeiteten Gesetzentwurf zur Digitalisierung der Verwaltung.",
+      "en": "The Federal Council approves the revised bill on the digitalisation of the administration.",
+      "pl": "Bundesrat zatwierdza zmieniony projekt ustawy o cyfryzacji administracji.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Konzern bilanziert **einen** erheblichen Wertminderungsaufwand auf das Anlagevermögen.",
+      "en": "The group recognises a substantial impairment loss on fixed assets.",
+      "pl": "Grupa kapitałowa ujmuje znaczny odpis z tytułu utraty wartości aktywów trwałych.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Schiedsstelle vermittelt **einen** tragfähigen Kompromiss zwischen beiden Tarifparteien.",
+      "en": "The arbitration board brokers a viable compromise between both collective bargaining parties.",
+      "pl": "Komisja arbitrażowa wynegocjowuje trwały kompromis między obiema stronami układu zbiorowego.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Wirtschaftsprüfer versagt **den** uneingeschränkten Bestätigungsvermerk wegen wesentlicher Bewertungsunsicherheiten.",
+      "en": "The statutory auditor withholds the unqualified audit opinion due to material valuation uncertainties.",
+      "pl": "Biegły rewident odmawia wydania opinii bez zastrzeżeń z powodu istotnych niepewności dotyczących wyceny.",
+      "level": "C2"
+    },
+    {
+      "de": "Das Verfassungsgericht beanstandet **einen** unverhältnismäßigen Eingriff in die kommunale Selbstverwaltung.",
+      "en": "The Constitutional Court objects to a disproportionate interference in municipal self-government.",
+      "pl": "Trybunał Konstytucyjny kwestionuje nieproporcjonalną ingerencję w samorząd terytorialny.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Aufsichtsrat verabschiedet **den** umfassenden Sanierungsplan nach eingehender Risikoanalyse.",
+      "en": "The supervisory board adopts the comprehensive restructuring plan after a thorough risk analysis.",
+      "pl": "Rada nadzorcza przyjmuje kompleksowy plan restrukturyzacyjny po dogłębnej analizie ryzyka.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I am buying a backpack.",
+      "pl": "Kupuję plecak.",
+      "de": "Ich kaufe einen Rucksack.",
+      "level": "A2"
+    },
+    {
+      "en": "She is reading the novel.",
+      "pl": "Ona czyta powieść.",
+      "de": "Sie liest den Roman.",
+      "level": "A2"
+    },
+    {
+      "en": "We need a new key.",
+      "pl": "Potrzebujemy nowego klucza.",
+      "de": "Wir brauchen einen neuen Schlüssel.",
+      "level": "A2"
+    },
+    {
+      "en": "He is eating an apple.",
+      "pl": "On je jabłko.",
+      "de": "Er isst einen Apfel.",
+      "level": "A2"
+    },
+    {
+      "en": "I am visiting the park today.",
+      "pl": "Odwiedzam dziś park.",
+      "de": "Ich besuche heute den Park.",
+      "level": "A2"
+    },
+    {
+      "en": "She has a dog.",
+      "pl": "Ona ma psa.",
+      "de": "Sie hat einen Hund.",
+      "level": "A2"
+    },
+    {
+      "en": "We are looking for the exit.",
+      "pl": "Szukamy wyjścia.",
+      "de": "Wir suchen den Ausgang.",
+      "level": "A2"
+    },
+    {
+      "en": "He is drinking a juice.",
+      "pl": "On pije sok.",
+      "de": "Er trinkt einen Saft.",
+      "level": "A2"
+    },
+    {
+      "en": "I am buying the blue sweater.",
+      "pl": "Kupuję niebieski sweter.",
+      "de": "Ich kaufe den blauen Pullover.",
+      "level": "A2"
+    },
+    {
+      "en": "She is writing an email.",
+      "pl": "Ona pisze e-mail.",
+      "de": "Sie schreibt eine E-Mail.",
+      "level": "A2"
+    },
+    {
+      "en": "The patient takes the syrup every morning.",
+      "pl": "Pacjent bierze syrop każdego ranka.",
+      "de": "Der Patient nimmt jeden Morgen den Sirup.",
+      "level": "B1"
+    },
+    {
+      "en": "I am reserving a parking space near the office.",
+      "pl": "Rezerwuję miejsce parkingowe obok biura.",
+      "de": "Ich reserviere einen Parkplatz neben dem Büro.",
+      "level": "B1"
+    },
+    {
+      "en": "She sends the proposal before the meeting.",
+      "pl": "Ona wysyła propozycję przed spotkaniem.",
+      "de": "Sie schickt den Vorschlag vor dem Treffen.",
+      "level": "B1"
+    },
+    {
+      "en": "We are looking for a quiet apartment in the centre.",
+      "pl": "Szukamy cichego mieszkania w centrum.",
+      "de": "Wir suchen eine ruhige Wohnung im Zentrum.",
+      "level": "B1"
+    },
+    {
+      "en": "He cleans the balcony on Saturday morning.",
+      "pl": "On sprząta balkon w sobotę rano.",
+      "de": "Er putzt am Samstagmorgen den Balkon.",
+      "level": "B1"
+    },
+    {
+      "en": "The landlord checks the meter once a year.",
+      "pl": "Właściciel mieszkania sprawdza licznik raz w roku.",
+      "de": "Der Vermieter prüft den Zähler einmal im Jahr.",
+      "level": "B1"
+    },
+    {
+      "en": "I am reading an interesting article in the newspaper.",
+      "pl": "Czytam ciekawy artykuł w gazecie.",
+      "de": "Ich lese einen interessanten Artikel in der Zeitung.",
+      "level": "B1"
+    },
+    {
+      "en": "The team organises a workshop for new employees.",
+      "pl": "Zespół organizuje warsztat dla nowych pracowników.",
+      "de": "Das Team organisiert einen Workshop für neue Mitarbeiter.",
+      "level": "B1"
+    },
+    {
+      "en": "She misses the early train to Frankfurt.",
+      "pl": "Ona spóźnia się na wczesny pociąg do Frankfurtu.",
+      "de": "Sie verpasst den frühen Zug nach Frankfurt.",
+      "level": "B1"
+    },
+    {
+      "en": "He brings a warm cake to the office.",
+      "pl": "On przynosi ciepłe ciasto do biura.",
+      "de": "Er bringt einen warmen Kuchen ins Büro.",
+      "level": "B1"
+    },
+    {
+      "en": "We need a larger printer for the secretariat.",
+      "pl": "Potrzebujemy większej drukarki do sekretariatu.",
+      "de": "Wir brauchen einen größeren Drucker für das Sekretariat.",
+      "level": "B1"
+    },
+    {
+      "en": "The technician repairs the lift in the afternoon.",
+      "pl": "Technik naprawia windę po południu.",
+      "de": "Der Techniker repariert am Nachmittag den Aufzug.",
+      "level": "B1"
+    },
+    {
+      "en": "I am cancelling the appointment for tomorrow.",
+      "pl": "Odwołuję jutrzejszy termin.",
+      "de": "Ich sage den Termin für morgen ab.",
+      "level": "B1"
+    },
+    {
+      "en": "She opens the parcel from Berlin.",
+      "pl": "Ona otwiera paczkę z Berlina.",
+      "de": "Sie öffnet das Paket aus Berlin.",
+      "level": "B1"
+    },
+    {
+      "en": "The chef prepares a fresh salad for lunch.",
+      "pl": "Kucharz przygotowuje świeżą sałatkę na obiad.",
+      "de": "Der Koch bereitet einen frischen Salat zum Mittagessen zu.",
+      "level": "B1"
+    },
+    {
+      "en": "He writes a short text for the newsletter.",
+      "pl": "On pisze krótki tekst do biuletynu.",
+      "de": "Er schreibt einen kurzen Text für den Newsletter.",
+      "level": "B1"
+    },
+    {
+      "en": "We invite the new neighbour to dinner.",
+      "pl": "Zapraszamy nowego sąsiada na kolację.",
+      "de": "Wir laden den neuen Nachbarn zum Abendessen ein.",
+      "level": "B1"
+    },
+    {
+      "en": "She wears a dark coat in autumn.",
+      "pl": "Ona nosi ciemny płaszcz jesienią.",
+      "de": "Sie trägt im Herbst einen dunklen Mantel.",
+      "level": "B1"
+    },
+    {
+      "en": "The pharmacist explains the intake schedule clearly.",
+      "pl": "Farmaceuta jasno wyjaśnia plan przyjmowania leków.",
+      "de": "Der Apotheker erklärt den Einnahmeplan deutlich.",
+      "level": "B1"
+    },
+    {
+      "en": "I am buying a wall calendar for the kitchen.",
+      "pl": "Kupuję kalendarz ścienny do kuchni.",
+      "de": "Ich kaufe einen Wandkalender für die Küche.",
+      "level": "B1"
+    },
+    {
+      "en": "The university offers a new degree programme in data science.",
+      "pl": "Uniwersytet oferuje nowy kierunek studiów w zakresie nauki o danych.",
+      "de": "Die Universität bietet einen neuen Studiengang in Datenwissenschaft an.",
+      "level": "B2"
+    },
+    {
+      "en": "The mayor opens the renovated municipal theatre.",
+      "pl": "Burmistrz otwiera odnowiony teatr miejski.",
+      "de": "Der Bürgermeister eröffnet das renovierte Stadttheater.",
+      "level": "B2"
+    },
+    {
+      "en": "The jury awards the literary prize to a young author.",
+      "pl": "Jury przyznaje nagrodę literacką młodej autorce.",
+      "de": "Die Jury verleiht den Literaturpreis an eine junge Autorin.",
+      "level": "B2"
+    },
+    {
+      "en": "The software company closes a critical security gap.",
+      "pl": "Firma programistyczna zamyka krytyczną lukę bezpieczeństwa.",
+      "de": "Das Softwareunternehmen schließt eine kritische Sicherheitslücke.",
+      "level": "B2"
+    },
+    {
+      "en": "The environmental organisation criticises the planned highway construction.",
+      "pl": "Organizacja ekologiczna krytykuje planowaną budowę autostrady.",
+      "de": "Die Umweltorganisation kritisiert den geplanten Autobahnbau.",
+      "level": "B2"
+    },
+    {
+      "en": "The energy supplier lowers the base price in April.",
+      "pl": "Dostawca energii obniża cenę podstawową w kwietniu.",
+      "de": "Der Energieversorger senkt im April den Grundpreis.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum presents an unknown portrait from the nineteenth century.",
+      "pl": "Muzeum prezentuje nieznany portret z dziewiętnastego wieku.",
+      "de": "Das Museum präsentiert ein unbekanntes Porträt aus dem neunzehnten Jahrhundert.",
+      "level": "B2"
+    },
+    {
+      "en": "The court hears an important witness in the morning.",
+      "pl": "Sąd przesłuchuje ważnego świadka rano.",
+      "de": "Das Gericht vernimmt am Vormittag einen wichtigen Zeugen.",
+      "level": "B2"
+    },
+    {
+      "en": "The school introduces a mandatory reading day.",
+      "pl": "Szkoła wprowadza obowiązkowy dzień czytania.",
+      "de": "Die Schule führt einen verpflichtenden Lesetag ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The editorial office checks the source before publication.",
+      "pl": "Redakcja sprawdza źródło przed publikacją.",
+      "de": "Die Redaktion prüft die Quelle vor der Veröffentlichung.",
+      "level": "B2"
+    },
+    {
+      "en": "The meteorologist predicts a sharp drop in temperature.",
+      "pl": "Meteorolog prognozuje gwałtowny spadek temperatury.",
+      "de": "Der Meteorologe sagt einen starken Temperatursturz voraus.",
+      "level": "B2"
+    },
+    {
+      "en": "The data protection officer checks the data export.",
+      "pl": "Inspektor ochrony danych sprawdza eksport danych.",
+      "de": "Der Datenschutzbeauftragte kontrolliert den Datenexport.",
+      "level": "B2"
+    },
+    {
+      "en": "The association elects a new treasurer in November.",
+      "pl": "Stowarzyszenie wybiera nowego skarbnika w listopadzie.",
+      "de": "Der Verein wählt im November einen neuen Schatzmeister.",
+      "level": "B2"
+    },
+    {
+      "en": "The train operator expands the regional rail service.",
+      "pl": "Przewoźnik kolejowy rozbudowuje regionalne połączenia kolejowe.",
+      "de": "Der Bahnbetreiber baut den regionalen Zugverkehr aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The director shoots a documentary film in northern Germany.",
+      "pl": "Reżyser kręci film dokumentalny w północnych Niemczech.",
+      "de": "Der Regisseur dreht einen Dokumentarfilm in Norddeutschland.",
+      "level": "B2"
+    },
+    {
+      "en": "The fire brigade extinguishes a small forest fire near Potsdam.",
+      "pl": "Straż pożarna gasi mały pożar lasu w pobliżu Poczdamu.",
+      "de": "Die Feuerwehr löscht einen kleinen Waldbrand bei Potsdam.",
+      "level": "B2"
+    },
+    {
+      "en": "The municipality constructs a modern sports hall.",
+      "pl": "Gmina buduje nowoczesną halę sportową.",
+      "de": "Die Gemeinde baut eine moderne Sporthalle.",
+      "level": "B2"
+    },
+    {
+      "en": "The linguist analyses the regional dialect systematically.",
+      "pl": "Językoznawca systematycznie analizuje regionalny dialekt.",
+      "de": "Der Sprachwissenschaftler analysiert den regionalen Dialekt systematisch.",
+      "level": "B2"
+    },
+    {
+      "en": "The HR manager signs a permanent employment contract.",
+      "pl": "Kierownik kadr podpisuje umowę o pracę na czas nieokreślony.",
+      "de": "Der Personalleiter unterschreibt einen unbefristeten Arbeitsvertrag.",
+      "level": "B2"
+    },
+    {
+      "en": "The biologist observes a rare bird at the lake.",
+      "pl": "Biolog obserwuje rzadkiego ptaka nad jeziorem.",
+      "de": "Der Biologe beobachtet einen seltenen Vogel am See.",
+      "level": "B2"
+    },
+    {
+      "en": "The publisher cancels a planned travel guide.",
+      "pl": "Wydawnictwo odwołuje planowany przewodnik turystyczny.",
+      "de": "Der Verlag streicht einen geplanten Reiseführer.",
+      "level": "B2"
+    },
+    {
+      "en": "The city administration simplifies the registration process.",
+      "pl": "Administracja miejska upraszcza proces rejestracji.",
+      "de": "Die Stadtverwaltung vereinfacht den Anmeldeprozess.",
+      "level": "B2"
+    },
+    {
+      "en": "The engineer develops a quiet electric motor.",
+      "pl": "Inżynier opracowuje cichy silnik elektryczny.",
+      "de": "Der Ingenieur entwickelt einen leisen Elektromotor.",
+      "level": "B2"
+    },
+    {
+      "en": "The pharmacy orders a special cooling cabinet.",
+      "pl": "Apteka zamawia specjalną szafę chłodniczą.",
+      "de": "Die Apotheke bestellt einen speziellen Kühlschrank.",
+      "level": "B2"
+    },
+    {
+      "en": "The theatre ensemble rehearses a classic play.",
+      "pl": "Zespół teatralny próbuje klasyczną sztukę.",
+      "de": "Das Theaterensemble probt ein klassisches Stück.",
+      "level": "B2"
+    },
+    {
+      "en": "The trade union demands a higher minimum wage.",
+      "pl": "Związek zawodowy domaga się wyższej płacy minimalnej.",
+      "de": "Die Gewerkschaft fordert einen höheren Mindestlohn.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting books the incoming payment immediately.",
+      "pl": "Księgowość natychmiast księguje wpływ płatności.",
+      "de": "Die Buchhaltung verbucht den Zahlungseingang sofort.",
+      "level": "B2"
+    },
+    {
+      "en": "The company achieves a stable operating profit.",
+      "pl": "Spółka osiąga stabilny zysk operacyjny.",
+      "de": "Das Unternehmen erzielt einen stabilen Betriebsgewinn.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier grants an annual volume discount of two percent.",
+      "pl": "Dostawca udziela rocznego rabatu w wysokości dwóch procent.",
+      "de": "Der Lieferant gewährt einen Jahresrabatt von zwei Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller compares the actual amount with the budget.",
+      "pl": "Kontroler porównuje rzeczywistą kwotę z budżetem.",
+      "de": "Der Controller vergleicht den Ist-Betrag mit dem Budget.",
+      "level": "B2"
+    },
+    {
+      "en": "The management board approves the annual financial plan.",
+      "pl": "Zarząd zatwierdza roczny plan finansowy.",
+      "de": "Der Vorstand genehmigt den jährlichen Finanzplan.",
+      "level": "B2"
+    },
+    {
+      "en": "The branch records a noticeable decline in revenue.",
+      "pl": "Oddział odnotowuje zauważalny spadek przychodów.",
+      "de": "Die Niederlassung verzeichnet einen spürbaren Umsatzrückgang.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank terminates an unsecured credit line.",
+      "pl": "Bank wypowiada niezabezpieczoną linię kredytową.",
+      "de": "Die Bank kündigt einen ungesicherten Kreditrahmen.",
+      "level": "B2"
+    },
+    {
+      "en": "The tax advisor checks the VAT deduction.",
+      "pl": "Doradca podatkowy sprawdza odliczenie podatku VAT.",
+      "de": "Der Steuerberater prüft den Vorsteuerabzug.",
+      "level": "B2"
+    },
+    {
+      "en": "The sales team reaches the quarterly target early.",
+      "pl": "Zespół sprzedaży osiąga cel kwartalny wcześniej.",
+      "de": "Das Vertriebsteam erreicht das Quartalsziel frühzeitig.",
+      "level": "B2"
+    },
+    {
+      "en": "The logistics partner calculates a fuel surcharge.",
+      "pl": "Partner logistyczny nalicza dopłatę paliwową.",
+      "de": "Der Logistikpartner berechnet einen Treibstoffzuschlag.",
+      "level": "B2"
+    },
+    {
+      "en": "The procurement department negotiates a long-term framework agreement.",
+      "pl": "Dział zakupów negocjuje długoterminową umowę ramową.",
+      "de": "Der Einkauf verhandelt einen langfristigen Rahmenvertrag.",
+      "level": "B2"
+    },
+    {
+      "en": "The treasury department monitors the current interest rate daily.",
+      "pl": "Dział skarbu codziennie monitoruje bieżącą stopę procentową.",
+      "de": "Die Finanzabteilung überwacht täglich den aktuellen Zinssatz.",
+      "level": "B2"
+    },
+    {
+      "en": "The investor buys a larger share package.",
+      "pl": "Inwestor kupuje większy pakiet akcji.",
+      "de": "Der Investor kauft ein größeres Aktienpaket.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor requests the missing bank confirmation.",
+      "pl": "Audytor żąda brakującego potwierdzenia salda bankowego.",
+      "de": "Der Prüfer fordert den fehlenden Banknachweis an.",
+      "level": "B2"
+    },
+    {
+      "en": "The parliament adopts a comprehensive climate protection package.",
+      "pl": "Parlament przyjmuje kompleksowy pakiet ochrony klimatu.",
+      "de": "Das Parlament verabschiedet ein umfassendes Klimaschutzpaket.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional judge cites a decisive precedent.",
+      "pl": "Sędzia konstytucyjny przywołuje decydujący precedens.",
+      "de": "Der Verfassungsrichter zitiert einen maßgeblichen Präzedenzfall.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry appoints an independent expert committee.",
+      "pl": "Ministerstwo powołuje niezależną komisję ekspertów.",
+      "de": "Das Ministerium beruft einen unabhängigen Sachverständigenrat ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The investigative journalist uncovers a widespread conflict of interest.",
+      "pl": "Dziennikarz śledczy ujawnia powszechny konflikt interesów.",
+      "de": "Der Investigativjournalist deckt einen weitverbreiteten Interessenkonflikt auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The federal agency publishes an updated hazard assessment.",
+      "pl": "Agencja federalna publikuje zaktualizowaną ocenę zagrożenia.",
+      "de": "Die Bundesbehörde veröffentlicht eine aktualisierte Gefährdungsbeurteilung.",
+      "level": "C1"
+    },
+    {
+      "en": "The state government subsidises the structural change in the region.",
+      "pl": "Rząd krajowy dofinansowuje przemianę strukturalną w regionie.",
+      "de": "Die Landesregierung fördert den Strukturwandel in der Region.",
+      "level": "C1"
+    },
+    {
+      "en": "The research consortium develops an innovative hydrogen storage system.",
+      "pl": "Konsorcjum badawcze opracowuje innowacyjny magazyn wodoru.",
+      "de": "Das Forschungsnetzwerk entwickelt einen innovativen Wasserstoffspeicher.",
+      "level": "C1"
+    },
+    {
+      "en": "The antitrust authority prohibits the planned merger in the energy sector.",
+      "pl": "Urząd antymonopolowy zakazuje planowanej fuzji w sektorze energetycznym.",
+      "de": "Das Kartellamt untersagt den geplanten Zusammenschluss im Energiesektor.",
+      "level": "C1"
+    },
+    {
+      "en": "The academy awards an honorary doctorate to the astrophysicist.",
+      "pl": "Akademia nadaje doktorat honoris causa astrofizykowi.",
+      "de": "Die Akademie verleiht dem Astrophysiker einen Ehrendoktortitel.",
+      "level": "C1"
+    },
+    {
+      "en": "The administrative court annuls the unlawful building permit.",
+      "pl": "Sąd administracyjny unieważnia niezgodne z prawem pozwolenie na budowę.",
+      "de": "Das Verwaltungsgericht hebt den rechtswidrigen Baubescheid auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The policy paper outlines a realistic transition path for industry.",
+      "pl": "Dokument programowy nakreśla realistyczną ścieżkę transformacji dla przemysłu.",
+      "de": "Das Grundsatzpapier skizziert einen realistischen Übergangspfad für die Industrie.",
+      "level": "C1"
+    },
+    {
+      "en": "The mediator breaks the political deadlock after intense talks.",
+      "pl": "Mediator przełamuje polityczny impas po intensywnych rozmowach.",
+      "de": "Der Vermittler überwindet den politischen Stillstand nach intensiven Gesprächen.",
+      "level": "C1"
+    },
+    {
+      "en": "The ethics council evaluates the social impact of automated decisions.",
+      "pl": "Rada etyki ocenia społeczny wpływ zautomatyzowanych decyzji.",
+      "de": "Der Ethikrat bewertet den gesellschaftlichen Einfluss automatisierter Entscheidungen.",
+      "level": "C1"
+    },
+    {
+      "en": "The listed group publishes its annual report in March.",
+      "pl": "Spółka giełdowa publikuje swój raport roczny w marcu.",
+      "de": "Der börsennotierte Konzern veröffentlicht den Geschäftsbericht im März.",
+      "level": "C1"
+    },
+    {
+      "en": "The financial regulator issues a formal reprimand against the executive.",
+      "pl": "Organ nadzoru finansowego udziela formalnej nagany członkowi zarządu.",
+      "de": "Die Finanzaufsicht erteilt dem Vorstandsmitglied einen förmlichen Verweis.",
+      "level": "C1"
+    },
+    {
+      "en": "The subsidiary capitalises a substantial development expenditure under IFRS.",
+      "pl": "Spółka zależna aktywuje znaczny koszt prac rozwojowych zgodnie z MSSF.",
+      "de": "Die Tochtergesellschaft aktiviert einen erheblichen Entwicklungsaufwand nach IFRS.",
+      "level": "C1"
+    },
+    {
+      "en": "The CFO presents a conservative liquidity forecast to the lenders.",
+      "pl": "Dyrektor finansowy przedstawia kredytodawcom ostrożną prognozę płynności.",
+      "de": "Der Finanzvorstand legt den Kreditgebern einen konservativen Liquiditätsausblick vor.",
+      "level": "C1"
+    },
+    {
+      "en": "The treasury settles an outstanding foreign-exchange hedge before the balance sheet date.",
+      "pl": "Dział skarbu rozlicza otwarty kontrakt zabezpieczający ryzyko walutowe przed dniem bilansowym.",
+      "de": "Das Treasury stellt einen offenen Devisenkontrakt vor dem Bilanzstichtag glatt.",
+      "level": "C1"
+    },
+    {
+      "en": "The tax department claims a loss carryback for the previous fiscal year.",
+      "pl": "Dział podatkowy dochodzi wstecznego rozliczenia straty za poprzedni rok obrotowy.",
+      "de": "Die Steuerabteilung macht einen Verlustrücktrag für das vorherige Geschäftsjahr geltend.",
+      "level": "C1"
+    },
+    {
+      "en": "The internal audit unit identifies a structural control deficiency in purchasing.",
+      "pl": "Audyt wewnętrzny identyfikuje strukturalny brak kontroli w dziale zakupów.",
+      "de": "Die interne Revision identifiziert einen strukturellen Kontrollmangel im Einkauf.",
+      "level": "C1"
+    },
+    {
+      "en": "The lead editorial criticises the hesitant fiscal consolidation of the coalition.",
+      "pl": "Artykuł wstępny krytykuje niezdecydowaną konsolidację fiskalną koalicji.",
+      "de": "Der Leitartikel kritisiert den zögerlichen Haushaltsausgleich der Koalition.",
+      "level": "C2"
+    },
+    {
+      "en": "The constitutional scholar refutes the central argument of the dissenting opinion.",
+      "pl": "Konstytucjonalista obala główny argument zdania odrębnego.",
+      "de": "Der Verfassungsrechtler widerlegt den zentralen Einwand des Sondervotums.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary inquiry uncovers a systematic breach of confidentiality.",
+      "pl": "Komisja śledcza ujawnia systematyczne naruszenie poufności.",
+      "de": "Der Untersuchungsausschuss deckt einen systematischen Geheimnisverrat auf.",
+      "level": "C2"
+    },
+    {
+      "en": "The central bank president defends the restrictive monetary policy course.",
+      "pl": "Prezes banku centralnego broni restrykcyjnego kursu polityki pieniężnej.",
+      "de": "Der Notenbankpräsident verteidigt den restriktiven geldpolitischen Kurs.",
+      "level": "C2"
+    },
+    {
+      "en": "The historian reconstructs the diplomatic turning point from newly accessible files.",
+      "pl": "Historyk rekonstruuje dyplomatyczny punkt zwrotny na podstawie nowo udostępnionych akt.",
+      "de": "Der Historiker rekonstruiert den diplomatischen Wendepunkt anhand neu zugänglicher Akten.",
+      "level": "C2"
+    },
+    {
+      "en": "The regulatory authority enforces a binding transition period for all operators.",
+      "pl": "Organ regulacyjny egzekwuje wiążący okres przejściowy dla wszystkich operatorów.",
+      "de": "Die Regulierungsbehörde setzt einen verbindlichen Übergangszeitraum für alle Betreiber durch.",
+      "level": "C2"
+    },
+    {
+      "en": "The group recognises a non-cash impairment charge on the acquired brand value.",
+      "pl": "Grupa ujmuje niepieniężny odpis z tytułu utraty wartości nabytej marki.",
+      "de": "Der Konzern verbucht einen nicht zahlungswirksamen Wertberichtigungsaufwand auf den erworbenen Markenwert.",
+      "level": "C2"
+    },
+    {
+      "en": "The insolvency administrator contests a questionable asset transfer prior to the filing.",
+      "pl": "Syndyk masy upadłościowej kwestionuje wątpliwe przeniesienie aktywów przed złożeniem wniosku.",
+      "de": "Der Insolvenzverwalter ficht einen zweifelhaften Vermögensübertrag vor der Antragstellung an.",
+      "level": "C2"
+    },
+    {
+      "en": "The statutory auditor records an explicit emphasis-of-matter paragraph in the audit report.",
+      "pl": "Biegły rewident zamieszcza w sprawozdaniu z badania wyraźny akapit objaśniający.",
+      "de": "Der Abschlussprüfer nimmt einen ausdrücklichen Hinweisabsatz in den Prüfungsbericht auf.",
+      "level": "C2"
+    },
+    {
+      "en": "The supervisory board approves the revised remuneration report prior to the annual general meeting.",
+      "pl": "Rada nadzorcza zatwierdza zmienione sprawozdanie o wynagrodzeniach przed walnym zgromadzeniem.",
+      "de": "Der Aufsichtsrat billigt den überarbeiteten Vergütungsbericht vor der Hauptversammlung.",
+      "level": "C2"
+    }
+  ]
+}
