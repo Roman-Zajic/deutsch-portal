@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "013",
+    "code": "013",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2) ",
+    "title": {
+      "en": "Wh-Questions and Basic Question Words",
+      "pl": "Pytania szczegółowe (W-Fragen) i podstawowe słowa pytające"
+    },
+    "subtitle": "W-Fragen (wer, was, wo, wann, wie, warum)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>When you need specific information—a name, a date, a location, an amount, or a reason—a simple yes-or-no question is not enough. In German, open content questions are called <strong>W-Fragen</strong> (W-questions) because almost every German question word begins with the letter <strong>W</strong>: <em>wer</em> (who), <em>was</em> (what), <em>wo</em> (where), <em>wann</em> (when), <em>wie</em> (how), and <em>warum</em> (why). Unlike English, German never inserts an auxiliary verb like <em>do</em> or <em>does</em>, and unlike Polish, German enforces a strict verb-second structure in every direct question.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> In a direct W-question, the <strong>question word (or question phrase)</strong> stands in <strong>Position 1</strong>, and the <strong>conjugated verb</strong> follows immediately in <strong>Position 2</strong>. The subject moves into Position 3 unless the question word itself is the subject (<em>Wer?</em> or <em>Was?</em>).</div>",
+        "<h3>1. Word order: why the verb stays locked in Position 2</h3><p>English speakers often try to add <em>do</em> or <em>does</em>, while Polish speakers are used to placing a subject pronoun right after the question word (<em>Gdzie ty mieszkasz?</em>). In German, both patterns are ungrammatical. The conjugated main verb steps straight into Position 2 right behind the question word, pushing the subject behind the verb.</p><ul><li><em><strong>Wo</strong> arbeiten Sie?</em> (Position 1: <em>Wo</em> → Position 2: verb <em>arbeiten</em> → Position 3: subject <em>Sie</em>)</li><li><em><strong>Was</strong> kostet das Ticket?</em> (no <em>do</em>-support; <em>kostet</em> occupies Position 2)</li><li><em><strong>Wann</strong> beginnt die Sitzung heute?</em> (time and place details follow after the subject)</li><li><em><strong>Wer</strong> leitet die Prüfung?</em> (<em>Wer</em> acts as the subject, so the 3rd-person singular verb stands in Position 2)</li></ul><p>Remember that a multi-word question phrase counts as one single Position 1 unit. In <em><strong>Wie viele Mitarbeiter</strong> arbeiten hier?</em> or <em><strong>Welchen Bericht</strong> prüfen wir?</em>, the entire phrase occupies Position 1, so the conjugated verb still sits directly in Position 2.</p>",
+        "<table><thead><tr><th>Question Word</th><th>Meaning</th><th>Usage</th><th>Example</th></tr></thead><tbody><tr><td class='de'><strong>wer / was</strong></td><td>who / what</td><td>People (subject) / things or actions</td><td class='de'><strong>Wer</strong> unterschreibt? / <strong>Was</strong> fehlt?</td></tr><tr><td class='de'><strong>wo / wohin / woher</strong></td><td>where / where to / where from</td><td>Location vs. direction vs. origin</td><td class='de'><strong>Wo</strong> ist das Büro? / <strong>Wohin</strong> fahren Sie?</td></tr><tr><td class='de'><strong>wann</strong></td><td>when</td><td>Time, date, or deadline</td><td class='de'><strong>Wann</strong> endet das Geschäftsjahr?</td></tr><tr><td class='de'><strong>wie / wie viel(e)</strong></td><td>how / how much (many)</td><td>Manner, price, or quantity</td><td class='de'><strong>Wie</strong> funktioniert das? / <strong>Wie viele</strong> Belege?</td></tr><tr><td class='de'><strong>warum / weshalb</strong></td><td>why</td><td>Cause, motive, or reason</td><td class='de'><strong>Warum</strong> steigt der Kurs?</td></tr></tbody></table>",
+        "<h3>2. Location vs. direction and countable vs. uncountable</h3><p>German strictly separates three meanings that English often merges into <em>where</em>. Use <strong>wo</strong> only for a static place (<em>Where are you?</em>), <strong>wohin</strong> for movement toward a destination (<em>Where are you going?</em>), and <strong>woher</strong> for origin or source (<em>Where are you from?</em>). With motion verbs such as <em>gehen</em>, <em>fahren</em>, or <em>fliegen</em>, choosing <em>wo</em> instead of <em>wohin</em> sounds clearly wrong.</p><ul><li><em><strong>Wo</strong> liegt der Bahnhof?</em> (static position: where is it located?)</li><li><em><strong>Wohin</strong> überweisen wir den Betrag?</em> (destination: where is it going?)</li><li><em><strong>Woher</strong> stammen diese Daten?</em> (source: where do they come from?)</li></ul><p>Likewise, <strong>wie viel</strong> asks about uncountable amounts, money, or time (<em>Wie viel Zeit? Wie viel Geld?</em>), whereas <strong>wie viele</strong> takes the plural <em>-e</em> ending for countable nouns (<em>Wie viele Rechnungen? Wie viele Teilnehmer?</em>).</p>",
+        "<table><thead><tr><th>Question Phrase</th><th>Grammar Rule</th><th>Correct Sentence</th><th>Context</th></tr></thead><tbody><tr><td class='de'><strong>wer / wen / wem</strong></td><td>Changes by case (Nom. / Akk. / Dat.)</td><td class='de'><strong>Wen</strong> rufen Sie an? / <strong>Wem</strong> gehört das?</td><td>People as objects</td></tr><tr><td class='de'><strong>wie viel</strong></td><td>Uncountable singular (no <em>-e</em>)</td><td class='de'><strong>Wie viel</strong> Budget bleibt übrig?</td><td>Amounts, money, time</td></tr><tr><td class='de'><strong>wie viele</strong></td><td>Countable plural (always <em>-e</em>)</td><td class='de'><strong>Wie viele</strong> Filialen prüfen wir?</td><td>People, items, files</td></tr><tr><td class='de'><strong>welcher / welche / welches</strong></td><td>Declines like <em>der / die / das</em></td><td class='de'><strong>Welche</strong> Frist gilt heute?</td><td>Selecting from a set</td></tr></tbody></table>",
+        "<h3>3. Asking about people in cases and with prepositions</h3><p>While <em>was</em> never changes its form, <strong>wer</strong> declines like a masculine singular pronoun: <strong>wer</strong> (nominative: <em>who</em>), <strong>wen</strong> (accusative: <em>whom</em>), <strong>wem</strong> (dative: <em>to/for whom</em>), and <strong>wessen</strong> (genitive: <em>whose</em>). When a preposition introduces a question about a person, the preposition moves to the front and governs the case: <em><strong>Mit wem</strong> sprechen Sie?</em> (dative) or <em><strong>Für wen</strong> ist der Bericht?</em> (accusative). The entire prepositional phrase occupies Position 1 before the verb.</p>",
+        "<div class='box warn'><strong>Common mistakes: verb in Position 3, or confusing wo and wohin</strong><p>✗ <strong>Wo du wohnst?</strong> / <strong>Was tun Sie machen?</strong> / <strong>Wo gehen Sie heute?</strong></p><p>✓ <strong>Wo wohnst du?</strong> / <strong>Was machen Sie?</strong> / <strong>Wohin gehen Sie heute?</strong></p><p>Never put the subject between the W-word and the verb, never translate English <em>do</em> with <em>tun</em>, and always use <em>wohin</em> with motion toward a goal.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the 1–2–3 question check</strong><p>Check three slots before speaking: Slot 1 = W-word or phrase (<em>Wo</em>, <em>Wie viele Konten</em>, <em>Mit wem</em>); Slot 2 = conjugated verb (<em>sind</em>, <em>prüfen</em>, <em>sprechen</em>); Slot 3 = subject (unless <em>wer</em> or <em>was</em> is already the subject). Use falling intonation at the end.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>V2 Word Order</strong><p>W-word (1) + verb (2) + subject (3).</p></div><div class='tile'><strong>Location vs. Motion</strong><p><em>wo</em> (at), <em>wohin</em> (to), <em>woher</em> (from).</p></div><div class='tile'><strong>Amount vs. Number</strong><p><em>wie viel</em> (singular) vs. <em>wie viele</em> (plural).</p></div><div class='tile'><strong>People in Cases</strong><p><em>wer</em> (Nom.), <em>wen</em> (Akk.), <em>wem</em> (Dat.).</p></div></div>"
+      ],
+      "pl": [
+        "<p>Gdy potrzebujesz konkretnej informacji—nazwiska, daty, miejsca, kwoty lub powodu—zwykłe pytanie tak/nie nie wystarczy. W języku niemieckim pytania szczegółowe nazywamy <strong>W-Fragen</strong>, ponieważ niemal każde słowo pytające zaczyna się od litery <strong>W</strong>: <em>wer</em> (kto), <em>was</em> (co), <em>wo</em> (gdzie), <em>wann</em> (kiedy), <em>wie</em> (jak) oraz <em>warum</em> (dlaczego). W przeciwieństwie do angielskiego niemiecki nie używa operatora typu <em>do/does</em>, a w odróżnieniu od polskiego wymusza ścisły szyk z czasownikiem na drugiej pozycji.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> W bezpośrednim pytaniu W-Frage <strong>słowo pytające (lub fraza pytająca)</strong> stoi na <strong>1. pozycji</strong>, a <strong>czasownik osobowy</strong> musi stać tuż po nim na <strong>2. pozycji</strong>. Podmiot trafia na 3. pozycję, chyba że samo słowo pytające jest podmiotem (<em>Wer?</em> lub <em>Was?</em>).</div>",
+        "<h3>1. Szyk zdania: dlaczego czasownik zawsze stoi na 2. pozycji</h3><p>Osoby znające angielski często próbują dodawać czasownik posiłkowy, a Polacy są przyzwyczajeni do stawiania zaimka lub podmiotu zaraz po słowie pytającym (<em>Gdzie ty mieszkasz?</em>). W niemieckim oba te odruchy prowadzą do błędu. Odmieniony czasownik główny wchodzi od razu na 2. pozycję tuż za słowem pytającym, odsuwając podmiot za czasownik.</p><ul><li><em><strong>Wo</strong> arbeiten Sie?</em> (1. pozycja: <em>Wo</em> → 2. pozycja: czasownik <em>arbeiten</em> → 3. pozycja: podmiot <em>Sie</em>)</li><li><em><strong>Was</strong> kostet das Ticket?</em> (bez posiłkowego <em>tun</em>; czasownik <em>kostet</em> zajmuje 2. pozycję)</li><li><em><strong>Wann</strong> beginnt die Sitzung heute?</em> (określenia czasu i miejsca stoją dalej po podmiocie)</li><li><em><strong>Wer</strong> leitet die Prüfung?</em> (<em>Wer</em> pełni funkcję podmiotu, więc czasownik w 3. os. l. poj. stoi na 2. pozycji)</li></ul><p>Pamiętaj, że wielowyrazowa fraza pytająca zajmuje łącznie jedną pierwszą pozycję. W zdaniach <em><strong>Wie viele Mitarbeiter</strong> arbeiten hier?</em> lub <em><strong>Welchen Bericht</strong> prüfen wir?</em> cała fraza stoi na 1. miejscu, a czasownik pozostaje na 2. pozycji.</p>",
+        "<table><thead><tr><th>Słowo pytające</th><th>Znaczenie</th><th>Zastosowanie</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'><strong>wer / was</strong></td><td>kto / co</td><td>Osoby (podmiot) / rzeczy lub czynności</td><td class='de'><strong>Wer</strong> unterschreibt? / <strong>Was</strong> fehlt?</td></tr><tr><td class='de'><strong>wo / wohin / woher</strong></td><td>gdzie / dokąd / skąd</td><td>Miejsce vs. kierunek vs. pochodzenie</td><td class='de'><strong>Wo</strong> ist das Büro? / <strong>Wohin</strong> fahren Sie?</td></tr><tr><td class='de'><strong>wann</strong></td><td>kiedy</td><td>Punkt w czasie, data lub termin</td><td class='de'><strong>Wann</strong> endet das Geschäftsjahr?</td></tr><tr><td class='de'><strong>wie / wie viel(e)</strong></td><td>jak / ile</td><td>Sposób, cena lub ilość/liczba</td><td class='de'><strong>Wie</strong> funktioniert das? / <strong>Wie viele</strong> Belege?</td></tr><tr><td class='de'><strong>warum / weshalb</strong></td><td>dlaczego</td><td>Przyczyna, motyw lub uzasadnienie</td><td class='de'><strong>Warum</strong> steigt der Kurs?</td></tr></tbody></table>",
+        "<h3>2. Miejsce vs. kierunek oraz niepoliczalne vs. policzalne</h3><p>Język niemiecki wyraźnie rozróżnia trzy znaczenia miejsca i ruchu. Używaj <strong>wo</strong> wyłącznie dla statycznego położenia (gdzie coś jest), <strong>wohin</strong> dla ruchu w stronę celu (dokąd), a <strong>woher</strong> dla źródła lub pochodzenia (skąd). Przy czasownikach ruchu, takich jak <em>gehen</em>, <em>fahren</em> czy <em>fliegen</em>, użycie <em>wo</em> zamiast <em>wohin</em> brzmi wyraźnie błędnie.</p><ul><li><em><strong>Wo</strong> liegt der Bahnhof?</em> (położenie statyczne: gdzie się znajduje?)</li><li><em><strong>Wohin</strong> überweisen wir den Betrag?</em> (kierunek: dokąd przelewamy?)</li><li><em><strong>Woher</strong> stammen diese Daten?</em> (pochodzenie: skąd pochodzą?)</li></ul><p>Podobnie <strong>wie viel</strong> pyta o ilości niepoliczalne, pieniądze lub czas (<em>Wie viel Zeit? Wie viel Geld?</em>), natomiast <strong>wie viele</strong> otrzymuje końcówkę <em>-e</em> przy rzeczownikach policzalnych w liczbie mnogiej (<em>Wie viele Rechnungen? Wie viele Teilnehmer?</em>).</p>",
+        "<table><thead><tr><th>Fraza pytająca</th><th>Zasada gramatyczna</th><th>Poprawne zdanie</th><th>Kontekst</th></tr></thead><tbody><tr><td class='de'><strong>wer / wen / wem</strong></td><td>Odmiana przez przypadki (Nom. / Akk. / Dat.)</td><td class='de'><strong>Wen</strong> rufen Sie an? / <strong>Wem</strong> gehört das?</td><td>Osoby jako dopełnienie</td></tr><tr><td class='de'><strong>wie viel</strong></td><td>Niepoliczalne l. poj. (bez <em>-e</em>)</td><td class='de'><strong>Wie viel</strong> Budget bleibt übrig?</td><td>Kwoty, pieniądze, czas</td></tr><tr><td class='de'><strong>wie viele</strong></td><td>Policzalne l. mn. (zawsze z <em>-e</em>)</td><td class='de'><strong>Wie viele</strong> Filialen prüfen wir?</td><td>Osoby, dokumenty, sztuki</td></tr><tr><td class='de'><strong>welcher / welche / welches</strong></td><td>Odmienia się jak <em>der / die / das</em></td><td class='de'><strong>Welche</strong> Frist gilt heute?</td><td>Wybór ze znanego zbioru</td></tr></tbody></table>",
+        "<h3>3. Pytania o osoby w przypadkach i z przyimkami</h3><p>Podczas gdy <em>was</em> nigdy się nie odmienia, zaimek <strong>wer</strong> odmienia się jak rodzaj męski w liczbie pojedynczej: <strong>wer</strong> (mianownik: <em>kto</em>), <strong>wen</strong> (biernik: <em>kogo</em>), <strong>wem</strong> (celownik: <em>komu</em>) oraz <strong>wessen</strong> (dopełniacz: <em>czyj</em>). Gdy pytanie o osobę zawiera przyimek, przyimek staje na początku i narzuca przypadek zaimka: <em><strong>Mit wem</strong> sprechen Sie?</em> (celownik) lub <em><strong>Für wen</strong> ist der Bericht?</em> (biernik). Cała fraza przyimkowa zajmuje 1. pozycję przed czasownikiem.</p>",
+        "<div class='box warn'><strong>Częste błędy: czasownik na 3. pozycji lub mylenie wo z wohin</strong><p>✗ <strong>Wo du wohnst?</strong> / <strong>Was tun Sie machen?</strong> / <strong>Wo gehen Sie heute?</strong></p><p>✓ <strong>Wo wohnst du?</strong> / <strong>Was machen Sie?</strong> / <strong>Wohin gehen Sie heute?</strong></p><p>Nigdy nie wstawiaj podmiotu między słowo pytające a czasownik, nie tłumacz angielskiego <em>do</em> za pomocą <em>tun</em> i przy ruchu do celu zawsze używaj <em>wohin</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test 1–2–3</strong><p>Przed wypowiedzeniem pytania sprawdź trzy pola: Pole 1 = słowo lub fraza pytająca (<em>Wo</em>, <em>Wie viele Konten</em>, <em>Mit wem</em>); Pole 2 = odmieniony czasownik (<em>sind</em>, <em>prüfen</em>, <em>sprechen</em>); Pole 3 = podmiot (chyba że sam podmiot to <em>wer</em> lub <em>was</em>). Na końcu zdania opuść intonację.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Szyk V2</strong><p>Słowo W (1) + czasownik (2) + podmiot (3).</p></div><div class='tile'><strong>Miejsce vs. Ruch</strong><p><em>wo</em> (gdzie), <em>wohin</em> (dokąd), <em>woher</em> (skąd).</p></div><div class='tile'><strong>Ilość vs. Liczba</strong><p><em>wie viel</em> (l. poj.) vs. <em>wie viele</em> (l. mn.).</p></div><div class='tile'><strong>Osoby w przypadkach</strong><p><em>wer</em> (Nom.), <em>wen</em> (Akk.), <em>wem</em> (Dat.).</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "**Wer** kommt heute?",
+      "en": "Who is coming today?",
+      "pl": "Kto przychodzi dzisiaj?",
+      "level": "A1"
+    },
+    {
+      "de": "**Wo** wohnen Sie?",
+      "en": "Where do you (formal) live?",
+      "pl": "Gdzie Pan/Pani mieszka?",
+      "level": "A1"
+    },
+    {
+      "de": "**Was** kostet das Brot?",
+      "en": "What does the bread cost?",
+      "pl": "Ile kosztuje ten chleb?",
+      "level": "A1"
+    },
+    {
+      "de": "**Wann** fährt der nächste Zug ab?",
+      "en": "When does the next train depart?",
+      "pl": "Kiedy odjeżdża następny pociąg?",
+      "level": "A2"
+    },
+    {
+      "de": "**Wohin** gehst du am Wochenende?",
+      "en": "Where are you (informal) going on the weekend?",
+      "pl": "Dokąd idziesz w weekend?",
+      "level": "A2"
+    },
+    {
+      "de": "**Wie viele** Zimmer hat die Wohnung?",
+      "en": "How many rooms does the apartment have?",
+      "pl": "Ile pokoi ma to mieszkanie?",
+      "level": "A2"
+    },
+    {
+      "de": "**Warum** beginnt die Besprechung heute später?",
+      "en": "Why does the meeting start later today?",
+      "pl": "Dlaczego spotkanie zaczyna się dzisiaj później?",
+      "level": "B1"
+    },
+    {
+      "de": "**Woher** kennen Sie unseren neuen Projektleiter?",
+      "en": "Where do you (formal) know our new project manager from?",
+      "pl": "Skąd Pan/Pani zna naszego nowego kierownika projektu?",
+      "level": "B1"
+    },
+    {
+      "de": "**Wie viel** Zeit brauchen wir für die Vorbereitung?",
+      "en": "How much time do we need for the preparation?",
+      "pl": "Ile czasu potrzebujemy na przygotowanie?",
+      "level": "B1"
+    },
+    {
+      "de": "**Wen** lädt die Abteilung zur Konferenz ein?",
+      "en": "Whom is the department inviting to the conference?",
+      "pl": "Kogo dział zaprasza na konferencję?",
+      "level": "B1"
+    },
+    {
+      "de": "**Welche** Unterlagen fehlen noch für die Steuererklärung?",
+      "en": "Which documents are still missing for the tax return?",
+      "pl": "Jakich dokumentów jeszcze brakuje do zeznania podatkowego?",
+      "level": "B2"
+    },
+    {
+      "de": "**Wann** veröffentlicht das Unternehmen den neuen Quartalsbericht?",
+      "en": "When does the company publish the new quarterly report?",
+      "pl": "Kiedy firma publikuje nowy raport kwartalny?",
+      "level": "B2"
+    },
+    {
+      "de": "**Wie** beeinflusst der Zinssatz unsere laufenden Kreditkosten?",
+      "en": "How does the interest rate affect our ongoing borrowing costs?",
+      "pl": "Jak stopa procentowa wpływa na nasze bieżące koszty kredytu?",
+      "level": "B2"
+    },
+    {
+      "de": "**Mit wem** klärt die Rechtsabteilung die offenen Vertragsfragen?",
+      "en": "With whom does the legal department clarify the open contract questions?",
+      "pl": "Z kim dział prawny wyjaśnia otwarte kwestie umowne?",
+      "level": "B2"
+    },
+    {
+      "de": "**Weshalb** korrigiert der Vorstand die Umsatzprognose für das laufende Geschäftsjahr?",
+      "en": "Why is the executive board revising the revenue forecast for the current fiscal year?",
+      "pl": "Dlaczego zarząd koryguje prognozę przychodów na bieżący rok obrotowy?",
+      "level": "C1"
+    },
+    {
+      "de": "**Wie viele** Tochtergesellschaften fallen unter die neue Berichtspflicht?",
+      "en": "How many subsidiaries fall under the new reporting requirement?",
+      "pl": "Ile spółek zależnych podlega nowemu obowiązkowi sprawozdawczemu?",
+      "level": "C1"
+    },
+    {
+      "de": "**Wem** obliegt die Aufsicht über die Einhaltung der Datenschutzrichtlinie?",
+      "en": "Who is responsible for supervising compliance with the data protection guideline?",
+      "pl": "Komu podlega nadzór nad przestrzeganiem wytycznej o ochronie danych?",
+      "level": "C1"
+    },
+    {
+      "de": "**Welche** methodischen Annahmen stützen die langfristige Schuldenanalyse des Instituts?",
+      "en": "Which methodological assumptions support the institute's long-term debt analysis?",
+      "pl": "Jakie założenia metodologiczne wspierają długoterminową analizę zadłużenia instytutu?",
+      "level": "C2"
+    },
+    {
+      "de": "**Wessen** Zustimmung erfordert eine nachträgliche Änderung des Jahresabschlusses?",
+      "en": "Whose approval does a subsequent amendment to the annual financial statements require?",
+      "pl": "Czyjej zgody wymaga późniejsza zmiana rocznego sprawozdania finansowego?",
+      "level": "C2"
+    },
+    {
+      "de": "**Inwiefern** weicht das bereinigte Betriebsergebnis vom Vorjahreswert ab?",
+      "en": "To what extent does the adjusted operating result deviate from the prior-year figure?",
+      "pl": "W jakim stopniu skorygowany wynik operacyjny odbiega od wartości z roku poprzedniego?",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "Where is the train station?",
+      "pl": "Gdzie jest dworzec?",
+      "de": "Wo ist der Bahnhof?",
+      "level": "A2"
+    },
+    {
+      "en": "When does the supermarket open?",
+      "pl": "Kiedy otwiera się supermarket?",
+      "de": "Wann öffnet der Supermarkt?",
+      "level": "A2"
+    },
+    {
+      "en": "What is your (informal) brother doing today?",
+      "pl": "Co robi dzisiaj twój brat?",
+      "de": "Was macht dein Bruder heute?",
+      "level": "A2"
+    },
+    {
+      "en": "Who works in this office?",
+      "pl": "Kto pracuje w tym biurze?",
+      "de": "Wer arbeitet in diesem Büro?",
+      "level": "A2"
+    },
+    {
+      "en": "How much does the black jacket cost?",
+      "pl": "Ile kosztuje czarna kurtka?",
+      "de": "Wie viel kostet die schwarze Jacke?",
+      "level": "A2"
+    },
+    {
+      "en": "Where do you (plural) come from?",
+      "pl": "Skąd pochodzicie?",
+      "de": "Woher kommt ihr?",
+      "level": "A2"
+    },
+    {
+      "en": "Where are you (formal) flying to tomorrow?",
+      "pl": "Dokąd Pan/Pani leci jutro?",
+      "de": "Wohin fliegen Sie morgen?",
+      "level": "A2"
+    },
+    {
+      "en": "How many colleagues are eating in the canteen?",
+      "pl": "Ilu kolegów je w stołówce?",
+      "de": "Wie viele Kollegen essen in der Kantine?",
+      "level": "A2"
+    },
+    {
+      "en": "Why is the bus coming so late today?",
+      "pl": "Dlaczego autobus przyjeżdża dzisiaj tak późno?",
+      "de": "Warum kommt der Bus heute so spät?",
+      "level": "A2"
+    },
+    {
+      "en": "How do you (formal) spell your surname?",
+      "pl": "Jak literuje Pan/Pani swoje nazwisko?",
+      "de": "Wie buchstabieren Sie Ihren Nachnamen?",
+      "level": "A2"
+    },
+    {
+      "en": "When does the team send the weekly email?",
+      "pl": "Kiedy zespół wysyła cotygodniowy e-mail?",
+      "de": "Wann schickt das Team die wöchentliche E-Mail?",
+      "level": "B1"
+    },
+    {
+      "en": "Where is the doctor's practice located?",
+      "pl": "Gdzie znajduje się gabinet lekarski?",
+      "de": "Wo liegt die Arztpraxis?",
+      "level": "B1"
+    },
+    {
+      "en": "Who is organizing the hotel reservation for the guests?",
+      "pl": "Kto organizuje rezerwację hotelu dla gości?",
+      "de": "Wer organisiert die Hotelreservierung für die Gäste?",
+      "level": "B1"
+    },
+    {
+      "en": "What does the manager need for the appointment?",
+      "pl": "Czego potrzebuje kierownik na spotkanie?",
+      "de": "Was braucht der Manager für den Termin?",
+      "level": "B1"
+    },
+    {
+      "en": "How long does the train journey to Munich take?",
+      "pl": "Jak długo trwa podróż pociągiem do Monachium?",
+      "de": "Wie lange dauert die Zugfahrt nach München?",
+      "level": "B1"
+    },
+    {
+      "en": "Why is she staying at home on Friday?",
+      "pl": "Dlaczego ona zostaje w piątek w domu?",
+      "de": "Warum bleibt sie am Freitag zu Hause?",
+      "level": "B1"
+    },
+    {
+      "en": "Where are the guests travelling to after lunch?",
+      "pl": "Dokąd goście jadą po obiedzie?",
+      "de": "Wohin fahren die Gäste nach dem Mittagessen?",
+      "level": "B1"
+    },
+    {
+      "en": "How many participants are joining the online course?",
+      "pl": "Ilu uczestników bierze udział w kursie online?",
+      "de": "Wie viele Teilnehmer machen beim Onlinekurs mit?",
+      "level": "B1"
+    },
+    {
+      "en": "Whom are you (formal) calling before the meeting?",
+      "pl": "Do kogo Pan/Pani dzwoni przed spotkaniem?",
+      "de": "Wen rufen Sie vor der Besprechung an?",
+      "level": "B1"
+    },
+    {
+      "en": "How much coffee does the office order every month?",
+      "pl": "Ile kawy biuro zamawia co miesiąc?",
+      "de": "Wie viel Kaffee bestellt das Büro jeden Monat?",
+      "level": "B1"
+    },
+    {
+      "en": "Where does this fresh fruit come from?",
+      "pl": "Skąd pochodzą te świeże owoce?",
+      "de": "Woher kommt dieses frische Obst?",
+      "level": "B1"
+    },
+    {
+      "en": "Which train goes directly to the airport?",
+      "pl": "Który pociąg jedzie bezpośrednio na lotnisko?",
+      "de": "Welcher Zug fährt direkt zum Flughafen?",
+      "level": "B1"
+    },
+    {
+      "en": "With whom does he share the small apartment?",
+      "pl": "Z kim on dzieli to małe mieszkanie?",
+      "de": "Mit wem teilt er die kleine Wohnung?",
+      "level": "B1"
+    },
+    {
+      "en": "What does the new colleague write in the report?",
+      "pl": "Co nowy kolega pisze w raporcie?",
+      "de": "Was schreibt der neue Kollege in den Bericht?",
+      "level": "B1"
+    },
+    {
+      "en": "When do we receive the keys for the new flat?",
+      "pl": "Kiedy otrzymamy klucze do nowego mieszkania?",
+      "de": "Wann bekommen wir die Schlüssel für die neue Wohnung?",
+      "level": "B1"
+    },
+    {
+      "en": "Why does the printer stop after every second page?",
+      "pl": "Dlaczego drukarka zatrzymuje się po co drugiej stronie?",
+      "de": "Warum stoppt der Drucker nach jeder zweiten Seite?",
+      "level": "B1"
+    },
+    {
+      "en": "How do the patients find the new waiting room?",
+      "pl": "Jak pacjenci oceniają nową poczekalnię?",
+      "de": "Wie finden die Patienten das neue Wartezimmer?",
+      "level": "B1"
+    },
+    {
+      "en": "For whom is the delivery at the reception desk?",
+      "pl": "Dla kogo jest ta przesyłka w recepcji?",
+      "de": "Für wen ist die Lieferung am Empfang?",
+      "level": "B1"
+    },
+    {
+      "en": "How many vacation days do you (informal) still have this year?",
+      "pl": "Ile dni urlopu masz jeszcze w tym roku?",
+      "de": "Wie viele Urlaubstage hast du dieses Jahr noch?",
+      "level": "B1"
+    },
+    {
+      "en": "Where does the city plan the new bicycle lane?",
+      "pl": "Gdzie miasto planuje nową ścieżkę rowerową?",
+      "de": "Wo plant die Stadt den neuen Radweg?",
+      "level": "B1"
+    },
+    {
+      "en": "Why does the newspaper criticize the new traffic law?",
+      "pl": "Dlaczego gazeta krytykuje nową ustawę o ruchu drogowym?",
+      "de": "Warum kritisiert die Zeitung das neue Verkehrsgesetz?",
+      "level": "B2"
+    },
+    {
+      "en": "How does the software protect sensitive customer data?",
+      "pl": "Jak oprogramowanie chroni wrażliwe dane klientów?",
+      "de": "Wie schützt die Software sensible Kundendaten?",
+      "level": "B2"
+    },
+    {
+      "en": "When does accounting close the monthly financial statements?",
+      "pl": "Kiedy księgowość zamyka miesięczne sprawozdanie finansowe?",
+      "de": "Wann schließt die Buchhaltung den Monatsabschluss ab?",
+      "level": "B2"
+    },
+    {
+      "en": "Which arguments convince the majority of the city council?",
+      "pl": "Które argumenty przekonują większość rady miasta?",
+      "de": "Welche Argumente überzeugen die Mehrheit des Stadtrats?",
+      "level": "B2"
+    },
+    {
+      "en": "How much liquidity does the subsidiary need for the quarter?",
+      "pl": "Ile płynności potrzebuje spółka zależna na ten kwartał?",
+      "de": "Wie viel Liquidität braucht die Tochtergesellschaft für das Quartal?",
+      "level": "B2"
+    },
+    {
+      "en": "Where do the researchers store the climate samples?",
+      "pl": "Gdzie badacze przechowują próbki klimatyczne?",
+      "de": "Wo lagern die Forscher die Klimaproben?",
+      "level": "B2"
+    },
+    {
+      "en": "Whom does the committee elect as the new spokesperson?",
+      "pl": "Kogo komisja wybiera na nowego rzecznika?",
+      "de": "Wen wählt der Ausschuss zum neuen Sprecher?",
+      "level": "B2"
+    },
+    {
+      "en": "What causes the sudden rise in energy prices?",
+      "pl": "Co powoduje nagły wzrost cen energii?",
+      "de": "Was verursacht den plötzlichen Anstieg der Energiepreise?",
+      "level": "B2"
+    },
+    {
+      "en": "How many invoices are still awaiting internal approval?",
+      "pl": "Ile faktur wciąż czeka na wewnętrzne zatwierdzenie?",
+      "de": "Wie viele Rechnungen warten noch auf die interne Genehmigung?",
+      "level": "B2"
+    },
+    {
+      "en": "Where is the trade delegation travelling to next Tuesday?",
+      "pl": "Dokąd delegacja handlowa udaje się w przyszły wtorek?",
+      "de": "Wohin reist die Handelsdelegation am nächsten Dienstag?",
+      "level": "B2"
+    },
+    {
+      "en": "Who bears the financial risk for the delayed construction project?",
+      "pl": "Kto ponosi ryzyko finansowe za opóźniony projekt budowlany?",
+      "de": "Wer trägt das finanzielle Risiko für das verzögerte Bauprojekt?",
+      "level": "B2"
+    },
+    {
+      "en": "How does the hospital reduce waiting times in the emergency room?",
+      "pl": "Jak szpital skraca czas oczekiwania na oddziale ratunkowym?",
+      "de": "Wie verkürzt das Krankenhaus die Wartezeiten in der Notaufnahme?",
+      "level": "B2"
+    },
+    {
+      "en": "Why does the bank reject the loan application despite high collateral?",
+      "pl": "Dlaczego bank odrzuca wniosek kredytowy mimo wysokiego zabezpieczenia?",
+      "de": "Warum lehnt die Bank den Kreditantrag trotz hoher Sicherheiten ab?",
+      "level": "B2"
+    },
+    {
+      "en": "Where do these statistical figures on unemployment come from?",
+      "pl": "Skąd pochodzą te dane statystyczne o bezrobociu?",
+      "de": "Woher stammen diese statistischen Zahlen zur Arbeitslosigkeit?",
+      "level": "B2"
+    },
+    {
+      "en": "When does the parliament vote on the revised climate package?",
+      "pl": "Kiedy parlament głosuje nad poprawionym pakietem klimatycznym?",
+      "de": "Wann stimmt das Parlament über das überarbeitete Klimapaket ab?",
+      "level": "B2"
+    },
+    {
+      "en": "To whom does the controller report unusual cost deviations?",
+      "pl": "Komu kontroler zgłasza nietypowe odchylenia kosztów?",
+      "de": "Wem meldet der Controller ungewöhnliche Kostenabweichungen?",
+      "level": "B2"
+    },
+    {
+      "en": "What changes in the employment contract after the probationary period?",
+      "pl": "Co zmienia się w umowie o pracę po okresie próbnym?",
+      "de": "Was ändert sich im Arbeitsvertrag nach der Probezeit?",
+      "level": "B2"
+    },
+    {
+      "en": "How many solar panels does the municipality install on school roofs?",
+      "pl": "Ile paneli słonecznych gmina instaluje na dachach szkół?",
+      "de": "Wie viele Solarmodule installiert die Gemeinde auf Schuldächern?",
+      "level": "B2"
+    },
+    {
+      "en": "Which bank account receives the customer's advance payment?",
+      "pl": "Które konto bankowe otrzymuje zaliczkę od klienta?",
+      "de": "Welches Bankkonto erhält die Vorauszahlung des Kunden?",
+      "level": "B2"
+    },
+    {
+      "en": "Why does the railway company cancel regional trains during the storm?",
+      "pl": "Dlaczego kolej odwołuje pociągi regionalne podczas burzy?",
+      "de": "Warum streicht die Bahn während des Sturms Regionalzüge?",
+      "level": "B2"
+    },
+    {
+      "en": "How much working time does the team save through automation?",
+      "pl": "Ile czasu pracy zespół oszczędza dzięki automatyzacji?",
+      "de": "Wie viel Arbeitszeit spart das Team durch die Automatisierung?",
+      "level": "B2"
+    },
+    {
+      "en": "Who checks the tax rate on incoming foreign invoices?",
+      "pl": "Kto sprawdza stawkę podatku na przychodzących fakturach zagranicznych?",
+      "de": "Wer prüft den Steuersatz auf eingehenden Auslandsrechnungen?",
+      "level": "B2"
+    },
+    {
+      "en": "Where does the university organize the international summer school?",
+      "pl": "Gdzie uniwersytet organizuje międzynarodową szkołę letnią?",
+      "de": "Wo organisiert die Universität die internationale Sommerschule?",
+      "level": "B2"
+    },
+    {
+      "en": "With whom does the union negotiate the new wage agreement?",
+      "pl": "Z kim związek zawodowy negocjuje nowy układ płacowy?",
+      "de": "Mit wem verhandelt die Gewerkschaft den neuen Tarifvertrag?",
+      "level": "B2"
+    },
+    {
+      "en": "When does the logistics partner deliver the spare parts to Berlin?",
+      "pl": "Kiedy partner logistyczny dostarcza części zamienne do Berlina?",
+      "de": "Wann liefert der Logistikpartner die Ersatzteile nach Berlin?",
+      "level": "B2"
+    },
+    {
+      "en": "What explains the declining operating margin in the second quarter?",
+      "pl": "Co wyjaśnia spadającą marżę operacyjną w drugim kwartale?",
+      "de": "Was erklärt die sinkende operative Marge im zweiten Quartal?",
+      "level": "B2"
+    },
+    {
+      "en": "How many employees work remotely more than three days a week?",
+      "pl": "Ilu pracowników pracuje zdalnie ponad trzy dni w tygodniu?",
+      "de": "Wie viele Mitarbeiter arbeiten mehr als drei Tage pro Woche mobil?",
+      "level": "B2"
+    },
+    {
+      "en": "Why does the museum limit daily visitor numbers in the main hall?",
+      "pl": "Dlaczego muzeum ogranicza dzienną liczbę zwiedzających w głównej sali?",
+      "de": "Warum begrenzt das Museum die tägliche Besucherzahl in der Haupthalle?",
+      "level": "B2"
+    },
+    {
+      "en": "Which software tools support our internal quality control?",
+      "pl": "Które narzędzia programowe wspierają naszą wewnętrzną kontrolę jakości?",
+      "de": "Welche Softwaretools unterstützen unsere interne Qualitätskontrolle?",
+      "level": "B2"
+    },
+    {
+      "en": "Where does the central bank transfer the surplus reserves to?",
+      "pl": "Dokąd bank centralny przekazuje nadwyżkę rezerw?",
+      "de": "Wohin überweist die Zentralbank die überschüssigen Reserven?",
+      "level": "B2"
+    },
+    {
+      "en": "How do urban planners improve air quality in dense districts?",
+      "pl": "Jak urbaniści poprawiają jakość powietrza w gęsto zabudowanych dzielnicach?",
+      "de": "Wie verbessern Stadtplaner die Luftqualität in dichten Vierteln?",
+      "level": "B2"
+    },
+    {
+      "en": "Whom does the editor-in-chief invite for the live television debate?",
+      "pl": "Kogo redaktor naczelny zaprasza do telewizyjnej debaty na żywo?",
+      "de": "Wen lädt der Chefredakteur zur Live-Fernsehdebatte ein?",
+      "level": "B2"
+    },
+    {
+      "en": "How much capital does the startup raise in the second financing round?",
+      "pl": "Ile kapitału startup pozyskuje w drugiej rundzie finansowania?",
+      "de": "Wie viel Kapital sammelt das Startup in der zweiten Finanzierungsrunde ein?",
+      "level": "B2"
+    },
+    {
+      "en": "When does the airline introduce the stricter baggage rules?",
+      "pl": "Kiedy linia lotnicza wprowadza surowsze zasady bagażowe?",
+      "de": "Wann führt die Fluggesellschaft die strengeren Gepäckregeln ein?",
+      "level": "B2"
+    },
+    {
+      "en": "Why does the insurance company raise premiums for coastal buildings?",
+      "pl": "Dlaczego towarzystwo ubezpieczeniowe podnosi składki dla budynków na wybrzeżu?",
+      "de": "Warum erhöht die Versicherung die Prämien für Küstengebäude?",
+      "level": "B2"
+    },
+    {
+      "en": "Who signs the binding confidentiality agreement before the audit?",
+      "pl": "Kto podpisuje wiążącą umowę o poufności przed audytem?",
+      "de": "Wer unterschreibt die verbindliche Vertraulichkeitsvereinbarung vor der Prüfung?",
+      "level": "B2"
+    },
+    {
+      "en": "What documents does the tax advisor request for the annual closing?",
+      "pl": "Jakich dokumentów wymaga doradca podatkowy do zamknięcia roku?",
+      "de": "Welche Unterlagen fordert der Steuerberater für den Jahresabschluss an?",
+      "level": "B2"
+    },
+    {
+      "en": "Where do the donated books go after the library renovation?",
+      "pl": "Dokąd trafiają podarowane książki po remoncie biblioteki?",
+      "de": "Wohin gehen die gespendeten Bücher nach der Renovierung der Bibliothek?",
+      "level": "B2"
+    },
+    {
+      "en": "How many journalists receive press accreditation for the summit?",
+      "pl": "Ilu dziennikarzy otrzymuje akredytację prasową na szczyt?",
+      "de": "Wie viele Journalisten erhalten eine Presseakkreditierung für den Gipfel?",
+      "level": "B2"
+    },
+    {
+      "en": "Whose signature is missing on the approved budget plan?",
+      "pl": "Czyjego podpisu brakuje na zatwierdzonym planie budżetu?",
+      "de": "Wessen Unterschrift fehlt auf dem genehmigten Haushaltsplan?",
+      "level": "B2"
+    },
+    {
+      "en": "Why does the constitutional court suspend the implementation of the decree?",
+      "pl": "Dlaczego sąd konstytucyjny zawiesza wykonanie dekretu?",
+      "de": "Warum setzt das Verfassungsgericht die Umsetzung des Dekrets aus?",
+      "level": "C1"
+    },
+    {
+      "en": "How does the group measure the impairment of intangible assets?",
+      "pl": "Jak grupa mierzy utratę wartości aktywów niematerialnych?",
+      "de": "Wie misst der Konzern die Wertminderung immaterieller Vermögenswerte?",
+      "level": "C1"
+    },
+    {
+      "en": "Which regulatory provisions govern cross-border data transfers?",
+      "pl": "Które przepisy regulacyjne normują transgraniczne przekazywanie danych?",
+      "de": "Welche regulatorischen Vorschriften regeln den grenzüberschreitenden Datentransfer?",
+      "level": "C1"
+    },
+    {
+      "en": "Who supervises compliance with the strict capital adequacy ratios?",
+      "pl": "Kto nadzoruje przestrzeganie surowych współczynników adekwatności kapitałowej?",
+      "de": "Wer überwacht die Einhaltung der strengen Eigenkapitalquoten?",
+      "level": "C1"
+    },
+    {
+      "en": "When does the supervisory authority publish its annual risk assessment?",
+      "pl": "Kiedy organ nadzoru publikuje swoją roczną ocenę ryzyka?",
+      "de": "Wann veröffentlicht die Aufsichtsbehörde ihre jährliche Risikobewertung?",
+      "level": "C1"
+    },
+    {
+      "en": "What motivates the coalition to postpone the structural pension reform?",
+      "pl": "Co skłania koalicję do odłożenia strukturalnej reformy emerytalnej?",
+      "de": "Was bewegt die Koalition dazu, die strukturelle Rentenreform zu verschieben?",
+      "level": "C1"
+    },
+    {
+      "en": "How many member states ratify the multilateral trade treaty on schedule?",
+      "pl": "Ile państw członkowskich ratyfikuje wielostronny traktat handlowy w terminie?",
+      "de": "Wie viele Mitgliedstaaten ratifizieren das multilaterale Handelsabkommen fristgerecht?",
+      "level": "C1"
+    },
+    {
+      "en": "To whom does the statutory auditor address the confidential management letter?",
+      "pl": "Do kogo biegły rewident kieruje poufny list do zarządu?",
+      "de": "An wen richtet der Abschlussprüfer den vertraulichen Prüfungsbericht an die Geschäftsführung?",
+      "level": "C1"
+    },
+    {
+      "en": "Where does the discrepancy between operating cash flow and net profit stem from?",
+      "pl": "Skąd wynika rozbieżność między operacyjnymi przepływami pieniężnymi a zyskiem netto?",
+      "de": "Woher rührt die Abweichung zwischen dem operativen Cashflow und dem Jahresüberschuss?",
+      "level": "C1"
+    },
+    {
+      "en": "Why does the central bank maintain restrictive interest rates despite sluggish growth?",
+      "pl": "Dlaczego bank centralny utrzymuje restrykcyjne stopy procentowe mimo słabego wzrostu?",
+      "de": "Warum hält die Zentralbank trotz schwachen Wachstums an restriktiven Zinsen fest?",
+      "level": "C1"
+    },
+    {
+      "en": "How much deferred tax liability arises from the asset revaluation?",
+      "pl": "Ile rezerwy z tytułu odroczonego podatku powstaje z przeszacowania aktywów?",
+      "de": "Wie viel passive latente Steuer entsteht aus der Neubewertung der Vermögenswerte?",
+      "level": "C1"
+    },
+    {
+      "en": "Which empirical methods validate the forecast model of the institute?",
+      "pl": "Które metody empiryczne potwierdzają model prognozy instytutu?",
+      "de": "Welche empirischen Methoden validieren das Prognosemodell des Instituts?",
+      "level": "C1"
+    },
+    {
+      "en": "Whom does the parliamentary inquiry summon as the first expert witness?",
+      "pl": "Kogo komisja śledcza wzywa jako pierwszego biegłego świadka?",
+      "de": "Wen lädt der Untersuchungsausschuss als ersten Sachverständigen vor?",
+      "level": "C1"
+    },
+    {
+      "en": "How does the ministry balance ecological targets with industrial competitiveness?",
+      "pl": "Jak ministerstwo równoważy cele ekologiczne z konkurencyjnością przemysłu?",
+      "de": "Wie bringt das Ministerium ökologische Ziele mit der industriellen Wettbewerbsfähigkeit in Einklang?",
+      "level": "C1"
+    },
+    {
+      "en": "Whose jurisdiction covers disputes over public procurement contracts?",
+      "pl": "Czyjej jurysdykcji podlegają spory dotyczące zamówień publicznych?",
+      "de": "Wessen Zuständigkeit umfasst Streitigkeiten über öffentliche Vergabeverträge?",
+      "level": "C1"
+    },
+    {
+      "en": "Where do municipal utilities invest the proceeds from green bonds?",
+      "pl": "Dokąd przedsiębiorstwa komunalne kierują wpływy z zielonych obligacji?",
+      "de": "Wohin investieren kommunale Versorger die Erlöse aus grünen Anleihen?",
+      "level": "C1"
+    },
+    {
+      "en": "What justifies the exceptional write-down of goodwill in the annual report?",
+      "pl": "Co uzasadnia nadzwyczajny odpis wartości firmy w raporcie rocznym?",
+      "de": "Was rechtfertigt die außerplanmäßige Abschreibung des Firmenwerts im Geschäftsbericht?",
+      "level": "C1"
+    },
+    {
+      "en": "When do the revised disclosure standards enter into force for listed issuers?",
+      "pl": "Kiedy zmienione standardy ujawniania informacji wchodzą w życie dla emitentów giełdowych?",
+      "de": "Wann treten die überarbeiteten Offenlegungsstandards für börsennotierte Emittenten in Kraft?",
+      "level": "C1"
+    },
+    {
+      "en": "How many independent directors sit on the audit committee this term?",
+      "pl": "Ilu niezależnych członków zasiada w komitecie audytu w tej kadencji?",
+      "de": "Wie viele unabhängige Mitglieder gehören dem Prüfungsausschuss in dieser Amtsperiode an?",
+      "level": "C1"
+    },
+    {
+      "en": "Why does the appellate court overturn the prior administrative fine?",
+      "pl": "Dlaczego sąd apelacyjny uchyla wcześniejszą karę administracyjną?",
+      "de": "Warum hebt das Berufungsgericht das frühere Bußgeld auf?",
+      "level": "C1"
+    },
+    {
+      "en": "Why does the rating agency downgrade the sovereign bond outlook despite fiscal consolidation?",
+      "pl": "Dlaczego agencja ratingowa obniża perspektywę obligacji skarbowych mimo konsolidacji fiskalnej?",
+      "de": "Warum stuft die Ratingagentur den Ausblick für Staatsanleihen trotz Haushaltskonsolidierung herab?",
+      "level": "C2"
+    },
+    {
+      "en": "Which legal safeguards prevent retroactive taxation under constitutional law?",
+      "pl": "Jakie gwarancje prawne zapobiegają opodatkowaniu wstecznemu w świetle prawa konstytucyjnego?",
+      "de": "Welche rechtlichen Schutzmechanismen verhindern eine rückwirkende Besteuerung nach Verfassungsrecht?",
+      "level": "C2"
+    },
+    {
+      "en": "How does the consolidated balance sheet reflect the acquisition of minority interests?",
+      "pl": "Jak skonsolidowany bilans odzwierciedla nabycie udziałów mniejszościowych?",
+      "de": "Wie bildet die Konzernbilanz den Erwerb von Minderheitsanteilen ab?",
+      "level": "C2"
+    },
+    {
+      "en": "To whom does the burden of proof shift in complex antitrust proceedings?",
+      "pl": "Na kogo przechodzi ciężar dowodu w złożonych postępowaniach antymonopolowych?",
+      "de": "Auf wen verlagert sich die Beweislast in komplexen Kartellverfahren?",
+      "level": "C2"
+    },
+    {
+      "en": "What distinguishes a binding statutory guideline from a non-binding administrative circular?",
+      "pl": "Co odróżnia wiążącą wytyczną ustawową od niewiążącego okólnika administracyjnego?",
+      "de": "Was unterscheidet eine verbindliche gesetzliche Richtlinie von einem unverbindlichen Rundschreiben?",
+      "level": "C2"
+    },
+    {
+      "en": "When does the audit committee require a formal restatement of comparative prior-year figures?",
+      "pl": "Kiedy komitet audytu wymaga formalnego przekształcenia danych porównawczych za rok poprzedni?",
+      "de": "Wann verlangt der Prüfungsausschuss eine förmliche Korrektur der Vorjahresvergleichszahlen?",
+      "level": "C2"
+    },
+    {
+      "en": "Where does the structural tension between monetary stability and sovereign debt servicing lie?",
+      "pl": "Gdzie leży strukturalne napięcie między stabilnością monetarną a obsługą długu publicznego?",
+      "de": "Wo liegt das strukturelle Spannungsfeld zwischen Geldwertstabilität und Schuldendienst?",
+      "level": "C2"
+    },
+    {
+      "en": "How many non-financial indicators must large corporations verify under the directive?",
+      "pl": "Ile wskaźników niefinansowych muszą weryfikować duże korporacje na mocy dyrektywy?",
+      "de": "Wie viele nichtfinanzielle Kennzahlen müssen Großunternehmen gemäß der Richtlinie prüfen lassen?",
+      "level": "C2"
+    },
+    {
+      "en": "Whose interpretive authority resolves conflicting rulings between regional courts?",
+      "pl": "Czyja kompetencja interpretacyjna rozstrzyga sprzeczne orzeczenia sądów regionalnych?",
+      "de": "Wessen Auslegungskompetenz klärt widersprüchliche Urteile zwischen Regionalgerichten?",
+      "level": "C2"
+    },
+    {
+      "en": "How do institutional investors price geopolitical tail risks into long-dated debt?",
+      "pl": "Jak inwestorzy instytucjonalni wyceniają geopolityczne ryzyka skrajne w długoterminowym długu?",
+      "de": "Wie preisen institutionelle Anleger geopolitische Extremrisiken in langfristige Anleihen ein?",
+      "level": "C2"
+    }
+  ]
+}
