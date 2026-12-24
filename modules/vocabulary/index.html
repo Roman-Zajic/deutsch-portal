@@ -794,9 +794,17 @@ async function loadData() {
     const remote = await fetchWords();
     if (!Array.isArray(remote)) throw new Error('not an array');
 
-    // Unsaved local edits win over the repo copy, so nothing is lost.
+    // Unsaved local edits win over the repo copy, so nothing is lost —
+    // but entries added to the repo elsewhere (e.g. by Muse) must still
+    // appear, so merge in any remote words the draft does not have.
     const draft = readDraft();
-    const source = draft ? draft.list : remote;
+    let source = remote;
+    if (draft) {
+      const have = new Set(draft.list.map(it => String(it.id || it.word).toLowerCase()));
+      const haveWords = new Set(draft.list.map(it => String(it.word || '').toLowerCase()));
+      const missing = remote.filter(it => !have.has(String(it.id || it.word).toLowerCase()) && !haveWords.has(String(it.word || '').toLowerCase()));
+      source = [...missing, ...draft.list];
+    }
 
     window.vocabList = source.map(it => ({
       id: it.id || String(Date.now() + Math.floor(Math.random() * 1000)),
