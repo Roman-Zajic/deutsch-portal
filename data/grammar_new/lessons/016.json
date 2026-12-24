@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "016",
+    "code": "016",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Accusative Personal Pronouns: mich, dich, ihn, sie, es, uns, euch, Sie",
+      "pl": "Zaimki osobowe w bierniku: mich, dich, ihn, sie, es, uns, euch, Sie"
+    },
+    "subtitle": "Personalpronomen im Akkusativ (mich, dich, ihn, sie, es…)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In everyday conversation and professional writing, you rarely repeat the same noun over and over. Instead of saying <em>I read the report and I sign the report</em>, you say <em>I read the report and I sign <strong>it</strong></em>. Whenever a personal pronoun serves as the <strong>direct object</strong> of a verb (or follows an accusative preposition like <em>für</em> or <em>ohne</em>), German requires its <strong>accusative form</strong>. Just as English switches from <em>I / he / she / we / they</em> to <em>me / him / her / us / them</em>, German switches to dedicated object pronouns—while also preserving grammatical gender for inanimate things.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Four forms visibly change from nominative to accusative: <em>ich → mich</em>, <em>du → dich</em>, <em>er → ihn</em>, and <em>ihr → euch</em> (plus <em>wir → uns</em>). Meanwhile, <strong>sie</strong> (her/them), <strong>es</strong> (it), and formal <strong>Sie</strong> stay identical to the nominative, so verb agreement and sentence structure show who is acting.</div>",
+        "<h3>1. The complete set of accusative personal pronouns</h3><p>As a Polish or English speaker, you already distinguish subject and object pronouns (<em>I see him</em> vs. <em>He sees me</em>; <em>widzę go</em> vs. <em>on widzi mnie</em>). German builds the exact same contrast. Pay special attention to the three forms of \"you\": informal singular <strong>dich</strong>, informal plural <strong>euch</strong>, and formal <strong>Sie</strong>.</p><ul><li><em>Er ruft <strong>mich</strong> morgen früh an.</em> (subject <em>er</em> → direct object <em>mich</em>, me)</li><li><em>Wir unterstützen <strong>dich</strong> bei dem Projekt.</em> (informal singular object <em>dich</em>, you)</li><li><em>Die Abteilung prüft <strong>ihn</strong> heute noch.</em> (masculine object <em>ihn</em>, him/it)</li><li><em>Der Vorstand lädt <strong>uns</strong> und <strong>euch</strong> ein.</em> (plural objects <em>uns</em> = us, <em>euch</em> = you all)</li></ul><p>Notice that <strong>sie</strong> (her / them), <strong>es</strong> (it), and capitalized <strong>Sie</strong> (you formal) look identical in the nominative and accusative. You recognise their object role from the conjugated verb and context.</p>",
+        "<table><thead><tr><th>Nominative</th><th>Accusative</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td class='de'>ich</td><td class='de'><strong>mich</strong></td><td>me</td><td class='de'>Sie sieht <strong>mich</strong>.</td></tr><tr><td class='de'>du</td><td class='de'><strong>dich</strong></td><td>you (informal sg.)</td><td class='de'>Ich höre <strong>dich</strong>.</td></tr><tr><td class='de'>er</td><td class='de'><strong>ihn</strong></td><td>him / it (masc.)</td><td class='de'>Wir kennen <strong>ihn</strong>.</td></tr><tr><td class='de'>sie / es</td><td class='de'>sie / es</td><td>her, it (fem.) / it (neut.)</td><td class='de'>Er fragt <strong>sie</strong>. / Ich lese <strong>es</strong>.</td></tr><tr><td class='de'>wir / ihr</td><td class='de'><strong>uns / euch</strong></td><td>us / you (pl.)</td><td class='de'>Sie besucht <strong>uns</strong>. / Ich lade <strong>euch</strong> ein.</td></tr><tr><td class='de'>sie / Sie</td><td class='de'>sie / Sie</td><td>them / you (formal)</td><td class='de'>Wir informieren <strong>sie / Sie</strong>.</td></tr></tbody></table>",
+        "<h3>2. Replacing things and concepts: ihn, sie, or es?</h3><p>This is the biggest trap for English speakers. In English, every object—a contract, an invoice, a form—is simply <em>it</em>. In German, the pronoun inherits the <strong>grammatical gender</strong> of the noun it replaces, much like Polish (<em>raport → go</em>, <em>faktura → ją</em>, <em>pismo → je</em>). Because German and Polish genders often differ (e.g. <em>die Rechnung</em> is feminine, <em>das Protokoll</em> is neuter), always check the German article first.</p><ul><li><em>Wo ist der Schlüssel? Ich finde <strong>ihn</strong> nicht.</em> (<em>der Schlüssel</em> is masculine → <strong>ihn</strong>)</li><li><em>Haben Sie die Bilanz? Ja, wir prüfen <strong>sie</strong> gerade.</em> (<em>die Bilanz</em> is feminine → <strong>sie</strong>)</li><li><em>Das Formular liegt dort; er unterschreibt <strong>es</strong> gleich.</em> (<em>das Formular</em> is neuter → <strong>es</strong>)</li><li><em>Die Belege fehlen, aber wir suchen <strong>sie</strong> sofort.</em> (all plurals → <strong>sie</strong>)</li></ul><p>Keep lowercase <strong>sie</strong> (her / them) distinct from capitalized <strong>Sie</strong> (formal you). In speech, context resolves the meaning; in writing, the capital letter is mandatory.</p>",
+        "<table><thead><tr><th>Noun Replaced</th><th>Gender / Number</th><th>Accusative Pronoun</th><th>Example</th></tr></thead><tbody><tr><td class='de'>der Vertrag / der Kollege</td><td>Masculine sg.</td><td class='de'><strong>ihn</strong></td><td class='de'>Wir prüfen <strong>ihn</strong>.</td></tr><tr><td class='de'>die Rechnung / die Kollegin</td><td>Feminine sg.</td><td class='de'><strong>sie</strong></td><td class='de'>Ich bezahle <strong>sie</strong>.</td></tr><tr><td class='de'>das Konto / das Dokument</td><td>Neuter sg.</td><td class='de'><strong>es</strong></td><td class='de'>Er eröffnet <strong>es</strong>.</td></tr><tr><td class='de'>die Berichte / die Kunden</td><td>Plural (all genders)</td><td class='de'><strong>sie</strong></td><td class='de'>Sie kennt <strong>sie</strong>.</td></tr></tbody></table>",
+        "<h3>3. Word order: pronouns stay close to the verb</h3><p>German pronouns are light words that cluster near the conjugated verb. In a regular statement, the accusative pronoun comes immediately after the finite verb—before time expressions and before <em>nicht</em>: <em>Ich rufe <strong>ihn</strong> morgen nicht an</em>. When an adverb starts the sentence, a pronoun subject still precedes a pronoun object (<em>Heute besucht <strong>sie uns</strong></em>), whereas a pronoun object usually jumps ahead of a full noun subject (<em>Heute besucht <strong>uns</strong> der Prüfer</em>).</p><ul><li><em>Kannst du <strong>mich</strong> am Bahnhof abholen?</em> (modal verb: pronoun stays right after the subject)</li><li><em>Ich habe <strong>es</strong> gestern im Büro vergessen.</em> (Perfekt: pronoun follows the auxiliary <em>habe</em>)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: defaulting to es, or using dative verbs</strong><p>✗ Der Bericht ist fertig. Ich schicke <strong>es</strong> heute. / Ich danke <strong>dich</strong> für die Hilfe.</p><p>✓ Der Bericht ist fertig. Ich schicke <strong>ihn</strong> heute. / Ich danke <strong>dir</strong> für die Hilfe.</p><p>Always match the German gender of the noun (<em>der Bericht → ihn</em>), and remember that dative verbs like <em>helfen</em>, <em>danken</em>, <em>gehören</em>, and <em>gefallen</em> never take accusative pronouns.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the three-step pronoun check</strong><p>Ask three quick questions: (1) Does the verb answer <em>Wen oder was?</em> (accusative)? (2) If replacing a thing, what is its German article (<em>der → ihn</em>, <em>die → sie</em>, <em>das → es</em>, plural → <em>sie</em>)? (3) Is the pronoun placed right after the conjugated verb and before <em>nicht</em>?</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Key changes</strong><p><em>ich → mich</em>, <em>du → dich</em>, <em>er → ihn</em>, <em>wir → uns</em>, <em>ihr → euch</em></p></div><div class='tile'><strong>Unchanged forms</strong><p><em>sie</em> (her/them), <em>es</em> (it), and formal <em>Sie</em> look identical.</p></div><div class='tile'><strong>Match German gender</strong><p><em>der → ihn</em>, <em>die → sie</em>, <em>das → es</em> (never default to <em>es</em>).</p></div><div class='tile'><strong>Stay near the verb</strong><p><em>Ich sehe ihn heute nicht</em> (before time &amp; <em>nicht</em>).</p></div></div>"
+      ],
+      "pl": [
+        "<p>W codziennej rozmowie i tekstach biznesowych rzadko powtarzamy ten sam rzeczownik w kółko. Zamiast mówić <em>Czytam raport i podpisuję raport</em>, mówimy <em>Czytam raport i podpisuję <strong>go</strong></em>. Gdy zaimek osobowy pełni w języku niemieckim funkcję <strong>dopełnienia bliższego</strong> (albo stoi po przyimku z biernikiem, jak <em>für</em> czy <em>ohne</em>), musi przyjąć <strong>formę biernika</strong>. Podobnie jak polski odróżnia <em>ja / on / ona / my</em> od <em>mnie / go / ją / nas</em>, niemiecki stosuje osobne zaimki dopełnieniowe—zachowując rodzaj gramatyczny także przy rzeczach.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Cztery formy wyraźnie zmieniają kształt względem mianownika: <em>ich → mich</em>, <em>du → dich</em>, <em>er → ihn</em> oraz <em>ihr → euch</em> (a także <em>wir → uns</em>). Natomiast <strong>sie</strong> (ją/je/ich), <strong>es</strong> (je/ono) oraz grzecznościowe <strong>Sie</strong> wyglądają tak samo jak w mianowniku—o ich roli decyduje odmiana czasownika i kontekst.</div>",
+        "<h3>1. Pełny zestaw zaimków osobowych w bierniku</h3><p>Dla użytkowników języka polskiego i angielskiego różnica między podmiotem a dopełnieniem jest intuicyjna (<em>widzę go</em> vs. <em>on widzi mnie</em>). Niemiecki buduje dokładnie ten sam kontrast. Zwróć szczególną uwagę na trzy formy zwrotu do rozmówcy: nieformalną liczbę pojedynczą <strong>dich</strong> (<em>cię</em>), liczbę mnogą <strong>euch</strong> (<em>was</em>) oraz formę grzecznościową <strong>Sie</strong> (<em>Pana/Panią/Państwa</em>).</p><ul><li><em>Er ruft <strong>mich</strong> morgen früh an.</em> (podmiot <em>er</em> → dopełnienie <em>mich</em>, mnie)</li><li><em>Wir unterstützen <strong>dich</strong> bei dem Projekt.</em> (dopełnienie nieformalne <em>dich</em>, cię)</li><li><em>Die Abteilung prüft <strong>ihn</strong> heute noch.</em> (dopełnienie rodzaju męskiego <em>ihn</em>, go)</li><li><em>Der Vorstand lädt <strong>uns</strong> und <strong>euch</strong> ein.</em> (dopełnienia w l. mn. <em>uns</em> = nas, <em>euch</em> = was)</li></ul><p>Zauważ, że formy <strong>sie</strong> (ją / ich / je), <strong>es</strong> (je) oraz pisane wielką literą <strong>Sie</strong> (Pana/Panią/Państwa) brzmią i wyglądają identycznie w mianowniku i bierniku. Ich funkcję rozpoznajesz po końcówce czasownika i szyku zdania.</p>",
+        "<table><thead><tr><th>Mianownik</th><th>Biernik</th><th>Znaczenie</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>ich</td><td class='de'><strong>mich</strong></td><td>mnie</td><td class='de'>Sie sieht <strong>mich</strong>.</td></tr><tr><td class='de'>du</td><td class='de'><strong>dich</strong></td><td>cię / ciebie (l. poj.)</td><td class='de'>Ich höre <strong>dich</strong>.</td></tr><tr><td class='de'>er</td><td class='de'><strong>ihn</strong></td><td>go / jego (męski)</td><td class='de'>Wir kennen <strong>ihn</strong>.</td></tr><tr><td class='de'>sie / es</td><td class='de'>sie / es</td><td>ją (żeński) / je (nijaki)</td><td class='de'>Er fragt <strong>sie</strong>. / Ich lese <strong>es</strong>.</td></tr><tr><td class='de'>wir / ihr</td><td class='de'><strong>uns / euch</strong></td><td>nas / was (l. mn.)</td><td class='de'>Sie besucht <strong>uns</strong>. / Ich lade <strong>euch</strong> ein.</td></tr><tr><td class='de'>sie / Sie</td><td class='de'>sie / Sie</td><td>ich, je / Pana, Panią, Państwa</td><td class='de'>Wir informieren <strong>sie / Sie</strong>.</td></tr></tbody></table>",
+        "<h3>2. Zastępowanie rzeczy i pojęć: ihn, sie czy es?</h3><p>To najczęstsza pułapka dla osób znających angielski, gdzie każda rzecz to po prostu <em>it</em>. W niemieckim—dokładnie tak jak w polskim (<em>raport → go</em>, <em>faktura → ją</em>, <em>pismo → je</em>)—zaimek dziedziczy <strong>rodzaj gramatyczny</strong> niemieckiego rzeczownika. Ponieważ rodzaje w obu językach często się różnią (np. <em>der Schlüssel</em> jest męski, <em>die Bilanz</em> żeńska, a <em>das Protokoll</em> nijaki), zawsze sprawdzaj najpierw niemiecki rodzajnik.</p><ul><li><em>Wo ist der Schlüssel? Ich finde <strong>ihn</strong> nicht.</em> (<em>der Schlüssel</em> jest męski → <strong>ihn</strong>)</li><li><em>Haben Sie die Bilanz? Ja, wir prüfen <strong>sie</strong> gerade.</em> (<em>die Bilanz</em> jest żeńska → <strong>sie</strong>)</li><li><em>Das Formular liegt dort; er unterschreibt <strong>es</strong> gleich.</em> (<em>das Formular</em> jest nijaki → <strong>es</strong>)</li><li><em>Die Belege fehlen, aber wir suchen <strong>sie</strong> sofort.</em> (cała liczba mnoga → <strong>sie</strong>)</li></ul><p>Odróżniaj też pisane małą literą <strong>sie</strong> (ją / ich / je) od pisanego wielką literą <strong>Sie</strong> (Pana/Panią/Państwa). W mowie sens wyjaśnia sytuacja, ale w piśmie wielka litera jest obowiązkowa.</p>",
+        "<table><thead><tr><th>Zastępowany rzeczownik</th><th>Rodzaj / Liczba</th><th>Zaimek w bierniku</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'>der Vertrag / der Kollege</td><td>Męski l. poj.</td><td class='de'><strong>ihn</strong></td><td class='de'>Wir prüfen <strong>ihn</strong>.</td></tr><tr><td class='de'>die Rechnung / die Kollegin</td><td>Żeński l. poj.</td><td class='de'><strong>sie</strong></td><td class='de'>Ich bezahle <strong>sie</strong>.</td></tr><tr><td class='de'>das Konto / das Dokument</td><td>Nijaki l. poj.</td><td class='de'><strong>es</strong></td><td class='de'>Er eröffnet <strong>es</strong>.</td></tr><tr><td class='de'>die Berichte / die Kunden</td><td>Liczba mnoga (wszystkie)</td><td class='de'><strong>sie</strong></td><td class='de'>Sie kennt <strong>sie</strong>.</td></tr></tbody></table>",
+        "<h3>3. Szyk zdania: zaimki trzymają się blisko czasownika</h3><p>Niemieckie zaimki to krótkie wyrazy, które lgną do odmienionego czasownika. W zwykłym zdaniu oznajmującym zaimek w bierniku stoi bezpośrednio po czasowniku osobowym—przed określeniami czasu i przed przeczeniem <em>nicht</em>: <em>Ich rufe <strong>ihn</strong> morgen nicht an</em>. Gdy zdanie zaczyna się od okolicznika, podmiot-zaimek wyprzedza dopełnienie-zaimek (<em>Heute besucht <strong>sie uns</strong></em>), lecz przy podmiocie rzeczownikowym zaimek w bierniku zwykle wysuwa się przed podmiot (<em>Heute besucht <strong>uns</strong> der Prüfer</em>).</p><ul><li><em>Kannst du <strong>mich</strong> am Bahnhof abholen?</em> (czasownik modalny: zaimek tuż po podmiocie)</li><li><em>Ich habe <strong>es</strong> gestern im Büro vergessen.</em> (czas Perfekt: zaimek tuż po czasowniku posiłkowym <em>habe</em>)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: automatyczne używanie es lub czasowników z celownikiem</strong><p>✗ Der Bericht ist fertig. Ich schicke <strong>es</strong> heute. / Ich danke <strong>dich</strong> für die Hilfe.</p><p>✓ Der Bericht ist fertig. Ich schicke <strong>ihn</strong> heute. / Ich danke <strong>dir</strong> für die Hilfe.</p><p>Zawsze dopasuj zaimek do niemieckiego rodzaju rzeczownika (<em>der Bericht → ihn</em>) i pamiętaj, że czasowniki takie jak <em>helfen</em>, <em>danken</em>, <em>gehören</em> i <em>gefallen</em> wymagają celownika, nigdy biernika.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: trzykrokowy test zaimka</strong><p>Zadaj trzy szybkie pytania: (1) Czy czasownik odpowiada na pytanie <em>Wen oder was?</em> (biernik)? (2) Jeśli zastępujesz rzecz, jaki jest jej niemiecki rodzajnik (<em>der → ihn</em>, <em>die → sie</em>, <em>das → es</em>, l. mn. → <em>sie</em>)? (3) Czy zaimek stoi zaraz po odmienionym czasowniku i przed <em>nicht</em>?</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Główne zmiany</strong><p><em>ich → mich</em>, <em>du → dich</em>, <em>er → ihn</em>, <em>wir → uns</em>, <em>ihr → euch</em></p></div><div class='tile'><strong>Formy niezmienne</strong><p><em>sie</em> (ją/ich), <em>es</em> (je) i grzecznościowe <em>Sie</em> są identyczne.</p></div><div class='tile'><strong>Niemiecki rodzaj</strong><p><em>der → ihn</em>, <em>die → sie</em>, <em>das → es</em> (nie zawsze <em>es</em>).</p></div><div class='tile'><strong>Blisko czasownika</strong><p><em>Ich sehe ihn heute nicht</em> (przed czasem i <em>nicht</em>).</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich sehe **dich** heute Abend.",
+      "en": "I will see you (informal) this evening.",
+      "pl": "Zobaczę cię dziś wieczorem.",
+      "level": "A1"
+    },
+    {
+      "de": "Er ruft **mich** morgen an.",
+      "en": "He will call me tomorrow.",
+      "pl": "On zadzwoni do mnie jutro.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir kennen **ihn** aus dem Kurs.",
+      "en": "We know him from the course.",
+      "pl": "Znamy go z kursu.",
+      "level": "A1"
+    },
+    {
+      "de": "Hast du den Schlüssel? Ich finde **ihn** nicht.",
+      "en": "Do you (informal) have the key? I cannot find it.",
+      "pl": "Masz klucz? Nie mogę go znaleźć.",
+      "level": "A2"
+    },
+    {
+      "de": "Meine Kollegin ist krank; wir besuchen **sie** am Nachmittag.",
+      "en": "My colleague is ill; we are visiting her in the afternoon.",
+      "pl": "Moja koleżanka jest chora; odwiedzimy ją po południu.",
+      "level": "A2"
+    },
+    {
+      "de": "Frau Weber, ich verstehe **Sie** leider nicht.",
+      "en": "Ms. Weber, unfortunately I do not understand you (formal).",
+      "pl": "Pani Weber, niestety Pani nie rozumiem.",
+      "level": "A2"
+    },
+    {
+      "de": "Das Formular ist neu; bitte unterschreiben Sie **es** unten.",
+      "en": "The form is new; please sign it at the bottom.",
+      "pl": "Formularz jest nowy; proszę go podpisać na dole.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Arzt untersucht **uns** direkt nach der Anmeldung.",
+      "en": "The doctor examines us right after registration.",
+      "pl": "Lekarz bada nas bezpośrednio po rejestracji.",
+      "level": "B1"
+    },
+    {
+      "de": "Ich lade **euch** am Samstag zum Abendessen ein.",
+      "en": "I am inviting you (plural) to dinner on Saturday.",
+      "pl": "Zapraszam was w sobotę na kolację.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Rechnung liegt auf dem Tisch, aber er bezahlt **sie** erst morgen.",
+      "en": "The invoice is on the table, but he is not paying it until tomorrow.",
+      "pl": "Faktura leży na stole, ale on zapłaci ją dopiero jutro.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Redaktion interviewt **ihn** über die geplante Steuerreform.",
+      "en": "The editorial team is interviewing him about the planned tax reform.",
+      "pl": "Redakcja przeprowadza z nim wywiad na temat planowanej reformy podatkowej.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Konzern hat den Vertrag geprüft und unterzeichnet **ihn** noch diese Woche.",
+      "en": "The group has reviewed the contract and is signing it this week.",
+      "pl": "Grupa sprawdziła umowę i podpisze ją jeszcze w tym tygodniu.",
+      "level": "B2"
+    },
+    {
+      "de": "Das neue Gesetz betrifft **uns** alle im Arbeitsalltag.",
+      "en": "The new law affects all of us in everyday working life.",
+      "pl": "Nowa ustawa dotyczy nas wszystkich w codziennej pracy.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Bank schließt die Filiale und informiert **Sie** schriftlich über die Alternativen.",
+      "en": "The bank is closing the branch and informing you (formal) in writing about the alternatives.",
+      "pl": "Bank zamyka oddział i informuje Pana pisemnie o alternatywach.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Bericht enthält sensible Daten; deshalb verwahrt die Revision **ihn** unter Verschluss.",
+      "en": "The report contains sensitive data; therefore internal audit keeps it under lock and key.",
+      "pl": "Raport zawiera wrażliwe dane; dlatego audyt wewnętrzny przechowuje go pod kluczem.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Aufsichtsbehörde befragt **sie** ausführlich zu den ungewöhnlichen Transaktionen.",
+      "en": "The regulator questions her extensively about the unusual transactions.",
+      "pl": "Organ nadzoru szczegółowo ją przesłuchuje w sprawie nietypowych transakcji.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Ministerium überarbeitet den Entwurf und legt **ihn** dem Ausschuss erneut vor.",
+      "en": "The ministry is revising the draft and resubmitting it to the committee.",
+      "pl": "Ministerstwo poprawia projekt i ponownie przedkłada go komisji.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Vorstand würdigt die Analyse, weist **sie** jedoch aus methodischen Gründen zurück.",
+      "en": "The management board acknowledges the analysis, yet rejects it on methodological grounds.",
+      "pl": "Zarząd docenia analizę, jednak odrzuca ją ze względów metodologicznych.",
+      "level": "C2"
+    },
+    {
+      "de": "Die neue Richtlinie verpflichtet **uns**, sämtliche Risiken transparent offenzulegen.",
+      "en": "The new directive obliges us to disclose all risks transparently.",
+      "pl": "Nowa dyrektywa zobowiązuje nas do przejrzystego ujawnienia wszelkich ryzyk.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Abschlussprüfer fordert den Nachweis an und prüft **ihn** im Rahmen der Sonderprüfung.",
+      "en": "The statutory auditor requests the evidence and examines it as part of the special audit.",
+      "pl": "Biegły rewident żąda dowodu i bada go w ramach audytu specjalnego.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "She sees me.",
+      "pl": "Ona mnie widzi.",
+      "de": "Sie sieht mich.",
+      "level": "A2"
+    },
+    {
+      "en": "I love you (informal).",
+      "pl": "Kocham cię.",
+      "de": "Ich liebe dich.",
+      "level": "A2"
+    },
+    {
+      "en": "He visits us on Sunday.",
+      "pl": "On odwiedza nas w niedzielę.",
+      "de": "Er besucht uns am Sonntag.",
+      "level": "A2"
+    },
+    {
+      "en": "We hear you (plural) clearly.",
+      "pl": "Słyszymy was wyraźnie.",
+      "de": "Wir hören euch deutlich.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal) know him?",
+      "pl": "Czy znasz go?",
+      "de": "Kennst du ihn?",
+      "level": "A2"
+    },
+    {
+      "en": "I am calling her tomorrow.",
+      "pl": "Zadzwonię do niej jutro.",
+      "de": "Ich rufe sie morgen an.",
+      "level": "A2"
+    },
+    {
+      "en": "Where is the bus? I do not see it.",
+      "pl": "Gdzie jest autobus? Nie widzę go.",
+      "de": "Wo ist der Bus? Ich sehe ihn nicht.",
+      "level": "A2"
+    },
+    {
+      "en": "Here is the water; we are drinking it now.",
+      "pl": "Oto woda; pijemy ją teraz.",
+      "de": "Hier ist das Wasser; wir trinken es jetzt.",
+      "level": "A2"
+    },
+    {
+      "en": "Mr. Klein, I understand you (formal) very well.",
+      "pl": "Panie Klein, rozumiem Pana bardzo dobrze.",
+      "de": "Herr Klein, ich verstehe Sie sehr gut.",
+      "level": "A2"
+    },
+    {
+      "en": "The guests are waiting, and we welcome them.",
+      "pl": "Goście czekają, a my ich witamy.",
+      "de": "Die Gäste warten, und wir begrüßen sie.",
+      "level": "A2"
+    },
+    {
+      "en": "Can you (informal) pick me up from the train station?",
+      "pl": "Czy możesz odebrać mnie z dworca?",
+      "de": "Kannst du mich vom Bahnhof abholen?",
+      "level": "B1"
+    },
+    {
+      "en": "My sister is at home, so I am visiting her today.",
+      "pl": "Moja siostra jest w domu, więc odwiedzam ją dzisiaj.",
+      "de": "Meine Schwester ist zu Hause, deshalb besuche ich sie heute.",
+      "level": "B1"
+    },
+    {
+      "en": "The manager is looking for you (informal) in the office.",
+      "pl": "Kierownik szuka cię w biurze.",
+      "de": "Der Manager sucht dich im Büro.",
+      "level": "B1"
+    },
+    {
+      "en": "We have bought a new table and are placing it in the kitchen.",
+      "pl": "Kupiliśmy nowy stół i stawiamy go w kuchni.",
+      "de": "Wir haben einen neuen Tisch gekauft und stellen ihn in die Küche.",
+      "level": "B1"
+    },
+    {
+      "en": "She asks us about the train connection.",
+      "pl": "Ona pyta nas o połączenie kolejowe.",
+      "de": "Sie fragt uns nach der Zugverbindung.",
+      "level": "B1"
+    },
+    {
+      "en": "The teacher praises you (plural) for the good presentation.",
+      "pl": "Nauczyciel chwali was za dobrą prezentację.",
+      "de": "Der Lehrer lobt euch für die gute Präsentation.",
+      "level": "B1"
+    },
+    {
+      "en": "I forgot my jacket and am looking for it everywhere.",
+      "pl": "Zapomniałem swojej kurtki i szukam jej wszędzie.",
+      "de": "Ich habe meine Jacke vergessen und suche sie überall.",
+      "level": "B1"
+    },
+    {
+      "en": "The colleagues are busy, so I am not disturbing them.",
+      "pl": "Koledzy są zajęci, więc im nie przeszkadzam.",
+      "de": "Die Kollegen sind beschäftigt, deshalb störe ich sie nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "Have you (formal) received the email? Yes, I read it immediately.",
+      "pl": "Czy otrzymała Pani e-maila? Tak, przeczytałam go od razu.",
+      "de": "Haben Sie die E-Mail erhalten? Ja, ich habe sie sofort gelesen.",
+      "level": "B1"
+    },
+    {
+      "en": "He wakes me up every morning at six o'clock.",
+      "pl": "On budzi mnie codziennie rano o szóstej.",
+      "de": "Er weckt mich jeden Morgen um sechs Uhr.",
+      "level": "B1"
+    },
+    {
+      "en": "The parcel arrived yesterday, and we opened it together.",
+      "pl": "Paczka przyszła wczoraj i otworzyliśmy ją razem.",
+      "de": "Das Paket ist gestern angekommen, und wir haben es zusammen geöffnet.",
+      "level": "B1"
+    },
+    {
+      "en": "Our neighbour accompanies us to the airport.",
+      "pl": "Nasz sąsiad odprowadza nas na lotnisko.",
+      "de": "Unser Nachbar begleitet uns zum Flughafen.",
+      "level": "B1"
+    },
+    {
+      "en": "Wait a moment, please, I will connect you (formal) with the department.",
+      "pl": "Proszę chwilę zaczekać, połączę Pana z działem.",
+      "de": "Warten Sie bitte einen Moment, ich verbinde Sie mit der Abteilung.",
+      "level": "B1"
+    },
+    {
+      "en": "I meet him every Tuesday after work.",
+      "pl": "Spotykam go w każdy wtorek po pracy.",
+      "de": "Ich treffe ihn jeden Dienstag nach der Arbeit.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) need the umbrella? You (informal) can take it.",
+      "pl": "Potrzebujesz parasola? Możesz go wziąć.",
+      "de": "Brauchst du den Regenschirm? Du kannst ihn nehmen.",
+      "level": "B1"
+    },
+    {
+      "en": "The children are tired, so the parents bring them to bed.",
+      "pl": "Dzieci są zmęczone, więc rodzice kładą je spać.",
+      "de": "Die Kinder sind müde, deshalb bringen die Eltern sie ins Bett.",
+      "level": "B1"
+    },
+    {
+      "en": "She surprises us with a homemade cake.",
+      "pl": "Ona zaskakuje nas domowym ciastem.",
+      "de": "Sie überrascht uns mit einem selbstgemachten Kuchen.",
+      "level": "B1"
+    },
+    {
+      "en": "I did not understand you (plural) because the room was too loud.",
+      "pl": "Nie zrozumiałem was, ponieważ w pokoju było za głośno.",
+      "de": "Ich habe euch nicht verstanden, weil der Raum zu laut war.",
+      "level": "B1"
+    },
+    {
+      "en": "The bike was broken, so my brother repaired it.",
+      "pl": "Rower był zepsuty, więc mój brat go naprawił.",
+      "de": "Das Fahrrad war kaputt, deshalb hat mein Bruder es repariert.",
+      "level": "B1"
+    },
+    {
+      "en": "If you (informal) need help, call me anytime.",
+      "pl": "Jeśli potrzebujesz pomocy, zadzwoń do mnie w każdej chwili.",
+      "de": "Wenn du Hilfe brauchst, ruf mich jederzeit an.",
+      "level": "B1"
+    },
+    {
+      "en": "The journalist met him after the press conference.",
+      "pl": "Dziennikarz spotkał go po konferencji prasowej.",
+      "de": "Der Journalist hat ihn nach der Pressekonferenz getroffen.",
+      "level": "B2"
+    },
+    {
+      "en": "The app is outdated, so I am updating it immediately.",
+      "pl": "Aplikacja jest przestarzała, więc aktualizuję ją natychmiast.",
+      "de": "Die App ist veraltet, deshalb aktualisiere ich sie sofort.",
+      "level": "B2"
+    },
+    {
+      "en": "The police stopped them at the border control.",
+      "pl": "Policja zatrzymała ich na kontroli granicznej.",
+      "de": "Die Polizei hat sie an der Grenzkontrolle angehalten.",
+      "level": "B2"
+    },
+    {
+      "en": "This decision affects us directly at work.",
+      "pl": "Ta decyzja dotyczy nas bezpośrednio w pracy.",
+      "de": "Diese Entscheidung betrifft uns direkt bei der Arbeit.",
+      "level": "B2"
+    },
+    {
+      "en": "The director invited you (plural) to the opening ceremony.",
+      "pl": "Dyrektor zaprosił was na uroczystość otwarcia.",
+      "de": "Der Direktor hat euch zur Eröffnungsfeier eingeladen.",
+      "level": "B2"
+    },
+    {
+      "en": "Although the article was long, I read it completely.",
+      "pl": "Chociaż artykuł był długi, przeczytałem go w całości.",
+      "de": "Obwohl der Artikel lang war, habe ich ihn vollständig gelesen.",
+      "level": "B2"
+    },
+    {
+      "en": "The team supported me during the difficult move.",
+      "pl": "Zespół wspierał mnie podczas trudnej przeprowadzki.",
+      "de": "Das Team hat mich während des schwierigen Umzugs unterstützt.",
+      "level": "B2"
+    },
+    {
+      "en": "They informed you (formal) in writing about the new schedule.",
+      "pl": "Poinformowano Panią pisemnie o nowym harmonogramie.",
+      "de": "Man hat Sie schriftlich über den neuen Zeitplan informiert.",
+      "level": "B2"
+    },
+    {
+      "en": "She lost her passport and looked for it in every bag.",
+      "pl": "Zgubiła swój paszport i szukała go w każdej torbie.",
+      "de": "Sie hat ihren Reisepass verloren und hat ihn in jeder Tasche gesucht.",
+      "level": "B2"
+    },
+    {
+      "en": "The doctor examined him thoroughly before the surgery.",
+      "pl": "Lekarz zbadał go dokładnie przed operacją.",
+      "de": "Der Arzt hat ihn vor der Operation gründlich untersucht.",
+      "level": "B2"
+    },
+    {
+      "en": "The storm surprised us on the way back from the mountains.",
+      "pl": "Burza zaskoczyła nas w drodze powrotnej z gór.",
+      "de": "Das Gewitter hat uns auf dem Rückweg aus den Bergen überrascht.",
+      "level": "B2"
+    },
+    {
+      "en": "We know this problem well and are solving it step by step.",
+      "pl": "Znamy ten problem dobrze i rozwiązujemy go krok po kroku.",
+      "de": "Wir kennen dieses Problem gut und lösen es Schritt für Schritt.",
+      "level": "B2"
+    },
+    {
+      "en": "If the train is delayed, I will pick you (informal) up by car.",
+      "pl": "Jeśli pociąg będzie miał opóźnienie, odbiorę cię samochodem.",
+      "de": "Wenn der Zug Verspätung hat, hole ich dich mit dem Auto ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum restored the painting and displayed it in the main hall.",
+      "pl": "Muzeum odrestaurowało obraz i wystawiło go w głównej sali.",
+      "de": "Das Museum hat das Gemälde restauriert und hat es in der Haupthalle ausgestellt.",
+      "level": "B2"
+    },
+    {
+      "en": "The neighbours warned us about the road construction.",
+      "pl": "Sąsiedzi ostrzegli nas przed robotami drogowymi.",
+      "de": "Die Nachbarn haben uns vor der Baustelle gewarnt.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee questioned her for over two hours.",
+      "pl": "Komisja przesłuchiwała ją przez ponad dwie godziny.",
+      "de": "Der Ausschuss hat sie über zwei Stunden lang befragt.",
+      "level": "B2"
+    },
+    {
+      "en": "The university accepted them for the winter semester.",
+      "pl": "Uniwersytet przyjął ich na semestr zimowy.",
+      "de": "Die Universität hat sie für das Wintersemester aufgenommen.",
+      "level": "B2"
+    },
+    {
+      "en": "Without you (informal), we would not have finished the project on time.",
+      "pl": "Bez ciebie nie ukończylibyśmy projektu na czas.",
+      "de": "Ohne dich hätten wir das Projekt nicht rechtzeitig abgeschlossen.",
+      "level": "B2"
+    },
+    {
+      "en": "The coach criticized you (plural) after the weak first half.",
+      "pl": "Trener skrytykował was po słabej pierwszej połowie.",
+      "de": "Der Trainer hat euch nach der schwachen ersten Halbzeit kritisiert.",
+      "level": "B2"
+    },
+    {
+      "en": "The city is planning a new park and will open it next spring.",
+      "pl": "Miasto planuje nowy park i otworzy go następnej wiosny.",
+      "de": "Die Stadt plant einen neuen Park und eröffnet ihn im nächsten Frühjahr.",
+      "level": "B2"
+    },
+    {
+      "en": "The teacher convinced me to take part in the competition.",
+      "pl": "Nauczyciel przekonał mnie do udziału w konkursie.",
+      "de": "Der Lehrer hat mich überzeugt, am Wettbewerb teilzunehmen.",
+      "level": "B2"
+    },
+    {
+      "en": "The noise in the street kept them awake all night.",
+      "pl": "Hałas na ulicy nie pozwalał im spać przez całą noc.",
+      "de": "Der Lärm auf der Straße hat sie die ganze Nacht wach gehalten.",
+      "level": "B2"
+    },
+    {
+      "en": "The system did not recognize you (formal) because the password was wrong.",
+      "pl": "System nie rozpoznał Pana, ponieważ hasło było błędne.",
+      "de": "Das System hat Sie nicht erkannt, weil das Passwort falsch war.",
+      "level": "B2"
+    },
+    {
+      "en": "I wrote down the address, but I cannot find it anymore.",
+      "pl": "Zapisałem adres, ale nie mogę go już znaleźć.",
+      "de": "Ich habe die Adresse aufgeschrieben, aber ich kann sie nicht mehr finden.",
+      "level": "B2"
+    },
+    {
+      "en": "Our friends invited us to a concert in Munich.",
+      "pl": "Nasi przyjaciele zaprosili nas na koncert w Monachium.",
+      "de": "Unsere Freunde haben uns zu einem Konzert in München eingeladen.",
+      "level": "B2"
+    },
+    {
+      "en": "The editor reviewed the text and shortened it slightly.",
+      "pl": "Redaktor przejrzał tekst i lekko go skrócił.",
+      "de": "Der Redakteur hat den Text geprüft und ihn leicht gekürzt.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting received the invoice and booked it immediately.",
+      "pl": "Księgowość otrzymała fakturę i zaksięgowała ją natychmiast.",
+      "de": "Die Buchhaltung hat die Rechnung erhalten und sie sofort gebucht.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank reviewed the loan application and rejected it.",
+      "pl": "Bank rozpatrzył wniosek kredytowy i go odrzucił.",
+      "de": "Die Bank hat den Kreditantrag geprüft und ihn abgelehnt.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO praised us for the accurate monthly close.",
+      "pl": "Dyrektor finansowy pochwalił nas za dokładne zamknięcie miesiąca.",
+      "de": "Der Finanzvorstand hat uns für den genauen Monatsabschluss gelobt.",
+      "level": "B2"
+    },
+    {
+      "en": "We prepare the budget in October and present it in November.",
+      "pl": "Przygotowujemy budżet w październiku i przedstawiamy go w listopadzie.",
+      "de": "Wir erstellen den Haushalt im Oktober und präsentieren ihn im November.",
+      "level": "B2"
+    },
+    {
+      "en": "The client signed the contract and returned it by courier.",
+      "pl": "Klient podpisał umowę i odesłał ją kurierem.",
+      "de": "Der Kunde hat den Vertrag unterschrieben und ihn per Kurier zurückgeschickt.",
+      "level": "B2"
+    },
+    {
+      "en": "The audit team contacted me regarding the open receivables.",
+      "pl": "Zespół audytowy skontaktował się ze mną w sprawie otwartych należności.",
+      "de": "Das Prüfungsteam hat mich wegen der offenen Forderungen kontaktiert.",
+      "level": "B2"
+    },
+    {
+      "en": "The board appointed him as head of controlling.",
+      "pl": "Zarząd powołał go na szefa controllingu.",
+      "de": "Der Vorstand hat ihn zum Leiter des Controllings ernannt.",
+      "level": "B2"
+    },
+    {
+      "en": "We checked the balance sheet and approved it without changes.",
+      "pl": "Sprawdziliśmy bilans i zatwierdziliśmy go bez zmian.",
+      "de": "Wir haben die Bilanz geprüft und sie ohne Änderungen genehmigt.",
+      "level": "B2"
+    },
+    {
+      "en": "The company invited you (formal) to the annual general meeting.",
+      "pl": "Spółka zaprosiła Państwa na walne zgromadzenie.",
+      "de": "Das Unternehmen hat Sie zur Hauptversammlung eingeladen.",
+      "level": "B2"
+    },
+    {
+      "en": "The tax advisor warned us about a possible late-payment penalty.",
+      "pl": "Doradca podatkowy ostrzegł nas przed możliwą karą za zwłokę.",
+      "de": "Der Steuerberater hat uns vor einem möglichen Säumniszuschlag gewarnt.",
+      "level": "B2"
+    },
+    {
+      "en": "After the merger, the group integrated them into the central finance department.",
+      "pl": "Po fuzji grupa włączyła ich do centralnego działu finansów.",
+      "de": "Nach der Fusion hat der Konzern sie in die zentrale Finanzabteilung integriert.",
+      "level": "B2"
+    },
+    {
+      "en": "We calculated the discount and deducted it directly from the price.",
+      "pl": "Obliczyliśmy rabat i odjęliśmy go bezpośrednio od ceny.",
+      "de": "Wir haben den Rabatt berechnet und ihn direkt vom Preis abgezogen.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier sent a reminder, so we paid it before the deadline.",
+      "pl": "Dostawca wysłał ponaglenie, więc zapłaciliśmy je przed terminem.",
+      "de": "Der Lieferant hat eine Mahnung geschickt, deshalb haben wir sie vor der Frist bezahlt.",
+      "level": "B2"
+    },
+    {
+      "en": "The management informed you (plural) about the new travel expense policy.",
+      "pl": "Kierownictwo poinformowało was o nowej polityce rozliczania podróży służbowych.",
+      "de": "Die Geschäftsleitung hat euch über die neue Reisekostenrichtlinie informiert.",
+      "level": "B2"
+    },
+    {
+      "en": "The constitutional court examined the regulation and declared it invalid.",
+      "pl": "Sąd konstytucyjny zbadał rozporządzenie i uznał je za nieważne.",
+      "de": "Das Verfassungsgericht hat die Verordnung geprüft und sie für ungültig erklärt.",
+      "level": "C1"
+    },
+    {
+      "en": "The parliamentary committee summoned him as an expert witness.",
+      "pl": "Komisja parlamentarna wezwała go w charakterze biegłego.",
+      "de": "Der Parlamentsausschuss hat ihn als Sachverständigen vorgeladen.",
+      "level": "C1"
+    },
+    {
+      "en": "Public criticism forced them to revise the draft law.",
+      "pl": "Krytyka publiczna zmusiła ich do zmiany projektu ustawy.",
+      "de": "Die öffentliche Kritik hat sie gezwungen, den Gesetzentwurf zu überarbeiten.",
+      "level": "C1"
+    },
+    {
+      "en": "The researchers collected the data and evaluated it with statistical models.",
+      "pl": "Badacze zebrali dane i ocenili je za pomocą modeli statystycznych.",
+      "de": "Die Forscher haben die Daten erhoben und sie mit statistischen Modellen ausgewertet.",
+      "level": "C1"
+    },
+    {
+      "en": "This clause protects you (formal) against unilateral contract changes.",
+      "pl": "Ta klauzula chroni Pana przed jednostronnymi zmianami umowy.",
+      "de": "Diese Klausel schützt Sie vor einseitigen Vertragsänderungen.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial board rejected the commentary because it considered it too biased.",
+      "pl": "Redakcja odrzuciła komentarz, ponieważ uznała go za zbyt stronniczy.",
+      "de": "Die Redaktion hat den Kommentar abgelehnt, weil sie ihn für zu einseitig hielt.",
+      "level": "C1"
+    },
+    {
+      "en": "The new environmental directive commits us to stricter emission limits.",
+      "pl": "Nowa dyrektywa środowiskowa zobowiązuje nas do surowszych limitów emisji.",
+      "de": "Die neue Umweltrichtlinie verpflichtet uns zu strengeren Emissionsgrenzwerten.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor questioned her repeatedly about the missing documents.",
+      "pl": "Prokurator przesłuchiwał ją wielokrotnie w sprawie brakujących dokumentów.",
+      "de": "Der Staatsanwalt hat sie wiederholt zu den fehlenden Unterlagen befragt.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry formulated a clear guideline and published it online.",
+      "pl": "Ministerstwo sformułowało jasną wytyczną i opublikowało ją w internecie.",
+      "de": "Das Ministerium hat eine klare Leitlinie formuliert und sie online veröffentlicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The court acquitted him due to a lack of reliable evidence.",
+      "pl": "Sąd uniewinnił go z powodu braku wiarygodnych dowodów.",
+      "de": "Das Gericht hat ihn mangels belastbarer Beweise freigesprochen.",
+      "level": "C1"
+    },
+    {
+      "en": "Without us, the regional alliance cannot reach a stable majority.",
+      "pl": "Bez nas sojusz regionalny nie może osiągnąć stabilnej większości.",
+      "de": "Ohne uns kann das regionale Bündnis keine stabile Mehrheit erreichen.",
+      "level": "C1"
+    },
+    {
+      "en": "The university honoured them for decades of pioneering research.",
+      "pl": "Uniwersytet uhonorował ich za dziesięciolecia pionierskich badań.",
+      "de": "Die Universität hat sie für jahrzehntelange Pionierforschung geehrt.",
+      "level": "C1"
+    },
+    {
+      "en": "The security authority monitored the network and isolated it immediately.",
+      "pl": "Urząd ds. bezpieczeństwa monitorował sieć i natychmiast ją odizolował.",
+      "de": "Die Sicherheitsbehörde hat das Netzwerk überwacht und es sofort isoliert.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor requested the confirmation and reviewed it on site.",
+      "pl": "Biegły rewident zażądał potwierdzenia i sprawdził je na miejscu.",
+      "de": "Der Abschlussprüfer hat die Bestätigung angefordert und sie vor Ort geprüft.",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory board appointed her as chief compliance officer.",
+      "pl": "Rada nadzorcza powołała ją na stanowisko dyrektora ds. zgodności.",
+      "de": "Der Aufsichtsrat hat sie zur Chief Compliance Officer ernannt.",
+      "level": "C1"
+    },
+    {
+      "en": "The group recognized a provision in the balance sheet and adjusted it at year-end.",
+      "pl": "Grupa ujęła rezerwę w bilansie i skorygowała ją na koniec roku.",
+      "de": "Der Konzern hat eine Rückstellung in der Bilanz erfasst und sie zum Jahresende angepasst.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator fined them for breaching capital adequacy rules.",
+      "pl": "Organ nadzoru nałożył na nich karę za naruszenie wymogów kapitałowych.",
+      "de": "Die Aufsichtsbehörde hat sie wegen Verstoßes gegen Kapitalvorschriften mit einem Bußgeld belegt.",
+      "level": "C1"
+    },
+    {
+      "en": "The CFO briefed us on the refinancing terms before the investor call.",
+      "pl": "Dyrektor finansowy poinformował nas o warunkach refinansowania przed rozmową z inwestorami.",
+      "de": "Der Finanzvorstand hat uns vor der Investorenkonferenz über die Refinanzierungsbedingungen informiert.",
+      "level": "C1"
+    },
+    {
+      "en": "We calculated the deferred tax liability and disclosed it in the notes.",
+      "pl": "Obliczyliśmy rezerwę z tytułu odroczonego podatku i ujawniliśmy ją w informacji dodatkowej.",
+      "de": "Wir haben die passive latente Steuer berechnet und sie im Anhang offengelegt.",
+      "level": "C1"
+    },
+    {
+      "en": "The parent company supports you (plural) with an intercompany credit line.",
+      "pl": "Spółka matka wspiera was wewnątrzgrupową linią kredytową.",
+      "de": "Die Muttergesellschaft unterstützt euch mit einer konzerninternen Kreditlinie.",
+      "level": "C1"
+    },
+    {
+      "en": "The Supreme Court overturned the ruling and referred it back to the lower court.",
+      "pl": "Sąd Najwyższy uchylił wyrok i przekazał go z powrotem do sądu niższej instancji.",
+      "de": "Der Oberste Gerichtshof hat das Urteil aufgehoben und es an die Vorinstanz zurückverwiesen.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher refuted the thesis because he considered it internally contradictory.",
+      "pl": "Filozof obalił tezę, ponieważ uznał ją za wewnętrznie sprzeczną.",
+      "de": "Der Philosoph hat die These widerlegt, weil er sie für in sich widersprüchlich hielt.",
+      "level": "C2"
+    },
+    {
+      "en": "The diplomatic protocol obliges us to maintain strict confidentiality.",
+      "pl": "Protokół dyplomatyczny zobowiązuje nas do zachowania ścisłej poufności.",
+      "de": "Das diplomatische Protokoll verpflichtet uns zu strikter Vertraulichkeit.",
+      "level": "C2"
+    },
+    {
+      "en": "The historian discovered an unknown manuscript and dated it to the thirteenth century.",
+      "pl": "Historyk odkrył nieznany rękopis i datował go na XIII wiek.",
+      "de": "Der Historiker hat eine unbekannte Handschrift entdeckt und sie auf das dreizehnte Jahrhundert datiert.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary inquiry confronted her with glaring contradictions in her testimony.",
+      "pl": "Komisja śledcza skonfrontowała ją z rażącymi sprzecznościami w jej zeznaniach.",
+      "de": "Der Untersuchungsausschuss hat sie mit eklatanten Widersprüchen in ihrer Aussage konfrontiert.",
+      "level": "C2"
+    },
+    {
+      "en": "Without you (formal), the arbitration panel cannot reach a binding settlement.",
+      "pl": "Bez Pana zespół arbitrażowy nie może osiągnąć wiążącej ugody.",
+      "de": "Ohne Sie kann das Schiedsgericht keinen verbindlichen Vergleich erzielen.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee evaluated the risk report and classified it as incomplete.",
+      "pl": "Komitet audytu ocenił raport ryzyka i sklasyfikował go jako niekompletny.",
+      "de": "Der Prüfungsausschuss hat den Risikobericht bewertet und ihn als unvollständig eingestuft.",
+      "level": "C2"
+    },
+    {
+      "en": "The statutory filing requires you (formal) to substantiate every material valuation assumption.",
+      "pl": "Obowiązkowe sprawozdanie zobowiązuje Państwa do uzasadnienia każdego istotnego założenia wyceny.",
+      "de": "Die Pflichtveröffentlichung verpflichtet Sie, jede wesentliche Bewertungsannahme zu belegen.",
+      "level": "C2"
+    },
+    {
+      "en": "The group restructured the syndicated facility and extended it by five years.",
+      "pl": "Grupa zrestrukturyzowała kredyt konsorcjalny i przedłużyła go o pięć lat.",
+      "de": "Der Konzern hat den Konsortialkredit umstrukturiert und ihn um fünf Jahre verlängert.",
+      "level": "C2"
+    },
+    {
+      "en": "The external auditor identified a material misstatement and documented it in the management letter.",
+      "pl": "Biegły rewident zidentyfikował istotne zniekształcenie i udokumentował je w liście do zarządu.",
+      "de": "Der Abschlussprüfer hat eine wesentliche Falschaussage festgestellt und sie im Management-Letter dokumentiert.",
+      "level": "C2"
+    }
+  ]
+}
