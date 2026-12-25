@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "020",
+    "code": "020",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2) ",
+    "title": {
+      "en": "Possessive Determiners in the Nominative",
+      "pl": "Zaimki dzierżawcze w mianowniku"
+    },
+    "subtitle": "Possessivartikel im Nominativ"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, possessive determiners such as <strong>mein</strong> (my), <strong>dein</strong> (your), and <strong>unser</strong> (our) replace articles like <em>der</em> or <em>ein</em> in front of a noun. Whenever that noun acts as the <strong>subject</strong> of a sentence—or stands after <em>sein</em>, <em>werden</em>, or <em>bleiben</em>—it takes the <strong>nominative case</strong>. While English <em>my</em> never changes whether you own one book or five tables, German requires every possessive determiner to show two facts simultaneously: <strong>who the owner is</strong> and <strong>the gender and number of the owned noun</strong>.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Build a nominative possessive in two steps. First, pick the <strong>stem</strong> from the owner (<em>mein, dein, sein, ihr, unser, euer, ihr/Ihr</em>). Second, add the <strong>nominative ending</strong> from the owned noun: <strong>no ending</strong> for masculine and neuter singular (<em>mein Tisch, mein Buch</em>), and <strong>-e</strong> for feminine singular and all plurals (<em>meine Tasche, meine Bücher</em>).</div>",
+        "<h3>1. Step one: choosing the stem from the owner</h3><p>English and Polish learners often mix up the gender of the <em>owner</em> with the gender of the <em>noun</em>. In step one, look exclusively at who owns the item. A male owner (<em>er</em>) or a neuter owner (<em>es</em>) always uses the stem <strong>sein</strong>. A female owner (<em>sie</em>, singular) or a group of owners (<em>sie</em>, plural) always uses <strong>ihr</strong>, while formal <em>Sie</em> takes capitalised <strong>Ihr</strong>.</p><ul><li><em><strong>Sein</strong> Termin beginnt um neun Uhr.</em> (male owner → <em>sein</em>; masculine noun <em>der Termin</em> → no ending)</li><li><em><strong>Ihr</strong> Auto steht vor dem Eingang.</em> (female or plural owner → <em>ihr</em>; neuter noun <em>das Auto</em> → no ending)</li><li><em><strong>Ihre</strong> Unterschrift fehlt auf dem Antrag.</em> (female owner or formal <em>Sie</em> → <em>ihr/Ihr</em>; feminine noun → <em>-e</em>)</li></ul><p>Notice a key contrast with Polish: German has no universal reflexive possessive like <em>swój</em>. Even when the owner is the sentence subject, you must match the exact person—<em>ich</em> takes <em>mein</em>, <em>wir</em> takes <em>unser</em>, and <em>ihr</em> (you all) takes <em>euer</em>.</p>",
+        "<table><thead><tr><th>Owner</th><th>Stem</th><th>Masc. / Neut. Sg.</th><th>Fem. Sg. / Plural</th><th>Nominative Example</th></tr></thead><tbody><tr><td>ich (I)</td><td class='de'>mein-</td><td class='de'>mein</td><td class='de'>meine</td><td class='de'><strong>Mein</strong> Kollege kommt.</td></tr><tr><td>du (you sg.)</td><td class='de'>dein-</td><td class='de'>dein</td><td class='de'>deine</td><td class='de'><strong>Deine</strong> Karte liegt hier.</td></tr><tr><td>er / es (he / it)</td><td class='de'>sein-</td><td class='de'>sein</td><td class='de'>seine</td><td class='de'><strong>Sein</strong> Büro ist hell.</td></tr><tr><td>sie (she)</td><td class='de'>ihr-</td><td class='de'>ihr</td><td class='de'>ihre</td><td class='de'><strong>Ihr</strong> Bericht ist fertig.</td></tr><tr><td>wir (we)</td><td class='de'>unser-</td><td class='de'>unser</td><td class='de'>unsere</td><td class='de'><strong>Unser</strong> Plan funktioniert.</td></tr><tr><td>ihr (you pl.)</td><td class='de'>euer-</td><td class='de'>euer</td><td class='de'>eure</td><td class='de'><strong>Eure</strong> Ideen sind stark.</td></tr><tr><td>sie / Sie</td><td class='de'>ihr- / Ihr-</td><td class='de'>ihr / Ihr</td><td class='de'>ihre / Ihre</td><td class='de'><strong>Ihr</strong> Antrag läuft.</td></tr></tbody></table>",
+        "<h3>2. Step two: choosing the nominative ending</h3><p>Once the stem is locked in, forget the owner and look strictly at the grammatical gender and number of the noun immediately following. In the nominative, German groups all nouns into two simple shapes. <strong>Masculine singular</strong> (<em>der</em>) and <strong>neuter singular</strong> (<em>das</em>) take <strong>zero ending</strong>—matching <em>ein</em>. <strong>Feminine singular</strong> (<em>die</em>) and <strong>all plurals</strong> take <strong>-e</strong>—matching <em>eine</em> or <em>keine</em>.</p><p>Watch out for <strong>euer</strong> when adding <em>-e</em>: the internal <em>-e-</em> drops out for smoother pronunciation, turning <em>euer</em> into <strong>eure</strong> (never <em>euere</em>). By contrast, <em>unser</em> keeps its full form <strong>unsere</strong> in standard written German.</p>",
+        "<table><thead><tr><th>Owned Noun</th><th>Article Pattern</th><th>Ending</th><th>With <em>mein</em></th><th>With <em>euer</em></th></tr></thead><tbody><tr><td>Masculine sg. (<em>der Vertrag</em>)</td><td class='de'>ein Vertrag</td><td class='de'><strong>—</strong> (none)</td><td class='de'>mein Vertrag</td><td class='de'>euer Vertrag</td></tr><tr><td>Neuter sg. (<em>das Konto</em>)</td><td class='de'>ein Konto</td><td class='de'><strong>—</strong> (none)</td><td class='de'>mein Konto</td><td class='de'>euer Konto</td></tr><tr><td>Feminine sg. (<em>die Bilanz</em>)</td><td class='de'>eine Bilanz</td><td class='de'><strong>-e</strong></td><td class='de'>meine Bilanz</td><td class='de'><strong>eure</strong> Bilanz</td></tr><tr><td>Plural (<em>die Belege</em>)</td><td class='de'>keine Belege</td><td class='de'><strong>-e</strong></td><td class='de'>meine Belege</td><td class='de'><strong>eure</strong> Belege</td></tr></tbody></table>",
+        "<h3>3. Where nominative possessives appear</h3><p>The nominative case is not restricted to position one. Whenever a time word or adverb starts the sentence, the subject moves right after the conjugated verb—yet stays in the nominative. Likewise, the linking verbs <strong>sein</strong> (to be), <strong>werden</strong> (to become), and <strong>bleiben</strong> (to remain) keep the nominative on both sides because they identify or describe the subject.</p><ul><li><em>Heute erscheint <strong>unser</strong> neuer Quartalsbericht.</em> (subject after the verb stays nominative: <em>unser</em>)</li><li><em>Das ist <strong>mein</strong> direkter Vorgesetzter.</em> (predicate noun after <em>sein</em> stays nominative: <em>mein</em>)</li><li><em>Diese Regel bleibt <strong>unsere</strong> wichtigste Leitlinie.</em> (predicate noun after <em>bleiben</em> stays nominative: <em>unsere</em>)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: confusing owner vs. noun, keeping euere, or dropping -e on plurals</strong><p>✗ <strong>Seine</strong> Schwester hat Recht. (about Anna) / <strong>Euere</strong> Prüfung beginnt. / <strong>Unser</strong> Kunden warten.</p><p>✓ <strong>Ihre</strong> Schwester hat Recht. / <strong>Eure</strong> Prüfung beginnt. / <strong>Unsere</strong> Kunden warten.</p><p>Check both halves separately: Anna owns the sister (<em>ihr-</em>) and <em>Schwester</em> is feminine (<em>-e</em>); <em>euer</em> drops its inner <em>-e-</em>; and every plural needs <em>-e</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the Two-Question Check</strong><p>Before speaking, run two quick checks in order. First: <em>Who owns it?</em> That gives the stem (<em>mein, dein, sein, ihr, unser, euer, Ihr</em>). Second: <em>Is the noun a der/das word or a die/plural word?</em> That gives zero ending or <em>-e</em>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Step 1: Owner = Stem</strong><p><em>ich → mein, er/es → sein, sie → ihr, wir → unser</em></p></div><div class='tile'><strong>Step 2: Masc. / Neut.</strong><p>Zero ending: <em>mein Plan, dein Büro, unser Haus</em></p></div><div class='tile'><strong>Step 2: Fem. / Plural</strong><p>Add <em>-e</em>: <em>meine Akte, deine Daten, unsere Ziele</em></p></div><div class='tile'><strong>Special stem: euer</strong><p>Drops inner <em>-e-</em> before <em>-e</em>: <em>euer</em> → <em>eure</em></p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim zaimki dzierżawcze takie jak <strong>mein</strong> (mój), <strong>dein</strong> (twój) i <strong>unser</strong> (nasz) zastępują rodzajniki <em>der</em> lub <em>ein</em> przed rzeczownikiem. Gdy ten rzeczownik pełni funkcję <strong>podmiotu</strong> zdania—albo stoi po czasownikach <em>sein</em>, <em>werden</em> czy <em>bleiben</em>—przyjmuje <strong>mianownik</strong> (<em>Nominativ</em>). Podczas gdy angielskie <em>my</em> nie zmienia formy niezależnie od liczby i rodzaju, niemiecki wymaga, aby zaimek dzierżawczy jednocześnie przekazywał dwie informacje: <strong>kto jest właścicielem</strong> oraz <strong>jaki rodzaj i liczbę ma posiadany rzeczownik</strong>.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Zaimek dzierżawczy w mianowniku budujesz w dwóch krokach. Najpierw wybierasz <strong>temat</strong> od właściciela (<em>mein, dein, sein, ihr, unser, euer, ihr/Ihr</em>). Następnie dodajesz <strong>końcówkę mianownika</strong> zależną od posiadanego rzeczownika: <strong>brak końcówki</strong> dla rodzaju męskiego i nijakiego w l. poj. (<em>mein Tisch, mein Buch</em>) oraz <strong>-e</strong> dla rodzaju żeńskiego w l. poj. i całej liczby mnogiej (<em>meine Tasche, meine Bücher</em>).</div>",
+        "<h3>1. Krok pierwszy: wybór tematu od właściciela</h3><p>Uczący się często mylą rodzaj gramatyczny <em>właściciela</em> z rodzajem <em>posiadanej rzeczy</em>. W pierwszym kroku patrzysz wyłącznie na to, do kogo coś należy. Właściciel rodzaju męskiego (<em>er</em>) lub nijakiego (<em>es</em>) ma zawsze temat <strong>sein</strong>. Właścicielka (<em>sie</em>, l. poj.) oraz grupa właścicieli (<em>sie</em>, l. mn.) mają temat <strong>ihr</strong>, a grzecznościowe <em>Sie</em> zapisuje się wielką literą: <strong>Ihr</strong>.</p><ul><li><em><strong>Sein</strong> Termin beginnt um neun Uhr.</em> (właściciel mężczyzna → <em>sein</em>; rzeczownik męski <em>der Termin</em> → brak końcówki)</li><li><em><strong>Ihr</strong> Auto steht vor dem Eingang.</em> (właścicielka lub oni → <em>ihr</em>; rzeczownik nijaki <em>das Auto</em> → brak końcówki)</li><li><em><strong>Ihre</strong> Unterschrift fehlt auf dem Antrag.</em> (właścicielka lub forma <em>Sie</em> → <em>ihr/Ihr</em>; rzeczownik żeński → <em>-e</em>)</li></ul><p>Zwróć uwagę na ważną różnicę wobec języka polskiego: niemiecki nie ma uniwersalnego zaimka <em>swój</em>. Nawet gdy właściciel jest podmiotem zdania, musisz dopasować zaimek do osoby—<em>ich</em> wymaga <em>mein</em>, <em>wir</em> wymaga <em>unser</em>, a <em>ihr</em> (wy) wymaga <em>euer</em>.</p>",
+        "<table><thead><tr><th>Właściciel</th><th>Temat</th><th>Męski / Nijaki l. poj.</th><th>Żeński l. poj. / L. mn.</th><th>Przykład w mianowniku</th></tr></thead><tbody><tr><td>ich (ja)</td><td class='de'>mein-</td><td class='de'>mein</td><td class='de'>meine</td><td class='de'><strong>Mein</strong> Kollege kommt.</td></tr><tr><td>du (ty)</td><td class='de'>dein-</td><td class='de'>dein</td><td class='de'>deine</td><td class='de'><strong>Deine</strong> Karte liegt hier.</td></tr><tr><td>er / es (on / ono)</td><td class='de'>sein-</td><td class='de'>sein</td><td class='de'>seine</td><td class='de'><strong>Sein</strong> Büro ist hell.</td></tr><tr><td>sie (ona)</td><td class='de'>ihr-</td><td class='de'>ihr</td><td class='de'>ihre</td><td class='de'><strong>Ihr</strong> Bericht ist fertig.</td></tr><tr><td>wir (my)</td><td class='de'>unser-</td><td class='de'>unser</td><td class='de'>unsere</td><td class='de'><strong>Unser</strong> Plan funktioniert.</td></tr><tr><td>ihr (wy)</td><td class='de'>euer-</td><td class='de'>euer</td><td class='de'>eure</td><td class='de'><strong>Eure</strong> Ideen sind stark.</td></tr><tr><td>sie / Sie</td><td class='de'>ihr- / Ihr-</td><td class='de'>ihr / Ihr</td><td class='de'>ihre / Ihre</td><td class='de'><strong>Ihr</strong> Antrag läuft.</td></tr></tbody></table>",
+        "<h3>2. Krok drugi: wybór końcówki w mianowniku</h3><p>Gdy masz już właściwy temat, zapomnij na chwilę o właścicielu i spójrz wyłącznie na rodzaj gramatyczny oraz liczbę rzeczownika po zaimku. W mianowniku niemiecki dzieli wszystkie rzeczowniki na dwa proste wzory. <strong>Rodzaj męski</strong> (<em>der</em>) i <strong>nijaki</strong> (<em>das</em>) w l. poj. mają <strong>końcówkę zerową</strong>—dokładnie jak <em>ein</em>. <strong>Rodzaj żeński</strong> (<em>die</em>) w l. poj. oraz <strong>cała liczba mnoga</strong> przyjmują końcówkę <strong>-e</strong>—jak <em>eine</em> lub <em>keine</em>.</p><p>Uważaj na <strong>euer</strong> przy dodawaniu <em>-e</em>: środkowe <em>-e-</em> wypada dla łatwiejszej wymowy, dlatego <em>euer</em> zmienia się w <strong>eure</strong> (nigdy <em>euere</em>). Natomiast <em>unser</em> zachowuje w języku pisanym pełną formę <strong>unsere</strong>.</p>",
+        "<table><thead><tr><th>Posiadany rzeczownik</th><th>Wzór rodzajnika</th><th>Końcówka</th><th>Z <em>mein</em></th><th>Z <em>euer</em></th></tr></thead><tbody><tr><td>Męski l. poj. (<em>der Vertrag</em>)</td><td class='de'>ein Vertrag</td><td class='de'><strong>—</strong> (brak)</td><td class='de'>mein Vertrag</td><td class='de'>euer Vertrag</td></tr><tr><td>Nijaki l. poj. (<em>das Konto</em>)</td><td class='de'>ein Konto</td><td class='de'><strong>—</strong> (brak)</td><td class='de'>mein Konto</td><td class='de'>euer Konto</td></tr><tr><td>Żeński l. poj. (<em>die Bilanz</em>)</td><td class='de'>eine Bilanz</td><td class='de'><strong>-e</strong></td><td class='de'>meine Bilanz</td><td class='de'><strong>eure</strong> Bilanz</td></tr><tr><td>Liczba mnoga (<em>die Belege</em>)</td><td class='de'>keine Belege</td><td class='de'><strong>-e</strong></td><td class='de'>meine Belege</td><td class='de'><strong>eure</strong> Belege</td></tr></tbody></table>",
+        "<h3>3. Gdzie w zdaniu pojawia się mianownik zaimków dzierżawczych</h3><p>Mianownik nie ogranicza się wyłącznie do pierwszej pozycji przed czasownikiem. Gdy zdanie otwiera określenie czasu lub przysłówek, podmiot przesuwa się tuż za czasownik odmieniony—lecz nadal stoi w mianowniku. Również czasowniki łącznikowe <strong>sein</strong> (być), <strong>werden</strong> (stawać się) i <strong>bleiben</strong> (pozostawać) utrzymują mianownik po obu stronach, ponieważ opisują ten sam podmiot.</p><ul><li><em>Heute erscheint <strong>unser</strong> neuer Quartalsbericht.</em> (podmiot po czasowniku pozostaje w mianowniku: <em>unser</em>)</li><li><em>Das ist <strong>mein</strong> direkter Vorgesetzter.</em> (orzecznik po <em>sein</em> pozostaje w mianowniku: <em>mein</em>)</li><li><em>Diese Regel bleibt <strong>unsere</strong> wichtigste Leitlinie.</em> (orzecznik po <em>bleiben</em> pozostaje w mianowniku: <em>unsere</em>)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: pomylenie właściciela z rzeczownikiem, forma euere lub brak -e w liczbie mnogiej</strong><p>✗ <strong>Seine</strong> Schwester hat Recht. (o Annie) / <strong>Euere</strong> Prüfung beginnt. / <strong>Unser</strong> Kunden warten.</p><p>✓ <strong>Ihre</strong> Schwester hat Recht. / <strong>Eure</strong> Prüfung beginnt. / <strong>Unsere</strong> Kunden warten.</p><p>Sprawdzaj oba elementy osobno: właścicielką jest Anna (<em>ihr-</em>), a <em>Schwester</em> jest rodzaju żeńskiego (<em>-e</em>); <em>euer</em> traci środkowe <em>-e-</em>; a każda liczba mnoga wymaga <em>-e</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test dwóch pytań</strong><p>Zanim wypowiesz zaimek dzierżawczy, zadaj po kolei dwa pytania. Po pierwsze: <em>Kto jest właścicielem?</em> To ustala temat (<em>mein, dein, sein, ihr, unser, euer, Ihr</em>). Po drugie: <em>Czy rzeczownik ma rodzajnik der/das, czy die/liczbę mnogą?</em> To ustala brak końcówki albo <em>-e</em>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Krok 1: Właściciel = Temat</strong><p><em>ich → mein, er/es → sein, sie → ihr, wir → unser</em></p></div><div class='tile'><strong>Krok 2: Męski / Nijaki</strong><p>Brak końcówki: <em>mein Plan, dein Büro, unser Haus</em></p></div><div class='tile'><strong>Krok 2: Żeński / L. mn.</strong><p>Dodaj <em>-e</em>: <em>meine Akte, deine Daten, unsere Ziele</em></p></div><div class='tile'><strong>Wyjątkowy temat: euer</strong><p>Traci środkowe <em>-e-</em> przed <em>-e</em>: <em>euer</em> → <em>eure</em></p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "**Mein** Zimmer ist sehr groß.",
+      "en": "My room is very big.",
+      "pl": "Mój pokój jest bardzo duży.",
+      "level": "A1"
+    },
+    {
+      "de": "**Deine** Tasche steht dort.",
+      "en": "Your (informal) bag is standing over there.",
+      "pl": "Twoja torba stoi tam.",
+      "level": "A1"
+    },
+    {
+      "de": "Das ist **unser** Haus.",
+      "en": "This is our house.",
+      "pl": "To jest nasz dom.",
+      "level": "A1"
+    },
+    {
+      "de": "**Sein** Bruder arbeitet in einer Bäckerei.",
+      "en": "His brother works in a bakery.",
+      "pl": "Jego brat pracuje w piekarni.",
+      "level": "A2"
+    },
+    {
+      "de": "**Ihre** Kinder gehen schon in die Schule.",
+      "en": "Her children already go to school.",
+      "pl": "Jej dzieci chodzą już do szkoły.",
+      "level": "A2"
+    },
+    {
+      "de": "**Eure** Wohnung liegt direkt am Park.",
+      "en": "Your (plural) apartment is right next to the park.",
+      "pl": "Wasze mieszkanie leży tuż przy parku.",
+      "level": "A2"
+    },
+    {
+      "de": "**Unser** Zug fährt heute von Gleis vier ab.",
+      "en": "Our train departs from platform four today.",
+      "pl": "Nasz pociąg odjeżdża dziś z peronu czwartego.",
+      "level": "B1"
+    },
+    {
+      "de": "**Ihr** Reisepass liegt noch auf dem Schreibtisch.",
+      "en": "Your (formal) passport is still on the desk.",
+      "pl": "Pana paszport leży jeszcze na biurku.",
+      "level": "B1"
+    },
+    {
+      "de": "**Seine** Ärztin empfiehlt eine Woche Ruhe.",
+      "en": "His doctor (female) recommends a week of rest.",
+      "pl": "Jego lekarka zaleca tydzień odpoczynku.",
+      "level": "B1"
+    },
+    {
+      "de": "**Meine** Kollegen bereiten gerade das Protokoll vor.",
+      "en": "My colleagues are currently preparing the minutes.",
+      "pl": "Moi koledzy przygotowują właśnie protokół.",
+      "level": "B1"
+    },
+    {
+      "de": "**Unsere** Abteilung prüft die neuen Sicherheitsvorgaben.",
+      "en": "Our department checks the new safety guidelines.",
+      "pl": "Nasz dział sprawdza nowe wytyczne bezpieczeństwa.",
+      "level": "B2"
+    },
+    {
+      "de": "**Ihr** Vorschlag überzeugt den gesamten Stadtrat.",
+      "en": "Their proposal convinces the entire city council.",
+      "pl": "Ich propozycja przekonuje całą radę miasta.",
+      "level": "B2"
+    },
+    {
+      "de": "**Sein** Jahresabschluss weist einen stabilen Überschuss aus.",
+      "en": "His annual financial statements show a stable surplus.",
+      "pl": "Jego roczne sprawozdanie finansowe wykazuje stabilną nadwyżkę.",
+      "level": "B2"
+    },
+    {
+      "de": "**Euer** Projektteam erreicht alle wichtigen Meilensteine.",
+      "en": "Your (plural) project team reaches all important milestones.",
+      "pl": "Wasz zespół projektowy osiąga wszystkie ważne kamienie milowe.",
+      "level": "B2"
+    },
+    {
+      "de": "**Unsere** Geschäftsführung veröffentlicht heute den Nachhaltigkeitsbericht.",
+      "en": "Our executive board is publishing the sustainability report today.",
+      "pl": "Nasz zarząd publikuje dziś raport zrównoważonego rozwoju.",
+      "level": "C1"
+    },
+    {
+      "de": "**Ihre** Stellungnahme prägt die laufende Verfassungsdebatte.",
+      "en": "Her statement shapes the ongoing constitutional debate.",
+      "pl": "Jej stanowisko kształtuje bieżącą debatę konstytucyjną.",
+      "level": "C1"
+    },
+    {
+      "de": "**Sein** Gutachten bildet die Grundlage für die behördliche Genehmigung.",
+      "en": "His expert opinion forms the basis for the official approval.",
+      "pl": "Jego ekspertyza stanowi podstawę dla zgody urzędowej.",
+      "level": "C1"
+    },
+    {
+      "de": "**Ihr** Prüfungsbericht bestätigt die Ordnungsmäßigkeit der Rechnungslegung.",
+      "en": "Their audit report confirms the regularity of the financial reporting.",
+      "pl": "Ich raport z badania potwierdza prawidłowość rachunkowości.",
+      "level": "C2"
+    },
+    {
+      "de": "**Unsere** geldpolitische Analyse berücksichtigt auch strukturelle Lieferengpässe.",
+      "en": "Our monetary policy analysis also takes structural supply bottlenecks into account.",
+      "pl": "Nasza analiza polityki pieniężnej uwzględnia również strukturalne zatory w dostawach.",
+      "level": "C2"
+    },
+    {
+      "de": "**Meine** juristische Einschätzung bleibt angesichts der Beweislage unverändert.",
+      "en": "My legal assessment remains unchanged in light of the evidence.",
+      "pl": "Moja ocena prawna pozostaje niezmieniona w świetle materiału dowodowego.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "My coffee is still hot.",
+      "pl": "Moja kawa jest jeszcze gorąca.",
+      "de": "Mein Kaffee ist noch heiß.",
+      "level": "A2"
+    },
+    {
+      "en": "Your (informal) key is on the table.",
+      "pl": "Twój klucz leży na stole.",
+      "de": "Dein Schlüssel liegt auf dem Tisch.",
+      "level": "A2"
+    },
+    {
+      "en": "His sister lives in Munich.",
+      "pl": "Jego siostra mieszka w Monachium.",
+      "de": "Seine Schwester wohnt in München.",
+      "level": "A2"
+    },
+    {
+      "en": "Her bicycle is quite new.",
+      "pl": "Jej rower jest całkiem nowy.",
+      "de": "Ihr Fahrrad ist ziemlich neu.",
+      "level": "A2"
+    },
+    {
+      "en": "Our garden is behind the house.",
+      "pl": "Nasz ogród jest za domem.",
+      "de": "Unser Garten ist hinter dem Haus.",
+      "level": "A2"
+    },
+    {
+      "en": "Your (plural) teacher (male) is very friendly.",
+      "pl": "Wasz nauczyciel jest bardzo uprzejmy.",
+      "de": "Euer Lehrer ist sehr freundlich.",
+      "level": "A2"
+    },
+    {
+      "en": "Their parents are coming on Sunday.",
+      "pl": "Ich rodzice przyjeżdżają w niedzielę.",
+      "de": "Ihre Eltern kommen am Sonntag.",
+      "level": "A2"
+    },
+    {
+      "en": "That is my coat.",
+      "pl": "To jest mój płaszcz.",
+      "de": "Das ist mein Mantel.",
+      "level": "A2"
+    },
+    {
+      "en": "Your (formal) train arrives at eight o'clock.",
+      "pl": "Pana pociąg przyjeżdża o godzinie ósmej.",
+      "de": "Ihr Zug kommt um acht Uhr an.",
+      "level": "A2"
+    },
+    {
+      "en": "Our kitchen is bright and modern.",
+      "pl": "Nasza kuchnia jest jasna i nowoczesna.",
+      "de": "Unsere Küche ist hell und modern.",
+      "level": "A2"
+    },
+    {
+      "en": "My appointment starts at ten o'clock.",
+      "pl": "Mój termin zaczyna się o dziesiątej.",
+      "de": "Mein Termin beginnt um zehn Uhr.",
+      "level": "B1"
+    },
+    {
+      "en": "Your (informal) application is already complete.",
+      "pl": "Twoje podanie jest już kompletne.",
+      "de": "Deine Bewerbung ist schon vollständig.",
+      "level": "B1"
+    },
+    {
+      "en": "His presentation lasts twenty minutes.",
+      "pl": "Jego prezentacja trwa dwadzieścia minut.",
+      "de": "Seine Präsentation dauert zwanzig Minuten.",
+      "level": "B1"
+    },
+    {
+      "en": "Her colleague (male) is travelling to Vienna tomorrow.",
+      "pl": "Jej kolega jedzie jutro do Wiednia.",
+      "de": "Ihr Kollege fährt morgen nach Wien.",
+      "level": "B1"
+    },
+    {
+      "en": "Our flight has a slight delay.",
+      "pl": "Nasz lot ma niewielkie opóźnienie.",
+      "de": "Unser Flug hat eine leichte Verspätung.",
+      "level": "B1"
+    },
+    {
+      "en": "Your (plural) decision is completely right.",
+      "pl": "Wasza decyzja jest całkowicie słuszna.",
+      "de": "Eure Entscheidung ist völlig richtig.",
+      "level": "B1"
+    },
+    {
+      "en": "Their contract expires next month.",
+      "pl": "Ich umowa wygasa w przyszłym miesiącu.",
+      "de": "Ihr Vertrag läuft nächsten Monat ab.",
+      "level": "B1"
+    },
+    {
+      "en": "Your (formal) invoice is already paid.",
+      "pl": "Pani faktura jest już opłacona.",
+      "de": "Ihre Rechnung ist schon bezahlt.",
+      "level": "B1"
+    },
+    {
+      "en": "Today my neighbour is picking up the parcel.",
+      "pl": "Dziś mój sąsiad odbiera paczkę.",
+      "de": "Heute holt mein Nachbar das Paket ab.",
+      "level": "B1"
+    },
+    {
+      "en": "That remains our most important goal.",
+      "pl": "To pozostaje naszym najważniejszym celem.",
+      "de": "Das bleibt unser wichtigstes Ziel.",
+      "level": "B1"
+    },
+    {
+      "en": "My laptop does not work properly anymore.",
+      "pl": "Mój laptop nie działa już prawidłowo.",
+      "de": "Mein Laptop funktioniert nicht mehr richtig.",
+      "level": "B1"
+    },
+    {
+      "en": "Your (informal) friends are waiting outside the cinema.",
+      "pl": "Twoi przyjaciele czekają przed kinem.",
+      "de": "Deine Freunde warten vor dem Kino.",
+      "level": "B1"
+    },
+    {
+      "en": "His prescription is valid for four weeks.",
+      "pl": "Jego recepta jest ważna przez cztery tygodnie.",
+      "de": "Sein Rezept gilt vier Wochen lang.",
+      "level": "B1"
+    },
+    {
+      "en": "Her daughter is studying medicine in Heidelberg.",
+      "pl": "Jej córka studiuje medycynę w Heidelbergu.",
+      "de": "Ihre Tochter studiert Medizin in Heidelberg.",
+      "level": "B1"
+    },
+    {
+      "en": "Our meeting takes place in room three.",
+      "pl": "Nasze spotkanie odbywa się w pokoju numer trzy.",
+      "de": "Unser Treffen findet in Raum drei statt.",
+      "level": "B1"
+    },
+    {
+      "en": "Your (plural) luggage is still in the hallway.",
+      "pl": "Wasz bagaż stoi jeszcze w przedpokoju.",
+      "de": "Euer Gepäck steht noch im Flur.",
+      "level": "B1"
+    },
+    {
+      "en": "Their restaurant opens at noon.",
+      "pl": "Ich restauracja otwiera się w południe.",
+      "de": "Ihr Restaurant öffnet am Mittag.",
+      "level": "B1"
+    },
+    {
+      "en": "Your (formal) seat is right by the window.",
+      "pl": "Pana miejsce jest tuż przy oknie.",
+      "de": "Ihr Platz ist direkt am Fenster.",
+      "level": "B1"
+    },
+    {
+      "en": "This email is my official confirmation.",
+      "pl": "Ten e-mail jest moim oficjalnym potwierdzeniem.",
+      "de": "Diese E-Mail ist meine offizielle Bestätigung.",
+      "level": "B1"
+    },
+    {
+      "en": "Our landlord repairs the heating tomorrow.",
+      "pl": "Nasz wynajmujący naprawia jutro ogrzewanie.",
+      "de": "Unser Vermieter repariert morgen die Heizung.",
+      "level": "B1"
+    },
+    {
+      "en": "My research shows a clear trend.",
+      "pl": "Moje badanie pokazuje wyraźny trend.",
+      "de": "Meine Recherche zeigt einen klaren Trend.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (informal) argument sounds very convincing.",
+      "pl": "Twój argument brzmi bardzo przekonująco.",
+      "de": "Dein Argument klingt sehr überzeugend.",
+      "level": "B2"
+    },
+    {
+      "en": "His commentary sparks a lively debate.",
+      "pl": "Jego komentarz wywołuje ożywioną debatę.",
+      "de": "Sein Kommentar löst eine lebhafte Debatte aus.",
+      "level": "B2"
+    },
+    {
+      "en": "Her research team investigates renewable energies.",
+      "pl": "Jej zespół badawczy bada energie odnawialne.",
+      "de": "Ihr Forschungsteam untersucht erneuerbare Energien.",
+      "level": "B2"
+    },
+    {
+      "en": "Our city modernises the public transport network.",
+      "pl": "Nasze miasto modernizuje sieć transportu publicznego.",
+      "de": "Unsere Stadt modernisiert das öffentliche Verkehrsnetz.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (plural) criticism hits an important point.",
+      "pl": "Wasza krytyka trafia w ważny punkt.",
+      "de": "Eure Kritik trifft einen wichtigen Punkt.",
+      "level": "B2"
+    },
+    {
+      "en": "Their initiative supports regional schools.",
+      "pl": "Ich inicjatywa wspiera regionalne szkoły.",
+      "de": "Ihre Initiative unterstützt regionale Schulen.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (formal) expertise helps the entire committee.",
+      "pl": "Pana wiedza fachowa pomaga całej komisji.",
+      "de": "Ihre Expertise hilft dem gesamten Ausschuss.",
+      "level": "B2"
+    },
+    {
+      "en": "Our accounting department checks every incoming invoice.",
+      "pl": "Nasza księgowość sprawdza każdą fakturę przychodzącą.",
+      "de": "Unsere Buchhaltung prüft jede Eingangsrechnung.",
+      "level": "B2"
+    },
+    {
+      "en": "His business plan convinces the bank immediately.",
+      "pl": "Jego biznesplan przekonuje bank natychmiast.",
+      "de": "Sein Geschäftsplan überzeugt die Bank sofort.",
+      "level": "B2"
+    },
+    {
+      "en": "Their annual profit increases by eight percent.",
+      "pl": "Ich roczny zysk wzrasta o osiem procent.",
+      "de": "Ihr Jahresgewinn steigt um acht Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "My budget covers all travel expenses.",
+      "pl": "Mój budżet pokrywa wszystkie koszty podróży.",
+      "de": "Mein Budget deckt alle Reisekosten.",
+      "level": "B2"
+    },
+    {
+      "en": "That remains our biggest technical challenge.",
+      "pl": "To pozostaje naszym największym wyzwaniem technicznym.",
+      "de": "Das bleibt unsere größte technische Herausforderung.",
+      "level": "B2"
+    },
+    {
+      "en": "Her article appears in the weekend edition.",
+      "pl": "Jej artykuł ukazuje się w wydaniu weekendowym.",
+      "de": "Ihr Artikel erscheint in der Wochenendausgabe.",
+      "level": "B2"
+    },
+    {
+      "en": "Our software protects sensitive customer data reliably.",
+      "pl": "Nasze oprogramowanie niezawodnie chroni wrażliwe dane klientów.",
+      "de": "Unsere Software schützt sensible Kundendaten zuverlässig.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (informal) complaint is already with customer service.",
+      "pl": "Twoja reklamacja jest już w dziale obsługi klienta.",
+      "de": "Deine Beschwerde liegt schon beim Kundenservice.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (formal) credit limit remains unchanged until December.",
+      "pl": "Pana limit kredytowy pozostaje niezmieniony do grudnia.",
+      "de": "Ihr Kreditrahmen bleibt bis Dezember unverändert.",
+      "level": "B2"
+    },
+    {
+      "en": "Our liquidity reserve secures ongoing operations.",
+      "pl": "Nasza rezerwa płynności zabezpiecza bieżącą działalność.",
+      "de": "Unsere Liquiditätsreserve sichert den laufenden Betrieb.",
+      "level": "B2"
+    },
+    {
+      "en": "His lawyer submits the appeal on time.",
+      "pl": "Jego adwokat składa odwołanie w terminie.",
+      "de": "Sein Anwalt reicht die Beschwerde fristgerecht ein.",
+      "level": "B2"
+    },
+    {
+      "en": "Their exhibition attracts thousands of visitors.",
+      "pl": "Ich wystawa przyciąga tysiące zwiedzających.",
+      "de": "Ihre Ausstellung zieht Tausende Besucher an.",
+      "level": "B2"
+    },
+    {
+      "en": "My neighbours organise a street festival in June.",
+      "pl": "Moi sąsiedzi organizują festyn uliczny w czerwcu.",
+      "de": "Meine Nachbarn organisieren im Juni ein Straßenfest.",
+      "level": "B2"
+    },
+    {
+      "en": "Her cost analysis reveals hidden savings potential.",
+      "pl": "Jej analiza kosztów ujawnia ukryty potencjał oszczędności.",
+      "de": "Ihre Kostenanalyse deckt verborgenes Sparpotenzial auf.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (plural) idea improves cooperation between teams.",
+      "pl": "Wasz pomysł poprawia współpracę między zespołami.",
+      "de": "Eure Idee verbessert die Zusammenarbeit zwischen den Teams.",
+      "level": "B2"
+    },
+    {
+      "en": "Our school introduces digital textbooks in autumn.",
+      "pl": "Nasza szkoła wprowadza jesienią cyfrowe podręczniki.",
+      "de": "Unsere Schule führt im Herbst digitale Lehrbücher ein.",
+      "level": "B2"
+    },
+    {
+      "en": "Their balance sheet shows low short-term debt.",
+      "pl": "Ich bilans wykazuje niskie zadłużenie krótkoterminowe.",
+      "de": "Ihre Bilanz weist geringe kurzfristige Schulden aus.",
+      "level": "B2"
+    },
+    {
+      "en": "His experience becomes a decisive advantage in negotiations.",
+      "pl": "Jego doświadczenie staje się decydującą przewagą w negocjacjach.",
+      "de": "Seine Erfahrung wird ein entscheidender Vorteil in Verhandlungen.",
+      "level": "B2"
+    },
+    {
+      "en": "Her photograph wins first prize at the festival.",
+      "pl": "Jej zdjęcie zdobywa pierwszą nagrodę na festiwalu.",
+      "de": "Ihr Foto gewinnt den ersten Preis auf dem Festival.",
+      "level": "B2"
+    },
+    {
+      "en": "Our tax advisor reviews the quarterly figures today.",
+      "pl": "Nasz doradca podatkowy sprawdza dziś dane kwartalne.",
+      "de": "Unser Steuerberater prüft heute die Quartalszahlen.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (formal) approval enables the immediate project start.",
+      "pl": "Pani zgoda umożliwia natychmiastowe rozpoczęcie projektu.",
+      "de": "Ihre Genehmigung ermöglicht den sofortigen Projektstart.",
+      "level": "B2"
+    },
+    {
+      "en": "My doctor (female) adjusts the medication slightly.",
+      "pl": "Moja lekarka nieznacznie dostosowuje dawkowanie leków.",
+      "de": "Meine Ärztin passt die Medikation leicht an.",
+      "level": "B2"
+    },
+    {
+      "en": "His subsidiary pays an attractive dividend.",
+      "pl": "Jego spółka zależna wypłaca atrakcyjną dywidendę.",
+      "de": "Seine Tochtergesellschaft zahlt eine attraktive Dividende.",
+      "level": "B2"
+    },
+    {
+      "en": "Their editorial criticises the slow approval procedures.",
+      "pl": "Ich artykuł redakcyjny krytykuje powolne procedury zatwierdzania.",
+      "de": "Ihr Leitartikel kritisiert die langsamen Genehmigungsverfahren.",
+      "level": "B2"
+    },
+    {
+      "en": "Our association demands better protection for local forests.",
+      "pl": "Nasze stowarzyszenie domaga się lepszej ochrony lokalnych lasów.",
+      "de": "Unser Verein fordert besseren Schutz für lokale Wälder.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (plural) sales forecast sounds realistic for the fourth quarter.",
+      "pl": "Wasza prognoza sprzedaży brzmi realistycznie na czwarty kwartał.",
+      "de": "Eure Umsatzprognose klingt für das vierte Quartal realistisch.",
+      "level": "B2"
+    },
+    {
+      "en": "His lecture explains complex climate models clearly.",
+      "pl": "Jego wykład jasno wyjaśnia złożone modele klimatyczne.",
+      "de": "Sein Vortrag erklärt komplexe Klimamodelle verständlich.",
+      "level": "B2"
+    },
+    {
+      "en": "My bank statement shows every single transaction.",
+      "pl": "Mój wyciąg bankowy pokazuje każdą pojedynczą transakcję.",
+      "de": "Mein Kontoauszug zeigt jede einzelne Buchung.",
+      "level": "B2"
+    },
+    {
+      "en": "Her novel deals with social change in rural areas.",
+      "pl": "Jej powieść porusza temat przemian społecznych na obszarach wiejskich.",
+      "de": "Ihr Roman behandelt den sozialen Wandel auf dem Land.",
+      "level": "B2"
+    },
+    {
+      "en": "Our cash flow grows steadily despite higher energy prices.",
+      "pl": "Nasze przepływy pieniężne rosną stabilnie mimo wyższych cen energii.",
+      "de": "Unser Cashflow wächst trotz höherer Energiepreise stetig.",
+      "level": "B2"
+    },
+    {
+      "en": "Your (informal) patience pays off in the end.",
+      "pl": "Twoja cierpliwość opłaca się na końcu.",
+      "de": "Deine Geduld zahlt sich am Ende aus.",
+      "level": "B2"
+    },
+    {
+      "en": "Their procurement department negotiates lower raw material prices.",
+      "pl": "Ich dział zakupów negocjuje niższe ceny surowców.",
+      "de": "Ihr Einkauf verhandelt niedrigere Rohstoffpreise.",
+      "level": "B2"
+    },
+    {
+      "en": "Our constitutional expert doubts the legality of the decree.",
+      "pl": "Nasz ekspert ds. prawa konstytucyjnego wątpi w legalność dekretu.",
+      "de": "Unser Verfassungsrechtler bezweifelt die Rechtmäßigkeit der Verordnung.",
+      "level": "C1"
+    },
+    {
+      "en": "His audit team verifies the valuation of intangible assets.",
+      "pl": "Jego zespół audytowy weryfikuje wycenę wartości niematerialnych.",
+      "de": "Sein Prüfungsteam überprüft die Bewertung immaterieller Vermögenswerte.",
+      "level": "C1"
+    },
+    {
+      "en": "Her empirical study refutes widespread assumptions about migration.",
+      "pl": "Jej badanie empiryczne obala powszechne założenia na temat migracji.",
+      "de": "Ihre empirische Studie widerlegt verbreitete Annahmen über Migration.",
+      "level": "C1"
+    },
+    {
+      "en": "Their consolidated financial statements reflect currency fluctuations in full.",
+      "pl": "Ich skonsolidowane sprawozdanie finansowe w pełni odzwierciedla wahania kursów walut.",
+      "de": "Ihr Konzernabschluss bildet Währungsschwankungen vollständig ab.",
+      "level": "C1"
+    },
+    {
+      "en": "My dissertation examines regulatory frameworks in digital markets.",
+      "pl": "Moja dysertacja bada ramy regulacyjne na rynkach cyfrowych.",
+      "de": "Meine Dissertation untersucht regulatorische Rahmenbedingungen auf digitalen Märkten.",
+      "level": "C1"
+    },
+    {
+      "en": "Your (formal) intervention prevents a premature escalation of the conflict.",
+      "pl": "Pana interwencja zapobiega przedwczesnej eskalacji konfliktu.",
+      "de": "Ihre Intervention verhindert eine vorzeitige Eskalation des Konflikts.",
+      "level": "C1"
+    },
+    {
+      "en": "Our risk management monitors counterparty default risks continuously.",
+      "pl": "Nasze zarządzanie ryzykiem stale monitoruje ryzyko niewypłacalności kontrahentów.",
+      "de": "Unser Risikomanagement überwacht Kontrahentenausfallrisiken kontinuierlich.",
+      "level": "C1"
+    },
+    {
+      "en": "Their coalition agreement establishes binding targets for grid expansion.",
+      "pl": "Ich umowa koalicyjna wyznacza wiążące cele rozbudowy sieci.",
+      "de": "Ihr Koalitionsvertrag legt verbindliche Ziele für den Netzausbau fest.",
+      "level": "C1"
+    },
+    {
+      "en": "His commentary highlights structural weaknesses in municipal financing.",
+      "pl": "Jego komentarz uwypukla słabości strukturalne w finansowaniu gmin.",
+      "de": "Sein Kommentar beleuchtet strukturelle Schwächen der Kommunalfinanzierung.",
+      "level": "C1"
+    },
+    {
+      "en": "Her impairment test confirms the carrying amount of goodwill.",
+      "pl": "Jej test na utratę wartości potwierdza wartość bilansową wartości firmy.",
+      "de": "Ihr Werthaltigkeitstest bestätigt den Buchwert des Geschäfts- oder Firmenwerts.",
+      "level": "C1"
+    },
+    {
+      "en": "Our parliamentary group supports an independent investigation committee.",
+      "pl": "Nasza frakcja parlamentarna popiera niezależną komisję śledczą.",
+      "de": "Unsere Fraktion unterstützt einen unabhängigen Untersuchungsausschuss.",
+      "level": "C1"
+    },
+    {
+      "en": "Your (plural) compliance guideline meets all European supervisory standards.",
+      "pl": "Wasza wytyczna dotycząca zgodności spełnia wszystkie europejskie standardy nadzorcze.",
+      "de": "Eure Compliance-Richtlinie erfüllt alle europäischen Aufsichtsstandards.",
+      "level": "C1"
+    },
+    {
+      "en": "Her legal opinion becomes the basis for the ministerial draft.",
+      "pl": "Jej opinia prawna staje się podstawą dla projektu ministerialnego.",
+      "de": "Ihr Rechtsgutachten wird die Grundlage für den Ministerialentwurf.",
+      "level": "C1"
+    },
+    {
+      "en": "Their environmental agency records every exceedance of emission limits.",
+      "pl": "Ich agencja ochrony środowiska rejestruje każde przekroczenie limitów emisji.",
+      "de": "Ihre Umweltbehörde erfasst jede Überschreitung der Emissionsgrenzwerte.",
+      "level": "C1"
+    },
+    {
+      "en": "Our treasury department optimises short-term working capital financing.",
+      "pl": "Nasz dział skarbu optymalizuje krótkoterminowe finansowanie kapitału obrotowego.",
+      "de": "Unsere Treasury-Abteilung optimiert die kurzfristige Betriebsmittelfinanzierung.",
+      "level": "C1"
+    },
+    {
+      "en": "His architectural concept combines heritage protection with energy efficiency.",
+      "pl": "Jego koncepcja architektoniczna łączy ochronę zabytków z efektywnością energetyczną.",
+      "de": "Sein Architekturkonzept verbindet Denkmalschutz mit Energieeffizienz.",
+      "level": "C1"
+    },
+    {
+      "en": "My analysis distinguishes carefully between cyclical and structural factors.",
+      "pl": "Moja analiza starannie rozróżnia czynniki cykliczne od strukturalnych.",
+      "de": "Meine Analyse unterscheidet sorgfältig zwischen konjunkturellen und strukturellen Faktoren.",
+      "level": "C1"
+    },
+    {
+      "en": "Their debt ratio remains well below the agreed covenant threshold.",
+      "pl": "Ich wskaźnik zadłużenia pozostaje znacznie poniżej uzgodnionego progu kowenantu.",
+      "de": "Ihre Verschuldungsquote bleibt deutlich unter dem vereinbarten Schwellenwert.",
+      "level": "C1"
+    },
+    {
+      "en": "Your (formal) delegation presents concrete proposals for cross-border rail traffic.",
+      "pl": "Pani delegacja przedstawia konkretne propozycje dla transgranicznego ruchu kolejowego.",
+      "de": "Ihre Delegation unterbreitet konkrete Vorschläge für den grenzüberschreitenden Schienenverkehr.",
+      "level": "C1"
+    },
+    {
+      "en": "Our research institute coordinates a European long-term climate project.",
+      "pl": "Nasz instytut badawczy koordynuje europejski długoterminowy projekt klimatyczny.",
+      "de": "Unser Forschungsinstitut koordiniert ein europäisches Langzeitklimaprojekt.",
+      "level": "C1"
+    },
+    {
+      "en": "His jurisprudential treatise challenges established case law on liability.",
+      "pl": "Jego rozprawa prawnicza kwestionuje utrwalone orzecznictwo w sprawie odpowiedzialności.",
+      "de": "Seine rechtswissenschaftliche Abhandlung hinterfragt die gefestigte Rechtsprechung zur Haftung.",
+      "level": "C2"
+    },
+    {
+      "en": "Our statutory auditor issues an unqualified audit opinion despite tight schedules.",
+      "pl": "Nasz biegły rewident wydaje opinię z badania bez zastrzeżeń mimo napiętych terminów.",
+      "de": "Unser Abschlussprüfer erteilt trotz enger Fristen einen uneingeschränkten Bestätigungsvermerk.",
+      "level": "C2"
+    },
+    {
+      "en": "Her historical reconstruction illuminates previously overlooked diplomatic channels.",
+      "pl": "Jej rekonstrukcja historyczna rzuca światło na wcześniej pomijane kanały dyplomatyczne.",
+      "de": "Ihre historische Rekonstruktion beleuchtet bislang übersehene diplomatische Kanäle.",
+      "level": "C2"
+    },
+    {
+      "en": "Their mandatory disclosure details fair-value adjustments for illiquid derivatives.",
+      "pl": "Ich obowiązkowe ujawnienie szczegółowo opisuje korekty wartości godziwej niepłynnych instrumentów pochodnych.",
+      "de": "Ihre Pflichtveröffentlichung erläutert Bewertungsanpassungen für illiquide Derivate im Detail.",
+      "level": "C2"
+    },
+    {
+      "en": "Your (formal) constitutional complaint raises fundamental questions of proportionality.",
+      "pl": "Pana skarga konstytucyjna podnosi fundamentalne kwestie proporcjonalności.",
+      "de": "Ihre Verfassungsbeschwerde wirft grundlegende Fragen der Verhältnismäßigkeit auf.",
+      "level": "C2"
+    },
+    {
+      "en": "Our audit committee demands an immediate root-cause analysis from internal audit.",
+      "pl": "Nasz komitet audytu żąda natychmiastowej analizy przyczyn źródłowych od audytu wewnętrznego.",
+      "de": "Unser Prüfungsausschuss fordert von der Innenrevision eine sofortige Ursachenanalyse.",
+      "level": "C2"
+    },
+    {
+      "en": "Their editorial stance remains firmly committed to rigorous fact-checking.",
+      "pl": "Ich linia redakcyjna pozostaje stanowczo oddana rygorystycznej weryfikacji faktów.",
+      "de": "Ihre redaktionelle Haltung bleibt einer strikten Faktenprüfung fest verpflichtet.",
+      "level": "C2"
+    },
+    {
+      "en": "His capital allocation strategy prioritises balance-sheet resilience over rapid expansion.",
+      "pl": "Jego strategia alokacji kapitału przedkłada odporność bilansu nad szybką ekspansję.",
+      "de": "Seine Kapitalallokationsstrategie stellt die Bilanzstabilität über eine rasche Expansion.",
+      "level": "C2"
+    },
+    {
+      "en": "My epistemological critique questions the neutrality of algorithmic curation.",
+      "pl": "Moja krytyka epistemologiczna podważa neutralność algorytmicznej selekcji treści.",
+      "de": "Meine erkenntnistheoretische Kritik stellt die Neutralität algorithmischer Kuratierung in Frage.",
+      "level": "C2"
+    },
+    {
+      "en": "Our supreme court remains the final guarantor of procedural fairness.",
+      "pl": "Nasz sąd najwyższy pozostaje ostatecznym gwarantem rzetelności proceduralnej.",
+      "de": "Unser oberstes Gericht bleibt der letzte Garant für Verfahrensgerechtigkeit.",
+      "level": "C2"
+    }
+  ]
+}

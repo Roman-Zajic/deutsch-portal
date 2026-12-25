@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "024",
+    "code": "024",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Answering Negative Questions with ja, nein and doch",
+      "pl": "Odpowiadanie na pytania przeczące za pomocą ja, nein i doch"
+    },
+    "subtitle": "Antworten auf negative Fragen: ja, nein, doch"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>Answering negative questions is one of the subtle areas where German logic differs sharply from both English and Polish. In English, a question such as <em>Don't you have the key?</em> often creates confusion because a bare <em>Yes</em> can feel ambiguous. In Polish, speakers frequently answer negative questions with <em>Tak</em> to agree with the negative premise (<em>Tak, nie mam</em>). German eliminates this ambiguity through a clean three-part system: <strong>ja</strong>, <strong>nein</strong>, and <strong>doch</strong>. Learning when to reach for <strong>doch</strong> instead of <strong>ja</strong>—and when <strong>nein</strong> confirms a negation—will immediately make your everyday conversations and professional meetings sound natural and precise.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Use <strong>ja</strong> or <strong>nein</strong> to answer positive questions (<em>Kommst du?</em>). To answer a negative question or contradict a negative statement (containing <em>nicht</em>, <em>kein</em>, <em>nie</em>, or <em>niemand</em>), use <strong>doch</strong> to overturn the negation (&ldquo;Yes, actually I do&rdquo;) and <strong>nein</strong> to confirm it (&ldquo;No, I really don't&rdquo;).</div>",
+        "<h3>1. Positive vs. negative questions: why German needs <em>doch</em></h3><p>Whenever a German question has no negation word, it works in a straightforward way: <strong>ja</strong> gives an affirmative answer and <strong>nein</strong> gives a negative one. The moment a negation marker—most commonly <em>nicht</em> (not) or <em>kein</em> (no / not a)—enters the question, the speaker is signalling a negative expectation. If that negative expectation is false and the reality is actually positive, German forbids <em>ja</em> in standard information questions and requires <strong>doch</strong>.</p><ul><li><em>Kommst du heute <strong>nicht</strong> ins Büro? &ndash; <strong>Doch</strong>, ich fahre gleich los.</em> (The question assumes you are not coming; <em>doch</em> flips it to positive.)</li><li><em>Haben Sie heute <strong>keine</strong> Besprechung? &ndash; <strong>Doch</strong>, um 14 Uhr mit dem Controlling.</em> (The question assumes no meeting; <em>doch</em> contradicts that assumption.)</li><li><em>Wurde die Rechnung noch <strong>nicht</strong> bezahlt? &ndash; <strong>Doch</strong>, wir haben sie gestern überwiesen.</em> (Negation in the passive question is overturned by <em>doch</em>.)</li></ul><p>Think of <strong>doch</strong> as carrying the built-in meaning &ldquo;on the contrary, yes!&rdquo; It is also used to contradict negative statements, not just questions: <em>Sie haben den Beleg nicht hochgeladen. &ndash; <strong>Doch</strong>, er liegt im Ordner.</em></p>",
+        "<table><thead><tr><th>Question Type</th><th>Negation Present?</th><th>Positive Reality</th><th>Negative Reality</th></tr></thead><tbody><tr><td>Positive question</td><td>No (<em>Kommst du?</em>)</td><td class='de'><strong>Ja</strong>, ich komme.</td><td class='de'><strong>Nein</strong>, ich komme nicht.</td></tr><tr><td>Negative question (<em>nicht</em>)</td><td>Yes (<em>Kommst du nicht?</em>)</td><td class='de'><strong>Doch</strong>, ich komme.</td><td class='de'><strong>Nein</strong>, ich komme nicht.</td></tr><tr><td>Negative question (<em>kein</em>)</td><td>Yes (<em>Hast du keine Zeit?</em>)</td><td class='de'><strong>Doch</strong>, ich habe Zeit.</td><td class='de'><strong>Nein</strong>, ich habe keine Zeit.</td></tr></tbody></table>",
+        "<h3>2. Confirming a negative assumption with <em>nein</em> (never <em>ja</em>!)</h3><p>For Polish speakers, the biggest trap is confirming a negative question with <em>ja</em>. In Polish, saying <em>Nie masz czasu? &ndash; Tak, nie mam</em> is completely normal, because <em>tak</em> confirms that the other person guessed right. In German, however, <strong>ja</strong> signals a positive fact, so saying <em>Ja, ich habe keine Zeit</em> sounds contradictory to a German ear. When the reality is negative, you must always use <strong>nein</strong>—even though you are agreeing with the speaker's negative assumption. Simply remember that German <strong>ja</strong> and <strong>nein</strong> describe the <strong>reality of the action</strong>, not whether your listener guessed correctly.</p>",
+        "<table><thead><tr><th>Negative Question</th><th>True Situation</th><th>Learner Trap</th><th>Correct German</th></tr></thead><tbody><tr><td class='de'>Trinkst du keinen Kaffee?</td><td>I do not drink coffee</td><td class='de'>✗ Ja, ich trinke keinen.</td><td class='de'>✓ <strong>Nein</strong>, ich trinke keinen.</td></tr><tr><td class='de'>Gilt der Rabatt nicht mehr?</td><td>It does still apply</td><td class='de'>✗ Ja, er gilt noch.</td><td class='de'>✓ <strong>Doch</strong>, er gilt noch.</td></tr><tr><td class='de'>War niemand im Lager?</td><td>Someone was there</td><td class='de'>✗ Ja, Herr Weber war da.</td><td class='de'>✓ <strong>Doch</strong>, Herr Weber war da.</td></tr></tbody></table>",
+        "<h3>3. Negation triggers, rhetorical questions, and polite tone</h3><p>Any negative element in a question triggers the <strong>doch / nein</strong> system, not just <em>nicht</em> and <em>kein</em>. Watch out for <em>nie / niemals</em> (never), <em>niemand</em> (nobody), <em>nichts</em> (nothing), <em>nirgends</em> (nowhere), and <em>noch nicht</em> (not yet). In professional settings, learners sometimes hesitate to use <strong>doch</strong> because it sounds direct; however, <strong>doch</strong> is completely polite and standard as long as you pair it with a calm explanation rather than snapping a bare &ldquo;Doch!&rdquo; on its own.</p><ul><li><em>Hat <strong>niemand</strong> den Vertrag geprüft? &ndash; <strong>Doch</strong>, die Rechtsabteilung hat ihn gestern freigegeben.</em></li><li><em>Haben Sie die Zahlung <strong>noch nicht</strong> erhalten? &ndash; <strong>Nein</strong>, sie ist leider noch nicht eingegangen.</em></li><li><em>Ist das <strong>nicht</strong> eine enorme Erleichterung? &ndash; <strong>Ja</strong> / <strong>Doch</strong>, absolut!</em> (In purely rhetorical questions expecting agreement, <em>ja</em> is occasionally heard alongside <em>doch</em>.)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: using ja on negative questions</strong><p>✗ Haben Sie den Bericht nicht gelesen? &ndash; <strong>Ja</strong>, ich habe ihn gelesen. / ✗ Hast du keine Lust? &ndash; <strong>Ja</strong>, ich habe keine Lust.</p><p>✓ Haben Sie den Bericht nicht gelesen? &ndash; <strong>Doch</strong>, ich habe ihn gelesen. / ✓ Hast du keine Lust? &ndash; <strong>Nein</strong>, ich habe keine Lust.</p><p>Never use <em>ja</em> to contradict or confirm a genuine negative information question.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the two-step polarity check</strong><p>First ask yourself: <em>Does the question contain nicht, kein, nie, niemand, or nichts?</em> If no, choose <strong>ja</strong> or <strong>nein</strong>. If yes, check the real-world fact: if the reality is positive, lock in <strong>doch</strong>; if the reality is negative, lock in <strong>nein</strong>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Positive question</strong><p><em>Hast du Zeit?</em> &rarr; <strong>Ja</strong> / <strong>Nein</strong></p></div><div class='tile'><strong>Negative Q + Positive fact</strong><p><em>Hast du keine Zeit?</em> &rarr; <strong>Doch</strong>, ich habe Zeit.</p></div><div class='tile'><strong>Negative Q + Negative fact</strong><p><em>Hast du keine Zeit?</em> &rarr; <strong>Nein</strong>, leider nicht.</p></div><div class='tile'><strong>Negative statement</strong><p><em>Das stimmt nicht.</em> &rarr; <strong>Doch</strong>, es stimmt!</p></div></div>"
+      ],
+      "pl": [
+        "<p>Odpowiadanie na pytania przeczące to jeden z subtelnych obszarów, w których logika języka niemieckiego wyraźnie różni się zarówno od angielskiego, jak i od polskiego. W języku polskim często potwierdzamy pytanie przeczące słowem <em>Tak</em>, zgadzając się z przeczącym założeniem rozmówcy (<em>Tak, nie mam</em>). W języku angielskim odpowiedź <em>Yes</em> na pytanie <em>Don't you have the key?</em> bywa niejednoznaczna. Niemiecki usuwa tę niejasność dzięki przejrzystemu systemowi trzech słów: <strong>ja</strong>, <strong>nein</strong> oraz <strong>doch</strong>. Opanowanie, kiedy sięgnąć po <strong>doch</strong> zamiast <strong>ja</strong>—oraz kiedy <strong>nein</strong> potwierdza przeczenie—od razu nada Twoim codziennym rozmowom i spotkaniom biznesowym naturalne i precyzyjne brzmienie.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Słów <strong>ja</strong> lub <strong>nein</strong> używaj przy pytaniach twierdzących (<em>Kommst du?</em>). Aby odpowiedzieć na pytanie przeczące lub zaprzeczyć zdaniu przeczącemu (zawierającemu <em>nicht</em>, <em>kein</em>, <em>nie</em> lub <em>niemand</em>), użyj <strong>doch</strong>, aby obalić przeczenie (&bdquo;Ależ tak, właśnie że tak&rdquo;), oraz <strong>nein</strong>, aby je potwierdzić (&bdquo;Nie, rzeczywiście nie&rdquo;).</div>",
+        "<h3>1. Pytania twierdzące a przeczące: dlaczego niemiecki potrzebuje <em>doch</em></h3><p>Gdy niemieckie pytanie nie zawiera żadnego słowa przeczącego, działa w prosty sposób: <strong>ja</strong> oznacza odpowiedź twierdzącą, a <strong>nein</strong> przeczącą. W chwili gdy w pytaniu pojawia się wyraz przeczący—najczęściej <em>nicht</em> (nie) lub <em>kein</em> (żaden / nie)—nadawca sygnalizuje przeczące oczekiwanie. Jeśli to założenie jest błędne, a rzeczywistość jest pozytywna, niemiecki zabrania użycia <em>ja</em> w standardowych pytaniach informacyjnych i wymaga słowa <strong>doch</strong>.</p><ul><li><em>Kommst du heute <strong>nicht</strong> ins Büro? &ndash; <strong>Doch</strong>, ich fahre gleich los.</em> (Pytanie zakłada, że nie przyjdziesz; <em>doch</em> odwraca to na &bdquo;ależ tak&rdquo;.)</li><li><em>Haben Sie heute <strong>keine</strong> Besprechung? &ndash; <strong>Doch</strong>, um 14 Uhr mit dem Controlling.</em> (Pytanie zakłada brak spotkania; <em>doch</em> obala to założenie.)</li><li><em>Wurde die Rechnung noch <strong>nicht</strong> bezahlt? &ndash; <strong>Doch</strong>, wir haben sie gestern überwiesen.</em> (Przeczenie w stronie biernej zostaje obalone przez <em>doch</em>.)</li></ul><p>Traktuj <strong>doch</strong> tak, jakby niosło w sobie znaczenie &bdquo;wręcz przeciwnie, tak!&rdquo;. Służy ono również do zaprzeczania twierdzeniom negatywnym, nie tylko pytaniom: <em>Sie haben den Beleg nicht hochgeladen. &ndash; <strong>Doch</strong>, er liegt im Ordner.</em></p>",
+        "<table><thead><tr><th>Typ pytania</th><th>Czy jest przeczenie?</th><th>Rzeczywistość pozytywna</th><th>Rzeczywistość negatywna</th></tr></thead><tbody><tr><td>Pytanie twierdzące</td><td>Nie (<em>Kommst du?</em>)</td><td class='de'><strong>Ja</strong>, ich komme.</td><td class='de'><strong>Nein</strong>, ich komme nicht.</td></tr><tr><td>Pytanie przeczące (<em>nicht</em>)</td><td>Tak (<em>Kommst du nicht?</em>)</td><td class='de'><strong>Doch</strong>, ich komme.</td><td class='de'><strong>Nein</strong>, ich komme nicht.</td></tr><tr><td>Pytanie przeczące (<em>kein</em>)</td><td>Tak (<em>Hast du keine Zeit?</em>)</td><td class='de'><strong>Doch</strong>, ich habe Zeit.</td><td class='de'><strong>Nein</strong>, ich habe keine Zeit.</td></tr></tbody></table>",
+        "<h3>2. Potwierdzanie przeczącego założenia przez <em>nein</em> (nigdy <em>ja</em>!)</h3><p>Dla osób mówiących po polsku największą pułapką jest potwierdzanie pytania przeczącego słowem <em>ja</em>. Po polsku zdanie <em>Nie masz czasu? &ndash; Tak, nie mam</em> brzmi całkowicie naturalnie, ponieważ <em>tak</em> potwierdza trafność domysłu rozmówcy. W języku niemieckim <strong>ja</strong> oznacza jednak fakt pozytywny, więc zdanie <em>Ja, ich habe keine Zeit</em> brzmi dla ucha Niemca wewnętrznie sprzecznie. Gdy rzeczywistość jest negatywna, zawsze używaj <strong>nein</strong>—nawet jeśli zgadzasz się z przeczącym przypuszczeniem pytającego. Zapamiętaj, że niemieckie <strong>ja</strong> i <strong>nein</strong> opisują <strong>rzeczywisty stan rzeczy</strong>, a nie to, czy rozmówca dobrze zgadł.</p>",
+        "<table><thead><tr><th>Pytanie przeczące</th><th>Prawdziwa sytuacja</th><th>Pułapka językowa</th><th>Poprawny niemiecki</th></tr></thead><tbody><tr><td class='de'>Trinkst du keinen Kaffee?</td><td>Nie piję kawy</td><td class='de'>✗ Ja, ich trinke keinen.</td><td class='de'>✓ <strong>Nein</strong>, ich trinke keinen.</td></tr><tr><td class='de'>Gilt der Rabatt nicht mehr?</td><td>Rabat nadal obowiązuje</td><td class='de'>✗ Ja, er gilt noch.</td><td class='de'>✓ <strong>Doch</strong>, er gilt noch.</td></tr><tr><td class='de'>War niemand im Lager?</td><td>Ktoś tam był</td><td class='de'>✗ Ja, Herr Weber war da.</td><td class='de'>✓ <strong>Doch</strong>, Herr Weber war da.</td></tr></tbody></table>",
+        "<h3>3. Inne wyrazy przeczące, pytania retoryczne i uprzejmy ton</h3><p>System <strong>doch / nein</strong> uruchamia każdy element przeczący w pytaniu, nie tylko <em>nicht</em> i <em>kein</em>. Zwracaj uwagę na słowa <em>nie / niemals</em> (nigdy), <em>niemand</em> (nikt), <em>nichts</em> (nic), <em>nirgends</em> (nigdzie) oraz <em>noch nicht</em> (jeszcze nie). W środowisku zawodowym uczący się czasem wahają się przed użyciem <strong>doch</strong>, bo wydaje im się zbyt bezpośrednie; w rzeczywistości <strong>doch</strong> jest całkowicie uprzejme i standardowe, jeśli uzupełnisz je spokojnym wyjaśnieniem zamiast rzucać samo krótkie &bdquo;Doch!&rdquo;.</p><ul><li><em>Hat <strong>niemand</strong> den Vertrag geprüft? &ndash; <strong>Doch</strong>, die Rechtsabteilung hat ihn gestern freigegeben.</em></li><li><em>Haben Sie die Zahlung <strong>noch nicht</strong> erhalten? &ndash; <strong>Nein</strong>, sie ist leider noch nicht eingegangen.</em></li><li><em>Ist das <strong>nicht</strong> eine enorme Erleichterung? &ndash; <strong>Ja</strong> / <strong>Doch</strong>, absolut!</em> (W czysto retorycznych pytaniach oczekujących zgody obok <em>doch</em> słyszy się czasem także <em>ja</em>.)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: używanie ja w pytaniach przeczących</strong><p>✗ Haben Sie den Bericht nicht gelesen? &ndash; <strong>Ja</strong>, ich habe ihn gelesen. / ✗ Hast du keine Lust? &ndash; <strong>Ja</strong>, ich habe keine Lust.</p><p>✓ Haben Sie den Bericht nicht gelesen? &ndash; <strong>Doch</strong>, ich habe ihn gelesen. / ✓ Hast du keine Lust? &ndash; <strong>Nein</strong>, ich habe keine Lust.</p><p>Nigdy nie używaj <em>ja</em>, aby obalić ani potwierdzić zwykłe pytanie informacyjne z przeczeniem.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: dwuetapowy test logiki</strong><p>Najpierw zapytaj: <em>Czy w pytaniu jest nicht, kein, nie, niemand lub nichts?</em> Jeśli nie, wybierz <strong>ja</strong> lub <strong>nein</strong>. Jeśli tak, sprawdź stan faktyczny: gdy rzeczywistość jest pozytywna, użyj <strong>doch</strong>; gdy jest negatywna, użyj <strong>nein</strong>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Pytanie twierdzące</strong><p><em>Hast du Zeit?</em> &rarr; <strong>Ja</strong> / <strong>Nein</strong></p></div><div class='tile'><strong>Pytanie przeczące + fakt (+)</strong><p><em>Hast du keine Zeit?</em> &rarr; <strong>Doch</strong>, ich habe Zeit.</p></div><div class='tile'><strong>Pytanie przeczące + fakt (-)</strong><p><em>Hast du keine Zeit?</em> &rarr; <strong>Nein</strong>, leider nicht.</p></div><div class='tile'><strong>Zdanie przeczące</strong><p><em>Das stimmt nicht.</em> &rarr; <strong>Doch</strong>, es stimmt!</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Hast du heute **keine** Zeit? – **Doch**, ich habe ab fünf Uhr Zeit.",
+      "en": "Don't you (informal) have any time today? – Yes I do, I have time from five o'clock.",
+      "pl": "Nie masz dzisiaj czasu? – Ależ tak, mam czas od piątej.",
+      "level": "A1"
+    },
+    {
+      "de": "Trinkst du **keinen** Tee? – **Nein**, ich trinke lieber Wasser.",
+      "en": "Don't you (informal) drink tea? – No, I prefer drinking water.",
+      "pl": "Nie pijesz herbaty? – Nie, wolę pić wodę.",
+      "level": "A1"
+    },
+    {
+      "de": "Kommt Anna heute? – **Ja**, sie kommt um acht.",
+      "en": "Is Anna coming today? – Yes, she is coming at eight.",
+      "pl": "Czy Anna przychodzi dzisiaj? – Tak, przychodzi o ósmej.",
+      "level": "A1"
+    },
+    {
+      "de": "Fährt der Zug **nicht** nach Berlin? – **Doch**, er hält am Hauptbahnhof.",
+      "en": "Isn't the train going to Berlin? – Yes it is, it stops at the main station.",
+      "pl": "Czy ten pociąg nie jedzie do Berlina? – Ależ tak, zatrzymuje się na dworcu głównym.",
+      "level": "A2"
+    },
+    {
+      "de": "Warst du gestern **nicht** im Supermarkt? – **Nein**, ich hatte keine Zeit.",
+      "en": "Weren't you (informal) at the supermarket yesterday? – No, I didn't have time.",
+      "pl": "Nie byłeś wczoraj w supermarkecie? – Nie, nie miałem czasu.",
+      "level": "A2"
+    },
+    {
+      "de": "Haben Sie den Schlüssel **nicht** gefunden? – **Doch**, er lag auf dem Tisch.",
+      "en": "Didn't you (formal) find the key? – Yes I did, it was lying on the table.",
+      "pl": "Nie znalazł Pan klucza? – Ależ tak, leżał na stole.",
+      "level": "A2"
+    },
+    {
+      "de": "Haben wir das Hotel noch **nicht** gebucht? – **Doch**, die Bestätigung kam heute Morgen.",
+      "en": "Haven't we booked the hotel yet? – Yes we have, the confirmation arrived this morning.",
+      "pl": "Jeszcze nie zarezerwowaliśmy hotelu? – Ależ tak, potwierdzenie przyszło dziś rano.",
+      "level": "B1"
+    },
+    {
+      "de": "Gilt die Monatskarte **nicht** am Wochenende? – **Nein**, sie gilt nur von Montag bis Freitag.",
+      "en": "Isn't the monthly pass valid on weekends? – No, it is only valid from Monday to Friday.",
+      "pl": "Czy bilet miesięczny nie obowiązuje w weekendy? – Nie, obowiązuje tylko od poniedziałku do piątku.",
+      "level": "B1"
+    },
+    {
+      "de": "Hat **niemand** das Paket angenommen? – **Doch**, unsere Nachbarin hat unterschrieben.",
+      "en": "Did nobody accept the parcel? – Yes someone did, our neighbour signed for it.",
+      "pl": "Czy nikt nie odebrał paczki? – Ależ tak, nasza sąsiadka podpisała odbiór.",
+      "level": "B1"
+    },
+    {
+      "de": "Wurde die Besprechung heute **nicht** abgesagt? – **Nein**, sie findet wie geplant um zehn Uhr statt.",
+      "en": "Wasn't the meeting cancelled today? – No, it is taking place at ten o'clock as planned.",
+      "pl": "Czy spotkanie nie zostało dziś odwołane? – Nie, odbywa się zgodnie z planem o dziesiątej.",
+      "level": "B1"
+    },
+    {
+      "de": "Hat der Lieferant die Rechnung noch **nicht** geschickt? – **Doch**, sie liegt bereits in der Buchhaltung.",
+      "en": "Hasn't the supplier sent the invoice yet? – Yes they have, it is already in accounting.",
+      "pl": "Czy dostawca jeszcze nie wysłał faktury? – Ależ tak, jest już w księgowości.",
+      "level": "B2"
+    },
+    {
+      "de": "Deckt die Versicherung solche Schäden **nicht** ab? – **Nein**, Naturkatastrophen sind ausgeschlossen.",
+      "en": "Doesn't the insurance cover such damages? – No, natural disasters are excluded.",
+      "pl": "Czy ubezpieczenie nie obejmuje takich szkód? – Nie, klęski żywiołowe są wyłączone.",
+      "level": "B2"
+    },
+    {
+      "de": "Hat das Parlament dem Kompromiss **nicht** zugestimmt? – **Doch**, eine knappe Mehrheit hat dafür gestimmt.",
+      "en": "Didn't parliament approve the compromise? – Yes it did, a narrow majority voted in favour.",
+      "pl": "Czy parlament nie zatwierdził kompromisu? – Ależ tak, niewielka większość zagłosowała za.",
+      "level": "B2"
+    },
+    {
+      "de": "Steht Ihnen für das Projekt **kein** Budget mehr zur Verfügung? – **Nein**, alle Mittel wurden bereits verbraucht.",
+      "en": "Do you (formal) no longer have any budget available for the project? – No, all funds have already been used up.",
+      "pl": "Nie ma Pani już dostępnego budżetu na ten projekt? – Nie, wszystkie środki zostały już zużyte.",
+      "level": "B2"
+    },
+    {
+      "de": "Wurde die Sicherheitslücke im Update **nicht** behoben? – **Doch**, der Patch wurde gestern Abend ausgerollt.",
+      "en": "Wasn't the security vulnerability fixed in the update? – Yes it was, the patch was rolled out yesterday evening.",
+      "pl": "Czy luka bezpieczeństwa nie została naprawiona w aktualizacji? – Ależ tak, poprawka została wdrożona wczoraj wieczorem.",
+      "level": "C1"
+    },
+    {
+      "de": "Beinhaltet der Konzernabschluss **keinen** Hinweis auf das Währungsrisiko? – **Doch**, im Anhang findet sich eine ausführliche Erläuterung.",
+      "en": "Doesn't the consolidated financial statement contain any reference to currency risk? – Yes it does, there is a detailed explanation in the notes.",
+      "pl": "Czy skonsolidowane sprawozdanie finansowe nie zawiera żadnej wzmianki o ryzyku walutowym? – Ależ tak, w informacji dodatkowej znajduje się szczegółowe wyjaśnienie.",
+      "level": "C1"
+    },
+    {
+      "de": "Liegt für den Antrag noch **keine** behördliche Genehmigung vor? – **Nein**, das Umweltamt prüft die Unterlagen noch.",
+      "en": "Is there no official approval for the application yet? – No, the environmental agency is still reviewing the documents.",
+      "pl": "Czy dla wniosku nie ma jeszcze urzędowego zezwolenia? – Nie, urząd ochrony środowiska wciąż analizuje dokumenty.",
+      "level": "C1"
+    },
+    {
+      "de": "Hat der Abschlussprüfer **keinen** uneingeschränkten Bestätigungsvermerk erteilt? – **Doch**, trotz der knappen Frist wurde der Bericht fristgerecht testiert.",
+      "en": "Didn't the statutory auditor issue an unqualified audit opinion? – Yes he did, despite the tight deadline the report was certified on time.",
+      "pl": "Czy biegły rewident nie wydał opinii z badania bez zastrzeżeń? – Ależ tak, mimo napiętego terminu sprawozdanie zostało poświadczone w terminie.",
+      "level": "C2"
+    },
+    {
+      "de": "Lassen sich die historischen Manuskripte **nicht** eindeutig datieren? – **Nein**, wegen fehlender Wasserzeichen bleibt eine Unsicherheit von mehreren Jahrzehnten.",
+      "en": "Can't the historical manuscripts be dated unambiguously? – No, due to missing watermarks an uncertainty of several decades remains.",
+      "pl": "Czy historycznych rękopisów nie da się jednoznacznie datować? – Nie, z powodu braku znaków wodnych pozostaje niepewność rzędu kilku dekad.",
+      "level": "C2"
+    },
+    {
+      "de": "Widerspricht diese Regelung **nicht** der geltenden Rechtsprechung? – **Doch**, deshalb hat der Senat eine sofortige Überarbeitung angeordnet.",
+      "en": "Doesn't this regulation contradict current case law? – Yes it does, which is why the senate ordered an immediate revision.",
+      "pl": "Czy ta regulacja nie jest sprzeczna z obowiązującym orzecznictwem? – Ależ tak, dlatego senat zarządził natychmiastową rewizję.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "Don't you (informal) have a pen? – Yes I do, I have two.",
+      "pl": "Nie masz długopisu? – Ależ tak, mam dwa.",
+      "de": "Hast du keinen Stift? – Doch, ich habe zwei.",
+      "level": "A2"
+    },
+    {
+      "en": "Don't you (informal) like pizza? – No, I prefer eating pasta.",
+      "pl": "Nie lubisz pizzy? – Nie, wolę jeść makaron.",
+      "de": "Magst du keine Pizza? – Nein, ich esse lieber Pasta.",
+      "level": "A2"
+    },
+    {
+      "en": "Are you (informal) staying at home today? – Yes, I am staying at home.",
+      "pl": "Zostajesz dzisiaj w domu? – Tak, zostaję w domu.",
+      "de": "Bleibst du heute zu Hause? – Ja, ich bleibe zu Hause.",
+      "level": "A2"
+    },
+    {
+      "en": "Isn't your (informal) brother coming to dinner? – Yes he is, he is arriving at seven.",
+      "pl": "Czy twój brat nie przychodzi na kolację? – Ależ tak, przychodzi o siódmej.",
+      "de": "Kommt dein Bruder nicht zum Abendessen? – Doch, er kommt um sieben.",
+      "level": "A2"
+    },
+    {
+      "en": "Aren't you (formal) from Munich? – No, I am from Hamburg.",
+      "pl": "Nie jest Pan z Monachium? – Nie, jestem z Hamburga.",
+      "de": "Sind Sie nicht aus München? – Nein, ich bin aus Hamburg.",
+      "level": "A2"
+    },
+    {
+      "en": "Isn't the bakery open on Sunday? – Yes it is, until twelve o'clock.",
+      "pl": "Czy piekarnia nie jest otwarta w niedzielę? – Ależ tak, do dwunastej.",
+      "de": "Ist die Bäckerei am Sonntag nicht geöffnet? – Doch, bis zwölf Uhr.",
+      "level": "A2"
+    },
+    {
+      "en": "Don't you (plural) have a city map? – No, we only have an app.",
+      "pl": "Nie macie planu miasta? – Nie, mamy tylko aplikację.",
+      "de": "Habt ihr keinen Stadtplan? – Nein, wir haben nur eine App.",
+      "level": "A2"
+    },
+    {
+      "en": "Didn't she buy a ticket? – Yes she did, she bought it online.",
+      "pl": "Czy ona nie kupiła biletu? – Ależ tak, kupiła go online.",
+      "de": "Hat sie kein Ticket gekauft? – Doch, sie hat es online gekauft.",
+      "level": "A2"
+    },
+    {
+      "en": "Does the bus stop here? – Yes, it stops right in front of the hotel.",
+      "pl": "Czy autobus zatrzymuje się tutaj? – Tak, zatrzymuje się dokładnie przed hotelem.",
+      "de": "Hält der Bus hier? – Ja, er hält direkt vor dem Hotel.",
+      "level": "A2"
+    },
+    {
+      "en": "Don't you (informal) work on Fridays? – No, Friday is my day off.",
+      "pl": "Nie pracujesz w piątki? – Nie, piątek to mój dzień wolny.",
+      "de": "Arbeitest du freitags nicht? – Nein, der Freitag ist mein freier Tag.",
+      "level": "A2"
+    },
+    {
+      "en": "Didn't you (formal) receive my email? – Yes I did, I just read it.",
+      "pl": "Nie otrzymała Pani mojego e-maila? – Ależ tak, właśnie go przeczytałam.",
+      "de": "Haben Sie meine E-Mail nicht erhalten? – Doch, ich habe sie gerade gelesen.",
+      "level": "B1"
+    },
+    {
+      "en": "Isn't the doctor in the practice today? – No, he is at a conference.",
+      "pl": "Czy lekarz nie przyjmuje dzisiaj w gabinecie? – Nie, jest na konferencji.",
+      "de": "Ist der Arzt heute nicht in der Praxis? – Nein, er ist auf einer Konferenz.",
+      "level": "B1"
+    },
+    {
+      "en": "Doesn't the apartment have a balcony? – Yes it does, facing the inner courtyard.",
+      "pl": "Czy to mieszkanie nie ma balkonu? – Ależ tak, od strony dziedzińca wewnętrznego.",
+      "de": "Hat die Wohnung keinen Balkon? – Doch, zum Innenhof hin.",
+      "level": "B1"
+    },
+    {
+      "en": "Don't we need a reservation for the restaurant? – No, there are always free tables.",
+      "pl": "Nie potrzebujemy rezerwacji do restauracji? – Nie, zawsze są wolne stoliki.",
+      "de": "Brauchen wir keine Reservierung für das Restaurant? – Nein, es gibt immer freie Tische.",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (formal) flying to Vienna tomorrow? – Yes, my flight leaves at nine.",
+      "pl": "Leci Pan jutro do Wiednia? – Tak, mój lot jest o dziewiątej.",
+      "de": "Fliegen Sie morgen nach Wien? – Ja, mein Flug geht um neun.",
+      "level": "B1"
+    },
+    {
+      "en": "Haven't you (informal) sent the application yet? – Yes I have, I sent it yesterday.",
+      "pl": "Jeszcze nie wysłałeś podania? – Ależ tak, wysłałem je wczoraj.",
+      "de": "Hast du die Bewerbung noch nicht abgeschickt? – Doch, ich habe sie gestern geschickt.",
+      "level": "B1"
+    },
+    {
+      "en": "Didn't anyone call from the office? – No, nobody called all morning.",
+      "pl": "Nikt nie dzwonił z biura? – Nie, nikt nie dzwonił przez całe przedpołudnie.",
+      "de": "Hat niemand aus dem Büro angerufen? – Nein, am ganzen Vormittag hat niemand angerufen.",
+      "level": "B1"
+    },
+    {
+      "en": "Can't the printer print in colour? – Yes it can, you (informal) just have to change the setting.",
+      "pl": "Czy drukarka nie potrafi drukować w kolorze? – Ależ tak, musisz tylko zmienić ustawienie.",
+      "de": "Kann der Drucker nicht in Farbe drucken? – Doch, du musst nur die Einstellung ändern.",
+      "level": "B1"
+    },
+    {
+      "en": "Isn't the motorway clear again? – No, the construction site will stay until Friday.",
+      "pl": "Czy autostrada nie jest znowu przejezdna? – Nie, plac budowy zostanie do piątku.",
+      "de": "Ist die Autobahn nicht wieder frei? – Nein, die Baustelle bleibt bis Freitag.",
+      "level": "B1"
+    },
+    {
+      "en": "Didn't we discuss this topic last week? – Yes we did, on Wednesday morning.",
+      "pl": "Nie omawialiśmy tego tematu w zeszłym tygodniu? – Ależ tak, w środę rano.",
+      "de": "Haben wir dieses Thema letzte Woche nicht besprochen? – Doch, am Mittwochmorgen.",
+      "level": "B1"
+    },
+    {
+      "en": "Did the colleague sign the delivery note? – Yes, she signed it right away.",
+      "pl": "Czy koleżanka podpisała dowód dostawy? – Tak, podpisała go od razu.",
+      "de": "Hat die Kollegin den Lieferschein unterschrieben? – Ja, sie hat ihn sofort unterschrieben.",
+      "level": "B1"
+    },
+    {
+      "en": "Don't you (informal) take any medicine for the headache? – No, I prefer to rest.",
+      "pl": "Nie bierzesz żadnych leków na ból głowy? – Nie, wolę odpocząć.",
+      "de": "Nimmst du keine Medikamente gegen die Kopfschmerzen? – Nein, ich ruhe mich lieber aus.",
+      "level": "B1"
+    },
+    {
+      "en": "Isn't there a direct train to Cologne? – Yes there is, every two hours.",
+      "pl": "Czy nie ma bezpośredniego pociągu do Kolonii? – Ależ tak, co dwie godziny.",
+      "de": "Gibt es keinen direkten Zug nach Köln? – Doch, alle zwei Stunden.",
+      "level": "B1"
+    },
+    {
+      "en": "Haven't the guests arrived at the hotel yet? – No, their flight was delayed.",
+      "pl": "Czy goście jeszcze nie dotarli do hotelu? – Nie, ich lot był opóźniony.",
+      "de": "Sind die Gäste noch nicht im Hotel angekommen? – Nein, ihr Flug hatte Verspätung.",
+      "level": "B1"
+    },
+    {
+      "en": "Didn't you (formal) notice the mistake in the list? – Yes I did, I corrected it immediately.",
+      "pl": "Nie zauważył Pan błędu na liście? – Ależ tak, poprawiłem go natychmiast.",
+      "de": "Haben Sie den Fehler in der Liste nicht bemerkt? – Doch, ich habe ihn sofort korrigiert.",
+      "level": "B1"
+    },
+    {
+      "en": "Doesn't the landlord pay for heating? – No, we pay the heating costs ourselves.",
+      "pl": "Czy właściciel mieszkania nie płaci za ogrzewanie? – Nie, koszty ogrzewania płacimy sami.",
+      "de": "Bezahlt der Vermieter die Heizung nicht? – Nein, wir zahlen die Heizkosten selbst.",
+      "level": "B1"
+    },
+    {
+      "en": "You (informal) never tidy up the kitchen! – Yes I do, I tidied it up this morning.",
+      "pl": "Ty nigdy nie sprzątasz kuchni! – Ależ sprzątam, posprzątałem ją dziś rano.",
+      "de": "Du räumst die Küche nie auf! – Doch, ich habe sie heute Morgen aufgeräumt.",
+      "level": "B1"
+    },
+    {
+      "en": "Isn't the weather wonderful today? – Yes, the sun is shining all day.",
+      "pl": "Czy pogoda nie jest dziś wspaniała? – Tak, słońce świeci przez cały dzień.",
+      "de": "Ist das Wetter heute nicht herrlich? – Ja, die Sonne scheint den ganzen Tag.",
+      "level": "B1"
+    },
+    {
+      "en": "Don't you (plural) know the new intern? – No, we haven't met him yet.",
+      "pl": "Nie znacie nowego stażysty? – Nie, jeszcze go nie poznaliśmy.",
+      "de": "Kennt ihr den neuen Praktikanten nicht? – Nein, wir haben ihn noch nicht kennengelernt.",
+      "level": "B1"
+    },
+    {
+      "en": "Doesn't the museum offer an audio guide? – Yes it does, at the cash desk.",
+      "pl": "Czy muzeum nie oferuje audioprzewodnika? – Ależ tak, w kasie.",
+      "de": "Bietet das Museum keinen Audioguide an? – Doch, an der Kasse.",
+      "level": "B1"
+    },
+    {
+      "en": "Hasn't the bank approved the credit line yet? – Yes it has, the approval arrived this morning.",
+      "pl": "Czy bank jeszcze nie zatwierdził linii kredytowej? – Ależ tak, zgoda przyszła dziś rano.",
+      "de": "Hat die Bank den Kreditrahmen noch nicht genehmigt? – Doch, die Zusage kam heute Morgen.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the city council vote on the transport plan? – No, the vote was postponed to next month.",
+      "pl": "Czy rada miasta nie głosowała nad planem transportowym? – Nie, głosowanie przełożono na przyszły miesiąc.",
+      "de": "Hat der Stadtrat nicht über den Verkehrsplan abgestimmt? – Nein, die Abstimmung wurde auf nächsten Monat verschoben.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the customer settle the overdue balance? – No, the payment is still outstanding.",
+      "pl": "Czy klient nie uregulował zaległego salda? – Nie, płatność wciąż pozostaje otwarta.",
+      "de": "Hat der Kunde den überfälligen Saldo nicht beglichen? – Nein, die Zahlung steht noch aus.",
+      "level": "B2"
+    },
+    {
+      "en": "Doesn't the new data protection law apply to small clubs? – Yes it does, every club must comply with it.",
+      "pl": "Czy nowa ustawa o ochronie danych nie dotyczy małych stowarzyszeń? – Ależ tak, każde stowarzyszenie musi jej przestrzegać.",
+      "de": "Gilt das neue Datenschutzgesetz nicht für kleine Vereine? – Doch, jeder Verein muss es einhalten.",
+      "level": "B2"
+    },
+    {
+      "en": "Has the research institute already published the study? – Yes, it has been available online since yesterday.",
+      "pl": "Czy instytut badawczy opublikował już to badanie? – Tak, od wczoraj jest dostępne online.",
+      "de": "Hat das Forschungsinstitut die Studie bereits veröffentlicht? – Ja, sie ist seit gestern online verfügbar.",
+      "level": "B2"
+    },
+    {
+      "en": "Haven't the travel expenses been booked in March yet? – Yes they have, on cost centre four.",
+      "pl": "Czy koszty podróży nie zostały jeszcze zaksięgowane w marcu? – Ależ tak, w miejscu powstawania kosztów cztery.",
+      "de": "Wurden die Reisekosten im März noch nicht verbucht? – Doch, auf der Kostenstelle vier.",
+      "level": "B2"
+    },
+    {
+      "en": "Wasn't there a warning before the storm? – No, the storm developed unexpectedly fast.",
+      "pl": "Czy przed burzą nie było żadnego ostrzeżenia? – Nie, burza rozwinęła się niespodziewanie szybko.",
+      "de": "Gab es vor dem Sturm keine Warnung? – Nein, das Unwetter entwickelte sich unerwartet schnell.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the journalist check the sources beforehand? – Yes she did, she spoke with three experts.",
+      "pl": "Czy dziennikarka nie sprawdziła wcześniej źródeł? – Ależ tak, rozmawiała z trzema ekspertami.",
+      "de": "Hat die Journalistin die Quellen nicht vorher geprüft? – Doch, sie hat mit drei Experten gesprochen.",
+      "level": "B2"
+    },
+    {
+      "en": "Don't we receive a volume discount on this order? – No, the discount only applies from five hundred units.",
+      "pl": "Czy przy tym zamówieniu nie otrzymujemy rabatu ilościowego? – Nie, rabat obowiązuje dopiero od pięciuset sztuk.",
+      "de": "Erhalten wir bei dieser Bestellung keinen Mengenrabatt? – Nein, der Rabatt gilt erst ab fünfhundert Stück.",
+      "level": "B2"
+    },
+    {
+      "en": "Can't the software detect phishing emails automatically? – Yes it can, provided the filter is activated.",
+      "pl": "Czy oprogramowanie nie potrafi automatycznie wykrywać e-maili phishingowych? – Ależ tak, pod warunkiem że filtr jest włączony.",
+      "de": "Kann die Software Phishing-Mails nicht automatisch erkennen? – Doch, sofern der Filter aktiviert ist.",
+      "level": "B2"
+    },
+    {
+      "en": "Doesn't the university offer any evening courses in physics? – No, all lectures take place during the day.",
+      "pl": "Czy uniwersytet nie oferuje żadnych wieczorowych kursów z fizyki? – Nie, wszystkie wykłady odbywają się w ciągu dnia.",
+      "de": "Bietet die Universität keine Abendkurse in Physik an? – Nein, alle Vorlesungen finden tagsüber statt.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the CFO present the quarterly figures yesterday? – Yes he did, in front of the supervisory board.",
+      "pl": "Czy dyrektor finansowy nie przedstawił wczoraj wyników kwartalnych? – Ależ tak, przed radą nadzorczą.",
+      "de": "Hat der Finanzvorstand gestern nicht die Quartalszahlen präsentiert? – Doch, vor dem Aufsichtsrat.",
+      "level": "B2"
+    },
+    {
+      "en": "Isn't that a fair compromise for both sides? – Yes, everyone can live with this solution.",
+      "pl": "Czy to nie jest uczciwy kompromis dla obu stron? – Tak, każdy może żyć z tym rozwiązaniem.",
+      "de": "Ist das nicht ein fairer Kompromiss für beide Seiten? – Ja, mit dieser Lösung können alle leben.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the railway company announce the timetable change? – Yes it did, posters have been hanging at the station for weeks.",
+      "pl": "Czy kolej nie ogłosiła zmiany rozkładu jazdy? – Ależ tak, plakaty wiszą na dworcu od tygodni.",
+      "de": "Hat die Bahn die Fahrplanänderung nicht angekündigt? – Doch, am Bahnhof hängen seit Wochen Plakate.",
+      "level": "B2"
+    },
+    {
+      "en": "Wasn't the depreciation already calculated for the new machines? – No, the assets have not been capitalised yet.",
+      "pl": "Czy amortyzacja dla nowych maszyn nie została już obliczona? – Nie, urządzenia nie zostały jeszcze aktywowane.",
+      "de": "Wurde die Abschreibung für die neuen Maschinen noch nicht berechnet? – Nein, die Anlagen wurden noch nicht aktiviert.",
+      "level": "B2"
+    },
+    {
+      "en": "Isn't the new hospital wing barrier-free? – Yes it is, every floor has wide lifts.",
+      "pl": "Czy nowe skrzydło szpitala nie jest pozbawione barier? – Ależ tak, każde piętro ma szerokie windy.",
+      "de": "Ist der neue Krankenhausflügel nicht barrierefrei? – Doch, jedes Stockwerk hat breite Aufzüge.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't anyone witness the traffic accident? – No, the street was completely empty.",
+      "pl": "Czy nikt nie obserwował wypadku drogowego? – Nie, ulica była zupełnie pusta.",
+      "de": "Hat niemand den Verkehrsunfall beobachtet? – Nein, die Straße war völlig leer.",
+      "level": "B2"
+    },
+    {
+      "en": "Hasn't the subsidiary reported its monthly revenue yet? – Yes it has, the figures arrived an hour ago.",
+      "pl": "Czy spółka zależna jeszcze nie zgłosiła swojego miesięcznego przychodu? – Ależ tak, dane przyszły godzinę temu.",
+      "de": "Hat die Tochtergesellschaft ihren Monatsumsatz noch nicht gemeldet? – Doch, die Zahlen kamen vor einer Stunde.",
+      "level": "B2"
+    },
+    {
+      "en": "Does the environmental agency measure air quality daily? – Yes, the values are updated every hour.",
+      "pl": "Czy agencja ochrony środowiska codziennie mierzy jakość powietrza? – Tak, wartości są aktualizowane co godzinę.",
+      "de": "Misst das Umweltamt täglich die Luftqualität? – Ja, die Werte werden stündlich aktualisiert.",
+      "level": "B2"
+    },
+    {
+      "en": "Wasn't the contract signed by both managing directors? – Yes it was, both signatures are on the last page.",
+      "pl": "Czy umowa nie została podpisana przez obu dyrektorów zarządzających? – Ależ tak, oba podpisy są na ostatniej stronie.",
+      "de": "Wurde der Vertrag nicht von beiden Geschäftsführern unterschrieben? – Doch, beide Unterschriften stehen auf der letzten Seite.",
+      "level": "B2"
+    },
+    {
+      "en": "Aren't there any tax-free allowances left for this year? – No, the entire annual allowance is exhausted.",
+      "pl": "Czy nie pozostały już żadne ulgi podatkowe na ten rok? – Nie, cały roczny limit jest wyczerpany.",
+      "de": "Gibt es für dieses Jahr keine Steuerfreibeträge mehr? – Nein, der gesamte Jahresfreibetrag ist ausgeschöpft.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the exhibition receive positive reviews in the press? – Yes it did, even major daily newspapers praised it.",
+      "pl": "Czy wystawa nie zebrała pozytywnych recenzji w prasie? – Ależ tak, nawet duże dzienniki ją chwaliły.",
+      "de": "Hat die Ausstellung in der Presse keine positiven Kritiken bekommen? – Doch, sogar große Tageszeitungen haben sie gelobt.",
+      "level": "B2"
+    },
+    {
+      "en": "Can't the defective sensor be repaired on site? – No, the technician has to replace the whole module.",
+      "pl": "Czy uszkodzonego czujnika nie da się naprawić na miejscu? – Nie, technik musi wymienić cały moduł.",
+      "de": "Lässt sich der defekte Sensor nicht vor Ort reparieren? – Nein, der Techniker muss das gesamte Modul tauschen.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the controller explain the cost increase? – Yes he did, rising energy prices were the main reason.",
+      "pl": "Czy kontroler nie wyjaśnił wzrostu kosztów? – Ależ tak, głównym powodem były rosnące ceny energii.",
+      "de": "Hat der Controller den Kostenanstieg nicht erklärt? – Doch, steigende Energiepreise waren der Hauptgrund.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't you (formal) submit the grant application in time? – Yes I did, I uploaded it yesterday afternoon.",
+      "pl": "Nie złożyła Pani wniosku o dotację na czas? – Ależ tak, wgrałam go wczoraj po południu.",
+      "de": "Haben Sie den Förderantrag nicht rechtzeitig eingereicht? – Doch, ich habe ihn gestern Nachmittag hochgeladen.",
+      "level": "B2"
+    },
+    {
+      "en": "Doesn't the hotel offer free cancellation until the day of arrival? – No, cancellation is only free up to three days beforehand.",
+      "pl": "Czy hotel nie oferuje bezpłatnego odwołania do dnia przyjazdu? – Nie, anulowanie jest bezpłatne tylko do trzech dni wcześniej.",
+      "de": "Bietet das Hotel keine kostenlose Stornierung bis zum Anreisetag an? – Nein, die Stornierung ist nur bis drei Tage vorher kostenlos.",
+      "level": "B2"
+    },
+    {
+      "en": "Isn't value-added tax included in this net price? – No, nineteen percent VAT is added on top.",
+      "pl": "Czy podatek VAT nie jest zawarty w tej cenie netto? – Nie, dolicza się dziewiętnaście procent podatku VAT.",
+      "de": "Ist die Mehrwertsteuer in diesem Nettopreis nicht enthalten? – Nein, neunzehn Prozent Mehrwertsteuer kommen hinzu.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the trade union demand shorter working hours? – Yes it did, already in the first round of negotiations.",
+      "pl": "Czy związek zawodowy nie domagał się krótszego czasu pracy? – Ależ tak, już w pierwszej rundzie negocjacji.",
+      "de": "Hat die Gewerkschaft keine kürzere Arbeitszeit gefordert? – Doch, schon in der ersten Verhandlungsrunde.",
+      "level": "B2"
+    },
+    {
+      "en": "Did the court reject the urgent application? – Yes, the judge saw no acute danger.",
+      "pl": "Czy sąd odrzucił pilny wniosek? – Tak, sędzia nie dostrzegł żadnego ostrego zagrożenia.",
+      "de": "Hat das Gericht den Eilantrag abgelehnt? – Ja, der Richter sah keine akute Gefahr.",
+      "level": "B2"
+    },
+    {
+      "en": "Haven't we checked the exchange rate for the Swiss transfer yet? – Yes we have, treasury fixed it this morning.",
+      "pl": "Nie sprawdziliśmy jeszcze kursu wymiany dla szwajcarskiego przelewu? – Ależ tak, dział skarbu ustalił go dziś rano.",
+      "de": "Haben wir den Wechselkurs für die Schweizer Überweisung noch nicht geprüft? – Doch, das Treasury hat ihn heute Morgen fixiert.",
+      "level": "B2"
+    },
+    {
+      "en": "Hasn't the ministry reacted to the criticism from municipalities? – No, a spokesperson has not commented so far.",
+      "pl": "Czy ministerstwo nie zareagowało na krytykę ze strony gmin? – Nie, rzecznik dotychczas się nie wypowiedział.",
+      "de": "Hat das Ministerium nicht auf die Kritik der Kommunen reagiert? – Nein, ein Sprecher hat sich bisher nicht geäußert.",
+      "level": "B2"
+    },
+    {
+      "en": "Doesn't the architect's draft include a bicycle cellar? – Yes it does, right next to the underground car park.",
+      "pl": "Czy projekt architekta nie przewiduje piwnicy na rowery? – Ależ tak, tuż obok garażu podziemnego.",
+      "de": "Sieht der Entwurf des Architekten keinen Fahrradkeller vor? – Doch, direkt neben der Tiefgarage.",
+      "level": "B2"
+    },
+    {
+      "en": "Wasn't a credit note issued for the returned goods yet? – No, the warehouse has not confirmed receipt yet.",
+      "pl": "Czy za zwrócony towar nie wystawiono jeszcze faktury korygującej? – Nie, magazyn jeszcze nie potwierdził odbioru.",
+      "de": "Wurde für die zurückgesendete Ware noch keine Gutschrift erstellt? – Nein, das Lager hat den Eingang noch nicht bestätigt.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the fire brigade evacuate the building immediately? – Yes it did, within ten minutes everyone was outside.",
+      "pl": "Czy straż pożarna nie ewakuowała budynku natychmiast? – Ależ tak, w ciągu dziesięciu minut wszyscy byli na zewnątrz.",
+      "de": "Hat die Feuerwehr das Gebäude nicht sofort evakuiert? – Doch, innerhalb von zehn Minuten waren alle draußen.",
+      "level": "B2"
+    },
+    {
+      "en": "Don't these batteries work in extreme cold? – No, below minus twenty degrees they lose power rapidly.",
+      "pl": "Czy te baterie nie działają w ekstremalnym mrozie? – Nie, poniżej minus dwudziestu stopni szybko tracą moc.",
+      "de": "Funktionieren diese Batterien bei extremer Kälte nicht? – Nein, unter minus zwanzig Grad verlieren sie rasch Leistung.",
+      "level": "B2"
+    },
+    {
+      "en": "Doesn't the group monitor its cash flow daily? – Yes it does, liquidity is reported every morning.",
+      "pl": "Czy grupa nie monitoruje swoich przepływów pieniężnych codziennie? – Ależ tak, płynność jest raportowana każdego ranka.",
+      "de": "Überwacht der Konzern seinen Cashflow nicht täglich? – Doch, die Liquidität wird jeden Morgen gemeldet.",
+      "level": "B2"
+    },
+    {
+      "en": "Isn't the concert hall accessible by tram? – Yes it is, line four stops right outside.",
+      "pl": "Czy do sali koncertowej nie można dojechać tramwajem? – Ależ tak, linia czwarta zatrzymuje się tuż przed wejściem.",
+      "de": "Ist die Konzerthalle nicht mit der Straßenbahn erreichbar? – Doch, die Linie vier hält direkt davor.",
+      "level": "B2"
+    },
+    {
+      "en": "Hasn't the committee elected a new chairperson yet? – No, the election had to be repeated.",
+      "pl": "Czy komisja jeszcze nie wybrała nowego przewodniczącego? – Nie, głosowanie trzeba było powtórzyć.",
+      "de": "Hat der Ausschuss noch keinen neuen Vorsitzenden gewählt? – Nein, die Wahl musste wiederholt werden.",
+      "level": "B2"
+    },
+    {
+      "en": "Did internal control document every step? – Yes, the entire audit trail is complete.",
+      "pl": "Czy kontrola wewnętrzna udokumentowała każdy krok? – Tak, cała ścieżka audytu jest kompletna.",
+      "de": "Hat die interne Kontrolle jeden Schritt dokumentiert? – Ja, der gesamte Prüfpfad ist vollständig.",
+      "level": "B2"
+    },
+    {
+      "en": "Didn't the author finish the second volume last autumn? – Yes he did, it will be published in May.",
+      "pl": "Czy autor nie ukończył drugiego tomu zeszłej jesieni? – Ależ tak, ukaże się w maju.",
+      "de": "Hat der Autor den zweiten Band nicht letzten Herbst beendet? – Doch, er erscheint im Mai.",
+      "level": "B2"
+    },
+    {
+      "en": "Hasn't the company recognised an impairment loss on goodwill? – Yes it has, thirty million euros were written down.",
+      "pl": "Czy spółka nie ujęła odpisu z tytułu utraty wartości firmy? – Ależ tak, odpisano trzydzieści milionów euro.",
+      "de": "Hat das Unternehmen keinen Wertminderungsaufwand auf den Firmenwert erfasst? – Doch, dreißig Millionen Euro wurden abgeschrieben.",
+      "level": "C1"
+    },
+    {
+      "en": "Didn't the constitutional court suspend the disputed clause immediately? – No, it remains in force until the final ruling.",
+      "pl": "Czy sąd konstytucyjny nie zawiesił spornego przepisu natychmiast? – Nie, pozostaje on w mocy do czasu ostatecznego orzeczenia.",
+      "de": "Hat das Verfassungsgericht den umstrittenen Paragrafen nicht sofort ausgesetzt? – Nein, er bleibt bis zum endgültigen Urteil in Kraft.",
+      "level": "C1"
+    },
+    {
+      "en": "Wasn't the infrastructure package backed by a broad parliamentary majority? – Yes it was, even parts of the opposition voted in favour.",
+      "pl": "Czy pakiet infrastrukturalny nie miał poparcia szerokiej większości parlamentarnej? – Ależ tak, nawet część opozycji głosowała za.",
+      "de": "Wurde das Infrastrukturpaket nicht von einer breiten Parlamentsmehrheit getragen? – Doch, sogar Teile der Opposition stimmten zu.",
+      "level": "C1"
+    },
+    {
+      "en": "Didn't the borrower meet all loan covenants in the third quarter? – No, the leverage ratio exceeded the agreed limit.",
+      "pl": "Czy kredytobiorca nie spełnił wszystkich warunków umowy kredytowej w trzecim kwartale? – Nie, wskaźnik zadłużenia przekroczył uzgodniony limit.",
+      "de": "Hat der Kreditnehmer im dritten Quartal nicht alle Kreditauflagen erfüllt? – Nein, der Verschuldungsgrad überschritt das vereinbarte Limit.",
+      "level": "C1"
+    },
+    {
+      "en": "Didn't the historian discover previously unknown correspondence in the archive? – Yes she did, forty letters from the post-war period.",
+      "pl": "Czy historyczka nie odkryła w archiwum nieznanej wcześniej korespondencji? – Ależ tak, czterdzieści listów z okresu powojennego.",
+      "de": "Hat die Historikerin im Archiv keinen bislang unbekannten Briefwechsel entdeckt? – Doch, vierzig Briefe aus der Nachkriegszeit.",
+      "level": "C1"
+    },
+    {
+      "en": "Did the regulator initiate formal proceedings against the platform? – Yes, the investigation began on Monday.",
+      "pl": "Czy organ nadzoru wszczął formalne postępowanie przeciwko platformie? – Tak, dochodzenie rozpoczęło się w poniedziałek.",
+      "de": "Hat die Aufsichtsbehörde ein formelles Verfahren gegen die Plattform eingeleitet? – Ja, die Untersuchung begann am Montag.",
+      "level": "C1"
+    },
+    {
+      "en": "Hasn't the group refinanced the syndicated loan ahead of maturity? – Yes it has, at significantly lower interest margins.",
+      "pl": "Czy grupa nie zrefinansowała kredytu konsorcjalnego przed terminem zapadalności? – Ależ tak, przy znacznie niższych marżach odsetkowych.",
+      "de": "Hat der Konzern den Konsortialkredit nicht vor Fälligkeit refinanziert? – Doch, zu deutlich geringeren Zinsmargen.",
+      "level": "C1"
+    },
+    {
+      "en": "Isn't there a binding directive for all municipal hospitals yet? – No, the Ministry of Health is still drafting the guidelines.",
+      "pl": "Czy nie ma jeszcze wiążącej wytycznej dla wszystkich szpitali miejskich? – Nie, Ministerstwo Zdrowia wciąż opracowuje wymogi.",
+      "de": "Gibt es noch keine verbindliche Richtlinie für alle städtischen Krankenhäuser? – Nein, das Gesundheitsministerium erarbeitet die Vorgaben noch.",
+      "level": "C1"
+    },
+    {
+      "en": "Doesn't the early-warning system detect minor fluctuations in the groundwater level? – Yes it does, sensors transmit data every fifteen minutes.",
+      "pl": "Czy system wczesnego ostrzegania nie wykrywa drobnych wahań poziomu wód gruntowych? – Ależ tak, czujniki przesyłają dane co piętnaście minut.",
+      "de": "Erkennt das Frühwarnsystem keine geringfügigen Schwankungen des Grundwasserspiegels? – Doch, Sensoren übertragen alle fünfzehn Minuten Daten.",
+      "level": "C1"
+    },
+    {
+      "en": "Haven't the deferred tax assets been reconciled at year-end yet? – No, two foreign subsidiaries have not submitted their tax packages yet.",
+      "pl": "Czy aktywa z tytułu odroczonego podatku nie zostały jeszcze uzgodnione na koniec roku? – Nie, dwie zagraniczne spółki zależne nie przesłały jeszcze swoich pakietów podatkowych.",
+      "de": "Wurden die aktiven latenten Steuern zum Jahresende noch nicht abgestimmt? – Nein, zwei ausländische Tochtergesellschaften haben ihre Steuerpakete noch nicht übermittelt.",
+      "level": "C1"
+    },
+    {
+      "en": "Didn't the editorial board criticise the energy subsidy reform? – Yes it did, in a detailed commentary on Sunday.",
+      "pl": "Czy redakcja nie skrytykowała reformy dopłat do energii? – Ależ tak, w szczegółowym komentarzu w niedzielę.",
+      "de": "Hat die Redaktion die Reform der Energiesubventionen nicht kritisiert? – Doch, in einem ausführlichen Kommentar am Sonntag.",
+      "level": "C1"
+    },
+    {
+      "en": "Did nobody from the delegation object to the draft resolution? – No, all representatives supported the wording unanimously.",
+      "pl": "Czy nikt z delegacji nie sprzeciwił się projektowi rezolucji? – Nie, wszyscy przedstawiciele poparli brzmienie jednomyślnie.",
+      "de": "Hat niemand aus der Delegation dem Resolutionsentwurf widersprochen? – Nein, alle Vertreter unterstützten den Wortlaut einstimmig.",
+      "level": "C1"
+    },
+    {
+      "en": "Didn't the CFO address the working capital requirement in the analyst call? – Yes he did, he devoted two slides to inventory reduction.",
+      "pl": "Czy dyrektor finansowy nie odniósł się do zapotrzebowania na kapitał obrotowy w rozmowie z analitykami? – Ależ tak, poświęcił dwa slajdy redukcji zapasów.",
+      "de": "Ist der Finanzvorstand im Analystengespräch nicht auf den Bedarf an Betriebskapital eingegangen? – Doch, er hat dem Bestandsabbau zwei Folien gewidmet.",
+      "level": "C1"
+    },
+    {
+      "en": "Doesn't this scientific breakthrough deserve international recognition? – Yes, it fundamentally changes medical diagnostics.",
+      "pl": "Czy ten przełom naukowy nie zasługuje na międzynarodowe uznanie? – Tak, fundamentalnie zmienia diagnostykę medyczną.",
+      "de": "Verdient dieser wissenschaftliche Durchbruch nicht internationale Anerkennung? – Ja, er verändert die medizinische Diagnostik grundlegend.",
+      "level": "C1"
+    },
+    {
+      "en": "Hasn't the public prosecutor's office filed charges against the former director? – Yes it has, the regional court already has the files.",
+      "pl": "Czy prokuratura nie wniosła oskarżenia przeciwko byłemu dyrektorowi? – Ależ tak, sąd okręgowy ma już akta.",
+      "de": "Hat die Staatsanwaltschaft keine Anklage gegen den ehemaligen Direktor erhoben? – Doch, dem Landgericht liegen die Akten bereits vor.",
+      "level": "C1"
+    },
+    {
+      "en": "Doesn't the group disclose segment margins separately in the interim report? – No, full segment reporting is only provided in the annual financial statements.",
+      "pl": "Czy grupa nie wykazuje marż segmentowych oddzielnie w raporcie śródrocznym? – Nie, pełna sprawozdawczość segmentowa następuje tylko w sprawozdaniu rocznym.",
+      "de": "Weist der Konzern die Segmentmargen im Zwischenbericht nicht gesondert aus? – Nein, eine vollständige Segmentberichterstattung erfolgt nur im Jahresabschluss.",
+      "level": "C1"
+    },
+    {
+      "en": "Wasn't the district heating network expanded despite rising construction costs? – Yes it was, three thousand additional households were connected.",
+      "pl": "Czy sieć ciepłownicza nie została rozbudowana mimo rosnących kosztów budowy? – Ależ tak, podłączono trzy tysiące dodatkowych gospodarstw domowych.",
+      "de": "Wurde das Fernwärmenetz trotz steigender Baukosten nicht ausgebaut? – Doch, dreitausend zusätzliche Haushalte wurden angeschlossen.",
+      "level": "C1"
+    },
+    {
+      "en": "Can't the patent application be extended to non-European markets afterwards? – No, the statutory priority period expired last month.",
+      "pl": "Czy zgłoszenia patentowego nie można później rozszerzyć na rynki pozaeuropejskie? – Nie, ustawowy okres pierwszeństwa upłynął w zeszłym miesiącu.",
+      "de": "Lässt sich die Patentanmeldung nachträglich nicht auf außereuropäische Märkte ausweiten? – Nein, die gesetzliche Prioritätsfrist ist letzten Monat abgelaufen.",
+      "level": "C1"
+    },
+    {
+      "en": "Didn't the audit committee demand a stricter compliance check for suppliers? – Yes it did, new guidelines take effect in January.",
+      "pl": "Czy komitet audytu nie zażądał surowszej kontroli zgodności dla dostawców? – Ależ tak, nowe wytyczne wchodzą w życie w styczniu.",
+      "de": "Hat der Prüfungsausschuss keine strengere Compliance-Prüfung für Lieferanten gefordert? – Doch, im Januar treten neue Richtlinien in Kraft.",
+      "level": "C1"
+    },
+    {
+      "en": "Did the university senate approve the interdisciplinary research centre? – Yes, funding is secured for five years.",
+      "pl": "Czy senat uczelni zatwierdził interdyscyplinarne centrum badawcze? – Tak, finansowanie jest zabezpieczone na pięć lat.",
+      "de": "Hat der Universitätssenat das interdisziplinäre Forschungszentrum genehmigt? – Ja, die Finanzierung ist für fünf Jahre gesichert.",
+      "level": "C1"
+    },
+    {
+      "en": "Wasn't the prior-year cash flow statement adjusted after the accounting error? – Yes it was, the correction is fully documented in the notes.",
+      "pl": "Czy zeszłoroczny rachunek przepływów pieniężnych nie został skorygowany po błędzie księgowym? – Ależ tak, korekta jest w pełni udokumentowana w informacji dodatkowej.",
+      "de": "Wurde die Vorjahres-Kapitalflussrechnung nach dem Bilanzierungsfehler nicht angepasst? – Doch, die Korrektur ist im Anhang vollständig dokumentiert.",
+      "level": "C2"
+    },
+    {
+      "en": "Did the parliamentary inquiry committee find no evidence of ministerial interference? – No, none of the subpoenaed files pointed to political pressure.",
+      "pl": "Czy parlamentarna komisja śledcza nie znalazła żadnych wskazówek co do ingerencji ministerstwa? – Nie, żadne z zażądanych akt nie wskazywało na presję polityczną.",
+      "de": "Fand der parlamentarische Untersuchungsausschuss keine Hinweise auf eine ministerielle Einflussnahme? – Nein, keine der angeforderten Akten deutete auf politischen Druck hin.",
+      "level": "C2"
+    },
+    {
+      "en": "Doesn't the Supreme Court's landmark ruling overturn established administrative practice? – Yes it does, lower courts must adjust their standards immediately.",
+      "pl": "Czy przełomowe orzeczenie Sądu Najwyższego nie obala utrwalonej praktyki administracyjnej? – Ależ tak, niższe instancje muszą niezwłocznie dostosować swoje standardy.",
+      "de": "Kippt das Grundsatzurteil des Obersten Gerichtshofs nicht die etablierte Verwaltungspraxis? – Doch, die unteren Instanzen müssen ihre Maßstäbe umgehend anpassen.",
+      "level": "C2"
+    },
+    {
+      "en": "Aren't illiquid financial instruments valued using observable market prices? – No, when active markets are absent, model-based valuation techniques apply.",
+      "pl": "Czy niepłynne instrumenty finansowe nie są wyceniane na podstawie obserwowalnych cen rynkowych? – Nie, w przypadku braku aktywnych rynków zastosowanie mają procedury wyceny oparte na modelach.",
+      "de": "Werden illiquide Finanzinstrumente nicht anhand beobachtbarer Marktpreise bewertet? – Nein, bei fehlenden aktiven Märkten greifen modellbasierte Bewertungsverfahren.",
+      "level": "C2"
+    },
+    {
+      "en": "Hasn't the linguist reconstructed the sound shift from medieval parish registers? – Yes she has, her monograph proves the regional origin of the dialect.",
+      "pl": "Czy językoznawczyni nie zrekonstruowała przesuwki dźwiękowej ze średniowiecznych ksiąg parafialnych? – Ależ tak, jej monografia dowodzi regionalnego pochodzenia dialektu.",
+      "de": "Hat die Sprachwissenschaftlerin die Lautverschiebung nicht anhand mittelalterlicher Kirchenbücher rekonstruiert? – Doch, ihre Monografie belegt den regionalen Ursprung des Dialekts.",
+      "level": "C2"
+    },
+    {
+      "en": "Did the philosopher refute the deterministic thesis with a conclusive thought experiment? – Yes, the essay sparked an intense debate in academic journals.",
+      "pl": "Czy filozof obalił tezę deterministyczną przekonującym eksperymentem myślowym? – Tak, ten esej wywołał intensywną debatę w czasopismach naukowych.",
+      "de": "Hat der Philosoph die deterministische These mit einem schlüssigen Gedankenexperiment widerlegt? – Ja, der Aufsatz löste in Fachzeitschriften eine intensive Debatte aus.",
+      "level": "C2"
+    },
+    {
+      "en": "Didn't internal audit demand a comprehensive root-cause analysis after the control failure? – Yes it did, the executive board must present remedial measures within two weeks.",
+      "pl": "Czy audyt wewnętrzny nie zażądał kompleksowej analizy przyczyn źródłowych po zawiedzeniu kontroli? – Ależ tak, zarząd musi przedstawić środki naprawcze w ciągu dwóch tygodni.",
+      "de": "Hat die Innenrevision nach dem Kontrollversagen keine umfassende Ursachenanalyse gefordert? – Doch, der Vorstand muss binnen zwei Wochen Abhilfemaßnahmen vorlegen.",
+      "level": "C2"
+    },
+    {
+      "en": "Couldn't the diplomatic mediator achieve a binding ceasefire after months of stalemate? – No, irreconcilable territorial claims prevented any formal agreement.",
+      "pl": "Czy dyplomatyczny mediator nie zdołał osiągnąć wiążącego zawieszenia broni po miesiącach impasu? – Nie, nieprzejednane roszczenia terytorialne uniemożliwiły jakiekolwiek formalne porozumienie.",
+      "de": "Konnte der diplomatische Vermittler nach monatelangem Stillstand keinen verbindlichen Waffenstillstand erzielen? – Nein, unvereinbare Gebietsansprüche verhinderten jede formelle Einigung.",
+      "level": "C2"
+    },
+    {
+      "en": "Does the statutory filing leave no room for discretionary fair-value adjustments? – No, the strict regulatory framework prescribes mandatory haircuts on non-performing assets.",
+      "pl": "Czy ustawowa publikacja obowiązkowa nie pozostawia miejsca na uznaniowe korekty wartości godziwej? – Nie, surowe ramy regulacyjne nakazują obowiązkowe odpisy na zagrożonych aktywach.",
+      "de": "Lässt die gesetzliche Pflichtveröffentlichung keinen Spielraum für ermessensabhängige Zeitwertanpassungen? – Nein, das strenge Regelwerk schreibt zwingende Abschläge auf notleidende Vermögenswerte vor.",
+      "level": "C2"
+    },
+    {
+      "en": "Didn't the curator restore the severely damaged Baroque altar in time for the jubilee? – Yes he did, the gilded carvings were unveiled yesterday.",
+      "pl": "Czy konserwator nie odrestaurował poważnie uszkodzonego barokowego ołtarza na czas przed jubileuszem? – Ależ tak, złocone rzeźbienia odsłonięto wczoraj.",
+      "de": "Hat der Kurator den stark beschädigten Barockaltar nicht rechtzeitig zum Jubiläum restauriert? – Doch, die vergoldeten Schnitzereien wurden gestern enthüllt.",
+      "level": "C2"
+    }
+  ]
+}

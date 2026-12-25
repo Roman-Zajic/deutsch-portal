@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "023",
+    "code": "023",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Basic Negation with nicht",
+      "pl": "Podstawowe przeczenie za pomocą nicht"
+    },
+    "subtitle": "Negation mit nicht"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>Negation is one of the first areas where German word order surprises both English and Polish speakers. English relies on helper verbs like <em>do not</em> or <em>does not</em> right before the main verb, while Polish places <em>nie</em> directly in front of whatever word is negated, especially the verb (<em>nie pracuję</em>). German does neither. It uses no dummy <em>do</em>, and in a standard sentence <strong>nicht</strong> never stands in front of the conjugated verb in position 2. Instead, German treats <em>nicht</em> as a movable adverb whose position signals whether you are negating the entire statement or only one specific detail.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Use <strong>nicht</strong> to negate verbs, adjectives, adverbs, pronouns, proper names, and nouns with a definite article or possessive (<em>der</em>, <em>mein</em>). To negate an entire clause, send <em>nicht</em> toward the right end of the sentence, yet <strong>before</strong> any infinitive, past participle, separable prefix, predicate adjective, or closely bound prepositional phrase.</div>",
+        "<h3>1. Negating the whole sentence vs. one specific element</h3><p>German distinguishes cleanly between <strong>clause negation</strong> (<em>Satznegation</em>, saying that the action as a whole does not happen) and <strong>element negation</strong> (<em>Teilnegation</em>, rejecting only one word or phrase while implying a contrast). In clause negation, <em>nicht</em> migrates past the conjugated verb and past definite objects or time expressions toward the end of the sentence. In element negation, <em>nicht</em> stands <strong>immediately in front of</strong> the word you want to contradict.</p><ul><li><em>Ich unterschreibe den Vertrag heute <strong>nicht</strong>.</em> (Clause negation: I am not signing the contract today.)</li><li><em>Ich unterschreibe den Vertrag <strong>nicht heute</strong>, sondern morgen.</em> (Element negation: not today, but tomorrow.)</li><li><em><strong>Nicht der Praktikant</strong>, sondern die Leiterin prüft die Zahlen.</em> (Element negation in position 1: it is not the intern checking the numbers.)</li></ul><p>Notice also the boundary between <em>nicht</em> and <em>kein</em>: use <em>kein</em> only for nouns that would otherwise take <em>ein/eine</em> or no article (<em>Ich habe keine Zeit</em>). The moment a noun carries a definite article (<em>den Bericht</em>), a possessive (<em>meinen Pass</em>), or a preposition, you must switch back to <em>nicht</em>.</p>",
+        "<table><thead><tr><th>Negation Type</th><th>Where <em>nicht</em> Stands</th><th>German Example</th><th>English Meaning</th></tr></thead><tbody><tr><td>Simple verb (whole clause)</td><td class='de'>End of clause</td><td class='de'>Wir arbeiten heute <strong>nicht</strong>.</td><td>We are not working today.</td></tr><tr><td>Definite object + verb</td><td class='de'>After the definite object</td><td class='de'>Er liest den Bericht <strong>nicht</strong>.</td><td>He is not reading the report.</td></tr><tr><td>Single element / contrast</td><td class='de'>Right before that element</td><td class='de'>Wir treffen uns <strong>nicht</strong> im Büro.</td><td>We are meeting not in the office (but elsewhere).</td></tr><tr><td>Adjective or adverb</td><td class='de'>Right before it</td><td class='de'>Der Preis ist <strong>nicht</strong> hoch.</td><td>The price is not high.</td></tr></tbody></table>",
+        "<h3>2. The German sentence bracket and right-side anchors</h3><p>When a German clause contains two verb parts—such as a modal verb plus an infinitive, a perfect tense with <em>haben/sein</em> plus a past participle, or a verb with a separable prefix—those two parts form a frame called the <em>Satzklammer</em> (sentence bracket). In whole-clause negation, <em>nicht</em> cannot jump outside this frame. It stops right inside the closing bracket, standing immediately before the infinitive, the participle, or the separated prefix.</p><p>The same principle applies to predicate adjectives (<em>Das Hotel ist <strong>nicht</strong> teuer</em>), predicate nouns with <em>sein</em> when definite, and prepositional or directional complements that belong tightly to the verb (<em>Sie fährt <strong>nicht</strong> nach Wien</em>; <em>Wir sprechen <strong>nicht</strong> über das Budget</em>). Time phrases (<em>heute</em>, <em>am Montag</em>) and definite direct objects usually stay to the left of <em>nicht</em>, while verb-bound destinations and prepositional objects stay to the right.</p>",
+        "<table><thead><tr><th>Sentence Structure</th><th>Position of <em>nicht</em></th><th>Correct Sentence</th><th>Anchor at the End</th></tr></thead><tbody><tr><td>Modal + infinitive</td><td class='de'>Before the infinitive</td><td class='de'>Ich kann die Datei <strong>nicht</strong> öffnen.</td><td class='de'>öffnen</td></tr><tr><td>Perfekt (<em>haben/sein</em> + participle)</td><td class='de'>Before the participle</td><td class='de'>Sie hat die E-Mail <strong>nicht</strong> gesendet.</td><td class='de'>gesendet</td></tr><tr><td>Separable verb</td><td class='de'>Before the prefix</td><td class='de'>Der Zug kommt heute <strong>nicht</strong> an.</td><td class='de'>an</td></tr><tr><td>Directional / prepositional link</td><td class='de'>Before the preposition</td><td class='de'>Er geht heute <strong>nicht</strong> ins Büro.</td><td class='de'>ins Büro</td></tr></tbody></table>",
+        "<h3>3. Useful combinations: noch nicht and nicht mehr</h3><p>Two high-frequency pairs appear in almost every workplace and everyday conversation. First, <strong>noch nicht</strong> means <em>not yet</em>, indicating that an expected action has not happened up to now (<em>Die Buchhaltung hat die Rechnung <strong>noch nicht</strong> bezahlt</em>). Second, <strong>nicht mehr</strong> means <em>no longer / not anymore</em>, signalling that a previous state has ended (<em>Das alte System funktioniert <strong>nicht mehr</strong></em>). Both phrases behave as a single unit and follow the exact same placement rules as plain <em>nicht</em>.</p><ul><li><em>Wir brauchen den alten Ordner <strong>nicht mehr</strong>.</em> (We do not need the old folder anymore.)</li><li><em>Der Vorstand hat den Entwurf <strong>noch nicht</strong> freigegeben.</em> (The board has not approved the draft yet.)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: placing nicht before the main verb or after the bracket</strong><p>✗ Ich <strong>nicht</strong> verstehe die Frage. / Er kommt an <strong>nicht</strong>. / Sie hat <strong>nicht</strong> Zeit.</p><p>✓ Ich verstehe die Frage <strong>nicht</strong>. / Er kommt <strong>nicht</strong> an. / Sie hat <strong>keine</strong> Zeit.</p><p>Never copy Polish <em>nie + verb</em> in a main clause, never put <em>nicht</em> behind a separable prefix or infinitive, and remember to use <em>kein</em> for bare or indefinite nouns.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the three-step placement check</strong><p>First ask: am I negating an indefinite or bare noun? If yes, switch to <em>kein</em>. Second ask: am I contrasting one specific detail? If yes, drop <em>nicht</em> directly in front of that detail. Third, for normal whole-sentence negation, push <em>nicht</em> toward the end of the clause, stopping just before any adjective, preposition bound to the verb, prefix, participle, or infinitive.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Never before V2</strong><p>Main clause verb stays in position 2; <em>nicht</em> moves right: <em>Ich arbeite nicht</em>.</p></div><div class='tile'><strong>Inside the bracket</strong><p><em>nicht</em> stands before infinitives, participles, and prefixes.</p></div><div class='tile'><strong>noch nicht / nicht mehr</strong><p><em>not yet</em> and <em>no longer</em> follow the same placement rules.</p></div><div class='tile'><strong>Element negation</strong><p>Put <em>nicht</em> directly before the single word you contrast.</p></div></div>"
+      ],
+      "pl": [
+        "<p>Przeczenie to jeden z pierwszych obszarów, w których niemiecki szyk wyrazów zaskakuje zarówno osoby znające angielski, jak i polski. Angielski używa czasowników posiłkowych <em>do not</em> lub <em>does not</em> tuż przed czasownikiem głównym, natomiast polski stawia <em>nie</em> bezpośrednio przed zaprzeczanym słowem, zwłaszcza przed czasownikiem (<em>nie pracuję</em>). Niemiecki nie robi żadnej z tych rzeczy. Nie ma w nim pustego operatora, a w standardowym zdaniu <strong>nicht</strong> nigdy nie stoi przed odmienionym czasownikiem na drugiej pozycji. Zamiast tego <em>nicht</em> jest ruchomym przysłówkiem, którego miejsce informuje, czy zaprzeczasz całe zdanie, czy tylko jeden konkretny szczegół.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Używaj <strong>nicht</strong> do zaprzeczania czasowników, przymiotników, przysłówków, zaimków, nazw własnych oraz rzeczowników z rodzajnikiem określonym lub zaimkiem dzierżawczym (<em>der</em>, <em>mein</em>). Gdy zaprzeczasz całe zdanie, przesuwaj <em>nicht</em> ku końcowi zdania, lecz zawsze <strong>przed</strong> bezokolicznik, imiesłów, przedrostek rozdzielny, przymiotnik orzekający lub wyrażenie przyimkowe ściśle związane z czasownikiem.</div>",
+        "<h3>1. Przeczenie całego zdania a zaprzeczenie jednego elementu</h3><p>Niemiecki wyraźnie rozróżnia <strong>przeczenie zdaniowe</strong> (<em>Satznegation</em>, gdy cała czynność nie zachodzi) oraz <strong>przeczenie członowe</strong> (<em>Teilnegation</em>, gdy odrzucasz tylko jedno słowo lub frazę w kontraście). W przeczeniu zdaniowym <em>nicht</em> wędruje za czasownik odmieniony oraz za określone dopełnienia i określenia czasu ku końcowi zdania. W przeczeniu członowym <em>nicht</em> stoi <strong>bezpośrednio przed</strong> słowem, któremu zaprzeczasz.</p><ul><li><em>Ich unterschreibe den Vertrag heute <strong>nicht</strong>.</em> (Przeczenie zdaniowe: nie podpisuję dziś umowy.)</li><li><em>Ich unterschreibe den Vertrag <strong>nicht heute</strong>, sondern morgen.</em> (Przeczenie członowe: nie dzisiaj, lecz jutro.)</li><li><em><strong>Nicht der Praktikant</strong>, sondern die Leiterin prüft die Zahlen.</em> (Przeczenie elementu na 1. pozycji: nie stażysta sprawdza liczby.)</li></ul><p>Zwróć też uwagę na granicę między <em>nicht</em> a <em>kein</em>: słowo <em>kein</em> służy wyłącznie do rzeczowników z rodzajnikiem nieokreślonym <em>ein/eine</em> lub bez rodzajnika (<em>Ich habe keine Zeit</em>). Gdy rzeczownik ma rodzajnik określony (<em>den Bericht</em>), zaimek dzierżawczy (<em>meinen Pass</em>) lub przyimek, wracasz do <em>nicht</em>.</p>",
+        "<table><thead><tr><th>Rodzaj przeczenia</th><th>Gdzie stoi <em>nicht</em></th><th>Niemiecki przykład</th><th>Polskie znaczenie</th></tr></thead><tbody><tr><td>Prosty czasownik (całe zdanie)</td><td class='de'>Na końcu zdania</td><td class='de'>Wir arbeiten heute <strong>nicht</strong>.</td><td>Nie pracujemy dzisiaj.</td></tr><tr><td>Określone dopełnienie + czasownik</td><td class='de'>Po określonym dopełnieniu</td><td class='de'>Er liest den Bericht <strong>nicht</strong>.</td><td>On nie czyta tego raportu.</td></tr><tr><td>Pojedynczy element / kontrast</td><td class='de'>Tuż przed tym elementem</td><td class='de'>Wir treffen uns <strong>nicht</strong> im Büro.</td><td>Spotykamy się nie w biurze (lecz gdzie indziej).</td></tr><tr><td>Przymiotnik lub przysłówek</td><td class='de'>Tuż przed nim</td><td class='de'>Der Preis ist <strong>nicht</strong> hoch.</td><td>Cena nie jest wysoka.</td></tr></tbody></table>",
+        "<h3>2. Niemiecka klamra zdaniowa i kotwice po prawej stronie</h3><p>Gdy zdanie niemieckie zawiera dwie części czasownika—na przykład czasownik modalny i bezokolicznik, czas przeszły <em>Perfekt</em> z <em>haben/sein</em> i imiesłowem albo czasownik rozdzielnie złożony—tworzą one ramę zwaną <em>Satzklammer</em> (klamrą zdaniową). W przeczeniu całego zdania <em>nicht</em> nie może wyjść poza tę ramę. Zatrzymuje się tuż przed jej zamknięciem: bezpośrednio przed bezokolicznikiem, imiesłowem lub odłączonym przedrostkiem.</p><p>Ta sama zasada obejmuje przymiotniki przy czasowniku <em>sein</em> (<em>Das Hotel ist <strong>nicht</strong> teuer</em>), określone rzeczowniki w orzeczniku oraz kierunki i dopełnienia przyimkowe ściśle powiązane z czasownikiem (<em>Sie fährt <strong>nicht</strong> nach Wien</em>; <em>Wir sprechen <strong>nicht</strong> über das Budget</em>). Określenia czasu (<em>heute</em>, <em>am Montag</em>) i określone dopełnienia w bierniku zwykle stoją po lewej stronie od <em>nicht</em>, natomiast cele podróży i wyrażenia przyimkowe związane z czasownikiem stoją po prawej.</p>",
+        "<table><thead><tr><th>Struktura zdania</th><th>Pozycja <em>nicht</em></th><th>Poprawne zdanie</th><th>Kotwica na końcu</th></tr></thead><tbody><tr><td>Czasownik modalny + bezokolicznik</td><td class='de'>Przed bezokolicznikiem</td><td class='de'>Ich kann die Datei <strong>nicht</strong> öffnen.</td><td class='de'>öffnen</td></tr><tr><td>Perfekt (<em>haben/sein</em> + imiesłów)</td><td class='de'>Przed imiesłowem</td><td class='de'>Sie hat die E-Mail <strong>nicht</strong> gesendet.</td><td class='de'>gesendet</td></tr><tr><td>Czasownik rozdzielny</td><td class='de'>Przed przedrostkiem</td><td class='de'>Der Zug kommt heute <strong>nicht</strong> an.</td><td class='de'>an</td></tr><tr><td>Kierunek / związek przyimkowy</td><td class='de'>Przed przyimkiem</td><td class='de'>Er geht heute <strong>nicht</strong> ins Büro.</td><td class='de'>ins Büro</td></tr></tbody></table>",
+        "<h3>3. Przydatne połączenia: noch nicht oraz nicht mehr</h3><p>Dwie niezwykle częste pary pojawiają się niemal w każdej rozmowie prywatnej i służbowej. Pierwsza to <strong>noch nicht</strong>, czyli <em>jeszcze nie</em>, wskazująca, że oczekiwane działanie dotąd nie nastąpiło (<em>Die Buchhaltung hat die Rechnung <strong>noch nicht</strong> bezahlt</em>). Druga to <strong>nicht mehr</strong>, czyli <em>już nie</em>, oznaczająca zakończenie wcześniejszego stanu (<em>Das alte System funktioniert <strong>nicht mehr</strong></em>). Oba połączenia zachowują się jak pojedyncza całość i podlegają dokładnie tym samym zasadom szyku co samo <em>nicht</em>.</p><ul><li><em>Wir brauchen den alten Ordner <strong>nicht mehr</strong>.</em> (Nie potrzebujemy już starego segregatora.)</li><li><em>Der Vorstand hat den Entwurf <strong>noch nicht</strong> freigegeben.</em> (Zarząd nie zatwierdził jeszcze projektu.)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: stawianie nicht przed czasownikiem lub poza klamrą</strong><p>✗ Ich <strong>nicht</strong> verstehe die Frage. / Er kommt an <strong>nicht</strong>. / Sie hat <strong>nicht</strong> Zeit.</p><p>✓ Ich verstehe die Frage <strong>nicht</strong>. / Er kommt <strong>nicht</strong> an. / Sie hat <strong>keine</strong> Zeit.</p><p>Nigdy nie przenoś polskiego szyku <em>nie + czasownik</em> do zdania głównego, nie umieszczaj <em>nicht</em> za przedrostkiem lub bezokolicznikiem i pamiętaj o użyciu <em>kein</em> przy rzeczownikach nieokreślonych lub bez rodzajnika.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test trzech kroków</strong><p>Najpierw zapytaj: czy zaprzeczam rzeczownik nieokreślony lub bez rodzajnika? Jeśli tak, użyj <em>kein</em>. Po drugie: czy przeciwstawiam tylko jeden konkretny szczegół? Jeśli tak, postaw <em>nicht</em> tuż przed nim. Po trzecie, przy zwykłym przeczeniu całego zdania prześlij <em>nicht</em> ku końcowi zdania, zatrzymując je tuż przed przymiotnikiem, przyimkiem związanym z czasownikiem, przedrostkiem, imiesłowem lub bezokolicznikiem.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Nigdy przed V2</strong><p>Czasownik zostaje na 2. miejscu; <em>nicht</em> idzie w prawo: <em>Ich arbeite nicht</em>.</p></div><div class='tile'><strong>Wewnątrz klamry</strong><p><em>nicht</em> stoi przed bezokolicznikiem, imiesłowem i przedrostkiem.</p></div><div class='tile'><strong>noch nicht / nicht mehr</strong><p><em>jeszcze nie</em> i <em>już nie</em> mają identyczne zasady szyku.</p></div><div class='tile'><strong>Przeczenie elementu</strong><p>Postaw <em>nicht</em> bezpośrednio przed kontrastowanym słowem.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich arbeite heute **nicht**.",
+      "en": "I am not working today.",
+      "pl": "Nie pracuję dzisiaj.",
+      "level": "A1"
+    },
+    {
+      "de": "Das Zimmer ist **nicht** groß.",
+      "en": "The room is not big.",
+      "pl": "Pokój nie jest duży.",
+      "level": "A1"
+    },
+    {
+      "de": "Er kommt **nicht** aus Polen.",
+      "en": "He is not from Poland.",
+      "pl": "On nie pochodzi z Polski.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir fahren am Wochenende **nicht** nach München.",
+      "en": "We are not going to Munich at the weekend.",
+      "pl": "Nie jedziemy w weekend do Monachium.",
+      "level": "A2"
+    },
+    {
+      "de": "Sie kauft das rote Kleid **nicht**.",
+      "en": "She is not buying the red dress.",
+      "pl": "Ona nie kupuje czerwonej sukienki.",
+      "level": "A2"
+    },
+    {
+      "de": "Der Zug kommt heute **nicht** pünktlich an.",
+      "en": "The train is not arriving on time today.",
+      "pl": "Pociąg nie przyjeżdża dzisiaj punktualnie.",
+      "level": "A2"
+    },
+    {
+      "de": "Ich kann den Termin am Montag **nicht** wahrnehmen.",
+      "en": "I cannot attend the appointment on Monday.",
+      "pl": "Nie mogę przyjść na spotkanie w poniedziałek.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Kollegen sind mit der Lösung **nicht** zufrieden.",
+      "en": "The colleagues are not satisfied with the solution.",
+      "pl": "Koledzy nie są zadowoleni z tego rozwiązania.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir haben den Bericht gestern **nicht** abgeschickt.",
+      "en": "We did not send off the report yesterday.",
+      "pl": "Nie wysłaliśmy wczoraj tego raportu.",
+      "level": "B1"
+    },
+    {
+      "de": "Die neue Software funktioniert auf dem alten Laptop **nicht** richtig.",
+      "en": "The new software does not work properly on the old laptop.",
+      "pl": "Nowe oprogramowanie nie działa poprawnie na starym laptopie.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Buchhaltung gibt die Zahlung ohne Beleg **nicht** frei.",
+      "en": "Accounting does not release the payment without a receipt.",
+      "pl": "Księgowość nie zatwierdza płatności bez dowodu księgowego.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Unternehmen erhöht die Preise in diesem Quartal **nicht**.",
+      "en": "The company is not raising prices in this quarter.",
+      "pl": "Przedsiębiorstwo nie podnosi cen w tym kwartale.",
+      "level": "B2"
+    },
+    {
+      "de": "Viele Pendler nutzen die neue Strecke wegen der Verspätungen **nicht**.",
+      "en": "Many commuters do not use the new route because of the delays.",
+      "pl": "Wielu dojeżdżających nie korzysta z nowej trasy z powodu opóźnień.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vertrag tritt ohne die zweite Unterschrift **nicht** in Kraft.",
+      "en": "The contract does not enter into force without the second signature.",
+      "pl": "Umowa nie wchodzi w życie bez drugiego podpisu.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand schließt eine Anpassung der Prognose derzeit **nicht** aus.",
+      "en": "The executive board does not currently rule out an adjustment to the forecast.",
+      "pl": "Zarząd nie wyklucza obecnie korekty prognozy.",
+      "level": "C1"
+    },
+    {
+      "de": "Die vorgelegten Daten bestätigen diese Hypothese **nicht**.",
+      "en": "The submitted data do not confirm this hypothesis.",
+      "pl": "Przedłożone dane nie potwierdzają tej hipotezy.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Aufsichtsbehörde akzeptiert die verspätete Meldung ohne Begründung **nicht**.",
+      "en": "The supervisory authority does not accept the delayed filing without justification.",
+      "pl": "Organ nadzoru nie akceptuje opóźnionego zgłoszenia bez uzasadnienia.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Abschlussprüfer erteilt den Bestätigungsvermerk **nicht** vor Klärung der offenen Bewertungsposten.",
+      "en": "The statutory auditor does not issue the audit opinion before the open valuation items are clarified.",
+      "pl": "Biegły rewident nie wydaje opinii z badania przed wyjaśnieniem otwartych pozycji wyceny.",
+      "level": "C2"
+    },
+    {
+      "de": "Die bestehende Verordnung deckt derartige grenzüberschreitende Sachverhalte **nicht** hinreichend ab.",
+      "en": "The existing regulation does not adequately cover such cross-border matters.",
+      "pl": "Obowiązujące rozporządzenie nie obejmuje w wystarczającym stopniu tego rodzaju spraw transgranicznych.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Ausschuss folgt der Empfehlung des Gutachtens in diesem Punkt **nicht**.",
+      "en": "The committee does not follow the recommendation of the expert opinion on this point.",
+      "pl": "Komisja nie przychyla się do zalecenia ekspertyzy w tym punkcie.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I do not sleep well in this hotel.",
+      "pl": "Nie śpię dobrze w tym hotelu.",
+      "de": "Ich schlafe in diesem Hotel nicht gut.",
+      "level": "A2"
+    },
+    {
+      "en": "He is not coming to the party today.",
+      "pl": "On nie przychodzi dzisiaj na imprezę.",
+      "de": "Er kommt heute nicht zur Party.",
+      "level": "A2"
+    },
+    {
+      "en": "The supermarket is not open on Sunday.",
+      "pl": "Supermarket nie jest otwarty w niedzielę.",
+      "de": "Der Supermarkt ist am Sonntag nicht geöffnet.",
+      "level": "A2"
+    },
+    {
+      "en": "We do not live in the city centre.",
+      "pl": "Nie mieszkamy w centrum miasta.",
+      "de": "Wir wohnen nicht im Stadtzentrum.",
+      "level": "A2"
+    },
+    {
+      "en": "She does not understand the question.",
+      "pl": "Ona nie rozumie tego pytania.",
+      "de": "Sie versteht die Frage nicht.",
+      "level": "A2"
+    },
+    {
+      "en": "The bus does not stop here.",
+      "pl": "Autobus się tu nie zatrzymuje.",
+      "de": "Der Bus hält hier nicht.",
+      "level": "A2"
+    },
+    {
+      "en": "I do not like this film.",
+      "pl": "Nie podoba mi się ten film.",
+      "de": "Ich mag diesen Film nicht.",
+      "level": "A2"
+    },
+    {
+      "en": "He does not call his brother today.",
+      "pl": "On nie dzwoni dzisiaj do swojego brata.",
+      "de": "Er ruft seinen Bruder heute nicht an.",
+      "level": "A2"
+    },
+    {
+      "en": "The soup is not warm enough.",
+      "pl": "Zupa nie jest wystarczająco ciepła.",
+      "de": "Die Suppe ist nicht warm genug.",
+      "level": "A2"
+    },
+    {
+      "en": "We are not staying at home tomorrow.",
+      "pl": "Jutro nie zostajemy w domu.",
+      "de": "Wir bleiben morgen nicht zu Hause.",
+      "level": "A2"
+    },
+    {
+      "en": "I cannot open the attachment.",
+      "pl": "Nie mogę otworzyć załącznika.",
+      "de": "Ich kann den Anhang nicht öffnen.",
+      "level": "B1"
+    },
+    {
+      "en": "The printer in our office is not working.",
+      "pl": "Drukarka w naszym biurze nie działa.",
+      "de": "Der Drucker in unserem Büro funktioniert nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "She has not answered my email yet.",
+      "pl": "Ona jeszcze nie odpowiedziała na mojego e-maila.",
+      "de": "Sie hat auf meine E-Mail noch nicht geantwortet.",
+      "level": "B1"
+    },
+    {
+      "en": "We do not need the conference room tomorrow.",
+      "pl": "Nie potrzebujemy jutro sali konferencyjnej.",
+      "de": "Wir brauchen den Konferenzraum morgen nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "He is not participating in the training course.",
+      "pl": "On nie bierze udziału w szkoleniu.",
+      "de": "Er nimmt an der Schulung nicht teil.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor does not recommend this medicine for children.",
+      "pl": "Lekarz nie zaleca tego leku dzieciom.",
+      "de": "Der Arzt empfiehlt dieses Medikament für Kinder nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "I did not forget the appointment.",
+      "pl": "Nie zapomniałem o tym terminie.",
+      "de": "Ich habe den Termin nicht vergessen.",
+      "level": "B1"
+    },
+    {
+      "en": "The landlord is not renovating the stairwell this year.",
+      "pl": "Wynajmujący nie remontuje w tym roku klatki schodowej.",
+      "de": "Der Vermieter renoviert das Treppenhaus dieses Jahr nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "They are not moving to Frankfurt.",
+      "pl": "Oni nie przeprowadzają się do Frankfurtu.",
+      "de": "Sie ziehen nicht nach Frankfurt um.",
+      "level": "B1"
+    },
+    {
+      "en": "The customer did not pay the invoice on time.",
+      "pl": "Klient nie opłacił faktury na czas.",
+      "de": "Der Kunde hat die Rechnung nicht pünktlich bezahlt.",
+      "level": "B1"
+    },
+    {
+      "en": "I do not know the new colleague from sales.",
+      "pl": "Nie znam nowego kolegi z działu sprzedaży.",
+      "de": "Ich kenne den neuen Kollegen aus dem Vertrieb nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "She is not satisfied with the hotel room.",
+      "pl": "Ona nie jest zadowolona z pokoju hotelowego.",
+      "de": "Sie ist mit dem Hotelzimmer nicht zufrieden.",
+      "level": "B1"
+    },
+    {
+      "en": "We did not buy the tickets online.",
+      "pl": "Nie kupiliśmy tych biletów przez internet.",
+      "de": "Wir haben die Tickets nicht online gekauft.",
+      "level": "B1"
+    },
+    {
+      "en": "The weather forecast is not reliable today.",
+      "pl": "Dzisiejsza prognoza pogody nie jest wiarygodna.",
+      "de": "Der Wetterbericht ist heute nicht zuverlässig.",
+      "level": "B1"
+    },
+    {
+      "en": "He does not agree with our proposal.",
+      "pl": "On nie zgadza się z naszą propozycją.",
+      "de": "Er stimmt unserem Vorschlag nicht zu.",
+      "level": "B1"
+    },
+    {
+      "en": "The pharmacy is not far from the station.",
+      "pl": "Apteka nie jest daleko od dworca.",
+      "de": "Die Apotheke ist nicht weit vom Bahnhof.",
+      "level": "B1"
+    },
+    {
+      "en": "I have not signed the contract yet.",
+      "pl": "Jeszcze nie podpisałem umowy.",
+      "de": "Ich habe den Vertrag noch nicht unterschrieben.",
+      "level": "B1"
+    },
+    {
+      "en": "The children are not allowed to play in the courtyard after eight.",
+      "pl": "Dzieciom nie wolno bawić się na dziedzińcu po ósmej.",
+      "de": "Die Kinder dürfen nach acht Uhr nicht im Hof spielen.",
+      "level": "B1"
+    },
+    {
+      "en": "She does not take the early train on Fridays.",
+      "pl": "Ona nie jeździ w piątki wczesnym pociągiem.",
+      "de": "Sie nimmt freitags den frühen Zug nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "We are not planning the business trip in August.",
+      "pl": "Nie planujemy tej podróży służbowej w sierpniu.",
+      "de": "Wir planen die Geschäftsreise im August nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "The bank is not extending the credit line this month.",
+      "pl": "Bank nie przedłuża linii kredytowej w tym miesiącu.",
+      "de": "Die Bank verlängert die Kreditlinie in diesem Monat nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The municipality is not expanding the motorway before autumn.",
+      "pl": "Gmina nie rozbudowuje autostrady przed jesienią.",
+      "de": "Die Gemeinde baut die Autobahn vor dem Herbst nicht aus.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting has not booked the incoming payment yet.",
+      "pl": "Księgowość nie zaksięgowała jeszcze wpływu płatności.",
+      "de": "Die Buchhaltung hat den Zahlungseingang noch nicht gebucht.",
+      "level": "B2"
+    },
+    {
+      "en": "The new regulation does not apply to small businesses.",
+      "pl": "Nowe rozporządzenie nie ma zastosowania do małych przedsiębiorstw.",
+      "de": "Die neue Verordnung gilt für kleine Betriebe nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary did not reach the revenue target in the second quarter.",
+      "pl": "Spółka zależna nie osiągnęła celu przychodowego w drugim kwartale.",
+      "de": "Die Tochtergesellschaft hat das Umsatzziel im zweiten Quartal nicht erreicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The editorial team did not verify the source before publication.",
+      "pl": "Redakcja nie zweryfikowała źródła przed publikacją.",
+      "de": "Die Redaktion hat die Quelle vor der Veröffentlichung nicht überprüft.",
+      "level": "B2"
+    },
+    {
+      "en": "The system does not save the password automatically.",
+      "pl": "System nie zapisuje hasła automatycznie.",
+      "de": "Das System speichert das Passwort nicht automatisch.",
+      "level": "B2"
+    },
+    {
+      "en": "The management board is not increasing the dividend this year.",
+      "pl": "Zarząd nie podwyższa w tym roku dywidendy.",
+      "de": "Der Vorstand erhöht die Dividende in diesem Jahr nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The court did not follow the prosecutor's motion.",
+      "pl": "Sąd nie przychylił się do wniosku prokuratury.",
+      "de": "Das Gericht ist dem Antrag der Staatsanwaltschaft nicht gefolgt.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum does not allow flash photography in this room.",
+      "pl": "Muzeum nie zezwala na fotografowanie z lampą błyskową w tej sali.",
+      "de": "Das Museum erlaubt das Fotografieren mit Blitz in diesem Saal nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller did not approve the travel expense claim.",
+      "pl": "Kontroler nie zatwierdził rozliczenia kosztów podróży.",
+      "de": "Der Controller hat die Reisekostenabrechnung nicht genehmigt.",
+      "level": "B2"
+    },
+    {
+      "en": "The railway company is not cancelling the evening connection.",
+      "pl": "Kolej nie odwołuje wieczornego połączenia.",
+      "de": "Die Bahn streicht die Abendverbindung nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The researchers could not repeat the experiment under identical conditions.",
+      "pl": "Badacze nie mogli powtórzyć eksperymentu w identycznych warunkach.",
+      "de": "Die Forscher konnten das Experiment unter gleichen Bedingungen nicht wiederholen.",
+      "level": "B2"
+    },
+    {
+      "en": "We do not include internal transfers in the consolidated revenue.",
+      "pl": "Nie uwzględniamy transferów wewnętrznych w skonsolidowanych przychodach.",
+      "de": "Wir berücksichtigen interne Umbuchungen im Konzernumsatz nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital is not closing the emergency ward during the renovation.",
+      "pl": "Szpital nie zamyka oddziału ratunkowego podczas remontu.",
+      "de": "Das Krankenhaus schließt die Notaufnahme während der Sanierung nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The union did not accept the employers' latest offer.",
+      "pl": "Związek zawodowy nie zaakceptował ostatniej oferty pracodawców.",
+      "de": "Die Gewerkschaft hat das letzte Angebot der Arbeitgeber nicht angenommen.",
+      "level": "B2"
+    },
+    {
+      "en": "The company does not amortise goodwill over five years.",
+      "pl": "Spółka nie amortyzuje wartości firmy przez pięć lat.",
+      "de": "Das Unternehmen schreibt den Firmenwert nicht über fünf Jahre ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The software update did not fix the security gap.",
+      "pl": "Aktualizacja oprogramowania nie usunęła luki bezpieczeństwa.",
+      "de": "Das Software-Update hat die Sicherheitslücke nicht behoben.",
+      "level": "B2"
+    },
+    {
+      "en": "The environmental authority did not grant the permit for the factory.",
+      "pl": "Urząd ochrony środowiska nie udzielił pozwolenia dla tej fabryki.",
+      "de": "Die Umweltbehörde hat die Genehmigung für das Werk nicht erteilt.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier did not include the value-added tax on the credit note.",
+      "pl": "Dostawca nie wykazał podatku VAT na nocie kredytowej.",
+      "de": "Der Lieferant hat die Mehrwertsteuer auf der Gutschrift nicht ausgewiesen.",
+      "level": "B2"
+    },
+    {
+      "en": "The parliament is not voting on the draft bill today.",
+      "pl": "Parlament nie głosuje dzisiaj nad projektem ustawy.",
+      "de": "Das Parlament stimmt heute nicht über den Gesetzentwurf ab.",
+      "level": "B2"
+    },
+    {
+      "en": "She does not share her colleague's optimistic assessment.",
+      "pl": "Ona nie podziela optymistycznej oceny swojego kolegi.",
+      "de": "Sie teilt die optimistische Einschätzung ihres Kollegen nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The interest rate does not change during the fixed-rate period.",
+      "pl": "Stopa procentowa nie zmienia się w okresie stałego oprocentowania.",
+      "de": "Der Zinssatz ändert sich während der Zinsbindung nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline is not compensating passengers for weather-related delays.",
+      "pl": "Linia lotnicza nie wypłaca pasażerom odszkodowań za opóźnienia pogodowe.",
+      "de": "Die Fluggesellschaft entschädigt die Passagiere bei wetterbedingten Verspätungen nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The teacher did not correct the essays over the weekend.",
+      "pl": "Nauczyciel nie sprawdził wypracowań w weekend.",
+      "de": "Der Lehrer hat die Aufsätze am Wochenende nicht korrigiert.",
+      "level": "B2"
+    },
+    {
+      "en": "The finance department is not releasing the frozen budget yet.",
+      "pl": "Dział finansowy nie odblokowuje jeszcze zamrożonego budżetu.",
+      "de": "Die Finanzabteilung gibt das gesperrte Budget noch nicht frei.",
+      "level": "B2"
+    },
+    {
+      "en": "The city council is not raising parking fees in the outer districts.",
+      "pl": "Rada miasta nie podnosi opłat parkingowych w dzielnicach zewnętrznych.",
+      "de": "Der Stadtrat erhöht die Parkgebühren in den Außenbezirken nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The witness could not remember the licence plate number.",
+      "pl": "Świadek nie potrafił przypomnieć sobie numeru rejestracyjnego.",
+      "de": "Der Zeuge konnte sich an das Kennzeichen nicht erinnern.",
+      "level": "B2"
+    },
+    {
+      "en": "We do not deduct the cash discount after the due date.",
+      "pl": "Nie odliczamy skonta po terminie płatności.",
+      "de": "Wir ziehen das Skonto nach dem Fälligkeitsdatum nicht ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry did not publish the internal report immediately.",
+      "pl": "Ministerstwo nie opublikowało wewnętrznego raportu natychmiast.",
+      "de": "Das Ministerium hat den internen Bericht nicht sofort veröffentlicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The technician could not locate the fault in the main cable.",
+      "pl": "Technik nie mógł zlokalizować usterki w głównym kablu.",
+      "de": "Der Techniker konnte den Fehler im Hauptkabel nicht lokalisieren.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor did not confirm the balance in the clearing account.",
+      "pl": "Audytor nie potwierdził salda na koncie rozliczeniowym.",
+      "de": "Der Prüfer hat den Saldo auf dem Verrechnungskonto nicht bestätigt.",
+      "level": "B2"
+    },
+    {
+      "en": "The university does not refund the semester fee after withdrawal.",
+      "pl": "Uniwersytet nie zwraca opłaty semestralnej po rezygnacji.",
+      "de": "Die Universität erstattet den Semesterbeitrag nach dem Rücktritt nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The police did not close the bridge after the minor accident.",
+      "pl": "Policja nie zamknęła mostu po drobnej kolizji.",
+      "de": "Die Polizei hat die Brücke nach dem leichten Unfall nicht gesperrt.",
+      "level": "B2"
+    },
+    {
+      "en": "The borrower did not transfer the quarterly instalment on Friday.",
+      "pl": "Kredytobiorca nie przelał raty kwartalnej w piątek.",
+      "de": "Der Kreditnehmer hat die Quartalsrate am Freitag nicht überwiesen.",
+      "level": "B2"
+    },
+    {
+      "en": "The speaker did not answer the critical question directly.",
+      "pl": "Mówca nie odpowiedział bezpośrednio na krytyczne pytanie.",
+      "de": "Der Redner hat die kritische Frage nicht direkt beantwortet.",
+      "level": "B2"
+    },
+    {
+      "en": "The energy supplier is not lowering electricity prices until spring.",
+      "pl": "Dostawca energii nie obniża cen prądu przed wiosną.",
+      "de": "Der Energieversorger senkt die Strompreise vor dem Frühjahr nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The valuation does not reflect the recent market decline.",
+      "pl": "Wycena nie odzwierciedla niedawnego spadku na rynku.",
+      "de": "Die Bewertung spiegelt den jüngsten Marktrückgang nicht wider.",
+      "level": "B2"
+    },
+    {
+      "en": "The archive does not lend out the original manuscripts.",
+      "pl": "Archiwum nie wypożycza oryginalnych rękopisów.",
+      "de": "Das Archiv verleiht die Originalhandschriften nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee did not postpone the hearing.",
+      "pl": "Komisja nie przełożyła przesłuchania.",
+      "de": "Der Ausschuss hat die Anhörung nicht verschoben.",
+      "level": "B2"
+    },
+    {
+      "en": "The group does not recognise deferred tax assets on these loss carryforwards.",
+      "pl": "Grupa nie ujmuje aktywów z tytułu odroczonego podatku od tych strat z lat ubiegłych.",
+      "de": "Der Konzern setzt aktive latente Steuern auf diese Verlustvorträge nicht an.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional court did not declare the contested clause void.",
+      "pl": "Sąd konstytucyjny nie uznał zaskarżonego przepisu za nieważny.",
+      "de": "Das Verfassungsgericht hat die angefochtene Vorschrift nicht für nichtig erklärt.",
+      "level": "C1"
+    },
+    {
+      "en": "The empirical study does not substantiate the causal link.",
+      "pl": "Badanie empiryczne nie potwierdza związku przyczynowego.",
+      "de": "Die empirische Studie belegt den Kausalzusammenhang nicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The covenant breach does not trigger immediate repayment in this case.",
+      "pl": "Naruszenie kowenantu nie powoduje w tym przypadku natychmiastowej spłaty.",
+      "de": "Der Verstoß gegen die Kreditauflage löst in diesem Fall die sofortige Rückzahlung nicht aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The legislator did not intend this restrictive interpretation.",
+      "pl": "Ustawodawca nie zamierzał wprowadzać tak restrykcyjnej wykładni.",
+      "de": "Der Gesetzgeber hat diese restriktive Auslegung nicht beabsichtigt.",
+      "level": "C1"
+    },
+    {
+      "en": "The diplomatic initiative did not overcome the deadlock in the negotiations.",
+      "pl": "Inicjatywa dyplomatyczna nie przełamała impasu w negocjacjach.",
+      "de": "Die diplomatische Initiative hat den Stillstand in den Verhandlungen nicht überwunden.",
+      "level": "C1"
+    },
+    {
+      "en": "The management report does not quantify the currency risk precisely.",
+      "pl": "Sprawozdanie z działalności nie kwantyfikuje dokładnie ryzyka walutowego.",
+      "de": "Der Lagebericht beziffert das Währungsrisiko nicht genau.",
+      "level": "C1"
+    },
+    {
+      "en": "The ethics commission did not approve the clinical trial without amendments.",
+      "pl": "Komisja etyczna nie zatwierdziła badania klinicznego bez poprawek.",
+      "de": "Die Ethikkommission hat die klinische Studie ohne Änderungen nicht genehmigt.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipal waterworks do not rely solely on groundwater.",
+      "pl": "Miejskie wodociągi nie opierają się wyłącznie na wodach gruntowych.",
+      "de": "Die städtischen Wasserwerke stützen sich nicht allein auf das Grundwasser.",
+      "level": "C1"
+    },
+    {
+      "en": "The bank does not classify the restructured loan as non-performing yet.",
+      "pl": "Bank nie klasyfikuje jeszcze zrestrukturyzowanego kredytu jako zagrożonego.",
+      "de": "Die Bank stuft den umgeschuldeten Kredit noch nicht als notleidend ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The historian does not attribute the manuscript to the monk from Fulda.",
+      "pl": "Historyk nie przypisuje tego rękopisu mnichowi z Fuldy.",
+      "de": "Der Historiker schreibt die Handschrift dem Mönch aus Fulda nicht zu.",
+      "level": "C1"
+    },
+    {
+      "en": "The statistical office does not adjust this index for seasonal fluctuations.",
+      "pl": "Urząd statystyczny nie koryguje tego wskaźnika o wahania sezonowe.",
+      "de": "Das Statistische Amt bereinigt diesen Index nicht um saisonale Schwankungen.",
+      "level": "C1"
+    },
+    {
+      "en": "The quarterly statement does not include the preliminary figures of the joint venture.",
+      "pl": "Raport kwartalny nie zawiera wstępnych danych spółki joint venture.",
+      "de": "Der Quartalsbericht enthält die vorläufigen Zahlen des Gemeinschaftsunternehmens nicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The data protection officer does not consider the retention period proportionate.",
+      "pl": "Inspektor ochrony danych nie uważa okresu przechowywania za proporcjonalny.",
+      "de": "Der Datenschutzbeauftragte hält die Speicherfrist nicht für verhältnismäßig.",
+      "level": "C1"
+    },
+    {
+      "en": "The coalition partners did not adopt the draft of the pension reform.",
+      "pl": "Partnerzy koalicyjni nie przyjęli projektu reformy emerytalnej.",
+      "de": "Die Koalitionspartner haben den Entwurf zur Rentenreform nicht verabschiedet.",
+      "level": "C1"
+    },
+    {
+      "en": "The CFO did not revise the medium-term investment plan.",
+      "pl": "Dyrektor finansowy nie zrewidował średnioterminowego planu inwestycyjnego.",
+      "de": "Der Finanzvorstand hat den mittelfristigen Investitionsplan nicht revidiert.",
+      "level": "C1"
+    },
+    {
+      "en": "The appellate court did not admit the new evidence.",
+      "pl": "Sąd apelacyjny nie dopuścił nowego dowodu.",
+      "de": "Das Berufungsgericht hat das neue Beweismittel nicht zugelassen.",
+      "level": "C1"
+    },
+    {
+      "en": "The research consortium does not publish the raw data before peer review.",
+      "pl": "Konsorcjum badawcze nie publikuje surowych danych przed recenzją naukową.",
+      "de": "Das Forschungskonsortium veröffentlicht die Rohdaten vor der Begutachtung nicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The clearing house does not accept illiquid corporate bonds as collateral.",
+      "pl": "Izba rozliczeniowa nie przyjmuje niepłynnych obligacji korporacyjnych jako zabezpieczenia.",
+      "de": "Die Clearingstelle akzeptiert illiquide Unternehmensanleihen nicht als Sicherheit.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulatory framework does not adequately protect whistleblowers in smaller firms.",
+      "pl": "Ramy regulacyjne nie chronią w wystarczającym stopniu sygnalistów w mniejszych firmach.",
+      "de": "Der Regulierungsrahmen schützt Hinweisgeber in kleineren Betrieben nicht ausreichend.",
+      "level": "C1"
+    },
+    {
+      "en": "The consolidated financial statements do not reflect the post-balance-sheet acquisition yet.",
+      "pl": "Skonsolidowane sprawozdanie finansowe nie odzwierciedla jeszcze przejęcia po dniu bilansowym.",
+      "de": "Der Konzernabschluss bildet den Erwerb nach dem Bilanzstichtag noch nicht ab.",
+      "level": "C2"
+    },
+    {
+      "en": "The Supreme Court did not uphold the broad interpretation of the statutory mandate.",
+      "pl": "Sąd Najwyższy nie podtrzymał szerokiej wykładni ustawowego mandatu.",
+      "de": "Der Oberste Gerichtshof hat die weite Auslegung des gesetzlichen Auftrags nicht aufrechterhalten.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee does not endorse the proposed change in the depreciation method.",
+      "pl": "Komitet audytu nie popiera proponowanej zmiany metody amortyzacji.",
+      "de": "Der Prüfungsausschuss befürwortet die vorgeschlagene Änderung der Abschreibungsmethode nicht.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosophical treatise does not resolve the tension between individual autonomy and social duty.",
+      "pl": "Traktat filozoficzny nie rozstrzyga napięcia między autonomią jednostki a obowiązkiem społecznym.",
+      "de": "Die philosophische Abhandlung löst das Spannungsfeld zwischen individueller Autonomie und sozialer Pflicht nicht auf.",
+      "level": "C2"
+    },
+    {
+      "en": "The stress test scenario does not anticipate the simultaneous liquidity squeeze across all segments.",
+      "pl": "Scenariusz testu warunków skrajnych nie przewiduje jednoczesnego kryzysu płynności we wszystkich segmentach.",
+      "de": "Das Stresstest-Szenario antizipiert den gleichzeitigen Liquiditätsengpass in allen Segmenten nicht.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary inquiry did not corroborate the allegation of deliberate obstruction.",
+      "pl": "Dochodzenie parlamentarne nie potwierdziło zarzutu celowego utrudniania.",
+      "de": "Der Untersuchungsausschuss hat den Vorwurf der vorsätzlichen Behinderung nicht erhärtet.",
+      "level": "C2"
+    },
+    {
+      "en": "The philological commentary does not reconstruct the lost archetype with certainty.",
+      "pl": "Komentarz filologiczny nie rekonstruuje zaginionego archetypu z całkowitą pewnością.",
+      "de": "Der philologische Kommentar rekonstruiert den verlorenen Archetyp nicht mit Sicherheit.",
+      "level": "C2"
+    },
+    {
+      "en": "The regulatory filing does not disclose the counterparty concentration in full detail.",
+      "pl": "Raport regulacyjny nie ujawnia koncentracji kontrahentów w pełnym zakresie.",
+      "de": "Die aufsichtsrechtliche Meldung legt die Gegenparteikonzentration nicht im vollen Umfang offen.",
+      "level": "C2"
+    },
+    {
+      "en": "The treaty ratification does not alter domestic constitutional jurisdiction.",
+      "pl": "Ratyfikacja traktatu nie zmienia krajowej jurysdykcji konstytucyjnej.",
+      "de": "Die Ratifizierung des Vertrags ändert die innerstaatliche Verfassungsgerichtsbarkeit nicht.",
+      "level": "C2"
+    },
+    {
+      "en": "The cultural critic does not equate commercial success with artistic merit.",
+      "pl": "Krytyk kultury nie utożsamia sukcesu komercyjnego z wartością artystyczną.",
+      "de": "Der Kulturkritiker setzt den kommerziellen Erfolg nicht mit künstlerischem Wert gleich.",
+      "level": "C2"
+    }
+  ]
+}

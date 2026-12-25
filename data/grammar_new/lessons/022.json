@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "022",
+    "code": "022",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Negating Nouns with kein, keine, and keinen",
+      "pl": "Przeczenie rzeczowników za pomocą kein, keine i keinen"
+    },
+    "subtitle": "Negation mit kein-"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, you cannot simply place the word <em>not</em> in front of any noun the way English says <em>I do not have a car</em>. Instead, German uses the negative article <strong>kein-</strong> whenever a noun appears with an indefinite article (<em>ein</em>, <em>eine</em>) or with no article at all—including uncountable nouns such as <em>Zeit</em> or <em>Geld</em> and all plural nouns. Mastering <strong>kein</strong>, <strong>keine</strong>, and <strong>keinen</strong> is essential because German treats these forms as the standard negative counterpart to <em>ein</em> and the zero article across everyday speech, news, and financial reporting.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Use <strong>kein-</strong> instead of <em>nicht</em> to negate nouns that carry <em>ein / eine</em> or no article. In the nominative and accusative cases, <strong>kein</strong> mirrors the endings of <em>ein</em>: <strong>kein</strong> for masculine nominative and neuter, <strong>keine</strong> for feminine and all plurals, and <strong>keinen</strong> exclusively for masculine singular direct objects.</div>",
+        "<h3>1. How kein, keine, and keinen match gender and case</h3><p>For English and Polish learners alike, the biggest shift is that <strong>kein-</strong> changes its ending according to both noun gender and grammatical case. Think of <em>kein</em> as placing a <strong>k-</strong> directly in front of <em>ein</em>. Wherever German uses <em>ein</em>, the negative is <strong>kein</strong>; wherever German uses <em>eine</em>, it is <strong>keine</strong>; and wherever a masculine singular direct object turns <em>einen</em> into the accusative marker, the negative becomes <strong>keinen</strong>.</p><ul><li><em>Das ist <strong>kein</strong> Fehler.</em> (masculine nominative after <em>sein</em>: <em>ein → kein</em>)</li><li><em>Wir haben <strong>keine</strong> Zeit und <strong>keine</strong> Belege.</em> (feminine singular and plural: <em>keine</em> in both cases)</li><li><em>Der Prüfer findet <strong>keinen</strong> Mangel.</em> (masculine singular direct object: <em>einen → keinen</em>)</li></ul><p>Notice the plural rule: even though <em>ein</em> has no plural form in positive sentences (<em>Wir haben Belege</em>), German always adds <strong>-e</strong> to form <strong>keine</strong> in the negative plural (<em>Wir haben keine Belege</em>).</p>",
+        "<table><thead><tr><th>Gender / Number</th><th>Positive (Nom. / Akk.)</th><th>Negative Nom.</th><th>Negative Akk.</th><th>Example</th></tr></thead><tbody><tr><td>Masculine (der)</td><td class='de'>ein / einen</td><td class='de'><strong>kein</strong></td><td class='de'><strong>keinen</strong></td><td class='de'>Ich habe <strong>keinen</strong> Plan.</td></tr><tr><td>Feminine (die)</td><td class='de'>eine / eine</td><td class='de'><strong>keine</strong></td><td class='de'><strong>keine</strong></td><td class='de'>Sie stellt <strong>keine</strong> Frage.</td></tr><tr><td>Neuter (das)</td><td class='de'>ein / ein</td><td class='de'><strong>kein</strong></td><td class='de'><strong>kein</strong></td><td class='de'>Er kauft <strong>kein</strong> Auto.</td></tr><tr><td>Plural (die)</td><td class='de'>— / —</td><td class='de'><strong>keine</strong></td><td class='de'><strong>keine</strong></td><td class='de'>Es gibt <strong>keine</strong> Risiken.</td></tr></tbody></table>",
+        "<h3>2. When to choose kein- instead of nicht</h3><p>Learners often hesitate between <em>nicht</em> and <em>kein-</em>, because Polish places <em>nie</em> before the verb and English uses <em>not</em> everywhere. In German, the choice depends strictly on <strong>what precedes the noun</strong>. You must use <strong>kein-</strong> whenever a noun carries an indefinite article or no article—covering materials, abstract concepts, plural nouns, and objects after <em>haben</em>, <em>brauchen</em>, or <em>es gibt</em>.</p><ul><li><em>Wir brauchen <strong>keine</strong> Genehmigung.</em> (indefinite noun: <em>eine Genehmigung → keine Genehmigung</em>)</li><li><em>Es gibt <strong>keinen</strong> Grund zur Sorge.</em> (after <em>es gibt</em>, masculine singular always takes <strong>keinen</strong>)</li><li><em>Ich habe <strong>den</strong> Bericht <strong>nicht</strong> gelesen.</em> (definite article <em>den</em> → use <em>nicht</em>, never <em>keinen</em>)</li></ul><p>The boundary is strict: the moment a noun carries a definite article (<em>der, die, das, den</em>), a possessive (<em>mein, ihr</em>), or a demonstrative (<em>dieser</em>), you cannot use <em>kein-</em> and must negate with <em>nicht</em>.</p>",
+        "<table><thead><tr><th>Noun Phrase Type</th><th>Negation</th><th>Correct Sentence</th><th>Reason</th></tr></thead><tbody><tr><td>Indefinite singular</td><td class='de'><strong>kein / keine / keinen</strong></td><td class='de'>Sie hat <strong>keinen</strong> Termin.</td><td>Replaces <em>einen</em> before masculine object</td></tr><tr><td>Zero-article / plural</td><td class='de'><strong>kein / keine / keinen</strong></td><td class='de'>Wir haben <strong>kein</strong> Bargeld.</td><td>Negates nouns without an article</td></tr><tr><td>Definite / possessive</td><td class='de'>nicht</td><td class='de'>Er kennt <strong>den</strong> Leiter <strong>nicht</strong>.</td><td>Definite <em>den</em> blocks <em>kein-</em></td></tr></tbody></table>",
+        "<h3>3. Nominative traps after sein and bleiben</h3><p>Even when learners remember <strong>kein-</strong>, many automatically write <strong>keinen</strong> after every verb. However, linking verbs like <strong>sein</strong> (to be) and <strong>bleiben</strong> (to remain) never take an accusative object; they link back to the subject, so the noun stays in the <strong>nominative</strong>. Likewise, when a negated object moves to position 1 for emphasis, it keeps its accusative ending while the verb stays in position 2.</p><ul><li><em>Das ist <strong>kein</strong> Verlust, sondern eine Investition.</em> (after <em>sein</em>, masculine <em>Verlust</em> stays nominative <strong>kein</strong>)</li><li><em>Es bleibt <strong>kein</strong> Zweifel an den Zahlen.</em> (after <em>bleiben</em>, masculine <em>Zweifel</em> takes nominative <strong>kein</strong>)</li><li><em><strong>Keinen</strong> Kredit genehmigt die Bank ohne Sicherheiten.</em> (fronted masculine object keeps <strong>keinen</strong>)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: using nicht with indefinite nouns, or confusing kein and keinen</strong><p>✗ Ich habe <strong>nicht</strong> Zeit. / Sie kauft <strong>kein</strong> Tasche. / Das ist <strong>keinen</strong> guten Vorschlag.</p><p>✓ Ich habe <strong>keine</strong> Zeit. / Sie kauft <strong>keine</strong> Tasche. / Das ist <strong>kein</strong> guter Vorschlag.</p><p>Check three points: replace <em>nicht + ein/zero article</em> with <em>kein-</em>, use <strong>keine</strong> for feminine and plural nouns, and keep <strong>kein</strong> after <em>sein</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the two-step kein- check</strong><p>First ask: would the positive sentence use <em>ein/eine</em> or no article? If yes, pick <strong>kein-</strong> instead of <em>nicht</em>. Second, check gender and verb: feminine or plural always takes <strong>keine</strong>; neuter always takes <strong>kein</strong>; masculine takes <strong>kein</strong> as subject or after <em>sein</em>, and <strong>keinen</strong> as a direct object after <em>haben</em>, <em>brauchen</em>, or <em>es gibt</em>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Masculine (Nom. vs. Akk.)</strong><p><em>kein</em> (subject / <em>sein</em>) vs. <em>keinen</em> (object)</p></div><div class='tile'><strong>Feminine &amp; Plural</strong><p>Always <em>keine</em> in nominative and accusative.</p></div><div class='tile'><strong>Neuter</strong><p>Always <em>kein</em> in nominative and accusative.</p></div><div class='tile'><strong>kein- vs. nicht</strong><p><em>ein / zero article → kein-</em>; <em>der/die/das → nicht</em>.</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim nie można po prostu postawić słowa <em>nie</em> przed dowolnym rzeczownikiem tak jak po polsku (<em>nie mam czasu</em>). Zamiast tego niemiecki używa rodzajnika przeczącego <strong>kein-</strong> zawsze wtedy, gdy rzeczownik występuje z rodzajnikiem nieokreślonym (<em>ein</em>, <em>eine</em>) lub bez rodzajnika—dotyczy to także rzeczowników niepoliczalnych, jak <em>Zeit</em> czy <em>Geld</em>, oraz liczby mnogiej. Opanowanie form <strong>kein</strong>, <strong>keine</strong> i <strong>keinen</strong> jest kluczowe, bo stanowią one standardowe przeczenie w mowie, prasie i raportach finansowych.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Używaj <strong>kein-</strong> zamiast <em>nicht</em>, aby zaprzeczyć rzeczownikom z <em>ein / eine</em> lub bez rodzajnika. W mianowniku i bierniku <strong>kein</strong> powiela końcówki <em>ein</em>: <strong>kein</strong> dla mianownika rodzaju męskiego i rodzaju nijakiego, <strong>keine</strong> dla rodzaju żeńskiego i liczby mnogiej oraz <strong>keinen</strong> wyłącznie dla męskich dopełnień bliższych w liczbie pojedynczej.</div>",
+        "<h3>1. Jak kein, keine i keinen dopasowują się do rodzaju i przypadka</h3><p>Dla osób mówiących po polsku i angielsku najważniejszą zmianą jest to, że <strong>kein-</strong> przyjmuje końcówkę zależną od rodzaju rzeczownika i jego przypadka. Wyobraź sobie <em>kein</em> jako dodanie litery <strong>k-</strong> przed <em>ein</em>. Tam, gdzie niemiecki ma <em>ein</em>, przeczeniem jest <strong>kein</strong>; gdzie pojawia się <em>eine</em>, stoi <strong>keine</strong>; a gdzie męskie dopełnienie zmienia <em>einen</em> w biernik, przeczenie brzmi <strong>keinen</strong>.</p><ul><li><em>Das ist <strong>kein</strong> Fehler.</em> (mianownik rodzaju męskiego po <em>sein</em>: <em>ein → kein</em>)</li><li><em>Wir haben <strong>keine</strong> Zeit und <strong>keine</strong> Belege.</em> (liczba pojedyncza żeńska oraz liczba mnoga: <em>keine</em> w obu przypadkach)</li><li><em>Der Prüfer findet <strong>keinen</strong> Mangel.</em> (męskie dopełnienie bliższe w l. poj.: <em>einen → keinen</em>)</li></ul><p>Zwróć uwagę na liczbę mnogą: choć <em>ein</em> nie ma liczby mnogiej w zdaniach twierdzących (<em>Wir haben Belege</em>), w przeczeniu niemiecki zawsze dodaje <strong>-e</strong>, tworząc <strong>keine</strong> (<em>Wir haben keine Belege</em>).</p>",
+        "<table><thead><tr><th>Rodzaj / Liczba</th><th>Twierdzenie (Mian. / Bier.)</th><th>Przeczenie Mian.</th><th>Przeczenie Bier.</th><th>Przykład</th></tr></thead><tbody><tr><td>Męski (der)</td><td class='de'>ein / einen</td><td class='de'><strong>kein</strong></td><td class='de'><strong>keinen</strong></td><td class='de'>Ich habe <strong>keinen</strong> Plan.</td></tr><tr><td>Żeński (die)</td><td class='de'>eine / eine</td><td class='de'><strong>keine</strong></td><td class='de'><strong>keine</strong></td><td class='de'>Sie stellt <strong>keine</strong> Frage.</td></tr><tr><td>Nijaki (das)</td><td class='de'>ein / ein</td><td class='de'><strong>kein</strong></td><td class='de'><strong>kein</strong></td><td class='de'>Er kauft <strong>kein</strong> Auto.</td></tr><tr><td>Liczba mnoga (die)</td><td class='de'>— / —</td><td class='de'><strong>keine</strong></td><td class='de'><strong>keine</strong></td><td class='de'>Es gibt <strong>keine</strong> Risiken.</td></tr></tbody></table>",
+        "<h3>2. Kiedy wybrać kein- zamiast nicht</h3><p>Uczący się często wahają się między <em>nicht</em> a <em>kein-</em>, bo po polsku przed czasownikiem stawiamy <em>nie</em>. W niemieckim wybór zależy wyłącznie od tego, <strong>co stoi przed rzeczownikiem</strong>. Formy <strong>kein-</strong> używasz zawsze, gdy rzeczownik ma rodzajnik nieokreślony lub nie ma rodzajnika—dotyczy to substancji, pojęć abstrakcyjnych, liczby mnogiej oraz dopełnień po <em>haben</em>, <em>brauchen</em> czy <em>es gibt</em>.</p><ul><li><em>Wir brauchen <strong>keine</strong> Genehmigung.</em> (rzeczownik nieokreślony: <em>eine Genehmigung → keine Genehmigung</em>)</li><li><em>Es gibt <strong>keinen</strong> Grund zur Sorge.</em> (po <em>es gibt</em> rzeczownik męski w l. poj. zawsze ma <strong>keinen</strong>)</li><li><em>Ich habe <strong>den</strong> Bericht <strong>nicht</strong> gelesen.</em> (rodzajnik określony <em>den</em> → użyj <em>nicht</em>, nigdy <em>keinen</em>)</li></ul><p>Granica jest ścisła: gdy tylko rzeczownik ma rodzajnik określony (<em>der, die, das, den</em>), zaimek dzierżawczy (<em>mein, ihr</em>) lub wskazujący (<em>dieser</em>), nie wolno użyć <em>kein-</em>; zdanie zaprzecza się przez <em>nicht</em>.</p>",
+        "<table><thead><tr><th>Typ frazy</th><th>Przeczenie</th><th>Poprawne zdanie</th><th>Powód</th></tr></thead><tbody><tr><td>Nieokreślony l. poj.</td><td class='de'><strong>kein / keine / keinen</strong></td><td class='de'>Sie hat <strong>keinen</strong> Termin.</td><td>Zastępuje <em>einen</em> przed męskim obiektem</td></tr><tr><td>Bez rodzajnika / l. mn.</td><td class='de'><strong>kein / keine / keinen</strong></td><td class='de'>Wir haben <strong>kein</strong> Bargeld.</td><td>Zaprzecza rzeczownikom bez rodzajnika</td></tr><tr><td>Określony / dzierżawczy</td><td class='de'>nicht</td><td class='de'>Er kennt <strong>den</strong> Leiter <strong>nicht</strong>.</td><td>Rodzajnik określony <em>den</em> blokuje <em>kein-</em></td></tr></tbody></table>",
+        "<h3>3. Pułapki mianownika po sein i bleiben</h3><p>Nawet pamiętając o <strong>kein-</strong>, wielu automatycznie pisze <strong>keinen</strong> po każdym czasowniku. Tymczasem czasowniki łącznikowe jak <strong>sein</strong> (być) i <strong>bleiben</strong> (pozostawać) nigdy nie tworzą biernika; opisują podmiot, więc rzeczownik pozostaje w <strong>mianowniku</strong>. Analogicznie, gdy zaprzeczone dopełnienie trafia na początek zdania dla nacisku, zachowuje końcówkę biernika, a czasownik zostaje na drugim miejscu.</p><ul><li><em>Das ist <strong>kein</strong> Verlust, sondern eine Investition.</em> (po <em>sein</em> męski <em>Verlust</em> zostaje w mianowniku: <strong>kein</strong>)</li><li><em>Es bleibt <strong>kein</strong> Zweifel an den Zahlen.</em> (po <em>bleiben</em> męski <em>Zweifel</em> przyjmuje mianownik: <strong>kein</strong>)</li><li><em><strong>Keinen</strong> Kredit genehmigt die Bank ohne Sicherheiten.</em> (przesunięte na początek dopełnienie zachowuje <strong>keinen</strong>)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: nicht przy rzeczownikach nieokreślonych lub mylenie kein z keinen</strong><p>✗ Ich habe <strong>nicht</strong> Zeit. / Sie kauft <strong>kein</strong> Tasche. / Das ist <strong>keinen</strong> guten Vorschlag.</p><p>✓ Ich habe <strong>keine</strong> Zeit. / Sie kauft <strong>keine</strong> Tasche. / Das ist <strong>kein</strong> guter Vorschlag.</p><p>Sprawdź trzy rzeczy: zamień <em>nicht + ein/brak rodzajnika</em> na <em>kein-</em>, stosuj <strong>keine</strong> dla rodzaju żeńskiego i liczby mnogiej oraz zostawiaj <strong>kein</strong> po <em>sein</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: dwuetapowy test kein-</strong><p>Najpierw zapytaj: czy w zdaniu twierdzącym byłoby <em>ein/eine</em> lub brak rodzajnika? Jeśli tak, wybierz <strong>kein-</strong> zamiast <em>nicht</em>. Potem sprawdź rodzaj i czasownik: rodzaj żeński i liczba mnoga zawsze mają <strong>keine</strong>; nijaki ma <strong>kein</strong>; męski ma <strong>kein</strong> jako podmiot lub po <em>sein</em>, a <strong>keinen</strong> jako dopełnienie po <em>haben</em>, <em>brauchen</em> czy <em>es gibt</em>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Męski (Mian. vs. Bier.)</strong><p><em>kein</em> (podmiot / <em>sein</em>) vs. <em>keinen</em> (dopełnienie)</p></div><div class='tile'><strong>Żeński i liczba mnoga</strong><p>Zawsze <em>keine</em> w mianowniku i bierniku.</p></div><div class='tile'><strong>Nijaki</strong><p>Zawsze <em>kein</em> w mianowniku i bierniku.</p></div><div class='tile'><strong>kein- vs. nicht</strong><p><em>ein / brak rodzajnika → kein-</em>; <em>der/die/das → nicht</em>.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich habe **kein** Geld.",
+      "en": "I have no money.",
+      "pl": "Nie mam pieniędzy.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie trinkt **keinen** Kaffee.",
+      "en": "She drinks no coffee.",
+      "pl": "Ona nie pije kawy.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir haben **keine** Zeit.",
+      "en": "We have no time.",
+      "pl": "Nie mamy czasu.",
+      "level": "A1"
+    },
+    {
+      "de": "Er hat **keinen** Bruder, sondern zwei Schwestern.",
+      "en": "He has no brother, but two sisters.",
+      "pl": "On nie ma brata, lecz dwie siostry.",
+      "level": "A2"
+    },
+    {
+      "de": "Heute fährt **kein** Bus zum Bahnhof.",
+      "en": "Today no bus goes to the train station.",
+      "pl": "Dziś żaden autobus nie jedzie na dworzec.",
+      "level": "A2"
+    },
+    {
+      "de": "In diesem Zimmer gibt es **keine** Lampe.",
+      "en": "There is no lamp in this room.",
+      "pl": "W tym pokoju nie ma lampy.",
+      "level": "A2"
+    },
+    {
+      "de": "Der Chef hat heute **keinen** Termin frei.",
+      "en": "The boss has no appointment free today.",
+      "pl": "Szef nie ma dziś żadnego wolnego terminu.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir brauchen **keine** neuen Stühle für das Büro.",
+      "en": "We need no new chairs for the office.",
+      "pl": "Nie potrzebujemy nowych krzeseł do biura.",
+      "level": "B1"
+    },
+    {
+      "de": "Das ist **kein** Fehler, sondern eine bewusste Änderung.",
+      "en": "That is not a mistake, but a deliberate change.",
+      "pl": "To nie jest błąd, lecz celowa zmiana.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Buchhaltung hat noch **keine** Rechnung erhalten.",
+      "en": "Accounting has not received an invoice yet.",
+      "pl": "Księgowość nie otrzymała jeszcze żadnej faktury.",
+      "level": "B1"
+    },
+    {
+      "de": "Das Unternehmen erwartet **keinen** Rückgang beim Umsatz.",
+      "en": "The company expects no decline in revenue.",
+      "pl": "Przedsiębiorstwo nie oczekuje żadnego spadku przychodów.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Behörde sieht **keine** Gefahr für das Grundwasser.",
+      "en": "The authority sees no danger to the groundwater.",
+      "pl": "Urząd nie widzi żadnego zagrożenia dla wód gruntowych.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Bericht enthält **keine** Hinweise auf eine Manipulation.",
+      "en": "The report contains no indications of manipulation.",
+      "pl": "Raport nie zawiera żadnych wskazówek dotyczących manipulacji.",
+      "level": "B2"
+    },
+    {
+      "de": "In diesem Quartal entsteht **kein** zusätzlicher Finanzierungsbedarf.",
+      "en": "In this quarter no additional financing requirement arises.",
+      "pl": "W tym kwartale nie powstaje żadne dodatkowe zapotrzebowanie na finansowanie.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand beantragt **keinen** weiteren Kredit bei der Hausbank.",
+      "en": "The executive board is applying for no further loan from the house bank.",
+      "pl": "Zarząd nie wnioskuje o żaden kolejny kredyt w banku obsługującym.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Studie liefert **keinen** eindeutigen Beweis für diese Annahme.",
+      "en": "The study provides no clear proof for this assumption.",
+      "pl": "Badanie nie dostarcza żadnego jednoznacznego dowodu na to założenie.",
+      "level": "C1"
+    },
+    {
+      "de": "Aufgrund der Rücklagen besteht **keine** akute Insolvenzgefahr.",
+      "en": "Due to the reserves, there is no acute risk of insolvency.",
+      "pl": "Ze względu na rezerwy nie istnieje żadne ostre ryzyko niewypłacalności.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Abschlussprüfer erhebt **keinen** Einwand gegen die geänderte Bilanzierung.",
+      "en": "The statutory auditor raises no objection to the amended accounting treatment.",
+      "pl": "Biegły rewident nie zgłasza żadnego zastrzeżenia wobec zmienionych zasad rachunkowości.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Verhandlungen bringen **keine** tragfähige Einigung über die Zölle.",
+      "en": "The negotiations yield no viable agreement on the tariffs.",
+      "pl": "Negocjacje nie przynoszą żadnego trwałego porozumienia w sprawie ceł.",
+      "level": "C2"
+    },
+    {
+      "de": "Aus rechtlicher Sicht existiert **kein** Ermessensspielraum bei dieser Offenlegung.",
+      "en": "From a legal perspective, there is no discretion regarding this disclosure.",
+      "pl": "Z prawnego punktu widzenia nie istnieje żaden zakres uznaniowości przy tym ujawnieniu.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I have no dog.",
+      "pl": "Nie mam psa.",
+      "de": "Ich habe keinen Hund.",
+      "level": "A2"
+    },
+    {
+      "en": "She buys no bread today.",
+      "pl": "Ona nie kupuje dziś chleba.",
+      "de": "Sie kauft heute kein Brot.",
+      "level": "A2"
+    },
+    {
+      "en": "We have no milk in the fridge.",
+      "pl": "Nie mamy mleka w lodówce.",
+      "de": "Wir haben keine Milch im Kühlschrank.",
+      "level": "A2"
+    },
+    {
+      "en": "He drinks no tea in the evening.",
+      "pl": "On nie pije wieczorem herbaty.",
+      "de": "Er trinkt am Abend keinen Tee.",
+      "level": "A2"
+    },
+    {
+      "en": "There is no table in the kitchen.",
+      "pl": "W kuchni nie ma stołu.",
+      "de": "In der Küche gibt es keinen Tisch.",
+      "level": "A2"
+    },
+    {
+      "en": "They have no children.",
+      "pl": "Oni nie mają dzieci.",
+      "de": "Sie haben keine Kinder.",
+      "level": "A2"
+    },
+    {
+      "en": "That is not a house, that is a hotel.",
+      "pl": "To nie jest dom, to jest hotel.",
+      "de": "Das ist kein Haus, das ist ein Hotel.",
+      "level": "A2"
+    },
+    {
+      "en": "I need no pen right now.",
+      "pl": "Nie potrzebuję teraz długopisu.",
+      "de": "Ich brauche jetzt keinen Stift.",
+      "level": "A2"
+    },
+    {
+      "en": "She has no sister.",
+      "pl": "Ona nie ma siostry.",
+      "de": "Sie hat keine Schwester.",
+      "level": "A2"
+    },
+    {
+      "en": "There is no train after midnight.",
+      "pl": "Po północy nie jedzie żaden pociąg.",
+      "de": "Nach Mitternacht fährt kein Zug.",
+      "level": "A2"
+    },
+    {
+      "en": "We find no parking space near the station.",
+      "pl": "Nie znajdujemy miejsca parkingowego w pobliżu dworca.",
+      "de": "Wir finden keinen Parkplatz in der Nähe des Bahnhofs.",
+      "level": "B1"
+    },
+    {
+      "en": "She has no driver's licence yet.",
+      "pl": "Ona nie ma jeszcze prawa jazdy.",
+      "de": "Sie hat noch keinen Führerschein.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor sees no problem with the blood values.",
+      "pl": "Lekarz nie widzi żadnego problemu z wynikami krwi.",
+      "de": "Der Arzt sieht kein Problem bei den Blutwerten.",
+      "level": "B1"
+    },
+    {
+      "en": "He eats no meat during the week.",
+      "pl": "On nie je mięsa w ciągu tygodnia.",
+      "de": "Er isst unter der Woche kein Fleisch.",
+      "level": "B1"
+    },
+    {
+      "en": "There are no free rooms in this hotel.",
+      "pl": "W tym hotelu nie ma żadnych wolnych pokoi.",
+      "de": "In diesem Hotel gibt es keine freien Zimmer.",
+      "level": "B1"
+    },
+    {
+      "en": "I receive no answer to my email.",
+      "pl": "Nie otrzymuję żadnej odpowiedzi na mój e-mail.",
+      "de": "Ich erhalte keine Antwort auf meine E-Mail.",
+      "level": "B1"
+    },
+    {
+      "en": "The tenant pays no deposit before moving in.",
+      "pl": "Najemca nie płaci żadnej kaucji przed wprowadzeniem się.",
+      "de": "Der Mieter zahlt keine Kaution vor dem Einzug.",
+      "level": "B1"
+    },
+    {
+      "en": "He has no passport for the trip.",
+      "pl": "On nie ma paszportu na tę podróż.",
+      "de": "Er hat keinen Reisepass für die Reise.",
+      "level": "B1"
+    },
+    {
+      "en": "Today we have no meeting in the afternoon.",
+      "pl": "Dziś po południu nie mamy żadnego spotkania.",
+      "de": "Heute haben wir am Nachmittag keine Besprechung.",
+      "level": "B1"
+    },
+    {
+      "en": "That is not a good reason for a delay.",
+      "pl": "To nie jest dobry powód opóźnienia.",
+      "de": "Das ist kein guter Grund für eine Verspätung.",
+      "level": "B1"
+    },
+    {
+      "en": "The colleague brings no laptop to the workshop.",
+      "pl": "Kolega nie przynosi laptopa na warsztaty.",
+      "de": "Der Kollege bringt keinen Laptop zum Workshop mit.",
+      "level": "B1"
+    },
+    {
+      "en": "There is no elevator in the old building.",
+      "pl": "W starym budynku nie ma windy.",
+      "de": "Im alten Gebäude gibt es keinen Aufzug.",
+      "level": "B1"
+    },
+    {
+      "en": "We book no flight without cancellation insurance.",
+      "pl": "Nie rezerwujemy żadnego lotu bez ubezpieczenia od rezygnacji.",
+      "de": "Wir buchen keinen Flug ohne Reiserücktrittsversicherung.",
+      "level": "B1"
+    },
+    {
+      "en": "She takes no holiday in August.",
+      "pl": "Ona nie bierze urlopu w sierpniu.",
+      "de": "Sie nimmt im August keinen Urlaub.",
+      "level": "B1"
+    },
+    {
+      "en": "The customer receives no discount on reduced goods.",
+      "pl": "Klient nie otrzymuje żadnego rabatu na przecenione towary.",
+      "de": "Der Kunde erhält keinen Rabatt auf reduzierte Ware.",
+      "level": "B1"
+    },
+    {
+      "en": "No pharmacy is open on Sunday morning.",
+      "pl": "W niedzielę rano nie jest otwarta żadna apteka.",
+      "de": "Am Sonntagmorgen hat keine Apotheke geöffnet.",
+      "level": "B1"
+    },
+    {
+      "en": "I have no umbrella in my bag.",
+      "pl": "Nie mam parasola w mojej torbie.",
+      "de": "Ich habe keinen Regenschirm in meiner Tasche.",
+      "level": "B1"
+    },
+    {
+      "en": "The team sends no weekly summary during the holidays.",
+      "pl": "Zespół nie wysyła żadnego cotygodniowego podsumowania w czasie świąt.",
+      "de": "Das Team schickt während der Feiertage keine wöchentliche Zusammenfassung.",
+      "level": "B1"
+    },
+    {
+      "en": "He needs no help with the translation.",
+      "pl": "On nie potrzebuje żadnej pomocy przy tłumaczeniu.",
+      "de": "Er braucht keine Hilfe bei der Übersetzung.",
+      "level": "B1"
+    },
+    {
+      "en": "We hear no noise from the street at night.",
+      "pl": "W nocy nie słyszymy żadnego hałasu z ulicy.",
+      "de": "Nachts hören wir keinen Lärm von der Straße.",
+      "level": "B1"
+    },
+    {
+      "en": "The city plans no new highway through the forest.",
+      "pl": "Miasto nie planuje żadnej nowej autostrady przez las.",
+      "de": "Die Stadt plant keine neue Autobahn durch den Wald.",
+      "level": "B2"
+    },
+    {
+      "en": "The software needs no internet connection for basic tasks.",
+      "pl": "Oprogramowanie nie potrzebuje połączenia z internetem do prostych zadań.",
+      "de": "Die Software braucht keine Internetverbindung für einfache Aufgaben.",
+      "level": "B2"
+    },
+    {
+      "en": "The company pays no dividend for the past fiscal year.",
+      "pl": "Spółka nie wypłaca żadnej dywidendy za ubiegły rok obrotowy.",
+      "de": "Das Unternehmen zahlt keine Dividende für das vergangene Geschäftsjahr.",
+      "level": "B2"
+    },
+    {
+      "en": "He finds no witness who saw the accident.",
+      "pl": "On nie znajduje żadnego świadka, który widział wypadek.",
+      "de": "Er findet keinen Zeugen, der den Unfall gesehen hat.",
+      "level": "B2"
+    },
+    {
+      "en": "There is no direct connection between the two villages.",
+      "pl": "Między obiema wsiami nie ma żadnego bezpośredniego połączenia.",
+      "de": "Zwischen den beiden Dörfern gibt es keine direkte Verbindung.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank charges no fee for standard transfers.",
+      "pl": "Bank nie pobiera żadnej opłaty za standardowe przelewy.",
+      "de": "Die Bank erhebt keine Gebühr für Standardüberweisungen.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist names no source in his article.",
+      "pl": "Dziennikarz nie podaje żadnego źródła w swoim artykule.",
+      "de": "Der Journalist nennt keine Quelle in seinem Artikel.",
+      "level": "B2"
+    },
+    {
+      "en": "The department approves no budget increase this autumn.",
+      "pl": "Dział nie zatwierdza żadnego zwiększenia budżetu tej jesieni.",
+      "de": "Die Abteilung genehmigt diesen Herbst keine Budgeterhöhung.",
+      "level": "B2"
+    },
+    {
+      "en": "We see no alternative to the energy transition.",
+      "pl": "Nie widzimy żadnej alternatywy dla transformacji energetycznej.",
+      "de": "Wir sehen keine Alternative zur Energiewende.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum allows no flash photos in the hall.",
+      "pl": "Muzeum nie zezwala na żadne zdjęcia z lampą błyskową w sali.",
+      "de": "Das Museum erlaubt keine Blitzlichtfotos im Saal.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary achieves no profit in the third quarter.",
+      "pl": "Spółka zależna nie osiąga żadnego zysku w trzecim kwartale.",
+      "de": "Die Tochtergesellschaft erzielt im dritten Quartal keinen Gewinn.",
+      "level": "B2"
+    },
+    {
+      "en": "The police find no trace of a break-in.",
+      "pl": "Policja nie znajduje żadnego śladu włamania.",
+      "de": "Die Polizei findet keine Spur eines Einbruchs.",
+      "level": "B2"
+    },
+    {
+      "en": "The contract contains no clause on remote work.",
+      "pl": "Umowa nie zawiera żadnej klauzuli dotyczącej pracy zdalnej.",
+      "de": "Der Vertrag enthält keine Klausel zur Telearbeit.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller discovers no discrepancy in the cash register.",
+      "pl": "Kontroler nie wykrywa żadnej rozbieżności w kasie.",
+      "de": "Der Controller entdeckt keine Abweichung in der Kasse.",
+      "level": "B2"
+    },
+    {
+      "en": "The railway announces no strike for next week.",
+      "pl": "Kolej nie ogłasza żadnego strajku na przyszły tydzień.",
+      "de": "Die Bahn kündigt für nächste Woche keinen Streik an.",
+      "level": "B2"
+    },
+    {
+      "en": "There is no doubt about the authenticity of the document.",
+      "pl": "Nie ma żadnej wątpliwości co do autentyczności dokumentu.",
+      "de": "Es besteht kein Zweifel an der Echtheit des Dokuments.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier grants no further extension of the payment deadline.",
+      "pl": "Dostawca nie udziela żadnego dalszego przedłużenia terminu płatności.",
+      "de": "Der Lieferant gewährt keine weitere Verlängerung der Zahlungsfrist.",
+      "level": "B2"
+    },
+    {
+      "en": "The university offers no evening courses in physics.",
+      "pl": "Uniwersytet nie oferuje żadnych wieczorowych kursów z fizyki.",
+      "de": "Die Universität bietet keine Abendkurse in Physik an.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital reports no bottleneck in emergency care.",
+      "pl": "Szpital nie zgłasza żadnego wąskiego gardła w opiece ratunkowej.",
+      "de": "Das Krankenhaus meldet keinen Engpass in der Notfallversorgung.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO expects no liquidity bottleneck until year-end.",
+      "pl": "Dyrektor finansowy nie oczekuje żadnego niedoboru płynności do końca roku.",
+      "de": "Der Finanzvorstand erwartet keinen Liquiditätsengpass bis zum Jahresende.",
+      "level": "B2"
+    },
+    {
+      "en": "The court sees no reason for an early release.",
+      "pl": "Sąd nie widzi żadnego powodu do przedterminowego zwolnienia.",
+      "de": "Das Gericht sieht keinen Grund für eine vorzeitige Entlassung.",
+      "level": "B2"
+    },
+    {
+      "en": "The team receives no external funding for this project.",
+      "pl": "Zespół nie otrzymuje żadnego zewnętrznego wsparcia finansowego na ten projekt.",
+      "de": "Das Team erhält keine externe Förderung für dieses Projekt.",
+      "level": "B2"
+    },
+    {
+      "en": "The balance sheet shows no long-term bank liabilities.",
+      "pl": "Bilans nie wykazuje żadnych długoterminowych zobowiązań bankowych.",
+      "de": "Die Bilanz weist keine langfristigen Bankschulden aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee makes no decision before midnight.",
+      "pl": "Komisja nie podejmuje żadnej decyzji przed północą.",
+      "de": "Der Ausschuss trifft vor Mitternacht keine Entscheidung.",
+      "level": "B2"
+    },
+    {
+      "en": "The technician finds no defect in the heating system.",
+      "pl": "Technik nie znajduje żadnej usterki w instalacji grzewczej.",
+      "de": "Der Techniker findet keinen Defekt an der Heizungsanlage.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting recognises no provision for this unconfirmed claim.",
+      "pl": "Księgowość nie tworzy żadnej rezerwy na to niepotwierdzone roszczenie.",
+      "de": "Die Buchhaltung bildet keine Rückstellung für diese unbestätigte Forderung.",
+      "level": "B2"
+    },
+    {
+      "en": "The agency publishes no forecast for the regional labour market.",
+      "pl": "Agencja nie publikuje żadnej prognozy dla regionalnego rynku pracy.",
+      "de": "Die Agentur veröffentlicht keine Prognose für den regionalen Arbeitsmarkt.",
+      "level": "B2"
+    },
+    {
+      "en": "The hotel accepts no cash payments over five hundred euros.",
+      "pl": "Hotel nie przyjmuje żadnych płatności gotówkowych powyżej pięciuset euro.",
+      "de": "Das Hotel akzeptiert keine Barzahlungen über fünfhundert Euro.",
+      "level": "B2"
+    },
+    {
+      "en": "The group takes no currency risk on export orders.",
+      "pl": "Grupa nie podejmuje żadnego ryzyka walutowego przy zamówieniach eksportowych.",
+      "de": "Der Konzern geht bei Exportaufträgen kein Währungsrisiko ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline offers no direct flight to Oslo in winter.",
+      "pl": "Linia lotnicza nie oferuje zimą żadnego bezpośredniego lotu do Oslo.",
+      "de": "Die Fluggesellschaft bietet im Winter keinen Direktflug nach Oslo an.",
+      "level": "B2"
+    },
+    {
+      "en": "There is no legal basis for a retrospective price increase.",
+      "pl": "Nie ma żadnej podstawy prawnej do wstecznej podwyżki ceny.",
+      "de": "Es gibt keine Rechtsgrundlage für eine rückwirkende Preiserhöhung.",
+      "level": "B2"
+    },
+    {
+      "en": "The tax advisor sees no risk of an additional tax payment.",
+      "pl": "Doradca podatkowy nie widzi żadnego ryzyka dopłaty podatku.",
+      "de": "Der Steuerberater sieht kein Risiko einer Nachzahlung.",
+      "level": "B2"
+    },
+    {
+      "en": "The architect leaves no room for unnecessary decoration.",
+      "pl": "Architekt nie zostawia żadnego miejsca na zbędne dekoracje.",
+      "de": "Der Architekt lässt keinen Raum für unnötige Dekoration.",
+      "level": "B2"
+    },
+    {
+      "en": "The parliament passes no tax reform before the election.",
+      "pl": "Parlament nie uchwala żadnej reformy podatkowej przed wyborami.",
+      "de": "Das Parlament verabschiedet vor der Wahl keine Steuerreform.",
+      "level": "B2"
+    },
+    {
+      "en": "The investor demands no seat on the supervisory board.",
+      "pl": "Inwestor nie żąda żadnego miejsca w radzie nadzorczej.",
+      "de": "Der Investor verlangt keinen Sitz im Aufsichtsrat.",
+      "level": "B2"
+    },
+    {
+      "en": "The weather service issues no storm warning for the coast.",
+      "pl": "Służba meteorologiczna nie wydaje żadnego ostrzeżenia przed burzą dla wybrzeża.",
+      "de": "Der Wetterdienst gibt keine Sturmwarnung für die Küste heraus.",
+      "level": "B2"
+    },
+    {
+      "en": "The manufacturer gives no warranty on wearing parts.",
+      "pl": "Producent nie udziela żadnej gwarancji na części zużywalne.",
+      "de": "Der Hersteller gibt keine Garantie auf Verschleißteile.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor discovers no material mistake in the inventory list.",
+      "pl": "Audytor nie wykrywa żadnego istotnego błędu w spisie inwentaryzacyjnym.",
+      "de": "Der Prüfer entdeckt keinen wesentlichen Fehler in der Inventurliste.",
+      "level": "B2"
+    },
+    {
+      "en": "The software creates no automatic backup copy without administrator rights.",
+      "pl": "Oprogramowanie nie tworzy żadnej automatycznej kopii zapasowej bez uprawnień administratora.",
+      "de": "Die Software erstellt ohne Administratorrechte keine automatische Sicherungskopie.",
+      "level": "B2"
+    },
+    {
+      "en": "The treasury department reports no breach of credit limits.",
+      "pl": "Dział skarbu nie zgłasza żadnego naruszenia limitów kredytowych.",
+      "de": "Die Treasury-Abteilung meldet keinen Verstoß gegen die Kreditlimits.",
+      "level": "B2"
+    },
+    {
+      "en": "The constitutional court sees no violation of fundamental rights.",
+      "pl": "Sąd konstytucyjny nie widzi żadnego naruszenia praw podstawowych.",
+      "de": "Das Verfassungsgericht sieht keinen Verstoß gegen Grundrechte.",
+      "level": "C1"
+    },
+    {
+      "en": "The group recognises no deferred tax asset on these losses.",
+      "pl": "Grupa nie ujmuje żadnych aktywów z tytułu odroczonego podatku dla tych strat.",
+      "de": "Der Konzern erfasst keinen aktiven latenten Steueranspruch auf diese Verluste.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry issues no binding directive before the hearing concludes.",
+      "pl": "Ministerstwo nie wydaje żadnej wiążącej wytycznej przed zakończeniem wysłuchania.",
+      "de": "Das Ministerium erlässt vor Abschluss der Anhörung keine verbindliche Richtlinie.",
+      "level": "C1"
+    },
+    {
+      "en": "The research team finds no causal connection between the variables.",
+      "pl": "Zespół badawczy nie znajduje żadnego związku przyczynowego między zmiennymi.",
+      "de": "Das Forschungsteam findet keinen kausalen Zusammenhang zwischen den Variablen.",
+      "level": "C1"
+    },
+    {
+      "en": "The issuer provides no collateral for the corporate bond.",
+      "pl": "Emitent nie ustanawia żadnego zabezpieczenia dla obligacji korporacyjnej.",
+      "de": "Der Emittent stellt keine Sicherheit für die Unternehmensanleihe.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial sees no sustainable strategy in the government's proposal.",
+      "pl": "Artykuł wstępny nie dostrzega żadnej zrównoważonej strategii w propozycji rządu.",
+      "de": "Der Leitartikel erkennt keine nachhaltige Strategie im Vorschlag der Regierung.",
+      "level": "C1"
+    },
+    {
+      "en": "The environmental agency grants no exemption for older diesel trucks.",
+      "pl": "Urząd ochrony środowiska nie udziela żadnego zezwolenia wyjątkowego dla starszych ciężarówek z silnikiem Diesla.",
+      "de": "Das Umweltamt gewährt keine Ausnahmegenehmigung für ältere Diesel-Lkw.",
+      "level": "C1"
+    },
+    {
+      "en": "The bank grants no waiver for the breached financial covenant.",
+      "pl": "Bank nie udziela żadnego zwolnienia z tytułu naruszonego kowenantu finansowego.",
+      "de": "Die Bank gewährt keinen Verzicht für den verletzten Finanzkowenant.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor files no appeal against the acquittal.",
+      "pl": "Prokurator nie wnosi żadnej apelacji od wyroku uniewinniającego.",
+      "de": "Die Staatsanwaltschaft legt keine Berufung gegen den Freispruch ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The report leaves no scope for a different interpretation of the figures.",
+      "pl": "Raport nie pozostawia żadnego marginesu dla odmiennej interpretacji liczb.",
+      "de": "Der Bericht lässt keinen Spielraum für eine andere Auslegung der Zahlen.",
+      "level": "C1"
+    },
+    {
+      "en": "The company distributes no bonus when operating cash flow is negative.",
+      "pl": "Spółka nie wypłaca żadnej premii przy ujemnych operacyjnych przepływach pieniężnych.",
+      "de": "Das Unternehmen schüttet bei negativem operativem Cashflow keinen Bonus aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The historian finds no authentic correspondence from that decade.",
+      "pl": "Historyk nie znajduje żadnej autentycznej korespondencji z tamtej dekady.",
+      "de": "Der Historiker findet keinen authentischen Briefwechsel aus jenem Jahrzehnt.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator identifies no systemic risk in the regional banking sector.",
+      "pl": "Organ nadzoru nie dostrzega żadnego ryzyka systemowego w regionalnym sektorze bankowym.",
+      "de": "Die Aufsichtsbehörde erkennt kein systemisches Risiko im regionalen Bankensektor.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipality builds no new incineration plant despite rising waste volumes.",
+      "pl": "Gmina nie buduje żadnej nowej spalarni mimo rosnących ilości odpadów.",
+      "de": "Die Kommune baut trotz steigender Abfallmengen keine neue Verbrennungsanlage.",
+      "level": "C1"
+    },
+    {
+      "en": "The management board gives no commitment regarding future dividend payouts.",
+      "pl": "Zarząd nie składa żadnego zobowiązania w sprawie przyszłych wypłat dywidendy.",
+      "de": "Der Vorstand gibt keine Zusage hinsichtlich künftiger Dividendenausschüttungen.",
+      "level": "C1"
+    },
+    {
+      "en": "The ethics commission sees no conflict of interest in the appointment.",
+      "pl": "Komisja etyki nie widzi żadnego konfliktu interesów przy powołaniu.",
+      "de": "Die Ethikkommission sieht keinen Interessenkonflikt bei der Ernennung.",
+      "level": "C1"
+    },
+    {
+      "en": "The treaty imposes no binding emissions cap on developing countries.",
+      "pl": "Traktat nie nakłada żadnego wiążącego pułapu emisji na kraje rozwijające się.",
+      "de": "Der Vertrag legt Entwicklungsländern keine verbindliche Emissionsobergrenze auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The valuation model records no goodwill impairment in the current period.",
+      "pl": "Model wyceny nie wykazuje żadnego odpisu wartości firmy w bieżącym okresie.",
+      "de": "Das Bewertungsmodell erfasst in der laufenden Periode keine Firmenwertminderung.",
+      "level": "C1"
+    },
+    {
+      "en": "The senate approves no restriction on academic freedom.",
+      "pl": "Senat nie zatwierdza żadnego ograniczenia wolności nauki.",
+      "de": "Der Senat genehmigt keine Einschränkung der Wissenschaftsfreiheit.",
+      "level": "C1"
+    },
+    {
+      "en": "The observatory records no measurable shift in solar activity.",
+      "pl": "Obserwatorium nie odnotowuje żadnego mierzalnego przesunięcia aktywności słonecznej.",
+      "de": "Das Observatorium verzeichnet keine messbare Verschiebung der Sonnenaktivität.",
+      "level": "C1"
+    },
+    {
+      "en": "The Supreme Court recognises no overriding public interest in this disclosure.",
+      "pl": "Sąd Najwyższy nie uznaje żadnego nadrzędnego interesu publicznego w tym ujawnieniu.",
+      "de": "Der Oberste Gerichtshof erkennt kein überwiegendes öffentliches Interesse an dieser Offenlegung.",
+      "level": "C2"
+    },
+    {
+      "en": "The consolidated financial statements reflect no material adjustment to prior-year figures.",
+      "pl": "Skonsolidowane sprawozdanie finansowe nie odzwierciedla żadnej istotnej korekty danych za rok poprzedni.",
+      "de": "Der Konzernabschluss spiegelt keine wesentliche Anpassung der Vorjahreszahlen wider.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary inquiry committee finds no written proof of unlawful influence.",
+      "pl": "Komisja śledcza nie znajduje żadnego pisemnego dowodu niedozwolonego wpływu.",
+      "de": "Der Untersuchungsausschuss findet keinen schriftlichen Beleg für eine unzulässige Einflussnahme.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee sees no structural weakness in the internal control system.",
+      "pl": "Komitet audytu nie dostrzega żadnej słabości strukturalnej w systemie kontroli wewnętrznej.",
+      "de": "Der Prüfungsausschuss erkennt keine strukturelle Schwäche im internen Kontrollsystem.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher concedes no logical necessity for this deterministic assumption.",
+      "pl": "Filozof nie przyznaje żadnej logicznej konieczności dla tego deterministycznego założenia.",
+      "de": "Der Philosoph räumt keine logische Notwendigkeit für diese deterministische Annahme ein.",
+      "level": "C2"
+    },
+    {
+      "en": "The statutory filing contains no hidden off-balance-sheet obligation.",
+      "pl": "Obowiązkowa publikacja nie zawiera żadnego ukrytego zobowiązania pozabilansowego.",
+      "de": "Die Pflichtveröffentlichung enthält keine verdeckte außerbilanzielle Verpflichtung.",
+      "level": "C2"
+    },
+    {
+      "en": "The diplomat sees no realistic prospect for an immediate ceasefire.",
+      "pl": "Dyplomata nie widzi żadnej realistycznej perspektywy natychmiastowego zawieszenia broni.",
+      "de": "Der Diplomat sieht keine realistische Perspektive für einen sofortigen Waffenstillstand.",
+      "level": "C2"
+    },
+    {
+      "en": "The central bank signals no premature pivot in its monetary policy.",
+      "pl": "Bank centralny nie sygnalizuje żadnego przedwczesnego zwrotu w swojej polityce pieniężnej.",
+      "de": "Die Zentralbank signalisiert keinen vorzeitigen Kurswechsel in ihrer Geldpolitik.",
+      "level": "C2"
+    },
+    {
+      "en": "The linguist identifies no direct borrowing from the neighbouring dialect.",
+      "pl": "Językoznawca nie identyfikuje żadnego bezpośredniego zapożyczenia z sąsiedniego dialektu.",
+      "de": "Der Sprachwissenschaftler identifiziert keine direkte Entlehnung aus dem Nachbardialekt.",
+      "level": "C2"
+    },
+    {
+      "en": "The draft bill permits no retrospective revocation of acquired pension entitlements.",
+      "pl": "Projekt ustawy nie dopuszcza żadnego wstecznego odebrania nabytych uprawnień emerytalnych.",
+      "de": "Der Gesetzesentwurf erlaubt keinen rückwirkenden Entzug erworbener Rentenansprüche.",
+      "level": "C2"
+    }
+  ]
+}

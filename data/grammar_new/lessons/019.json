@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "019",
+    "code": "019",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "wissen vs kennen: Facts vs Familiarity",
+      "pl": "wissen a kennen: fakty a znajomość"
+    },
+    "subtitle": "wissen und kennen"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In English, a single verb—<em>to know</em>—covers everything from knowing a mathematical formula to knowing your neighbour. German splits this into two strictly separated verbs: <strong>wissen</strong> and <strong>kennen</strong>. Polish speakers have an immediate advantage here, because Polish draws almost the exact same line between <em>wiedzieć</em> (knowing a fact) and <em>znać</em> (being familiar with someone or something). However, German enforces this boundary in grammar: mixing up <em>wissen</em> and <em>kennen</em> sounds just as unnatural as saying <em>znam, że pociąg przyjeżdża</em> in Polish. Knowing which verb to choose—and mastering the irregular singular of <em>wissen</em>—prevents one of the most persistent errors in German.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Use <strong>wissen</strong> for <strong>facts, information, and subordinate clauses</strong> (<em>dass, ob, wann, wo, wie, warum</em>). Use <strong>kennen</strong> for <strong>people, places, institutions, or objects</strong> you have met or are familiar with—always with an accusative noun or pronoun.</div>",
+        "<h3>1. wissen: facts, clauses, and irregular conjugation</h3><p>Think of <strong>wissen</strong> as holding information in your head—an answer, a date, or a complete statement. Grammatically, <em>wissen</em> usually introduces a <strong>subordinate clause</strong> (with <em>dass</em>, <em>ob</em>, or a question word like <em>wann</em>, <em>wer</em>, <em>wie</em>, <em>warum</em>) or pairs with a neutral pronoun such as <em>es</em>, <em>das</em>, <em>nichts</em>, or <em>alles</em>. Crucially, <em>wissen</em> is irregular in the singular present tense: its vowel changes from <em>i</em> to <strong>ei</strong>, and <em>ich</em> and <em>er/sie/es</em> take <strong>no ending</strong>.</p><ul><li><em>Ich <strong>weiß</strong>, dass der Termin morgen ist.</em> (fact in a <em>dass</em>-clause; never <em>weiße</em>)</li><li><em>Er <strong>weiß</strong> nicht, ob die Bank zahlt.</em> (indirect question with <em>ob</em>; never <em>weißt</em>)</li><li><em>Wir <strong>wissen</strong> es leider noch nicht genau.</em> (neutral pronoun <em>es</em> referring to a fact)</li></ul><p>Watch the spelling rule: after the diphthong <em>ei</em>, write <strong>ß</strong> (<em>ich weiß, du weißt, er weiß</em>); in the plural after the short vowel <em>i</em>, write <strong>ss</strong> (<em>wir wissen, ihr wisst</em>).</p>",
+        "<table><thead><tr><th>Pronoun</th><th>wissen (Present)</th><th>kennen (Present)</th><th>Past (Präteritum / Perfekt)</th></tr></thead><tbody><tr><td>ich</td><td class='de'><strong>weiß</strong></td><td class='de'>kenne</td><td class='de'>wusste / habe gewusst · kannte / habe gekannt</td></tr><tr><td>du</td><td class='de'><strong>weißt</strong></td><td class='de'>kennst</td><td class='de'>wusstest / hast gewusst · kanntest / hast gekannt</td></tr><tr><td>er / sie / es</td><td class='de'><strong>weiß</strong></td><td class='de'>kennt</td><td class='de'>wusste / hat gewusst · kannte / hat gekannt</td></tr><tr><td>wir / sie / Sie</td><td class='de'>wissen</td><td class='de'>kennen</td><td class='de'>wussten / haben gewusst · kannten / haben gekannt</td></tr><tr><td>ihr</td><td class='de'>wisst</td><td class='de'>kennt</td><td class='de'>wusstet / habt gewusst · kanntet / habt gekannt</td></tr></tbody></table>",
+        "<h3>2. kennen: people, places, and familiarity</h3><p>Unlike <em>wissen</em>, the verb <strong>kennen</strong> is completely regular in the present tense (<em>kenne, kennst, kennt, kennen</em>). Its grammatical restriction is strict: <em>kennen</em> <strong>always takes a direct object in the accusative case</strong> (a noun or personal pronoun) and can <strong>never</strong> introduce a <em>dass</em>-clause or question word. Whenever you speak about knowing a person, a city, a company, a book, or a legal rule through prior experience, <em>kennen</em> is the only correct choice.</p><ul><li><em>Ich <strong>kenne</strong> den neuen Prüfer persönlich.</em> (person in the masculine accusative <em>den</em>—never <em>wissen</em>)</li><li><em>Sie <strong>kennt</strong> Wien sehr gut.</em> (familiarity with a city or place)</li><li><em>Unser Team <strong>kennt</strong> die aktuellen Vorschriften.</em> (familiarity with a specific rulebook)</li></ul><p>Do not confuse <em>kennen</em> (existing familiarity) with the separable verb <strong>kennenlernen</strong> (to meet for the first time): <em>Ich möchte Ihren Kollegen kennenlernen</em> means you have not met yet.</p>",
+        "<table><thead><tr><th>What follows?</th><th>Verb</th><th>Example</th><th>Reason</th></tr></thead><tbody><tr><td><em>dass / ob / wann / wo / wie</em></td><td class='de'><strong>wissen</strong></td><td class='de'>Ich <strong>weiß</strong>, wann der Zug fährt.</td><td>Subordinate clause = fact</td></tr><tr><td><em>es / das / nichts / alles</em></td><td class='de'><strong>wissen</strong></td><td class='de'>Wir <strong>wissen</strong> das schon.</td><td>Pronoun stands for a fact</td></tr><tr><td>Person (<em>den Chef / ihn</em>)</td><td class='de'><strong>kennen</strong></td><td class='de'>Er <strong>kennt</strong> den Chef gut.</td><td>Acquaintance with a person</td></tr><tr><td>Place / law / system</td><td class='de'><strong>kennen</strong></td><td class='de'>Sie <strong>kennt</strong> dieses Gesetz.</td><td>Familiarity with an object</td></tr></tbody></table>",
+        "<h3>3. Tricky noun objects: when both verbs appear</h3><p>A few abstract nouns—such as <em>die Antwort</em> (the answer), <em>der Weg</em> (the way), or <em>das Ergebnis</em> (the result)—can follow either verb with a slight shift in focus. With <strong>wissen</strong>, you can state the exact piece of information right now (<em>Ich weiß die Antwort</em> = I know what the answer is). With <strong>kennen</strong>, you mean you are familiar with or recognise something you encountered earlier (<em>Ich kenne diese Regel</em> = I am familiar with this rule). For people, cities, and works, only <em>kennen</em> works; for <em>die Adresse</em> or <em>die Telefonnummer</em>, German prefers <em>wissen</em> when asking for exact data.</p><ul><li><em><strong>Weißt</strong> du die Telefonnummer der Kanzlei?</em> (exact digits = <em>wissen</em>)</li><li><em>Wir <strong>kennen</strong> das Risiko, aber wir <strong>wissen</strong> nicht, wie hoch es ist.</em> (familiarity vs. exact figure)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: people after wissen, clauses after kennen, or -t on er weiß</strong><p>✗ Ich <strong>weiß</strong> deinen Bruder. / Sie <strong>kennt</strong>, dass das Büro schließt. / Er <strong>weißt</strong> die Lösung.</p><p>✓ Ich <strong>kenne</strong> deinen Bruder. / Sie <strong>weiß</strong>, dass das Büro schließt. / Er <strong>weiß</strong> die Lösung.</p><p>Remember: <em>er weiß</em> has no <em>-t</em>, people never follow <em>wissen</em>, and clauses never follow <em>kennen</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the Clause vs. Noun check (and Polish shortcut)</strong><p>Look right after the verb. Comma with <em>dass / ob / W-word</em>, or <em>es / das / nichts</em>? Choose <strong>wissen</strong> (<em>wiedzieć</em>). Person, city, company, or object in the accusative? Choose <strong>kennen</strong> (<em>znać</em>).</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>wissen = Facts</strong><p>Clauses (<em>dass, ob, wo</em>) &amp; <em>es / das / nichts</em></p></div><div class='tile'><strong>wissen Forms</strong><p><em>ich weiß, du weißt, er weiß</em> (no -t!)</p></div><div class='tile'><strong>kennen = Familiarity</strong><p>People, places, firms, laws + Accusative</p></div><div class='tile'><strong>Never mix</strong><p>No people after <em>wissen</em>; no <em>dass</em> after <em>kennen</em>.</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku angielskim jeden czasownik—<em>to know</em>—obejmuje wszystko: od znajomości wzoru matematycznego po znajomość sąsiada. Niemiecki rozdziela to pojęcie na dwa ściśle rozgraniczone czasowniki: <strong>wissen</strong> oraz <strong>kennen</strong>. Osoby mówiące po polsku mają tu natychmiastową przewagę, ponieważ polski przeprowadza niemal identyczny podział między <em>wiedzieć</em> (znać fakt) a <em>znać</em> (być zaznajomionym z kimś lub czymś). Niemiecki egzekwuje tę granicę bardzo rygorystycznie: pomylenie <em>wissen</em> i <em>kennen</em> brzmi tak samo nienaturalnie jak polskie <em>znam, że pociąg przyjeżdża</em>. Wybór właściwego czasownika i opanowanie nieregularnej odmiany <em>wissen</em> eliminuje jeden z najczęstszych błędów w języku niemieckim.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Czasownika <strong>wissen</strong> używamy do <strong>faktów, informacji i zdań podrzędnych</strong> (<em>dass, ob, wann, wo, wie, warum</em>). Czasownika <strong>kennen</strong> używamy do <strong>osób, miejsc, instytucji lub przedmiotów</strong>, które znamy—zawsze z rzeczownikiem lub zaimkiem w bierniku.</div>",
+        "<h3>1. wissen: fakty, zdania podrzędne i nieregularna odmiana</h3><p>Pomyśl o <strong>wissen</strong> jako o posiadaniu informacji w głowie—odpowiedzi, daty lub całego twierdzenia. Gramatycznie <em>wissen</em> najczęściej wprowadza <strong>zdanie podrzędne</strong> (z <em>dass</em>, <em>ob</em> lub zaimkiem pytającym <em>wann, wer, wie, warum</em>) albo łączy się z zaimkiem neutralnym, takim jak <em>es, das, nichts</em> czy <em>alles</em>. Co ważne, <em>wissen</em> odmienia się nieregularnie w liczbie pojedynczej czasu teraźniejszego: samogłoska zmienia się z <em>i</em> na <strong>ei</strong>, a osoby <em>ich</em> oraz <em>er/sie/es</em> <strong>nie przyjmują żadnej końcówki</strong>.</p><ul><li><em>Ich <strong>weiß</strong>, dass der Termin morgen ist.</em> (fakt w zdaniu z <em>dass</em>; nigdy <em>weiße</em>)</li><li><em>Er <strong>weiß</strong> nicht, ob die Bank zahlt.</em> (pytanie pośrednie z <em>ob</em>; nigdy <em>weißt</em>)</li><li><em>Wir <strong>wissen</strong> es leider noch nicht genau.</em> (zaimek neutralny <em>es</em> odnoszący się do faktu)</li></ul><p>Zwróć uwagę na pisownię: po dyftongu <em>ei</em> piszemy <strong>ß</strong> (<em>ich weiß, du weißt, er weiß</em>), a w liczbie mnogiej po krótkim <em>i</em> piszemy <strong>ss</strong> (<em>wir wissen, ihr wisst</em>).</p>",
+        "<table><thead><tr><th>Zaimek</th><th>wissen (Teraźniejszy)</th><th>kennen (Teraźniejszy)</th><th>Przeszły (Präteritum / Perfekt)</th></tr></thead><tbody><tr><td>ich</td><td class='de'><strong>weiß</strong></td><td class='de'>kenne</td><td class='de'>wusste / habe gewusst · kannte / habe gekannt</td></tr><tr><td>du</td><td class='de'><strong>weißt</strong></td><td class='de'>kennst</td><td class='de'>wusstest / hast gewusst · kanntest / hast gekannt</td></tr><tr><td>er / sie / es</td><td class='de'><strong>weiß</strong></td><td class='de'>kennt</td><td class='de'>wusste / hat gewusst · kannte / hat gekannt</td></tr><tr><td>wir / sie / Sie</td><td class='de'>wissen</td><td class='de'>kennen</td><td class='de'>wussten / haben gewusst · kannten / haben gekannt</td></tr><tr><td>ihr</td><td class='de'>wisst</td><td class='de'>kennt</td><td class='de'>wusstet / habt gewusst · kanntet / habt gekannt</td></tr></tbody></table>",
+        "<h3>2. kennen: osoby, miejsca i znajomość rzeczy</h3><p>W przeciwieństwie do <em>wissen</em>, czasownik <strong>kennen</strong> odmienia się w czasie teraźniejszym całkowicie regularnie (<em>kenne, kennst, kennt, kennen</em>). Jego zasada składniowa jest ścisła: <em>kennen</em> <strong>zawsze wymaga dopełnienia bliższego w bierniku</strong> (rzeczownika lub zaimka osobowego) i <strong>nigdy</strong> nie może wprowadzać zdania z <em>dass</em> ani słowa pytającego. Ilekroć mówisz o znajomości osoby, miasta, firmy, książki czy przepisu prawnego z doświadczenia, jedynym poprawnym wyborem jest <em>kennen</em>.</p><ul><li><em>Ich <strong>kenne</strong> den neuen Prüfer persönlich.</em> (osoba w bierniku r. męskiego <em>den</em>—nigdy <em>wissen</em>)</li><li><em>Sie <strong>kennt</strong> Wien sehr gut.</em> (znajomość miasta lub miejsca)</li><li><em>Unser Team <strong>kennt</strong> die aktuellen Vorschriften.</em> (znajomość zbioru przepisów)</li></ul><p>Nie myl <em>kennen</em> (posiadana znajomość) z czasownikiem rozdzielnie złożonym <strong>kennenlernen</strong> (poznać kogoś po raz pierwszy): <em>Ich möchte Ihren Kollegen kennenlernen</em> oznacza, że jeszcze się nie poznaliście.</p>",
+        "<table><thead><tr><th>Co stoi dalej?</th><th>Czasownik</th><th>Przykład</th><th>Powód</th></tr></thead><tbody><tr><td><em>dass / ob / wann / wo / wie</em></td><td class='de'><strong>wissen</strong></td><td class='de'>Ich <strong>weiß</strong>, wann der Zug fährt.</td><td>Zdanie podrzędne = fakt</td></tr><tr><td><em>es / das / nichts / alles</em></td><td class='de'><strong>wissen</strong></td><td class='de'>Wir <strong>wissen</strong> das schon.</td><td>Zaimek zastępuje fakt</td></tr><tr><td>Osoba (<em>den Chef / ihn</em>)</td><td class='de'><strong>kennen</strong></td><td class='de'>Er <strong>kennt</strong> den Chef gut.</td><td>Znajomość osoby</td></tr><tr><td>Miejsce / ustawa / system</td><td class='de'><strong>kennen</strong></td><td class='de'>Sie <strong>kennt</strong> dieses Gesetz.</td><td>Znajomość obiektu</td></tr></tbody></table>",
+        "<h3>3. Podchwytliwe rzeczowniki: gdy możliwe są oba czasowniki</h3><p>Kilka rzeczowników abstrakcyjnych—takich jak <em>die Antwort</em> (odpowiedź), <em>der Weg</em> (droga) czy <em>das Ergebnis</em> (wynik)—może łączyć się z oboma czasownikami, zmieniając lekko akcent. Z <strong>wissen</strong> podkreślasz, że potrafisz podać dokładną informację tu i teraz (<em>Ich weiß die Antwort</em> = wiem, jaka jest odpowiedź). Z <strong>kennen</strong> mówisz o tym, że coś jest Ci znane lub rozpoznajesz to z wcześniejszego kontaktu (<em>Ich kenne diese Regel</em> = znam tę regułę). Przy osobach, miastach i dziełach działa wyłącznie <em>kennen</em>; przy <em>die Adresse</em> lub <em>die Telefonnummer</em> niemiecki preferuje <em>wissen</em>, gdy pytamy o konkretne dane.</p><ul><li><em><strong>Weißt</strong> du die Telefonnummer der Kanzlei?</em> (pytanie o konkretne cyfry = <em>wissen</em>)</li><li><em>Wir <strong>kennen</strong> das Risiko, aber wir <strong>wissen</strong> nicht, wie hoch es ist.</em> (znajomość zjawiska vs. znajomość konkretnej liczby)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: osoba po wissen, zdanie po kennen lub -t w er weiß</strong><p>✗ Ich <strong>weiß</strong> deinen Bruder. / Sie <strong>kennt</strong>, dass das Büro schließt. / Er <strong>weißt</strong> die Lösung.</p><p>✓ Ich <strong>kenne</strong> deinen Bruder. / Sie <strong>weiß</strong>, dass das Büro schließt. / Er <strong>weiß</strong> die Lösung.</p><p>Pamiętaj: <em>er weiß</em> nie ma końcówki <em>-t</em>, osoby nigdy nie stoją po <em>wissen</em>, a zdania podrzędne nigdy po <em>kennen</em>.</p></div>",
+        "<div class='box tip'><strong>Wskazówka: test „Zdanie czy Rzeczownik” (oraz polski skrót)</strong><p>Spójrz tuż za czasownik. Przecinek z <em>dass / ob / słowem pytającym</em> albo <em>es / das / nichts</em>? Wybierz <strong>wissen</strong> (<em>wiedzieć</em>). Osoba, miasto, firma lub rzecz w bierniku? Wybierz <strong>kennen</strong> (<em>znać</em>).</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>wissen = Fakty</strong><p>Zdania (<em>dass, ob, wo</em>) i <em>es / das / nichts</em></p></div><div class='tile'><strong>Formy wissen</strong><p><em>ich weiß, du weißt, er weiß</em> (bez -t!)</p></div><div class='tile'><strong>kennen = Znajomość</strong><p>Osoby, miejsca, firmy, ustawy + Biernik</p></div><div class='tile'><strong>Nie mieszaj</strong><p>Bez osób po <em>wissen</em>; bez <em>dass</em> po <em>kennen</em>.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **weiß** es nicht.",
+      "en": "I do not know it.",
+      "pl": "Nie wiem tego.",
+      "level": "A1"
+    },
+    {
+      "de": "**Kennst** du meinen Bruder?",
+      "en": "Do you (informal) know my brother?",
+      "pl": "Czy znasz mojego brata?",
+      "level": "A1"
+    },
+    {
+      "de": "Wir **wissen**, wo der Bahnhof ist.",
+      "en": "We know where the train station is.",
+      "pl": "Wiemy, gdzie jest dworzec.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie **kennt** Berlin sehr gut.",
+      "en": "She knows Berlin very well.",
+      "pl": "Ona bardzo dobrze zna Berlin.",
+      "level": "A2"
+    },
+    {
+      "de": "Er **weiß** noch nicht, wann der Zug abfährt.",
+      "en": "He does not know yet when the train departs.",
+      "pl": "On jeszcze nie wie, kiedy odjeżdża pociąg.",
+      "level": "A2"
+    },
+    {
+      "de": "**Kennen** Sie dieses Restaurant in der Altstadt?",
+      "en": "Do you (formal) know this restaurant in the old town?",
+      "pl": "Czy zna Pan/Pani tę restaurację na starym mieście?",
+      "level": "A2"
+    },
+    {
+      "de": "Niemand **weiß**, ob die Besprechung heute stattfindet.",
+      "en": "Nobody knows whether the meeting is taking place today.",
+      "pl": "Nikt nie wie, czy spotkanie odbywa się dzisiaj.",
+      "level": "B1"
+    },
+    {
+      "de": "Ich **kenne** den neuen Kollegen erst seit Montag.",
+      "en": "I have only known the new colleague since Monday.",
+      "pl": "Znam nowego kolegę dopiero od poniedziałku.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Abteilung **weiß** bereits, wie hoch die Kosten sind.",
+      "en": "The department already knows how high the costs are.",
+      "pl": "Dział już wie, jak wysokie są koszty.",
+      "level": "B1"
+    },
+    {
+      "de": "**Kennst** du die aktuellen Vorschriften für die Reisekosten?",
+      "en": "Do you (informal) know the current regulations for travel expenses?",
+      "pl": "Czy znasz aktualne przepisy dotyczące kosztów podróży?",
+      "level": "B1"
+    },
+    {
+      "de": "Das Gericht **weiß** nicht, wer das Dokument weitergeleitet hat.",
+      "en": "The court does not know who forwarded the document.",
+      "pl": "Sąd nie wie, kto przekazał ten dokument dalej.",
+      "level": "B2"
+    },
+    {
+      "de": "Unser Steuerberater **kennt** jede Ausnahme im Umsatzsteuergesetz.",
+      "en": "Our tax advisor knows every exception in the VAT Act.",
+      "pl": "Nasz doradca podatkowy zna każdy wyjątek w ustawie o podatku VAT.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Anleger **wissen**, dass ein höherer Leitzins die Kreditkosten erhöht.",
+      "en": "Investors know that a higher key interest rate increases borrowing costs.",
+      "pl": "Inwestorzy wiedzą, że wyższa stopa bazowa zwiększa koszty kredytu.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Redaktion **kennt** die Quelle des Berichts schon lange.",
+      "en": "The editorial team has known the source of the report for a long time.",
+      "pl": "Redakcja zna źródło raportu już od dawna.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand **weiß** genau, welche Risiken mit der Übernahme verbunden sind.",
+      "en": "The executive board knows exactly which risks are connected with the takeover.",
+      "pl": "Zarząd wie dokładnie, jakie ryzyka wiążą się z przejęciem.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Abschlussprüfer **kennt** die internen Kontrollprozesse des Konzerns im Detail.",
+      "en": "The statutory auditor knows the group's internal control processes in detail.",
+      "pl": "Biegły rewident zna w szczegółach wewnętrzne procesy kontrolne grupy kapitałowej.",
+      "level": "C1"
+    },
+    {
+      "de": "Kaum jemand **weiß**, weshalb die Behörde die Genehmigung zurückgezogen hat.",
+      "en": "Hardly anyone knows why the authority withdrew the permit.",
+      "pl": "Mało kto wie, dlaczego urząd wycofał zezwolenie.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Verfassungsrichter **kennen** die historische Rechtsprechung zu diesem Grundrecht genau.",
+      "en": "The constitutional judges know the historical case law on this fundamental right precisely.",
+      "pl": "Sędziowie trybunału konstytucyjnego znają dokładnie historyczne orzecznictwo dotyczące tego prawa podstawowego.",
+      "level": "C2"
+    },
+    {
+      "de": "Das Management **weiß** inzwischen, inwieweit die Wertberichtigung das Eigenkapital belastet.",
+      "en": "Management now knows to what extent the write-down burdens equity.",
+      "pl": "Kierownictwo wie już, w jakim stopniu odpis aktualizujący obciąża kapitał własny.",
+      "level": "C2"
+    },
+    {
+      "de": "Nur wenige Experten **kennen** die Feinheiten der grenzüberschreitenden Quellensteuerregelung.",
+      "en": "Only a few experts know the subtleties of the cross-border withholding tax rules.",
+      "pl": "Nieliczni eksperci znają niuanse transgranicznych przepisów o podatku u źródła.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I do not know this man.",
+      "pl": "Nie znam tego mężczyzny.",
+      "de": "Ich kenne diesen Mann nicht.",
+      "level": "A2"
+    },
+    {
+      "en": "She knows where the pharmacy is.",
+      "pl": "Ona wie, gdzie jest apteka.",
+      "de": "Sie weiß, wo die Apotheke ist.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal) know my sister?",
+      "pl": "Czy znasz moją siostrę?",
+      "de": "Kennst du meine Schwester?",
+      "level": "A2"
+    },
+    {
+      "en": "We know that the shop opens at nine.",
+      "pl": "Wiemy, że sklep otwiera się o dziewiątej.",
+      "de": "Wir wissen, dass das Geschäft um neun Uhr öffnet.",
+      "level": "A2"
+    },
+    {
+      "en": "He knows Munich very well.",
+      "pl": "On bardzo dobrze zna Monachium.",
+      "de": "Er kennt München sehr gut.",
+      "level": "A2"
+    },
+    {
+      "en": "I do not know why the train is late.",
+      "pl": "Nie wiem, dlaczego pociąg się spóźnia.",
+      "de": "Ich weiß nicht, warum der Zug Verspätung hat.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (formal) know this hotel?",
+      "pl": "Czy zna Pan/Pani ten hotel?",
+      "de": "Kennen Sie dieses Hotel?",
+      "level": "A2"
+    },
+    {
+      "en": "They do not know that.",
+      "pl": "Oni tego nie wiedzą.",
+      "de": "Sie wissen das nicht.",
+      "level": "A2"
+    },
+    {
+      "en": "My neighbour knows a good doctor.",
+      "pl": "Mój sąsiad zna dobrego lekarza.",
+      "de": "Mein Nachbar kennt einen guten Arzt.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (plural informal) know when the film starts?",
+      "pl": "Czy wiecie, kiedy zaczyna się film?",
+      "de": "Wisst ihr, wann der Film beginnt?",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (formal) know whether the meeting starts at ten?",
+      "pl": "Czy wie Pan/Pani, czy spotkanie zaczyna się o dziesiątej?",
+      "de": "Wissen Sie, ob die Besprechung um zehn Uhr beginnt?",
+      "level": "B1"
+    },
+    {
+      "en": "I know this café from my last trip.",
+      "pl": "Znam tę kawiarnię z mojej ostatniej podróży.",
+      "de": "Ich kenne dieses Café von meiner letzten Reise.",
+      "level": "B1"
+    },
+    {
+      "en": "Nobody knows how long the repair will take.",
+      "pl": "Nikt nie wie, jak długo potrwa naprawa.",
+      "de": "Niemand weiß, wie lange die Reparatur dauert.",
+      "level": "B1"
+    },
+    {
+      "en": "She knows the new boss from her old company.",
+      "pl": "Ona zna nowego szefa ze swojej starej firmy.",
+      "de": "Sie kennt den neuen Chef aus ihrer alten Firma.",
+      "level": "B1"
+    },
+    {
+      "en": "We know that the invoice is due tomorrow.",
+      "pl": "Wiemy, że termin płatności faktury przypada na jutro.",
+      "de": "Wir wissen, dass die Rechnung morgen fällig ist.",
+      "level": "B1"
+    },
+    {
+      "en": "He knows every street in this neighbourhood.",
+      "pl": "On zna każdą ulicę w tej okolicy.",
+      "de": "Er kennt jede Straße in diesem Viertel.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) know who sent this email?",
+      "pl": "Czy wiesz, kto wysłał ten e-mail?",
+      "de": "Weißt du, wer diese E-Mail geschickt hat?",
+      "level": "B1"
+    },
+    {
+      "en": "The trainees do not know the software yet.",
+      "pl": "Praktykanci nie znają jeszcze tego oprogramowania.",
+      "de": "Die Praktikanten kennen die Software noch nicht.",
+      "level": "B1"
+    },
+    {
+      "en": "I know how difficult this exam is.",
+      "pl": "Wiem, jak trudny jest ten egzamin.",
+      "de": "Ich weiß, wie schwierig diese Prüfung ist.",
+      "level": "B1"
+    },
+    {
+      "en": "My colleague knows a reliable mechanic nearby.",
+      "pl": "Mój kolega zna niezawodnego mechanika w pobliżu.",
+      "de": "Mein Kollege kennt einen zuverlässigen Mechaniker in der Nähe.",
+      "level": "B1"
+    },
+    {
+      "en": "We do not know if our flight is on time.",
+      "pl": "Nie wiemy, czy nasz lot jest punktualny.",
+      "de": "Wir wissen nicht, ob unser Flug pünktlich ist.",
+      "level": "B1"
+    },
+    {
+      "en": "She knows the lyrics of this song by heart.",
+      "pl": "Ona zna tekst tej piosenki na pamięć.",
+      "de": "Sie kennt den Text dieses Liedes auswendig.",
+      "level": "B1"
+    },
+    {
+      "en": "He already knows what the doctor recommends.",
+      "pl": "On już wie, co zaleca lekarz.",
+      "de": "Er weiß schon, was der Arzt empfiehlt.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (formal) know our contact person in Frankfurt?",
+      "pl": "Czy zna Pan/Pani naszą osobę kontaktową we Frankfurcie?",
+      "de": "Kennen Sie unseren Ansprechpartner in Frankfurt?",
+      "level": "B1"
+    },
+    {
+      "en": "The guests know that breakfast ends at ten.",
+      "pl": "Goście wiedzą, że śniadanie kończy się o dziesiątej.",
+      "de": "Die Gäste wissen, dass das Frühstück um zehn Uhr endet.",
+      "level": "B1"
+    },
+    {
+      "en": "I know this author only from a newspaper article.",
+      "pl": "Znam tego autora tylko z artykułu w gazecie.",
+      "de": "Ich kenne diesen Autor nur aus einem Zeitungsartikel.",
+      "level": "B1"
+    },
+    {
+      "en": "Nobody in the office knows where the key is.",
+      "pl": "Nikt w biurze nie wie, gdzie jest klucz.",
+      "de": "Niemand im Büro weiß, wo der Schlüssel ist.",
+      "level": "B1"
+    },
+    {
+      "en": "She knows the regional train connections very well.",
+      "pl": "Ona bardzo dobrze zna regionalne połączenia kolejowe.",
+      "de": "Sie kennt die regionalen Zugverbindungen sehr gut.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (informal) know why the printer is not working?",
+      "pl": "Czy wiesz, dlaczego drukarka nie działa?",
+      "de": "Weißt du, warum der Drucker nicht funktioniert?",
+      "level": "B1"
+    },
+    {
+      "en": "The tenants know the house rules.",
+      "pl": "Najemcy znają regulamin domu.",
+      "de": "Die Mieter kennen die Hausordnung.",
+      "level": "B1"
+    },
+    {
+      "en": "The journalist knows the background of the conflict.",
+      "pl": "Dziennikarz zna tło konfliktu.",
+      "de": "Der Journalist kennt den Hintergrund des Konflikts.",
+      "level": "B2"
+    },
+    {
+      "en": "Many citizens do not know how the new law works.",
+      "pl": "Wielu obywateli nie wie, jak działa nowa ustawa.",
+      "de": "Viele Bürger wissen nicht, wie das neue Gesetz funktioniert.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting knows that the payment arrived yesterday.",
+      "pl": "Księgowość wie, że płatność wpłynęła wczoraj.",
+      "de": "Die Buchhaltung weiß, dass die Zahlung gestern eingegangen ist.",
+      "level": "B2"
+    },
+    {
+      "en": "Our team knows the supplier's delivery conditions.",
+      "pl": "Nasz zespół zna warunki dostawy dostawcy.",
+      "de": "Unser Team kennt die Lieferbedingungen des Lieferanten.",
+      "level": "B2"
+    },
+    {
+      "en": "Nobody knows whether the weather will stay stable.",
+      "pl": "Nikt nie wie, czy pogoda utrzyma się stabilna.",
+      "de": "Niemand weiß, ob das Wetter stabil bleibt.",
+      "level": "B2"
+    },
+    {
+      "en": "The police already know the suspect from earlier cases.",
+      "pl": "Policja zna już podejrzanego z wcześniejszych spraw.",
+      "de": "Die Polizei kennt den Verdächtigen bereits aus früheren Fällen.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller knows which cost centres are exceeding the budget.",
+      "pl": "Kontroler wie, które miejsca powstawania kosztów przekraczają budżet.",
+      "de": "Der Controller weiß, welche Kostenstellen das Budget überschreiten.",
+      "level": "B2"
+    },
+    {
+      "en": "She knows the classic novels of the nineteenth century.",
+      "pl": "Ona zna klasyczne powieści dziewiętnastego wieku.",
+      "de": "Sie kennt die klassischen Romane des neunzehnten Jahrhunderts.",
+      "level": "B2"
+    },
+    {
+      "en": "We know that rising energy prices burden households.",
+      "pl": "Wiemy, że rosnące ceny energii obciążają gospodarstwa domowe.",
+      "de": "Wir wissen, dass steigende Energiepreise die Haushalte belasten.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank advisor knows the client's financial situation.",
+      "pl": "Doradca bankowy zna sytuację finansową klienta.",
+      "de": "Der Bankberater kennt die finanzielle Situation des Kunden.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (formal) know when the quarterly figures will be published?",
+      "pl": "Czy wie Pan/Pani, kiedy zostaną opublikowane dane kwartalne?",
+      "de": "Wissen Sie, wann die Quartalszahlen veröffentlicht werden?",
+      "level": "B2"
+    },
+    {
+      "en": "The engineers know the weak points of the old bridge.",
+      "pl": "Inżynierowie znają słabe punkty starego mostu.",
+      "de": "Die Ingenieure kennen die Schwachstellen der alten Brücke.",
+      "level": "B2"
+    },
+    {
+      "en": "I do not know who approved this extraordinary expense.",
+      "pl": "Nie wiem, kto zatwierdził ten nadzwyczajny wydatek.",
+      "de": "Ich weiß nicht, wer diese außerordentliche Ausgabe genehmigt hat.",
+      "level": "B2"
+    },
+    {
+      "en": "The students know the professor from his public lectures.",
+      "pl": "Studenci znają profesora z jego wykładów otwartych.",
+      "de": "Die Studenten kennen den Professor aus seinen öffentlichen Vorlesungen.",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry knows how urgent the digitalisation of schools is.",
+      "pl": "Ministerstwo wie, jak pilna jest cyfryzacja szkół.",
+      "de": "Das Ministerium weiß, wie dringend die Digitalisierung der Schulen ist.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditors know every detail of the inventory process.",
+      "pl": "Audytorzy znają każdy szczegół procesu inwentaryzacji.",
+      "de": "Die Prüfer kennen jedes Detail des Inventurprozesses.",
+      "level": "B2"
+    },
+    {
+      "en": "Nobody knows why the negotiations broke down so suddenly.",
+      "pl": "Nikt nie wie, dlaczego negocjacje zostały tak nagle przerwane.",
+      "de": "Niemand weiß, warum die Verhandlungen so plötzlich abgebrochen wurden.",
+      "level": "B2"
+    },
+    {
+      "en": "He knows the local dialect better than most colleagues.",
+      "pl": "On zna lokalny dialekt lepiej niż większość kolegów.",
+      "de": "Er kennt den lokalen Dialekt besser als die meisten Kollegen.",
+      "level": "B2"
+    },
+    {
+      "en": "The management knows that the subsidiary needs fresh capital.",
+      "pl": "Zarząd wie, że spółka zależna potrzebuje świeżego kapitału.",
+      "de": "Die Geschäftsführung weiß, dass die Tochtergesellschaft frisches Kapital benötigt.",
+      "level": "B2"
+    },
+    {
+      "en": "She knows the safety regulations in the laboratory inside out.",
+      "pl": "Ona zna przepisy bezpieczeństwa w laboratorium od podszewki.",
+      "de": "Sie kennt die Sicherheitsvorschriften im Labor in- und auswendig.",
+      "level": "B2"
+    },
+    {
+      "en": "We know how important transparent communication is in a crisis.",
+      "pl": "Wiemy, jak ważna jest przejrzysta komunikacja w kryzysie.",
+      "de": "Wir wissen, wie wichtig transparente Kommunikation in einer Krise ist.",
+      "level": "B2"
+    },
+    {
+      "en": "The lawyer knows the judge from several previous trials.",
+      "pl": "Prawnik zna sędziego z kilku wcześniejszych procesów.",
+      "de": "Der Anwalt kennt den Richter aus mehreren früheren Prozessen.",
+      "level": "B2"
+    },
+    {
+      "en": "The treasurer knows where the liquidity reserves are invested.",
+      "pl": "Skarbnik wie, gdzie ulokowane są rezerwy płynnościowe.",
+      "de": "Der Treasurer weiß, wo die Liquiditätsreserven angelegt sind.",
+      "level": "B2"
+    },
+    {
+      "en": "Many consumers do not know which ingredients are in the product.",
+      "pl": "Wielu konsumentów nie wie, jakie składniki znajdują się w produkcie.",
+      "de": "Viele Verbraucher wissen nicht, welche Inhaltsstoffe im Produkt enthalten sind.",
+      "level": "B2"
+    },
+    {
+      "en": "The curator knows this painting from an exhibition in Basel.",
+      "pl": "Kurator zna ten obraz z wystawy w Bazylei.",
+      "de": "Der Kurator kennt dieses Gemälde aus einer Ausstellung in Basel.",
+      "level": "B2"
+    },
+    {
+      "en": "Do you (informal) know whether the data protection officer is available?",
+      "pl": "Czy wiesz, czy inspektor ochrony danych jest dostępny?",
+      "de": "Weißt du, ob der Datenschutzbeauftragte erreichbar ist?",
+      "level": "B2"
+    },
+    {
+      "en": "The sales department knows the expectations of major customers.",
+      "pl": "Dział sprzedaży zna oczekiwania kluczowych klientów.",
+      "de": "Die Vertriebsabteilung kennt die Erwartungen der Großkunden.",
+      "level": "B2"
+    },
+    {
+      "en": "I know that the tax office checks these receipts carefully.",
+      "pl": "Wiem, że urząd skarbowy dokładnie sprawdza te dowody księgowe.",
+      "de": "Ich weiß, dass das Finanzamt diese Belege genau prüft.",
+      "level": "B2"
+    },
+    {
+      "en": "The residents know the problems with night-time noise.",
+      "pl": "Mieszkańcy znają problemy z nocnym hałasem.",
+      "de": "Die Anwohner kennen die Probleme mit dem nächtlichen Lärm.",
+      "level": "B2"
+    },
+    {
+      "en": "The doctors do not yet know what caused the infection.",
+      "pl": "Lekarze nie wiedzą jeszcze, co wywołało infekcję.",
+      "de": "Die Ärzte wissen noch nicht, was die Infektion ausgelöst hat.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO knows the risks of a variable interest rate.",
+      "pl": "Dyrektor finansowy zna ryzyka zmiennej stopy procentowej.",
+      "de": "Der Finanzvorstand kennt die Risiken eines variablen Zinssatzes.",
+      "level": "B2"
+    },
+    {
+      "en": "Every employee knows how to report a technical fault.",
+      "pl": "Każdy pracownik wie, jak zgłosić usterkę techniczną.",
+      "de": "Jeder Mitarbeiter weiß, wie man eine technische Störung meldet.",
+      "level": "B2"
+    },
+    {
+      "en": "The historian knows the archive in Vienna better than anyone.",
+      "pl": "Historyk zna archiwum w Wiedniu lepiej niż ktokolwiek inny.",
+      "de": "Der Historiker kennt das Archiv in Wien besser als jeder andere.",
+      "level": "B2"
+    },
+    {
+      "en": "We do not know whether the supplier will grant a discount.",
+      "pl": "Nie wiemy, czy dostawca udzieli rabatu.",
+      "de": "Wir wissen nicht, ob der Lieferant einen Rabatt gewährt.",
+      "level": "B2"
+    },
+    {
+      "en": "She knows the current debate about artificial intelligence.",
+      "pl": "Ona zna obecną debatę na temat sztucznej inteligencji.",
+      "de": "Sie kennt die aktuelle Debatte über künstliche Intelligenz.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee knows that the deadline cannot be extended.",
+      "pl": "Komisja wie, że terminu nie można przedłużyć.",
+      "de": "Der Ausschuss weiß, dass die Frist nicht verlängert werden kann.",
+      "level": "B2"
+    },
+    {
+      "en": "He knows the new compliance guidelines of the group.",
+      "pl": "On zna nowe wytyczne compliance grupy kapitałowej.",
+      "de": "Er kennt die neuen Compliance-Richtlinien des Konzerns.",
+      "level": "B2"
+    },
+    {
+      "en": "The commuters know every bottleneck on this motorway.",
+      "pl": "Osoby dojeżdżające do pracy znają każde wąskie gardło na tej autostradzie.",
+      "de": "Die Pendler kennen jeden Engpass auf dieser Autobahn.",
+      "level": "B2"
+    },
+    {
+      "en": "Nobody knows who leaked the internal memo to the press.",
+      "pl": "Nikt nie wie, kto przekazał wewnętrzną notatkę prasie.",
+      "de": "Niemand weiß, wer das interne Memo an die Presse weitergegeben hat.",
+      "level": "B2"
+    },
+    {
+      "en": "The coach knows the strengths and weaknesses of the opponent.",
+      "pl": "Trener zna mocne i słabe strony przeciwnika.",
+      "de": "Der Trainer kennt die Stärken und Schwächen des Gegners.",
+      "level": "B2"
+    },
+    {
+      "en": "The regulator knows which institutions fail to meet the capital requirements.",
+      "pl": "Organ nadzoru wie, które instytucje nie spełniają wymogów kapitałowych.",
+      "de": "Die Aufsichtsbehörde weiß, welche Institute die Eigenkapitalanforderungen nicht erfüllen.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional expert knows the subtle differences between the two drafts.",
+      "pl": "Konstytucjonalista zna subtelne różnice między oboma projektami.",
+      "de": "Der Verfassungsrechtler kennt die feinen Unterschiede zwischen den beiden Entwürfen.",
+      "level": "C1"
+    },
+    {
+      "en": "Few voters know how complex the municipal equalisation scheme is.",
+      "pl": "Niewielu wyborców wie, jak złożony jest system wyrównawczy gmin.",
+      "de": "Nur wenige Wähler wissen, wie komplex der kommunale Finanzausgleich ist.",
+      "level": "C1"
+    },
+    {
+      "en": "The audit committee knows the weaknesses in the purchasing department.",
+      "pl": "Komitet audytu zna słabości w dziale zakupów.",
+      "de": "Der Prüfungsausschuss kennt die Schwachstellen in der Einkaufsabteilung.",
+      "level": "C1"
+    },
+    {
+      "en": "The research team knows that the measurement error distorts the results.",
+      "pl": "Zespół badawczy wie, że błąd pomiaru zniekształca wyniki.",
+      "de": "Das Forschungsteam weiß, dass der Messfehler die Ergebnisse verzerrt.",
+      "level": "C1"
+    },
+    {
+      "en": "The diplomat knows the sensitivities of all participating states.",
+      "pl": "Dyplomata zna wrażliwe kwestie wszystkich uczestniczących państw.",
+      "de": "Der Diplomat kennt die Befindlichkeiten aller beteiligten Staaten.",
+      "level": "C1"
+    },
+    {
+      "en": "Nobody knows to what extent the new directive will delay approvals.",
+      "pl": "Nikt nie wie, w jakim stopniu nowa dyrektywa opóźni wydawanie zezwoleń.",
+      "de": "Niemand weiß, inwieweit die neue Richtlinie die Genehmigungen verzögert.",
+      "level": "C1"
+    },
+    {
+      "en": "The restructuring expert knows this industry from numerous insolvency proceedings.",
+      "pl": "Ekspert ds. restrukturyzacji zna tę branżę z licznych postępowań upadłościowych.",
+      "de": "Der Sanierungsexperte kennt diese Branche aus zahlreichen Insolvenzverfahren.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial team knows why the witness withdrew his statement.",
+      "pl": "Redakcja wie, dlaczego świadek wycofał swoje zeznanie.",
+      "de": "Die Redaktion weiß, warum der Zeuge seine Aussage zurückgezogen hat.",
+      "level": "C1"
+    },
+    {
+      "en": "The central bank knows the limits of conventional monetary policy.",
+      "pl": "Bank centralny zna granice konwencjonalnej polityki pieniężnej.",
+      "de": "Die Zentralbank kennt die Grenzen der konventionellen Geldpolitik.",
+      "level": "C1"
+    },
+    {
+      "en": "The environmental agency knows which rivers suffer from nitrate pollution.",
+      "pl": "Agencja ochrony środowiska wie, które rzeki cierpią z powodu zanieczyszczenia azotanami.",
+      "de": "Das Umweltamt weiß, welche Flüsse unter Nitratbelastung leiden.",
+      "level": "C1"
+    },
+    {
+      "en": "She knows the relevant commentary literature on commercial law.",
+      "pl": "Ona zna właściwą literaturę komentatorską dotyczącą prawa handlowego.",
+      "de": "Sie kennt die einschlägige Kommentarliteratur zum Handelsrecht.",
+      "level": "C1"
+    },
+    {
+      "en": "The shareholders know that a high dividend reduces retained earnings.",
+      "pl": "Akcjonariusze wiedzą, że wysoka dywidenda zmniejsza zyski zatrzymane.",
+      "de": "Die Aktionäre wissen, dass eine hohe Dividende die einbehaltenen Gewinne mindert.",
+      "level": "C1"
+    },
+    {
+      "en": "The linguist knows the origin of almost every loanword in this text.",
+      "pl": "Językoznawca zna pochodzenie niemal każdego zapożyczenia w tym tekście.",
+      "de": "Der Sprachwissenschaftler kennt die Herkunft fast jedes Lehnworts in diesem Text.",
+      "level": "C1"
+    },
+    {
+      "en": "We do not yet know whether the parliament will ratify the agreement.",
+      "pl": "Nie wiemy jeszcze, czy parlament ratyfikuje to porozumienie.",
+      "de": "Wir wissen noch nicht, ob das Parlament das Abkommen ratifiziert.",
+      "level": "C1"
+    },
+    {
+      "en": "The compliance officer knows the reporting channels for suspected money laundering.",
+      "pl": "Oficer compliance zna kanały zgłaszania podejrzeń prania pieniędzy.",
+      "de": "Der Compliance-Beauftragte kennt die Meldewege bei Geldwäscheverdacht.",
+      "level": "C1"
+    },
+    {
+      "en": "The epidemiologist knows how quickly the pathogen spreads in winter.",
+      "pl": "Epidemiolog wie, jak szybko patogen rozprzestrzenia się zimą.",
+      "de": "Der Epidemiologe weiß, wie schnell sich der Erreger im Winter ausbreitet.",
+      "level": "C1"
+    },
+    {
+      "en": "The city planner knows the historical development of this industrial district.",
+      "pl": "Urbanista zna historyczny rozwój tej dzielnicy przemysłowej.",
+      "de": "Der Stadtplaner kennt die historische Entwicklung dieses Industrieviertels.",
+      "level": "C1"
+    },
+    {
+      "en": "The executive board knows why the rating agency downgraded the bond.",
+      "pl": "Zarząd wie, dlaczego agencja ratingowa obniżyła ocenę obligacji.",
+      "de": "Der Vorstand weiß, warum die Ratingagentur die Anleihe herabgestuft hat.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor knows the defense lawyer's typical tactics.",
+      "pl": "Prokurator zna typową taktykę obrońcy.",
+      "de": "Der Staatsanwalt kennt die typische Taktik des Verteidigers.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor knows the valuation assumptions behind the goodwill impairment test.",
+      "pl": "Biegły rewident zna założenia wyceny stojące za testem na utratę wartości firmy.",
+      "de": "Der Abschlussprüfer kennt die Bewertungsannahmen hinter dem Werthaltigkeitstest.",
+      "level": "C2"
+    },
+    {
+      "en": "Few observers know to what degree geopolitical tensions influence supply chains.",
+      "pl": "Nieliczni obserwatorzy wiedzą, w jakim stopniu napięcia geopolityczne wpływają na łańcuchy dostaw.",
+      "de": "Nur wenige Beobachter wissen, in welchem Maß geopolitische Spannungen die Lieferketten beeinflussen.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher knows the epistemological objections to this theory.",
+      "pl": "Filozof zna epistemologiczne zastrzeżenia wobec tej teorii.",
+      "de": "Der Philosoph kennt die erkenntnistheoretischen Einwände gegen diese Theorie.",
+      "level": "C2"
+    },
+    {
+      "en": "The group CFO knows that an unhedged currency exposure threatens the margin.",
+      "pl": "Dyrektor finansowy grupy wie, że niezabezpieczona ekspozycja walutowa zagraża marży.",
+      "de": "Der Konzernfinanzvorstand weiß, dass eine ungesicherte Währungsposition die Marge gefährdet.",
+      "level": "C2"
+    },
+    {
+      "en": "The literary scholar knows the unpublished correspondence between both authors.",
+      "pl": "Literaturoznawca zna niepublikowaną korespondencję między obojgiem autorów.",
+      "de": "Der Literaturwissenschaftler kennt den unveröffentlichten Briefwechsel zwischen beiden Autoren.",
+      "level": "C2"
+    },
+    {
+      "en": "Nobody knows with certainty how the court will interpret this transitional provision.",
+      "pl": "Nikt nie wie z pewnością, jak sąd zinterpretuje ten przepis przejściowy.",
+      "de": "Niemand weiß mit Sicherheit, wie das Gericht diese Übergangsvorschrift auslegt.",
+      "level": "C2"
+    },
+    {
+      "en": "The risk committee knows the correlation assumptions in the stress scenario.",
+      "pl": "Komitet ds. ryzyka zna założenia dotyczące korelacji w scenariuszu testu warunków skrajnych.",
+      "de": "Der Risikoausschuss kennt die Korrelationsannahmen im Stressszenario.",
+      "level": "C2"
+    },
+    {
+      "en": "The investigative reporter knows that the shell company conceals the beneficial owner.",
+      "pl": "Dziennikarz śledczy wie, że spółka fasadowa ukrywa beneficjenta rzeczywistego.",
+      "de": "Der Investigativjournalist weiß, dass die Briefkastenfirma den wirtschaftlich Berechtigten verschleiert.",
+      "level": "C2"
+    },
+    {
+      "en": "The archivist knows the provenance of every medieval manuscript in the collection.",
+      "pl": "Archiwista zna proweniencję każdego średniowiecznego rękopisu w zbiorach.",
+      "de": "Der Archivar kennt die Provenienz jeder mittelalterlichen Handschrift in der Sammlung.",
+      "level": "C2"
+    },
+    {
+      "en": "Only insiders know why the supervisory board postponed the resolution on the capital increase.",
+      "pl": "Tylko wtajemniczeni wiedzą, dlaczego rada nadzorcza przełożyła uchwałę o podwyższeniu kapitału.",
+      "de": "Nur Insider wissen, warum der Aufsichtsrat den Beschluss zur Kapitalerhöhung vertagt hat.",
+      "level": "C2"
+    }
+  ]
+}

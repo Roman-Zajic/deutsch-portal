@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "017",
+    "code": "017",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Existence and Basic Objects: es gibt, haben, and brauchen + Accusative",
+      "pl": "Istnienie i podstawowe obiekty: es gibt, haben oraz brauchen + biernik"
+    },
+    "subtitle": "Es gibt + Akkusativ"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>Whenever you describe what exists in a place, what someone possesses, or what an organisation requires, German relies on three high-frequency verbs: <strong>es gibt</strong> (there is / there are), <strong>haben</strong> (to have), and <strong>brauchen</strong> (to need). All three share one vital grammatical feature: they govern the <strong>accusative case</strong> (<em>Akkusativ</em>). For English and Polish speakers alike, <em>es gibt</em> is particularly deceptive because an English sentence like <em>There is a problem</em> or a Polish sentence like <em>Jest problem</em> treats the noun as a grammatical subject in the nominative. In German, however, <strong>es</strong> is already the subject, which forces whatever exists into the accusative object slot.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> The verbs <em>es gibt</em>, <em>haben</em>, and <em>brauchen</em> always take their object in the <strong>accusative case</strong>. Only masculine singular nouns show a visible change on the article (<em>der → den</em>, <em>ein → einen</em>, <em>kein → keinen</em>, <em>mein → meinen</em>), while feminine (<em>die / eine</em>), neuter (<em>das / ein</em>), and plural forms (<em>die / keine</em>) stay unchanged.</div>",
+        "<h3>1. Why es gibt forces the accusative—never the nominative</h3><p>In Polish, stating existence with <em>jest</em> or <em>są</em> puts the noun in the nominative (and <em>nie ma</em> triggers the genitive). In English, <em>there</em> acts as a dummy pointer while the noun after <em>is/are</em> agrees with the verb. German takes a completely different structural path: <strong>es gibt</strong> literally means <em>it gives</em>. Because the impersonal pronoun <strong>es</strong> occupies the subject role, the thing that exists is grammatically what <em>es</em> gives—a direct accusative object. That is why the verb <em>gibt</em> always remains singular, even when followed by a plural noun.</p><ul><li><em>Hier <strong>gibt es einen</strong> neuen Bahnhof.</em> (masculine singular → <em>einen</em>, never <em>ein</em>)</li><li><em>In der Bilanz <strong>gibt es einen</strong> wichtigen Posten.</em> (masculine singular → <em>einen</em>)</li><li><em>Im Stadtzentrum <strong>gibt es viele</strong> Museen und Cafés.</em> (plural → verb stays singular <em>gibt</em>, never <em>es geben</em>)</li></ul><p>When forming a yes/no question or starting with a place expression, the verb stays in position 2 (or position 1 in questions) and <em>es</em> follows immediately: <em><strong>Gibt es</strong> heute <strong>einen</strong> Termin?</em> or <em>Heute <strong>gibt es keinen</strong> Bericht.</em></p>",
+        "<table><thead><tr><th>Gender / Number</th><th>es gibt + Accusative</th><th>haben / brauchen + Accusative</th><th>Negative (kein-)</th><th>Grammar Note</th></tr></thead><tbody><tr><td>Masculine</td><td class='de'>Es gibt <strong>den / einen</strong> Plan.</td><td class='de'>Wir haben <strong>einen</strong> Vertrag.</td><td class='de'>Es gibt <strong>keinen</strong> Grund.</td><td>Visible <strong>-n / -en</strong> marker</td></tr><tr><td>Feminine</td><td class='de'>Es gibt <strong>die / eine</strong> Frist.</td><td class='de'>Sie braucht <strong>eine</strong> Antwort.</td><td class='de'>Ich habe <strong>keine</strong> Zeit.</td><td>Same form as nominative</td></tr><tr><td>Neuter</td><td class='de'>Es gibt <strong>das / ein</strong> Risiko.</td><td class='de'>Er braucht <strong>ein</strong> Formular.</td><td class='de'>Wir haben <strong>kein</strong> Budget.</td><td>Same form as nominative</td></tr><tr><td>Plural</td><td class='de'>Es gibt <strong>die / viele</strong> Belege.</td><td class='de'>Sie haben <strong>neue</strong> Regeln.</td><td class='de'>Es gibt <strong>keine</strong> Fehler.</td><td><em>gibt</em> stays singular</td></tr></tbody></table>",
+        "<h3>2. Possession and necessity: haben and brauchen</h3><p>Unlike <em>es gibt</em>, which is fixed in the third-person singular, <strong>haben</strong> and <strong>brauchen</strong> conjugate normally for every person (<em>ich habe / brauche</em>, <em>wir haben / brauchen</em>, <em>das Unternehmen hat / braucht</em>). Both verbs directly target a person, item, document, or abstract concept, so their object stands in the accusative. Pay close attention to <em>haben</em> in the second and third person singular, where the stem drops its <em>b</em>: <em>du hast</em> and <em>er/sie/es hat</em>.</p><p>Another vital contrast for Polish learners involves negation. In Polish, negating <em>mieć</em> (to have) or <em>potrzebować</em> (to need) switches the object into the genitive (<em>mam czas → nie mam czasu</em>; <em>potrzebuję raportu</em>). German does <strong>not</strong> switch cases under negation: positive and negative statements both stay firmly in the accusative, simply replacing <em>ein/einen/eine</em> with <strong>kein/keinen/keine</strong> (or omitting the article in bare plurals).</p>",
+        "<table><thead><tr><th>German Construction</th><th>Case</th><th>Positive Example</th><th>Negative Example</th></tr></thead><tbody><tr><td><em>es gibt</em> (existence)</td><td class='de'>Accusative</td><td class='de'>Es gibt <strong>einen</strong> Ausweg.</td><td class='de'>Es gibt <strong>keinen</strong> Ausweg.</td></tr><tr><td><em>haben</em> (possession)</td><td class='de'>Accusative</td><td class='de'>Der Prüfer hat <strong>den</strong> Beleg.</td><td class='de'>Der Prüfer hat <strong>keinen</strong> Beleg.</td></tr><tr><td><em>brauchen</em> (necessity)</td><td class='de'>Accusative</td><td class='de'>Wir brauchen <strong>einen</strong> Kredit.</td><td class='de'>Wir brauchen <strong>keinen</strong> Kredit.</td></tr></tbody></table>",
+        "<h3>3. Word order, questions, and es gibt vs. sein</h3><p>When a time or place adverbial opens the sentence, subject-verb inversion moves <em>es</em> right behind <em>gibt</em>: <em>In dieser Abteilung <strong>gibt es einen</strong> neuen Leiter</em> (never <em>es gibt</em> before the verb when something else is in position 1). Similarly, in a yes/no question, invert the subject and verb: <em><strong>Haben Sie einen</strong> Stift?</em> or <em><strong>Braucht das Team einen</strong> weiteren Tag?</em></p><p>Finally, do not confuse <strong>es gibt</strong> (general existence or availability) with <strong>sein</strong> (identifying or locating a specific item). Use <em>es gibt</em> for general facts, facilities, or occurrences (<em>In Wien gibt es einen berühmten Markt</em>). Use <em>sein</em> + nominative when pointing to or identifying something specific (<em>Hier ist ein Fehler</em> or <em>Das ist ein guter Plan</em>).</p>",
+        "<div class='box warn'><strong>Common mistakes: treating es gibt like sein, or using plural geben</strong><p>✗ Im Keller <strong>gibt es ein</strong> alter Schlüssel. / Hier <strong>geben es</strong> viele Probleme. / Wir brauchen <strong>kein</strong> neuen Drucker.</p><p>✓ Im Keller <strong>gibt es einen</strong> alten Schlüssel. / Hier <strong>gibt es</strong> viele Probleme. / Wir brauchen <strong>keinen</strong> neuen Drucker.</p><p>Remember: <em>es gibt</em> is always singular and always forces masculine singular nouns into <em>den / einen / keinen</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: always link the three triggers to -en</strong><p>Think of <strong>es gibt</strong>, <strong>haben</strong>, and <strong>brauchen</strong> as a single accusative family. Whenever one of them appears and the noun behind it is masculine singular (<em>der Termin, der Grund, der Betrag, der Zugang</em>), automatically lock in <strong>einen</strong>, <strong>den</strong>, or <strong>keinen</strong>—even in negative sentences and questions.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>es gibt is singular</strong><p>Always <em>es gibt</em>—even with plurals: <em>Es gibt viele Fragen.</em></p></div><div class='tile'><strong>Masculine takes -en</strong><p><em>Es gibt / Ich habe / Wir brauchen einen Plan.</em></p></div><div class='tile'><strong>Negation stays Akkusativ</strong><p><em>kein → keinen</em> (masculine): <em>Er hat keinen Zugang.</em></p></div><div class='tile'><strong>Inversion in position 1</strong><p><em>Heute gibt es keinen Bericht</em> (verb in position 2).</p></div></div>"
+      ],
+      "pl": [
+        "<p>Gdy opisujesz, co gdzieś istnieje, co ktoś posiada albo czego potrzebuje dana organizacja, język niemiecki opiera się na trzech bardzo częstych czasownikach: <strong>es gibt</strong> (jest / są / istnieje), <strong>haben</strong> (mieć) oraz <strong>brauchen</strong> (potrzebować). Wszystkie trzy łączy jedna kluczowa cecha gramatyczna: łączą się z <strong>biernikiem</strong> (<em>Akkusativ</em>). Zarówno dla osób znających angielski, jak i polski, konstrukcja <em>es gibt</em> bywa podchwytliwa, ponieważ polskie zdanie <em>Jest problem</em> stawia rzeczownik w mianowniku. W języku niemieckim podmiotem jest jednak już samo <strong>es</strong>, co spycha istniejącą rzecz do roli dopełnienia w bierniku.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Czasowniki <em>es gibt</em>, <em>haben</em> i <em>brauchen</em> zawsze wymagają dopełnienia w <strong>bierniku</strong>. Widoczną zmianę na rodzajniku wykazuje tylko rodzaj męski w liczbie pojedynczej (<em>der → den</em>, <em>ein → einen</em>, <em>kein → keinen</em>, <em>mein → meinen</em>), natomiast rodzaj żeński (<em>die / eine</em>), nijaki (<em>das / ein</em>) i liczba mnoga (<em>die / keine</em>) pozostają bez zmian.</div>",
+        "<h3>1. Dlaczego es gibt zawsze wymusza biernik, a nie mianownik</h3><p>W języku polskim przy wyrażaniu istnienia za pomocą <em>jest</em> lub <em>są</em> używamy mianownika (a po <em>nie ma</em> dopełniacza). W niemieckim mechanizm jest zupełnie inny: <strong>es gibt</strong> oznacza dosłownie <em>ono daje</em>. Ponieważ zaimek bezosobowy <strong>es</strong> zajmuje pozycję podmiotu, wszystko, co istnieje, jest gramatycznie tym, co <em>es</em> daje—czyli dopełnieniem bliższym w bierniku. Właśnie dlatego czasownik <em>gibt</em> zawsze zachowuje liczbę pojedynczą, nawet przed rzeczownikiem w liczbie mnogiej.</p><ul><li><em>Hier <strong>gibt es einen</strong> neuen Bahnhof.</em> (rodzaj męski l. poj. → <em>einen</em>, nigdy <em>ein</em>)</li><li><em>In der Bilanz <strong>gibt es einen</strong> wichtigen Posten.</em> (rodzaj męski l. poj. → <em>einen</em>)</li><li><em>Im Stadtzentrum <strong>gibt es viele</strong> Museen und Cafés.</em> (liczba mnoga → czasownik zostaje w l. poj. <em>gibt</em>, nigdy <em>es geben</em>)</li></ul><p>W pytaniach rozstrzygających lub wtedy, gdy zdanie zaczyna się od okolicznika miejsca albo czasu, czasownik pozostaje na drugim miejscu (lub pierwszym w pytaniu), a <em>es</em> stoi zaraz za nim: <em><strong>Gibt es</strong> heute <strong>einen</strong> Termin?</em> lub <em>Heute <strong>gibt es keinen</strong> Bericht.</em></p>",
+        "<table><thead><tr><th>Rodzaj / Liczba</th><th>es gibt + Biernik</th><th>haben / brauchen + Biernik</th><th>Przeczenie (kein-)</th><th>Uwaga gramatyczna</th></tr></thead><tbody><tr><td>Męski</td><td class='de'>Es gibt <strong>den / einen</strong> Plan.</td><td class='de'>Wir haben <strong>einen</strong> Vertrag.</td><td class='de'>Es gibt <strong>keinen</strong> Grund.</td><td>Widoczna końcówka <strong>-n / -en</strong></td></tr><tr><td>Żeński</td><td class='de'>Es gibt <strong>die / eine</strong> Frist.</td><td class='de'>Sie braucht <strong>eine</strong> Antwort.</td><td class='de'>Ich habe <strong>keine</strong> Zeit.</td><td>Forma taka jak w mianowniku</td></tr><tr><td>Nijaki</td><td class='de'>Es gibt <strong>das / ein</strong> Risiko.</td><td class='de'>Er braucht <strong>ein</strong> Formular.</td><td class='de'>Wir haben <strong>kein</strong> Budget.</td><td>Forma taka jak w mianowniku</td></tr><tr><td>Liczba mnoga</td><td class='de'>Es gibt <strong>die / viele</strong> Belege.</td><td class='de'>Sie haben <strong>neue</strong> Regeln.</td><td class='de'>Es gibt <strong>keine</strong> Fehler.</td><td><em>gibt</em> pozostaje w l. poj.</td></tr></tbody></table>",
+        "<h3>2. Posiadanie i potrzeba: haben oraz brauchen</h3><p>W przeciwieństwie do nieodmiennego <em>es gibt</em>, czasowniki <strong>haben</strong> i <strong>brauchen</strong> odmieniają się normalnie przez wszystkie osoby (<em>ich habe / brauche</em>, <em>wir haben / brauchen</em>, <em>das Unternehmen hat / braucht</em>). Oba wskazują bezpośrednio na obiekt posiadania lub potrzeby, dlatego ich dopełnienie stoi w bierniku. Zwróć szczególną uwagę na 2. i 3. osobę liczby pojedynczej czasownika <em>haben</em>, w których znika litera <em>b</em>: <em>du hast</em> oraz <em>er/sie/es hat</em>.</p><p>Kolejny ważny kontrast dla osób mówiących po polsku dotyczy przeczeń. Po polsku zaprzeczenie czasownika <em>mieć</em> czy użycie <em>potrzebować</em> wiąże się z dopełniaczem (<em>mam czas → nie mam czasu</em>; <em>potrzebuję raportu</em>). Język niemiecki <strong>nie</strong> zmienia przypadka w przeczeniu: zarówno zdania twierdzące, jak i przeczące utrzymują biernik, zastępując jedynie <em>ein/einen/eine</em> formą <strong>kein/keinen/keine</strong> (lub pomijając rodzajnik w liczbie mnogiej).</p>",
+        "<table><thead><tr><th>Konstrukcja niemiecka</th><th>Przypadek</th><th>Zdanie twierdzące</th><th>Zdanie przeczące</th></tr></thead><tbody><tr><td><em>es gibt</em> (istnienie)</td><td class='de'>Biernik (Akkusativ)</td><td class='de'>Es gibt <strong>einen</strong> Ausweg.</td><td class='de'>Es gibt <strong>keinen</strong> Ausweg.</td></tr><tr><td><em>haben</em> (posiadanie)</td><td class='de'>Biernik (Akkusativ)</td><td class='de'>Der Prüfer hat <strong>den</strong> Beleg.</td><td class='de'>Der Prüfer hat <strong>keinen</strong> Beleg.</td></tr><tr><td><em>brauchen</em> (potrzeba)</td><td class='de'>Biernik (Akkusativ)</td><td class='de'>Wir brauchen <strong>einen</strong> Kredit.</td><td class='de'>Wir brauchen <strong>keinen</strong> Kredit.</td></tr></tbody></table>",
+        "<h3>3. Szyk zdania, pytania oraz es gibt a sein</h3><p>Gdy zdanie zaczyna się od określenia miejsca lub czasu, inwersja przenosi <em>es</em> bezpośrednio za czasownik <em>gibt</em>: <em>In dieser Abteilung <strong>gibt es einen</strong> neuen Leiter</em> (nigdy <em>es gibt</em> przed czasownikiem, jeśli pierwsze miejsce jest już zajęte). Podobnie w pytaniach bez zaimka pytającego przestawiamy podmiot i orzeczenie: <em><strong>Haben Sie einen</strong> Stift?</em> lub <em><strong>Braucht das Team einen</strong> weiteren Tag?</em></p><p>Na koniec nie myl <strong>es gibt</strong> (ogólne istnienie lub dostępność) z czasownikiem <strong>sein</strong> (wskazanie konkretnego przedmiotu). <em>Es gibt</em> stosuj przy ogólnych faktach, infrastrukturze czy zjawiskach (<em>In Wien gibt es einen berühmten Markt</em>). <em>Sein</em> z mianownikiem używaj wtedy, gdy utożsamiasz lub pokazujesz konkretny obiekt (<em>Hier ist ein Fehler</em> albo <em>Das ist ein guter Plan</em>).</p>",
+        "<div class='box warn'><strong>Częste błędy: traktowanie es gibt jak sein lub użycie liczby mnogiej geben</strong><p>✗ Im Keller <strong>gibt es ein</strong> alter Schlüssel. / Hier <strong>geben es</strong> viele Probleme. / Wir brauchen <strong>kein</strong> neuen Drucker.</p><p>✓ Im Keller <strong>gibt es einen</strong> alten Schlüssel. / Hier <strong>gibt es</strong> viele Probleme. / Wir brauchen <strong>keinen</strong> neuen Drucker.</p><p>Pamiętaj: <em>es gibt</em> zawsze ma formę liczby pojedynczej i zawsze wymusza formy <em>den / einen / keinen</em> dla rzeczowników męskich w l. poj.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: połącz wszystkie trzy czasowniki z końcówką -en</strong><p>Traktuj <strong>es gibt</strong>, <strong>haben</strong> i <strong>brauchen</strong> jako jedną rodzinę biernika. Gdy pojawia się którykolwiek z nich, a rzeczownik po nim jest rodzaju męskiego w liczbie pojedynczej (<em>der Termin, der Grund, der Betrag, der Zugang</em>), automatycznie wybierz <strong>einen</strong>, <strong>den</strong> albo <strong>keinen</strong>—także w pytaniach i przeczeniach.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>es gibt jest w l. poj.</strong><p>Zawsze <em>es gibt</em>—nawet w l. mn.: <em>Es gibt viele Fragen.</em></p></div><div class='tile'><strong>Rodzaj męski bierze -en</strong><p><em>Es gibt / Ich habe / Wir brauchen einen Plan.</em></p></div><div class='tile'><strong>Przeczenie zostaje w bierniku</strong><p><em>kein → keinen</em> (męski): <em>Er hat keinen Zugang.</em></p></div><div class='tile'><strong>Inwersja po 1. pozycji</strong><p><em>Heute gibt es keinen Bericht</em> (czasownik na 2. miejscu).</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Hier **gibt es einen** Tisch.",
+      "en": "There is a table here.",
+      "pl": "Tutaj jest stół.",
+      "level": "A1"
+    },
+    {
+      "de": "Ich **habe einen** Bruder.",
+      "en": "I have a brother.",
+      "pl": "Mam brata.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir **brauchen eine** Pause.",
+      "en": "We need a break.",
+      "pl": "Potrzebujemy przerwy.",
+      "level": "A1"
+    },
+    {
+      "de": "In der Nähe **gibt es einen** Supermarkt.",
+      "en": "There is a supermarket nearby.",
+      "pl": "W pobliżu jest supermarket.",
+      "level": "A2"
+    },
+    {
+      "de": "Er **hat keinen** Schlüssel für die Tür.",
+      "en": "He does not have a key for the door.",
+      "pl": "On nie ma klucza do drzwi.",
+      "level": "A2"
+    },
+    {
+      "de": "**Brauchst du den** Stift noch?",
+      "en": "Do you (informal) still need the pen?",
+      "pl": "Czy potrzebujesz jeszcze tego długopisu?",
+      "level": "A2"
+    },
+    {
+      "de": "Im dritten Stock **gibt es einen** großen Besprechungsraum.",
+      "en": "There is a large meeting room on the third floor.",
+      "pl": "Na trzecim piętrze jest duża sala konferencyjna.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Abteilung **braucht einen** neuen Drucker bis Montag.",
+      "en": "The department needs a new printer by Monday.",
+      "pl": "Dział potrzebuje nowej drukarki do poniedziałku.",
+      "level": "B1"
+    },
+    {
+      "de": "Unser Team **hat einen** konkreten Vorschlag für das Projekt.",
+      "en": "Our team has a concrete proposal for the project.",
+      "pl": "Nasz zespół ma konkretną propozycję dotyczącą projektu.",
+      "level": "B1"
+    },
+    {
+      "de": "Leider **gibt es keinen** direkten Zug nach Köln.",
+      "en": "Unfortunately, there is no direct train to Cologne.",
+      "pl": "Niestety nie ma bezpośredniego pociągu do Kolonii.",
+      "level": "B1"
+    },
+    {
+      "de": "Für diese Investition **gibt es einen** klaren gesetzlichen Rahmen.",
+      "en": "There is a clear legal framework for this investment.",
+      "pl": "Dla tej inwestycji istnieją jasne ramy prawne.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Unternehmen **hat einen** hohen Liquiditätsbedarf im vierten Quartal.",
+      "en": "The company has a high liquidity requirement in the fourth quarter.",
+      "pl": "Przedsiębiorstwo ma wysokie zapotrzebowanie na płynność w czwartym kwartale.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Redaktion **braucht einen** unabhängigen Nachweis vor der Veröffentlichung.",
+      "en": "The editorial team needs independent proof before publication.",
+      "pl": "Redakcja potrzebuje niezależnego dowodu przed publikacją.",
+      "level": "B2"
+    },
+    {
+      "de": "**Gibt es einen** verlässlichen Zeitplan für die Umstellung der Software?",
+      "en": "Is there a reliable schedule for the software migration?",
+      "pl": "Czy istnieje wiarygodny harmonogram wdrożenia oprogramowania?",
+      "level": "B2"
+    },
+    {
+      "de": "Für den Konzernabschluss **gibt es einen** verbindlichen Stichtag im März.",
+      "en": "There is a binding cut-off date in March for the consolidated financial statements.",
+      "pl": "Dla skonsolidowanego sprawozdania finansowego obowiązuje wiążący termin w marcu.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Aufsichtsbehörde **hat keinen** Zweifel an der Wirksamkeit der Maßnahme.",
+      "en": "The supervisory authority has no doubt about the effectiveness of the measure.",
+      "pl": "Organ nadzoru nie ma wątpliwości co do skuteczności tego środka.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Forschungskonsortium **braucht einen** langfristigen Zuschuss aus öffentlichen Mitteln.",
+      "en": "The research consortium needs a long-term grant from public funds.",
+      "pl": "Konsorcjum badawcze potrzebuje długoterminowej dotacji ze środków publicznych.",
+      "level": "C1"
+    },
+    {
+      "de": "Bei den historischen Quellen **gibt es einen** eklatanten Widerspruch zur offiziellen Chronik.",
+      "en": "In the historical sources, there is a glaring contradiction to the official chronicle.",
+      "pl": "W źródłach historycznych występuje rażąca sprzeczność z oficjalną kroniką.",
+      "level": "C2"
+    },
+    {
+      "de": "Der emittierende Konzern **hat einen** erheblichen Spielraum bei der Bewertung seiner Rückstellungen.",
+      "en": "The issuing group has considerable leeway in valuing its provisions.",
+      "pl": "Grupa będąca emitentem ma znaczny margines swobody przy wycenie swoich rezerw.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Verfassungsklage **braucht einen** lückenlosen Nachweis der unmittelbaren Betroffenheit.",
+      "en": "The constitutional complaint requires seamless proof of direct personal impact.",
+      "pl": "Skarga konstytucyjna wymaga kompletnego dowodu bezpośredniego naruszenia interesu prawnego.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "There is a park here.",
+      "pl": "Tutaj jest park.",
+      "de": "Hier gibt es einen Park.",
+      "level": "A2"
+    },
+    {
+      "en": "I have a new job.",
+      "pl": "Mam nową pracę.",
+      "de": "Ich habe einen neuen Job.",
+      "level": "A2"
+    },
+    {
+      "en": "We need a bus ticket.",
+      "pl": "Potrzebujemy biletu autobusowego.",
+      "de": "Wir brauchen ein Busticket.",
+      "level": "A2"
+    },
+    {
+      "en": "She has a red car.",
+      "pl": "Ona ma czerwony samochód.",
+      "de": "Sie hat ein rotes Auto.",
+      "level": "A2"
+    },
+    {
+      "en": "Is there a pharmacy nearby?",
+      "pl": "Czy w pobliżu jest apteka?",
+      "de": "Gibt es in der Nähe eine Apotheke?",
+      "level": "A2"
+    },
+    {
+      "en": "He needs a warm coat.",
+      "pl": "On potrzebuje ciepłego płaszcza.",
+      "de": "Er braucht einen warmen Mantel.",
+      "level": "A2"
+    },
+    {
+      "en": "I do not have any time today.",
+      "pl": "Nie mam dziś czasu.",
+      "de": "Ich habe heute keine Zeit.",
+      "level": "A2"
+    },
+    {
+      "en": "There is no elevator in the building.",
+      "pl": "W budynku nie ma windy.",
+      "de": "Im Gebäude gibt es keinen Aufzug.",
+      "level": "A2"
+    },
+    {
+      "en": "They have a nice apartment.",
+      "pl": "Oni mają ładne mieszkanie.",
+      "de": "Sie haben eine schöne Wohnung.",
+      "level": "A2"
+    },
+    {
+      "en": "We need the key now.",
+      "pl": "Potrzebujemy teraz klucza.",
+      "de": "Wir brauchen jetzt den Schlüssel.",
+      "level": "A2"
+    },
+    {
+      "en": "There is a problem with the printer.",
+      "pl": "Jest problem z drukarką.",
+      "de": "Es gibt ein Problem mit dem Drucker.",
+      "level": "B1"
+    },
+    {
+      "en": "The customer has an urgent question.",
+      "pl": "Klient ma pilne pytanie.",
+      "de": "Der Kunde hat eine dringende Frage.",
+      "level": "B1"
+    },
+    {
+      "en": "We need a signed form.",
+      "pl": "Potrzebujemy podpisanego formularza.",
+      "de": "Wir brauchen ein unterschriebenes Formular.",
+      "level": "B1"
+    },
+    {
+      "en": "Is there a free room for Friday?",
+      "pl": "Czy jest wolny pokój na piątek?",
+      "de": "Gibt es ein freies Zimmer für Freitag?",
+      "level": "B1"
+    },
+    {
+      "en": "He does not have a valid passport.",
+      "pl": "On nie ma ważnego paszportu.",
+      "de": "Er hat keinen gültigen Reisepass.",
+      "level": "B1"
+    },
+    {
+      "en": "In this city, there are many bike lanes.",
+      "pl": "W tym mieście jest wiele ścieżek rowerowych.",
+      "de": "In dieser Stadt gibt es viele Radwege.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor needs the current report.",
+      "pl": "Lekarz potrzebuje aktualnego raportu.",
+      "de": "Der Arzt braucht den aktuellen Bericht.",
+      "level": "B1"
+    },
+    {
+      "en": "We have an important appointment at ten.",
+      "pl": "Mamy ważne spotkanie o dziesiątej.",
+      "de": "Wir haben um zehn einen wichtigen Termin.",
+      "level": "B1"
+    },
+    {
+      "en": "Today there is no meeting in the afternoon.",
+      "pl": "Dziś po południu nie ma zebrania.",
+      "de": "Heute gibt es am Nachmittag kein Treffen.",
+      "level": "B1"
+    },
+    {
+      "en": "She needs a new laptop for work.",
+      "pl": "Ona potrzebuje nowego laptopa do pracy.",
+      "de": "Sie braucht einen neuen Laptop für die Arbeit.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (formal) have the receipt for the train?",
+      "pl": "Czy ma Pan/Pani paragon za pociąg?",
+      "de": "Haben Sie den Beleg für den Zug?",
+      "level": "B1"
+    },
+    {
+      "en": "In the hotel, there is a small restaurant.",
+      "pl": "W hotelu jest mała restauracja.",
+      "de": "Im Hotel gibt es ein kleines Restaurant.",
+      "level": "B1"
+    },
+    {
+      "en": "The colleagues need a clear plan.",
+      "pl": "Koledzy potrzebują jasnego planu.",
+      "de": "Die Kollegen brauchen einen klaren Plan.",
+      "level": "B1"
+    },
+    {
+      "en": "My neighbour has a large dog.",
+      "pl": "Mój sąsiad ma dużego psa.",
+      "de": "Mein Nachbar hat einen großen Hund.",
+      "level": "B1"
+    },
+    {
+      "en": "Is there a discount for students?",
+      "pl": "Czy jest zniżka dla studentów?",
+      "de": "Gibt es einen Rabatt für Studenten?",
+      "level": "B1"
+    },
+    {
+      "en": "We do not need another chair.",
+      "pl": "Nie potrzebujemy kolejnego krzesła.",
+      "de": "Wir brauchen keinen weiteren Stuhl.",
+      "level": "B1"
+    },
+    {
+      "en": "She has a strong headache since morning.",
+      "pl": "Ona ma silny ból głowy od rana.",
+      "de": "Sie hat seit dem Morgen starke Kopfschmerzen.",
+      "level": "B1"
+    },
+    {
+      "en": "At the airport, there is a long queue.",
+      "pl": "Na lotnisku jest długa kolejka.",
+      "de": "Am Flughafen gibt es eine lange Schlange.",
+      "level": "B1"
+    },
+    {
+      "en": "The office needs fresh coffee and milk.",
+      "pl": "Biuro potrzebuje świeżej kawy i mleka.",
+      "de": "Das Büro braucht frischen Kaffee und Milch.",
+      "level": "B1"
+    },
+    {
+      "en": "Unfortunately, I have no change.",
+      "pl": "Niestety nie mam drobnych.",
+      "de": "Leider habe ich kein Kleingeld.",
+      "level": "B1"
+    },
+    {
+      "en": "There is a strong demand for renewable energy.",
+      "pl": "Istnieje duży popyt na energię odnawialną.",
+      "de": "Es gibt eine starke Nachfrage nach erneuerbarer Energie.",
+      "level": "B2"
+    },
+    {
+      "en": "The company needs an additional loan for the expansion.",
+      "pl": "Firma potrzebuje dodatkowego kredytu na ekspansję.",
+      "de": "Das Unternehmen braucht einen zusätzlichen Kredit für die Expansion.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting has no proof of this payment.",
+      "pl": "Księgowość nie ma dowodu tej płatności.",
+      "de": "Die Buchhaltung hat keinen Nachweis für diese Zahlung.",
+      "level": "B2"
+    },
+    {
+      "en": "In the contract, there is a clear termination clause.",
+      "pl": "W umowie jest jasna klauzula wypowiedzenia.",
+      "de": "Im Vertrag gibt es eine klare Kündigungsklausel.",
+      "level": "B2"
+    },
+    {
+      "en": "The city council has a new transport concept.",
+      "pl": "Rada miasta ma nową koncepcję transportową.",
+      "de": "Der Stadtrat hat ein neues Verkehrskonzept.",
+      "level": "B2"
+    },
+    {
+      "en": "Do we need an official permit for the event?",
+      "pl": "Czy potrzebujemy oficjalnego zezwolenia na to wydarzenie?",
+      "de": "Brauchen wir eine offizielle Genehmigung für die Veranstaltung?",
+      "level": "B2"
+    },
+    {
+      "en": "In the balance sheet, there is a noticeable increase in debt.",
+      "pl": "W bilansie widać wyraźny wzrost zadłużenia.",
+      "de": "In der Bilanz gibt es einen deutlichen Anstieg der Schulden.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist has an exclusive interview with the minister.",
+      "pl": "Dziennikarz ma wywiad na wyłączność z ministrem.",
+      "de": "Der Journalist hat ein exklusives Interview mit dem Minister.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital needs a modern emergency system.",
+      "pl": "Szpital potrzebuje nowoczesnego systemu ratunkowego.",
+      "de": "Das Krankenhaus braucht ein modernes Notfallsystem.",
+      "level": "B2"
+    },
+    {
+      "en": "There is no simple solution to this housing crisis.",
+      "pl": "Nie ma prostego rozwiązania tego kryzysu mieszkaniowego.",
+      "de": "Für diese Wohnungskrise gibt es keine einfache Lösung.",
+      "level": "B2"
+    },
+    {
+      "en": "The finance department has a strict deadline on Friday.",
+      "pl": "Dział finansowy ma ścisły termin w piątek.",
+      "de": "Die Finanzabteilung hat am Freitag eine strenge Frist.",
+      "level": "B2"
+    },
+    {
+      "en": "We need a detailed cost comparison before the decision.",
+      "pl": "Potrzebujemy szczegółowego porównania kosztów przed podjęciem decyzji.",
+      "de": "Wir brauchen vor der Entscheidung einen detaillierten Kostenvergleich.",
+      "level": "B2"
+    },
+    {
+      "en": "Is there a backup copy of the entire database?",
+      "pl": "Czy istnieje kopia zapasowa całej bazy danych?",
+      "de": "Gibt es eine Sicherheitskopie der gesamten Datenbank?",
+      "level": "B2"
+    },
+    {
+      "en": "The union has a clear position on minimum wages.",
+      "pl": "Związek zawodowy ma jasne stanowisko w sprawie płacy minimalnej.",
+      "de": "Die Gewerkschaft hat eine klare Position zum Mindestlohn.",
+      "level": "B2"
+    },
+    {
+      "en": "The research institute needs more funding for climate studies.",
+      "pl": "Instytut badawczy potrzebuje większych funduszy na badania klimatyczne.",
+      "de": "Das Forschungsinstitut braucht mehr Fördermittel für Klimastudien.",
+      "level": "B2"
+    },
+    {
+      "en": "On the stock market, there is high volatility today.",
+      "pl": "Na giełdzie panuje dziś duża zmienność.",
+      "de": "An der Börse gibt es heute eine hohe Volatilität.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier has no spare capacity until August.",
+      "pl": "Dostawca nie ma wolnych mocy produkcyjnych do sierpnia.",
+      "de": "Der Lieferant hat bis August keine freien Kapazitäten.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee needs a reliable expert report.",
+      "pl": "Komisja potrzebuje rzetelnej ekspertyzy.",
+      "de": "Der Ausschuss braucht ein verlässliches Gutachten.",
+      "level": "B2"
+    },
+    {
+      "en": "In this region, there is a severe shortage of skilled workers.",
+      "pl": "W tym regionie występuje poważny niedobór wykwalifikowanych pracowników.",
+      "de": "In dieser Region gibt es einen akuten Fachkräftemangel.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary has a separate bank account in Frankfurt.",
+      "pl": "Spółka zależna ma osobne konto bankowe we Frankfurcie.",
+      "de": "Die Tochtergesellschaft hat ein eigenes Bankkonto in Frankfurt.",
+      "level": "B2"
+    },
+    {
+      "en": "We need a realistic budget for the next fiscal year.",
+      "pl": "Potrzebujemy realistycznego budżetu na następny rok obrotowy.",
+      "de": "Wir brauchen einen realistischen Haushaltsplan für das nächste Geschäftsjahr.",
+      "level": "B2"
+    },
+    {
+      "en": "Is there any reason for this unexpected delay?",
+      "pl": "Czy istnieje jakiś powód tego nieoczekiwanego opóźnienia?",
+      "de": "Gibt es einen Grund für diese unerwartete Verzögerung?",
+      "level": "B2"
+    },
+    {
+      "en": "The museum has an impressive collection of modern art.",
+      "pl": "Muzeum ma imponującą kolekcję sztuki współczesnej.",
+      "de": "Das Museum hat eine beeindruckende Sammlung moderner Kunst.",
+      "level": "B2"
+    },
+    {
+      "en": "The project team needs an experienced risk manager.",
+      "pl": "Zespół projektowy potrzebuje doświadczonego menedżera ds. ryzyka.",
+      "de": "Das Projektteam braucht einen erfahrenen Risikomanager.",
+      "level": "B2"
+    },
+    {
+      "en": "In the third quarter, there is a slight decline in revenue.",
+      "pl": "W trzecim kwartale następuje lekki spadek przychodów.",
+      "de": "Im dritten Quartal gibt es einen leichten Umsatzrückgang.",
+      "level": "B2"
+    },
+    {
+      "en": "The software has an automatic error log.",
+      "pl": "Oprogramowanie ma automatyczny dziennik błędów.",
+      "de": "Die Software hat ein automatisches Fehlerprotokoll.",
+      "level": "B2"
+    },
+    {
+      "en": "The court needs clear evidence from both parties.",
+      "pl": "Sąd potrzebuje jasnych dowodów od obu stron.",
+      "de": "Das Gericht braucht klare Beweise von beiden Parteien.",
+      "level": "B2"
+    },
+    {
+      "en": "In the archive, there are thousands of old tax files.",
+      "pl": "W archiwum znajdują się tysiące starych akt podatkowych.",
+      "de": "Im Archiv gibt es Tausende alte Steuerakten.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank has a strict verification process for new clients.",
+      "pl": "Bank ma rygorystyczny proces weryfikacji nowych klientów.",
+      "de": "Die Bank hat ein strenges Prüfverfahren für Neukunden.",
+      "level": "B2"
+    },
+    {
+      "en": "We need a binding offer in writing.",
+      "pl": "Potrzebujemy wiążącej oferty na piśmie.",
+      "de": "Wir brauchen ein verbindliches Angebot in Schriftform.",
+      "level": "B2"
+    },
+    {
+      "en": "In this law, there is a dangerous loophole.",
+      "pl": "W tej ustawie jest niebezpieczna luka prawna.",
+      "de": "In diesem Gesetz gibt es eine gefährliche Gesetzeslücke.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO has a constructive dialogue with the auditors.",
+      "pl": "Dyrektor finansowy prowadzi konstruktywny dialog z audytorami.",
+      "de": "Der Finanzvorstand hat einen konstruktiven Dialog mit den Prüfern.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline needs a quick agreement with the pilots.",
+      "pl": "Linia lotnicza potrzebuje szybkiego porozumienia z pilotami.",
+      "de": "Die Fluggesellschaft braucht eine schnelle Einigung mit den Piloten.",
+      "level": "B2"
+    },
+    {
+      "en": "Is there an alternative route during the construction work?",
+      "pl": "Czy istnieje trasa alternatywna na czas robót budowlanych?",
+      "de": "Gibt es während der Bauarbeiten eine Ausweichstrecke?",
+      "level": "B2"
+    },
+    {
+      "en": "The university has an international exchange programme.",
+      "pl": "Uniwersytet ma międzynarodowy program wymiany.",
+      "de": "Die Universität hat ein internationales Austauschprogramm.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller needs an exact breakdown of travel costs.",
+      "pl": "Kontroler potrzebuje dokładnego zestawienia kosztów podróży.",
+      "de": "Der Controller braucht eine genaue Aufschlüsselung der Reisekosten.",
+      "level": "B2"
+    },
+    {
+      "en": "Despite the reform, there is still high inflation.",
+      "pl": "Mimo reformy nadal występuje wysoka inflacja.",
+      "de": "Trotz der Reform gibt es weiterhin eine hohe Inflation.",
+      "level": "B2"
+    },
+    {
+      "en": "The editorial board has no confirmation from the police yet.",
+      "pl": "Redakcja nie ma jeszcze potwierdzenia od policji.",
+      "de": "Die Redaktion hat noch keine Bestätigung von der Polizei.",
+      "level": "B2"
+    },
+    {
+      "en": "We need a solid cash reserve for unexpected expenses.",
+      "pl": "Potrzebujemy solidnej rezerwy gotówkowej na nieprzewidziane wydatki.",
+      "de": "Wir brauchen eine solide Barreserve für unerwartete Ausgaben.",
+      "level": "B2"
+    },
+    {
+      "en": "In our department, there is a high level of responsibility.",
+      "pl": "W naszym dziale panuje wysoki poziom odpowiedzialności.",
+      "de": "In unserer Abteilung gibt es ein hohes Maß an Verantwortung.",
+      "level": "B2"
+    },
+    {
+      "en": "There is a growing consensus among economists on interest rates.",
+      "pl": "Wśród ekonomistów rośnie konsensus w sprawie stóp procentowych.",
+      "de": "Unter Ökonomen gibt es einen wachsenden Konsens über die Zinssätze.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor needs unrestricted access to all ledger accounts.",
+      "pl": "Biegły rewident potrzebuje nieograniczonego dostępu do wszystkich kont księgowych.",
+      "de": "Der Abschlussprüfer braucht uneingeschränkten Zugang zu allen Sachkonten.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry has no reliable data on the regional impact.",
+      "pl": "Ministerstwo nie ma wiarygodnych danych na temat skutków regionalnych.",
+      "de": "Das Ministerium hat keine verlässlichen Daten über die regionalen Auswirkungen.",
+      "level": "C1"
+    },
+    {
+      "en": "In the annual report, there is a detailed section on sustainability risks.",
+      "pl": "W raporcie rocznym znajduje się szczegółowy rozdział o ryzykach zrównoważonego rozwoju.",
+      "de": "Im Geschäftsbericht gibt es einen ausführlichen Abschnitt über Nachhaltigkeitsrisiken.",
+      "level": "C1"
+    },
+    {
+      "en": "The consortium needs a syndicated credit facility before closing.",
+      "pl": "Konsorcjum potrzebuje konsorcjalnej linii kredytowej przed zamknięciem transakcji.",
+      "de": "Das Konsortium braucht vor dem Abschluss eine Konsortialkreditlinie.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional court has a decisive role in protecting fundamental rights.",
+      "pl": "Sąd konstytucyjny odgrywa decydującą rolę w ochronie praw podstawowych.",
+      "de": "Das Verfassungsgericht hat eine entscheidende Rolle beim Schutz der Grundrechte.",
+      "level": "C1"
+    },
+    {
+      "en": "Is there a statutory retention period for digital invoices?",
+      "pl": "Czy istnieje ustawowy okres przechowywania faktur cyfrowych?",
+      "de": "Gibt es eine gesetzliche Aufbewahrungsfrist für digitale Rechnungen?",
+      "level": "C1"
+    },
+    {
+      "en": "The energy sector needs a coherent regulatory framework for grid expansion.",
+      "pl": "Sektor energetyczny potrzebuje spójnych ram regulacyjnych dla rozbudowy sieci.",
+      "de": "Der Energiesektor braucht einen kohärenten Regulierungsrahmen für den Netzausbau.",
+      "level": "C1"
+    },
+    {
+      "en": "In the tax assessment, there is a significant discrepancy in deferred taxes.",
+      "pl": "W rozliczeniu podatkowym występuje istotna rozbieżność w podatkach odroczonych.",
+      "de": "Im Steuerbescheid gibt es eine erhebliche Abweichung bei den latenten Steuern.",
+      "level": "C1"
+    },
+    {
+      "en": "The research group has an innovative approach to early cancer detection.",
+      "pl": "Grupa badawcza ma innowacyjne podejście do wczesnego wykrywania nowotworów.",
+      "de": "Die Forschungsgruppe hat einen innovativen Ansatz zur Krebsfrüherkennung.",
+      "level": "C1"
+    },
+    {
+      "en": "We need an objective valuation of the intangible assets.",
+      "pl": "Potrzebujemy obiektywnej wyceny wartości niematerialnych i prawnych.",
+      "de": "Wir brauchen eine objektive Bewertung der immateriellen Vermögenswerte.",
+      "level": "C1"
+    },
+    {
+      "en": "At the European level, there is an ongoing debate about fiscal discipline.",
+      "pl": "Na szczeblu europejskim trwa debata na temat dyscypliny fiskalnej.",
+      "de": "Auf europäischer Ebene gibt es eine anhaltende Debatte über Haushaltsdisziplin.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator has broad powers to impose fines.",
+      "pl": "Organ nadzoru ma szerokie uprawnienia do nakładania kar pieniężnych.",
+      "de": "Die Aufsichtsbehörde hat weitreichende Befugnisse zur Verhängung von Bußgeldern.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipal utility needs a substantial capital injection from the city.",
+      "pl": "Przedsiębiorstwo komunalne potrzebuje znacznego zastrzyku kapitałowego ze strony miasta.",
+      "de": "Der kommunale Versorger braucht eine erhebliche Kapitalspritze der Stadt.",
+      "level": "C1"
+    },
+    {
+      "en": "In recent decades, there has been a profound structural shift in the labour market.",
+      "pl": "W ostatnich dekadach nastąpiła głęboka zmiana strukturalna na rynku pracy.",
+      "de": "In den letzten Jahrzehnten gibt es einen tiefgreifenden Strukturwandel auf dem Arbeitsmarkt.",
+      "level": "C1"
+    },
+    {
+      "en": "The board of directors has no coherent strategy for digital transformation.",
+      "pl": "Zarząd nie ma spójnej strategii transformacji cyfrowej.",
+      "de": "Der Vorstand hat keine schlüssige Strategie für die digitale Transformation.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor needs compelling circumstantial evidence for a conviction.",
+      "pl": "Prokurator potrzebuje przekonujących poszlak do skazania.",
+      "de": "Die Staatsanwaltschaft braucht zwingende Indizien für eine Verurteilung.",
+      "level": "C1"
+    },
+    {
+      "en": "Between both treaties, there is a subtle legal tension.",
+      "pl": "Między oboma traktatami istnieje subtelne napięcie prawne.",
+      "de": "Zwischen beiden Verträgen gibt es ein subtiles rechtliches Spannungsfeld.",
+      "level": "C1"
+    },
+    {
+      "en": "The subsidiary has a material exposure to foreign exchange fluctuations.",
+      "pl": "Spółka zależna ma istotną ekspozycję na wahania kursów walutowych.",
+      "de": "Die Tochtergesellschaft hat ein wesentliches Risiko gegenüber Wechselkursschwankungen.",
+      "level": "C1"
+    },
+    {
+      "en": "The archive director needs an additional grant for manuscript conservation.",
+      "pl": "Dyrektor archiwum potrzebuje dodatkowej dotacji na konserwację rękopisów.",
+      "de": "Der Archivdirektor braucht einen zusätzlichen Zuschuss für die Konservierung der Handschriften.",
+      "level": "C1"
+    },
+    {
+      "en": "Within the audit committee, there is considerable scepticism regarding the revenue forecast.",
+      "pl": "W komitecie audytu panuje znaczny sceptycyzm wobec prognozy przychodów.",
+      "de": "Im Prüfungsausschuss gibt es erhebliche Skepsis hinsichtlich der Umsatzprognose.",
+      "level": "C2"
+    },
+    {
+      "en": "The central bank has a dual mandate to preserve price stability and financial resilience.",
+      "pl": "Bank centralny ma podwójny mandat do ochrony stabilności cen oraz odporności finansowej.",
+      "de": "Die Zentralbank hat ein doppeltes Mandat zur Wahrung von Preisstabilität und Finanzresilienz.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary inquiry needs complete transparency over the classified procurement files.",
+      "pl": "Komisja śledcza potrzebuje pełnej przejrzystości w sprawie tajnych akt przetargowych.",
+      "de": "Der Untersuchungsausschuss braucht vollständige Transparenz über die geheimen Vergabeakten.",
+      "level": "C2"
+    },
+    {
+      "en": "In the comparative notes, there is no plausible justification for the goodwill adjustment.",
+      "pl": "W notach porównawczych nie ma wiarygodnego uzasadnienia korekty wartości firmy.",
+      "de": "Im Vorjahresvergleich des Anhangs gibt es keine plausible Begründung für die Anpassung des Firmenwerts.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher has a nuanced critique of purely utilitarian ethics.",
+      "pl": "Filozof przedstawia zniuansowaną krytykę czysto utylitarnej etyki.",
+      "de": "Der Philosoph hat eine differenzierte Kritik an einer rein utilitaristischen Ethik.",
+      "level": "C2"
+    },
+    {
+      "en": "The restructuring plan needs the explicit consent of all subordinated creditors.",
+      "pl": "Plan restrukturyzacji wymaga wyraźnej zgody wszystkich wierzycieli podporządkowanych.",
+      "de": "Der Sanierungsplan braucht die ausdrückliche Zustimmung aller nachrangigen Gläubiger.",
+      "level": "C2"
+    },
+    {
+      "en": "Despite strict oversight, there is a persistent gap in cross-border tax enforcement.",
+      "pl": "Pomimo ścisłego nadzoru utrzymuje się trwała luka w transgranicznym egzekwowaniu podatków.",
+      "de": "Trotz strenger Aufsicht gibt es eine hartnäckige Lücke bei der grenzüberschreitenden Steuerdurchsetzung.",
+      "level": "C2"
+    },
+    {
+      "en": "The Supreme Court has no constitutional basis to overturn the lower ruling.",
+      "pl": "Sąd Najwyższy nie ma konstytucyjnej podstawy do uchylenia orzeczenia niższej instancji.",
+      "de": "Der Oberste Gerichtshof hat keine verfassungsrechtliche Grundlage zur Aufhebung des vorherigen Urteils.",
+      "level": "C2"
+    },
+    {
+      "en": "The museum foundation needs an irrevocable endowment to safeguard the collection permanently.",
+      "pl": "Fundacja muzealna potrzebuje nieodwołalnego funduszu wieczystego, aby trwale zabezpieczyć zbiory.",
+      "de": "Die Museumsstiftung braucht ein unwiderrufliches Stiftungsvermögen zur dauerhaften Sicherung der Sammlung.",
+      "level": "C2"
+    },
+    {
+      "en": "Among macroeconomic models, there is no universal consensus on neutral real interest rates.",
+      "pl": "Wśród modeli makroekonomicznych nie ma powszechnego konsensusu co do neutralnych realnych stóp procentowych.",
+      "de": "Unter makroökonomischen Modellen gibt es keinen allgemeinen Konsens über den neutralen Realzins.",
+      "level": "C2"
+    }
+  ]
+}

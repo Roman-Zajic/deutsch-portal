@@ -1,0 +1,767 @@
+{
+  "lesson": {
+    "id": "025",
+    "code": "025",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Coordinating conjunctions: und, aber, oder, denn, sondern (position 0)",
+      "pl": "Spójniki współrzędne: und, aber, oder, denn, sondern (pozycja 0)"
+    },
+    "subtitle": "Koordinierende Konjunktionen (Position 0)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>When you connect two complete thoughts in German, the word order of the second clause depends entirely on the type of connector you choose. The five classic <strong>coordinating conjunctions</strong>—<strong>und</strong> (and), <strong>aber</strong> (but), <strong>oder</strong> (or), <strong>denn</strong> (because/for), and <strong>sondern</strong> (but rather)—are the easiest and most reliable connectors in the language. Unlike subordinating conjunctions such as <em>weil</em> or <em>dass</em>, which push the conjugated verb to the very end, and unlike linking adverbs such as <em>deshalb</em> or <em>trotzdem</em>, which occupy Position 1 and trigger inversion, these five words stand outside the core clause structure in <strong>Position 0</strong>.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> The conjunctions <strong>und, aber, oder, denn, sondern</strong> always occupy <strong>Position 0</strong>. They do not count as a sentence slot, so the following clause keeps normal main-clause word order: <strong>Position 0 + Position 1 (subject or other element) + Position 2 (conjugated verb)</strong>.</div>",
+        "<h3>1. Why Position 0 means zero disruption to word order</h3><p>Think of Position 0 as a bridge standing between two independent main clauses rather than a brick inside the second clause. Because the conjunction sits outside the grammatical counting frame, the next clause begins fresh at Position 1. Most often, Position 1 is the subject, followed immediately by the finite verb in Position 2. If you want to emphasise a time, place, or object after the conjunction, that element takes Position 1 and the subject moves behind the verb—exactly as in any standalone German main clause.</p><ul><li><em>Wir prüfen den Bericht, <strong>und</strong> der Vorstand unterschreibt ihn heute.</em> (Pos. 0: <em>und</em> | Pos. 1: <em>der Vorstand</em> | Pos. 2: <em>unterschreibt</em>)</li><li><em>Die Filiale bleibt geschlossen, <strong>denn</strong> heute findet eine Wartung statt.</em> (Pos. 0: <em>denn</em> | Pos. 1: <em>heute</em> | Pos. 2: <em>findet</em>)</li><li><em>Sie arbeitet im Büro, <strong>aber</strong> am Freitag fährt sie nach München.</em> (Pos. 0: <em>aber</em> | Pos. 1: <em>am Freitag</em> | Pos. 2: <em>fährt</em>)</li></ul><p>Notice how both English and Polish follow a very similar logic with words like <em>and / i</em> or <em>but / ale</em>. The crucial German habit is keeping the conjugated verb strictly in Position 2 of the second clause—never in Position 1 right after the conjunction (unless a shared subject is omitted) and never at the end of the sentence.</p>",
+        "<table><thead><tr><th>Conjunction</th><th>Meaning (EN / PL)</th><th>Function</th><th>Comma Before?</th><th>Example</th></tr></thead><tbody><tr><td class='de'><strong>und</strong></td><td>and / i, a</td><td>Adds parallel information</td><td>Optional</td><td class='de'>Er schreibt eine E-Mail <strong>und</strong> ich lese den Vertrag.</td></tr><tr><td class='de'><strong>aber</strong></td><td>but / ale, lecz</td><td>Shows contrast or restriction</td><td><strong>Required</strong></td><td class='de'>Der Plan ist gut<strong>, aber</strong> die Kosten sind hoch.</td></tr><tr><td class='de'><strong>oder</strong></td><td>or / lub, albo</td><td>Presents an alternative</td><td>Optional</td><td class='de'>Wir buchen den Flug <strong>oder</strong> wir nehmen den Zug.</td></tr><tr><td class='de'><strong>denn</strong></td><td>because, for / ponieważ, bo</td><td>Gives a reason</td><td><strong>Required</strong></td><td class='de'>Ich bleibe hier<strong>, denn</strong> ich habe viel Arbeit.</td></tr><tr><td class='de'><strong>sondern</strong></td><td>but rather / lecz, ale</td><td>Corrects a negation</td><td><strong>Required</strong></td><td class='de'>Er kauft kein Haus<strong>, sondern</strong> er mietet eine Wohnung.</td></tr></tbody></table>",
+        "<h3>2. Position 0 vs. Position 1 adverbs vs. subordinating conjunctions</h3><p>Learners frequently confuse <strong>denn</strong> with <em>weil</em> (both mean because) and <strong>aber</strong> with <em>trotzdem</em> or <em>jedoch</em> (contrast). In meaning they overlap, yet grammatically they belong to three completely different groups. Coordinating conjunctions sit in Position 0 and leave the verb in Position 2. Conjunctive adverbs such as <em>deshalb</em>, <em>trotzdem</em>, or <em>sonst</em> occupy Position 1 and force the verb to come immediately after them before the subject. Subordinating conjunctions such as <em>weil</em>, <em>obwohl</em>, and <em>dass</em> open a dependent clause and send the conjugated verb to the very end.</p><ul><li><em>Wir sparen Geld, <strong>denn</strong> wir <strong>brauchen</strong> neue Software.</em> (Position 0 → verb in Position 2)</li><li><em>Wir brauchen neue Software, deshalb <strong>sparen</strong> wir Geld.</em> (Position 1 adverb → verb immediately after <em>deshalb</em>)</li><li><em>Wir sparen Geld, weil wir neue Software <strong>brauchen</strong>.</em> (Subordinating → verb at the end)</li></ul>",
+        "<table><thead><tr><th>Connector Type</th><th>Examples</th><th>Position Taken</th><th>Verb Placement</th><th>Correct Sentence</th></tr></thead><tbody><tr><td>Coordinating</td><td class='de'>und, aber, oder, denn, sondern</td><td>Position 0</td><td>Position 2 (after subject/Pos. 1)</td><td class='de'>Er zahlt nicht, <strong>denn</strong> die Frist <strong>läuft</strong> noch.</td></tr><tr><td>Linking Adverb</td><td class='de'>deshalb, trotzdem, danach</td><td>Position 1</td><td>Position 2 (before subject)</td><td class='de'>Die Frist läuft noch, deshalb <strong>zahlt</strong> er nicht.</td></tr><tr><td>Subordinating</td><td class='de'>weil, obwohl, wenn, dass</td><td>Clause introducer</td><td>Final position</td><td class='de'>Er zahlt nicht, weil die Frist noch <strong>läuft</strong>.</td></tr></tbody></table>",
+        "<h3>3. Choosing accurately between aber and sondern—and omitting repeated subjects</h3><p>Both <em>aber</em> and <em>sondern</em> translate into English as <em>but</em>, which causes regular confusion. Use <strong>sondern</strong> exclusively after a <strong>negative statement</strong> (with <em>nicht</em>, <em>kein</em>, or <em>nie</em>) when the second clause directly replaces or corrects the negated element—just like Polish <em>nie X, lecz Y</em>. Use <strong>aber</strong> whenever the first clause is positive, or when a negative clause is followed by a concession or additional contrast rather than a direct replacement.</p><ul><li><em>Das ist kein Fehler, <strong>sondern</strong> eine bewusste Entscheidung.</em> (direct correction of <em>kein Fehler</em>)</li><li><em>Das ist kein Fehler, <strong>aber</strong> die Darstellung wirkt unklar.</em> (concession/additional comment, not a replacement → <em>aber</em>)</li><li><em>Sie schickt die Rechnung heute <strong>oder</strong> ruft den Kunden direkt an.</em> (shared subject <em>sie</em> omitted after <em>oder</em>)</li></ul><p>With <em>und</em>, <em>oder</em>, and <em>sondern</em> (and occasionally <em>aber</em>), you may drop the subject in the second clause if it is identical to the first subject. In that case, the conjugated verb appears immediately after the conjunction simply because the shared subject is understood, not because the conjunction caused inversion.</p>",
+        "<h3>4. Essential comma rules in business and formal German</h3><p>Even though all five words share Position 0, their punctuation rules differ. You must <strong>always place a comma</strong> before <strong>aber</strong>, <strong>denn</strong>, and <strong>sondern</strong>. By contrast, before <strong>und</strong> and <strong>oder</strong> connecting two main clauses, modern German punctuation treats the comma as optional; most writers omit it in short sentences and add it only when separating long or complex clauses for readability.</p>",
+        "<div class='box warn'><strong>Common mistakes: putting the verb right after denn/aber, or sending the verb to the end</strong><p>✗ Ich gehe nicht ins Kino, <strong>denn habe ich</strong> keine Zeit. / Er bleibt zu Hause, <strong>denn er krank ist</strong>.</p><p>✓ Ich gehe nicht ins Kino, <strong>denn ich habe</strong> keine Zeit. / Er bleibt zu Hause, <strong>denn er ist</strong> krank.</p><p>Also never write ✗ <em>nicht heute, aber morgen</em> when correcting a negated item; use ✓ <em>nicht heute, <strong>sondern</strong> morgen</em>.</p></div>",
+        "<div class='box tip'><strong>Mental checklist before writing the second clause</strong><p>1. Did I choose <strong>und, aber, oder, denn,</strong> or <strong>sondern</strong>? Lock it into <strong>Position 0</strong>. 2. Put a comma before <em>aber, denn, sondern</em>. 3. Start counting from 1 again: put the subject (or time/place phrase) in <strong>Position 1</strong> and the conjugated verb in <strong>Position 2</strong>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Position 0</strong><p><em>und, aber, oder, denn, sondern</em> never push the verb.</p></div><div class='tile'><strong>Verb in Position 2</strong><p><em>..., denn das Team prüft die Zahlen.</em></p></div><div class='tile'><strong>aber vs. sondern</strong><p><em>nicht X, sondern Y</em> (correction) vs. general contrast (<em>aber</em>).</p></div><div class='tile'><strong>Comma rule</strong><p>Always before <em>aber, denn, sondern</em>; optional before <em>und, oder</em>.</p></div></div>"
+      ],
+      "pl": [
+        "<p>Gdy łączysz w języku niemieckim dwie pełne myśli, szyk wyrazów w drugim zdaniu zależy całkowicie od wybranego łącznika. Pięć podstawowych <strong>spójników współrzędnych</strong>—<strong>und</strong> (i, a), <strong>aber</strong> (ale, lecz), <strong>oder</strong> (lub, albo), <strong>denn</strong> (ponieważ, bo) oraz <strong>sondern</strong> (lecz, ale)—to najprostsze i najbardziej niezawodne łączniki w całym języku. W przeciwieństwie do spójników podrzędnych takich jak <em>weil</em> czy <em>dass</em>, które spychają czasownik na sam koniec zdania, oraz przysłówków łączących jak <em>deshalb</em> czy <em>trotzdem</em>, które zajmują pozycję 1 i wywołują inwersję, te pięć słów stoi poza strukturą zdania na <strong>pozycji 0</strong>.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Spójniki <strong>und, aber, oder, denn, sondern</strong> zajmują zawsze <strong>pozycję 0</strong>. Nie liczą się jako człon zdania, więc kolejna klauzula zachowuje zwykły szyk zdania głównego: <strong>Pozycja 0 + Pozycja 1 (podmiot lub inny człon) + Pozycja 2 (odmieniony czasownik)</strong>.</div>",
+        "<h3>1. Dlaczego pozycja 0 nie zaburza szyku zdania</h3><p>Wyobraź sobie pozycję 0 jako most między dwoma samodzielnymi zdaniami głównymi, a nie cegłę wewnątrz drugiego zdania. Ponieważ spójnik stoi poza ramą liczenia pozycji, następne zdanie zaczyna się od nowa na pozycji 1. Najczęściej pozycję 1 zajmuje podmiot, a zaraz po nim na pozycji 2 stoi odmieniony czasownik. Jeśli chcesz podkreślić czas, miejsce lub dopełnienie po spójniku, ten element wchodzi na pozycję 1, a podmiot przesuwa się za czasownik—dokładnie tak jak w każdym zwykłym zdaniu pojedynczym.</p><ul><li><em>Wir prüfen den Bericht, <strong>und</strong> der Vorstand unterschreibt ihn heute.</em> (Poz. 0: <em>und</em> | Poz. 1: <em>der Vorstand</em> | Poz. 2: <em>unterschreibt</em>)</li><li><em>Die Filiale bleibt geschlossen, <strong>denn</strong> heute findet eine Wartung statt.</em> (Poz. 0: <em>denn</em> | Poz. 1: <em>heute</em> | Poz. 2: <em>findet</em>)</li><li><em>Sie arbeitet im Büro, <strong>aber</strong> am Freitag fährt sie nach München.</em> (Poz. 0: <em>aber</em> | Poz. 1: <em>am Freitag</em> | Poz. 2: <em>fährt</em>)</li></ul><p>Zwróć uwagę, że logika ta przypomina polski szyk przy słowach <em>i</em>, <em>ale</em> czy <em>bo</em>. Najważniejszy niemiecki nawyk to utrzymanie odmienionego czasownika ściśle na pozycji 2 drugiego zdania—nigdy bezpośrednio na pozycji 1 po spójniku (chyba że pomijamy powtarzający się podmiot) i nigdy na końcu zdania.</p>",
+        "<table><thead><tr><th>Spójnik</th><th>Znaczenie (EN / PL)</th><th>Funkcja</th><th>Przecinek przed?</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'><strong>und</strong></td><td>and / i, a</td><td>Dodaje równoległą informację</td><td>Opcjonalny</td><td class='de'>Er schreibt eine E-Mail <strong>und</strong> ich lese den Vertrag.</td></tr><tr><td class='de'><strong>aber</strong></td><td>but / ale, lecz</td><td>Wyraża kontrast lub ograniczenie</td><td><strong>Obowiązkowy</strong></td><td class='de'>Der Plan ist gut<strong>, aber</strong> die Kosten sind hoch.</td></tr><tr><td class='de'><strong>oder</strong></td><td>or / lub, albo</td><td>Przedstawia alternatywę</td><td>Opcjonalny</td><td class='de'>Wir buchen den Flug <strong>oder</strong> wir nehmen den Zug.</td></tr><tr><td class='de'><strong>denn</strong></td><td>because, for / ponieważ, bo</td><td>Podaje przyczynę</td><td><strong>Obowiązkowy</strong></td><td class='de'>Ich bleibe hier<strong>, denn</strong> ich habe viel Arbeit.</td></tr><tr><td class='de'><strong>sondern</strong></td><td>but rather / lecz, ale</td><td>Koryguje zaprzeczenie</td><td><strong>Obowiązkowy</strong></td><td class='de'>Er kauft kein Haus<strong>, sondern</strong> er mietet eine Wohnung.</td></tr></tbody></table>",
+        "<h3>2. Pozycja 0 a przysłówki na pozycji 1 i spójniki podrzędne</h3><p>Uczący się często mylą <strong>denn</strong> z <em>weil</em> (oba znaczą „ponieważ”) oraz <strong>aber</strong> z <em>trotzdem</em> lub <em>jedoch</em> (kontrast). Pod względem znaczenia się pokrywają, lecz gramatycznie należą do trzech zupełnie różnych grup. Spójniki współrzędne stoją na pozycji 0 i zostawiają czasownik na pozycji 2. Przysłówki łączące takie jak <em>deshalb</em>, <em>trotzdem</em> czy <em>sonst</em> zajmują pozycję 1 i wymuszają czasownik bezpośrednio przed podmiotem. Spójniki podrzędne jak <em>weil</em>, <em>obwohl</em> i <em>dass</em> otwierają zdanie podrzędne i odsyłają odmieniony czasownik na sam koniec.</p><ul><li><em>Wir sparen Geld, <strong>denn</strong> wir <strong>brauchen</strong> neue Software.</em> (Pozycja 0 → czasownik na pozycji 2)</li><li><em>Wir brauchen neue Software, deshalb <strong>sparen</strong> wir Geld.</em> (Przysłówek na pozycji 1 → czasownik zaraz po <em>deshalb</em>)</li><li><em>Wir sparen Geld, weil wir neue Software <strong>brauchen</strong>.</em> (Zdanie podrzędne → czasownik na końcu)</li></ul>",
+        "<table><thead><tr><th>Typ łącznika</th><th>Przykłady</th><th>Zajmowana pozycja</th><th>Miejsce czasownika</th><th>Poprawne zdanie</th></tr></thead><tbody><tr><td>Współrzędny</td><td class='de'>und, aber, oder, denn, sondern</td><td>Pozycja 0</td><td>Pozycja 2 (po podmiocie/Poz. 1)</td><td class='de'>Er zahlt nicht, <strong>denn</strong> die Frist <strong>läuft</strong> noch.</td></tr><tr><td>Przysłówek łączący</td><td class='de'>deshalb, trotzdem, danach</td><td>Pozycja 1</td><td>Pozycja 2 (przed podmiotem)</td><td class='de'>Die Frist läuft noch, deshalb <strong>zahlt</strong> er nicht.</td></tr><tr><td>Podrzędny</td><td class='de'>weil, obwohl, wenn, dass</td><td>Wprowadzenie zdania</td><td>Na końcu zdania</td><td class='de'>Er zahlt nicht, weil die Frist noch <strong>läuft</strong>.</td></tr></tbody></table>",
+        "<h3>3. Trafny wybór między aber a sondern oraz pomijanie podmiotu</h3><p>Zarówno <em>aber</em>, jak i <em>sondern</em> oddają kontrast, dlatego wymagają wyraźnego rozróżnienia. Używaj <strong>sondern</strong> wyłącznie po <strong>zdaniu przeczącym</strong> (z <em>nicht</em>, <em>kein</em> lub <em>nie</em>), gdy druga część zdania bezpośrednio zastępuje lub koryguje zaprzeczony element—dokładnie tak jak polskie „nie X, lecz Y”. Używaj <strong>aber</strong> zawsze po zdaniu twierdzącym albo wtedy, gdy po przeczeniu następuje ustępstwo lub dodatkowy komentarz, a nie bezpośrednia korekta.</p><ul><li><em>Das ist kein Fehler, <strong>sondern</strong> eine bewusste Entscheidung.</em> (bezpośrednia korekta <em>kein Fehler</em>)</li><li><em>Das ist kein Fehler, <strong>aber</strong> die Darstellung wirkt unklar.</em> (dodatkowy komentarz, nie zamiana → <em>aber</em>)</li><li><em>Sie schickt die Rechnung heute <strong>oder</strong> ruft den Kunden direkt an.</em> (wspólny podmiot <em>sie</em> pominięty po <em>oder</em>)</li></ul><p>Po <em>und</em>, <em>oder</em> i <em>sondern</em> (a czasem po <em>aber</em>) można pominąć podmiot w drugim zdaniu, jeśli jest taki sam jak w pierwszym. Odmieniony czasownik stoi wtedy tuż po spójniku wyłącznie z powodu elipsy podmiotu, a nie dlatego, że spójnik wywołał inwersję.</p>",
+        "<h3>4. Kluczowe zasady interpunkcji w tekstach biznesowych i formalnych</h3><p>Choć wszystkie pięć spójników zajmuje pozycję 0, różnią się zasadami stawiania przecinka. Przed <strong>aber</strong>, <strong>denn</strong> oraz <strong>sondern</strong> przecinek jest <strong>zawsze obowiązkowy</strong>. Natomiast przed <strong>und</strong> oraz <strong>oder</strong> łączącymi dwa zdania główne współczesna pisownia niemiecka traktuje przecinek jako opcjonalny; w krótkich zdaniach zazwyczaj się go pomija, a stawia jedynie w długich, rozbudowanych okresach dla przejrzystości.</p>",
+        "<div class='box warn'><strong>Częste błędy: czasownik zaraz po denn/aber albo na końcu zdania</strong><p>✗ Ich gehe nicht ins Kino, <strong>denn habe ich</strong> keine Zeit. / Er bleibt zu Hause, <strong>denn er krank ist</strong>.</p><p>✓ Ich gehe nicht ins Kino, <strong>denn ich habe</strong> keine Zeit. / Er bleibt zu Hause, <strong>denn er ist</strong> krank.</p><p>Nigdy też nie pisz ✗ <em>nicht heute, aber morgen</em>, gdy korygujesz zaprzeczony element; użyj ✓ <em>nicht heute, <strong>sondern</strong> morgen</em>.</p></div>",
+        "<div class='box tip'><strong>Szybka lista kontrolna przed napisaniem drugiego zdania</strong><p>1. Czy wybrałeś <strong>und, aber, oder, denn</strong> lub <strong>sondern</strong>? Umieść go na <strong>pozycji 0</strong>. 2. Postaw przecinek przed <em>aber, denn, sondern</em>. 3. Zacznij liczyć od 1 od nowa: wstaw podmiot (lub określenie czasu/miejsca) na <strong>pozycję 1</strong>, a odmieniony czasownik na <strong>pozycję 2</strong>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Pozycja 0</strong><p><em>und, aber, oder, denn, sondern</em> nigdy nie przesuwają czasownika.</p></div><div class='tile'><strong>Czasownik na pozycji 2</strong><p><em>..., denn das Team prüft die Zahlen.</em></p></div><div class='tile'><strong>aber a sondern</strong><p><em>nicht X, sondern Y</em> (korekta) kontra ogólny kontrast (<em>aber</em>).</p></div><div class='tile'><strong>Zasada przecinka</strong><p>Zawsze przed <em>aber, denn, sondern</em>; opcjonalnie przed <em>und, oder</em>.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich trinke Kaffee **und** meine Schwester trinkt Tee.",
+      "en": "I drink coffee and my sister drinks tea.",
+      "pl": "Piję kawę, a moja siostra pije herbatę.",
+      "level": "A1"
+    },
+    {
+      "de": "Der Film ist lang, **aber** er ist sehr spannend.",
+      "en": "The film is long, but it is very exciting.",
+      "pl": "Film jest długi, ale bardzo ciekawy.",
+      "level": "A1"
+    },
+    {
+      "de": "Kommst du heute **oder** bleibst du zu Hause?",
+      "en": "Are you coming today (informal), or are you staying at home?",
+      "pl": "Przyjdziesz dziś (ty), czy zostajesz w domu?",
+      "level": "A1"
+    },
+    {
+      "de": "Wir gehen jetzt schlafen, **denn** wir sind müde.",
+      "en": "We are going to sleep now because we are tired.",
+      "pl": "Idziemy teraz spać, ponieważ jesteśmy zmęczeni.",
+      "level": "A2"
+    },
+    {
+      "de": "Er kauft kein Fahrrad, **sondern** er kauft einen Roller.",
+      "en": "He is not buying a bicycle, but rather he is buying a scooter.",
+      "pl": "On nie kupuje roweru, lecz kupuje hulajnogę.",
+      "level": "A2"
+    },
+    {
+      "de": "Am Samstag putze ich die Wohnung **und** am Sonntag besuche ich meine Eltern.",
+      "en": "On Saturday I clean the apartment and on Sunday I visit my parents.",
+      "pl": "W sobotę sprzątam mieszkanie, a w niedzielę odwiedzam moich rodziców.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Miete ist hoch, **aber** die Wohnung liegt direkt am Park.",
+      "en": "The rent is high, but the apartment is located right next to the park.",
+      "pl": "Czynsz jest wysoki, ale mieszkanie leży tuż przy parku.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Zug fällt heute aus, **denn** es gibt einen Schaden an der Oberleitung.",
+      "en": "The train is cancelled today because there is damage to the overhead line.",
+      "pl": "Pociąg jest dziś odwołany, ponieważ nastąpiła awaria sieci trakcyjnej.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir schicken das Paket per Post **oder** ein Kurier bringt es morgen vorbei.",
+      "en": "We will send the parcel by post or a courier will drop it off tomorrow.",
+      "pl": "Wyślemy paczkę pocztą albo kurier dostarczy ją jutro.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Chefin verschiebt den Termin nicht auf nächste Woche, **sondern** sie sagt ihn komplett ab.",
+      "en": "The boss is not postponing the appointment to next week, but rather she is cancelling it completely.",
+      "pl": "Szefowa nie przekłada spotkania na przyszły tydzień, lecz całkowicie je odwołuje.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Nachfrage steigt deutlich, **denn** viele Haushalte investieren jetzt in Wärmepumpen.",
+      "en": "Demand is rising significantly because many households are now investing in heat pumps.",
+      "pl": "Popyt wyraźnie rośnie, ponieważ wiele gospodarstw domowych inwestuje teraz w pompy ciepła.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Umsatz wuchs im ersten Quartal stark, **aber** die gestiegenen Energiekosten belasteten das Ergebnis.",
+      "en": "Revenue grew strongly in the first quarter, but the increased energy costs weighed on the result.",
+      "pl": "Przychody wzrosły mocno w pierwszym kwartale, ale wyższe koszty energii obciążyły wynik.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Abteilung bucht diesen Betrag nicht als Aufwand, **sondern** sie aktiviert ihn als Anlagevermögen.",
+      "en": "The department does not book this amount as an expense, but rather it capitalises it as fixed assets.",
+      "pl": "Dział nie księguje tej kwoty jako kosztu, lecz aktywuje ją jako środki trwałe.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Kommune saniert die alte Brücke **oder** sie baut eine neue Umgehungsstraße.",
+      "en": "The municipality is renovating the old bridge or it is building a new bypass road.",
+      "pl": "Gmina remontuje stary most albo buduje nową obwodnicę.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Gesetzentwurf findet breite Zustimmung im Parlament, **aber** einzelne Kommunen kritisieren die Finanzierung.",
+      "en": "The draft law finds broad support in parliament, but individual municipalities criticise the financing.",
+      "pl": "Projekt ustawy zyskuje szerokie poparcie w parlamencie, ale poszczególne gminy krytykują finansowanie.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Vorstand schüttet in diesem Jahr keine Dividende aus, **sondern** er stärkt die Kapitalrücklagen des Konzerns.",
+      "en": "The executive board is not distributing a dividend this year, but rather it is strengthening the group's capital reserves.",
+      "pl": "Zarząd nie wypłaca w tym roku dywidendy, lecz wzmacnia kapitały rezerwowe grupy.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Zentralbank hält den Leitzins stabil, **denn** die Kerninflation geht langsamer zurück als erwartet.",
+      "en": "The central bank keeps the key interest rate stable because core inflation is declining more slowly than expected.",
+      "pl": "Bank centralny utrzymuje główną stopę procentową na stałym poziomie, ponieważ inflacja bazowa spada wolniej niż oczekiwano.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Verfassungsgericht verwirft die gesamte Reform nicht pauschal, **sondern** es beanstandet lediglich eine konkrete Übergangsfrist.",
+      "en": "The constitutional court does not reject the entire reform across the board, but rather it objects only to a specific transitional period.",
+      "pl": "Trybunał konstytucyjny nie odrzuca całej reformy ryczałtem, lecz kwestionuje jedynie konkretny okres przejściowy.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Wirtschaftsprüfer verweigern das Testat nicht, **aber** sie ergänzen einen ausdrücklichen Hinweis zur Unternehmensfortführung.",
+      "en": "The auditors do not refuse the audit opinion, but they add an explicit emphasis of matter on going concern.",
+      "pl": "Biegli rewidenci nie odmawiają wydania opinii, ale dodają wyraźne objaśnienie dotyczące kontynuacji działalności.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Aufsichtsrat verhandelt einen neuen Kreditrahmen mit dem Konsortium **und** parallel veräußert das Management eine unrentable Sparte.",
+      "en": "The supervisory board is negotiating a new credit facility with the syndicate and in parallel management is divesting an unprofitable division.",
+      "pl": "Rada nadzorcza negocjuje nową linię kredytową z konsorcjum, a równolegle zarząd zbywa nierentowny segment.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "He reads a book and she writes a letter.",
+      "pl": "On czyta książkę, a ona pisze list.",
+      "de": "Er liest ein Buch und sie schreibt einen Brief.",
+      "level": "A2"
+    },
+    {
+      "en": "The weather is cold, but the sun is shining.",
+      "pl": "Pogoda jest zimna, ale świeci słońce.",
+      "de": "Das Wetter ist kalt, aber die Sonne scheint.",
+      "level": "A2"
+    },
+    {
+      "en": "Are we eating pizza or are we cooking pasta?",
+      "pl": "Jemy pizzę czy gotujemy makaron?",
+      "de": "Essen wir Pizza oder kochen wir Nudeln?",
+      "level": "A2"
+    },
+    {
+      "en": "She stays in bed because she has a fever.",
+      "pl": "Ona zostaje w łóżku, bo ma gorączkę.",
+      "de": "Sie bleibt im Bett, denn sie hat Fieber.",
+      "level": "A2"
+    },
+    {
+      "en": "I do not drink milk, but rather I drink water.",
+      "pl": "Nie piję mleka, lecz piję wodę.",
+      "de": "Ich trinke keine Milch, sondern ich trinke Wasser.",
+      "level": "A2"
+    },
+    {
+      "en": "My brother lives in Berlin and my sister studies in Bonn.",
+      "pl": "Mój brat mieszka w Berlinie, a moja siostra studiuje w Bonn.",
+      "de": "Mein Bruder wohnt in Berlin und meine Schwester studiert in Bonn.",
+      "level": "A2"
+    },
+    {
+      "en": "The hotel is small, but the rooms are very clean.",
+      "pl": "Hotel jest mały, ale pokoje są bardzo czyste.",
+      "de": "Das Hotel ist klein, aber die Zimmer sind sehr sauber.",
+      "level": "A2"
+    },
+    {
+      "en": "We are taking a taxi because we do not have much time.",
+      "pl": "Bierzemy taksówkę, ponieważ nie mamy dużo czasu.",
+      "de": "Wir nehmen ein Taxi, denn wir haben nicht viel Zeit.",
+      "level": "A2"
+    },
+    {
+      "en": "He is not a teacher, but rather he works as a doctor.",
+      "pl": "On nie jest nauczycielem, lecz pracuje jako lekarz.",
+      "de": "Er ist kein Lehrer, sondern er arbeitet als Arzt.",
+      "level": "A2"
+    },
+    {
+      "en": "I am buying bread today or we are going to the bakery tomorrow.",
+      "pl": "Kupuję chleb dziś albo pójdziemy do piekarni jutro.",
+      "de": "Ich kaufe heute Brot oder wir gehen morgen zum Bäcker.",
+      "level": "A2"
+    },
+    {
+      "en": "The colleague finishes the presentation and then he sends the file.",
+      "pl": "Kolega kończy prezentację, a potem wysyła plik.",
+      "de": "Der Kollege beendet die Präsentation und dann schickt er die Datei.",
+      "level": "B1"
+    },
+    {
+      "en": "The meeting starts at nine, but the manager is still stuck in traffic.",
+      "pl": "Spotkanie zaczyna się o dziewiątej, ale kierownik nadal stoi w korku.",
+      "de": "Die Besprechung beginnt um neun, aber der Leiter steht noch im Stau.",
+      "level": "B1"
+    },
+    {
+      "en": "We cannot print the invoice because the printer is out of paper.",
+      "pl": "Nie możemy wydrukować faktury, bo w drukarce skończył się papier.",
+      "de": "Wir können die Rechnung nicht drucken, denn der Drucker hat kein Papier mehr.",
+      "level": "B1"
+    },
+    {
+      "en": "She is not flying to Vienna, but rather she is travelling comfortably by night train.",
+      "pl": "Ona nie leci do Wiednia, lecz jedzie wygodnie pociągiem nocnym.",
+      "de": "Sie fliegt nicht nach Wien, sondern sie fährt bequem mit dem Nachtzug.",
+      "level": "B1"
+    },
+    {
+      "en": "Can we discuss the proposal today or should I book a room for Monday?",
+      "pl": "Czy możemy omówić propozycję dziś, czy mam zarezerwować salę na poniedziałek?",
+      "de": "Können wir den Vorschlag heute besprechen oder soll ich für Montag einen Raum buchen?",
+      "level": "B1"
+    },
+    {
+      "en": "The apartment has a balcony, but the street outside is quite loud.",
+      "pl": "Mieszkanie ma balkon, ale ulica na zewnątrz jest dość głośna.",
+      "de": "Die Wohnung hat einen Balkon, aber die Straße draußen ist ziemlich laut.",
+      "level": "B1"
+    },
+    {
+      "en": "I am learning German every evening because I want to work in Zurich.",
+      "pl": "Uczę się niemieckiego każdego wieczoru, bo chcę pracować w Zurychu.",
+      "de": "Ich lerne jeden Abend Deutsch, denn ich möchte in Zürich arbeiten.",
+      "level": "B1"
+    },
+    {
+      "en": "The customer did not pay by card, but rather he transferred the money online.",
+      "pl": "Klient nie zapłacił kartą, lecz przelał pieniądze przez internet.",
+      "de": "Der Kunde bezahlte nicht mit Karte, sondern er überwies das Geld online.",
+      "level": "B1"
+    },
+    {
+      "en": "My laptop is broken and the repair takes at least three days.",
+      "pl": "Mój laptop jest zepsuty, a naprawa trwa co najmniej trzy dni.",
+      "de": "Mein Laptop ist kaputt und die Reparatur dauert mindestens drei Tage.",
+      "level": "B1"
+    },
+    {
+      "en": "The museum closes at six, but the café in the courtyard stays open longer.",
+      "pl": "Muzeum zamyka się o szóstej, ale kawiarnia na dziedzińcu jest otwarta dłużej.",
+      "de": "Das Museum schließt um sechs, aber das Café im Hof bleibt länger geöffnet.",
+      "level": "B1"
+    },
+    {
+      "en": "She takes an umbrella with her because dark clouds are gathering in the sky.",
+      "pl": "Ona bierze ze sobą parasol, ponieważ na niebie zbierają się ciemne chmury.",
+      "de": "Sie nimmt einen Regenschirm mit, denn am Himmel ziehen dunkle Wolken auf.",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (formal) signing the contract right now or would you like to read it again?",
+      "pl": "Czy podpisuje Pan/Pani umowę od razu, czy chciałby Pan/Pani przeczytać ją jeszcze raz?",
+      "de": "Unterschreiben Sie den Vertrag sofort oder möchten Sie ihn noch einmal lesen?",
+      "level": "B1"
+    },
+    {
+      "en": "We are not ordering new chairs, but rather we are having the old ones repaired.",
+      "pl": "Nie zamawiamy nowych krzeseł, lecz oddajemy stare do naprawy.",
+      "de": "Wir bestellen keine neuen Stühle, sondern wir lassen die alten reparieren.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor explains the diagnosis clearly and the patient asks two questions.",
+      "pl": "Lekarz jasno wyjaśnia diagnozę, a pacjent zadaje dwa pytania.",
+      "de": "Der Arzt erklärt die Diagnose deutlich und der Patient stellt zwei Fragen.",
+      "level": "B1"
+    },
+    {
+      "en": "The flight was delayed, but we still caught our connecting train.",
+      "pl": "Lot był opóźniony, ale mimo to zdążyliśmy na pociąg przesiadkowy.",
+      "de": "Der Flug hatte Verspätung, aber wir erreichten unseren Anschlusszug trotzdem.",
+      "level": "B1"
+    },
+    {
+      "en": "The library stays quiet on Sundays because very few students come in.",
+      "pl": "W niedziele w bibliotece jest cicho, ponieważ przychodzi bardzo mało studentów.",
+      "de": "Die Bibliothek bleibt sonntags ruhig, denn es kommen nur wenige Studierende.",
+      "level": "B1"
+    },
+    {
+      "en": "He opens the window in the morning and he waters the plants on the windowsill.",
+      "pl": "Rano otwiera okno i podlewa rośliny na parapecie.",
+      "de": "Er öffnet morgens das Fenster und er gießt die Pflanzen auf dem Fensterbrett.",
+      "level": "B1"
+    },
+    {
+      "en": "The new software is not complicated, but rather it saves the whole team a lot of time.",
+      "pl": "Nowe oprogramowanie nie jest skomplikowane, lecz oszczędza całemu zespołowi mnóstwo czasu.",
+      "de": "Die neue Software ist nicht kompliziert, sondern sie spart dem ganzen Team viel Zeit.",
+      "level": "B1"
+    },
+    {
+      "en": "We can eat in the canteen or we can try the new bistro across the street.",
+      "pl": "Możemy zjeść w stołówce albo możemy wypróbować nowe bistro po drugiej stronie ulicy.",
+      "de": "Wir können in der Kantine essen oder wir probieren das neue Bistro gegenüber aus.",
+      "level": "B1"
+    },
+    {
+      "en": "The flat is not very big, but it has plenty of daylight.",
+      "pl": "Mieszkanie nie jest zbyt duże, ale ma dużo światła dziennego.",
+      "de": "Die Wohnung ist nicht sehr groß, aber sie hat viel Tageslicht.",
+      "level": "B1"
+    },
+    {
+      "en": "The city is expanding the tram network because more commuters are leaving their cars at home.",
+      "pl": "Miasto rozbudowuje sieć tramwajową, ponieważ coraz więcej osób dojeżdżających zostawia auta w domu.",
+      "de": "Die Stadt baut das Straßenbahnnetz aus, denn immer mehr Pendler lassen ihr Auto zu Hause.",
+      "level": "B2"
+    },
+    {
+      "en": "The new law strengthens data protection, but small associations fear extra bureaucracy.",
+      "pl": "Nowa ustawa wzmacnia ochronę danych, ale małe stowarzyszenia obawiają się dodatkowej biurokracji.",
+      "de": "Das neue Gesetz stärkt den Datenschutz, aber kleine Vereine befürchten zusätzliche Bürokratie.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO is not reducing the research budget, but rather she is reallocating funds within the division.",
+      "pl": "Dyrektor finansowa nie tnie budżetu na badania, lecz przesuwa środki wewnątrz działu.",
+      "de": "Die Finanzvorständin kürzt das Forschungsbudget nicht, sondern sie schichtet Mittel innerhalb der Sparte um.",
+      "level": "B2"
+    },
+    {
+      "en": "The editorial examines housing prices and a graphic illustrates regional differences.",
+      "pl": "Artykuł redakcyjny analizuje ceny mieszkań, a wykres ilustruje różnice regionalne.",
+      "de": "Der Leitartikel untersucht die Wohnungspreise und eine Grafik veranschaulicht regionale Unterschiede.",
+      "level": "B2"
+    },
+    {
+      "en": "We must check the supplier invoice carefully because the tax rate on the document looks wrong.",
+      "pl": "Musimy dokładnie sprawdzić fakturę od dostawcy, ponieważ stawka podatku na dokumencie wygląda na błędną.",
+      "de": "Wir müssen die Lieferantenrechnung genau prüfen, denn der Steuersatz auf dem Beleg wirkt falsch.",
+      "level": "B2"
+    },
+    {
+      "en": "The university either offers the seminar online or it moves the lecture into the main hall.",
+      "pl": "Uniwersytet albo oferuje seminarium online, albo przenosi wykład do głównej auli.",
+      "de": "Die Universität bietet das Seminar online an oder sie verlegt die Vorlesung in den Hauptsaal.",
+      "level": "B2"
+    },
+    {
+      "en": "The police closed the motorway overnight, but traffic was already flowing smoothly again by six.",
+      "pl": "Policja zamknęła autostradę na noc, ale o szóstej ruch odbywał się już płynnie.",
+      "de": "Die Polizei sperrte die Autobahn über Nacht, aber um sechs Uhr floss der Verkehr bereits wieder reibungslos.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary reported higher sales, yet its operating margin declined slightly.",
+      "pl": "Spółka zależna zaraportowała wyższą sprzedaż, ale jej marża operacyjna lekko spadła.",
+      "de": "Die Tochtergesellschaft meldete höhere Umsätze, aber ihre operative Marge sank leicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The company is not taking out a new bank loan, but rather it is financing the machine from cash flow.",
+      "pl": "Spółka nie zaciąga nowego kredytu bankowego, lecz finansuje maszynę z przepływów pieniężnych.",
+      "de": "Das Unternehmen nimmt keinen neuen Bankkredit auf, sondern es finanziert die Maschine aus dem Cashflow.",
+      "level": "B2"
+    },
+    {
+      "en": "Many voters welcome the climate package because coastal regions are feeling rising sea levels.",
+      "pl": "Wielu wyborców popiera pakiet klimatyczny, ponieważ regiony przybrzeżne odczuwają wzrost poziomu mórz.",
+      "de": "Viele Wähler begrüßen das Klimapaket, denn die Küstenregionen spüren den steigenden Meeresspiegel.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital modernised the emergency room and the staff completed additional training.",
+      "pl": "Szpital zmodernizował oddział ratunkowy, a personel ukończył dodatkowe szkolenie.",
+      "de": "Das Krankenhaus modernisierte die Notaufnahme und das Personal absolvierte eine zusätzliche Schulung.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank approved the credit line, but it demanded quarterly liquidity reports in return.",
+      "pl": "Bank zatwierdził linię kredytową, ale w zamian zażądał kwartalnych raportów płynności.",
+      "de": "Die Bank genehmigte die Kreditlinie, aber sie verlangte im Gegenzug vierteljährliche Liquiditätsberichte.",
+      "level": "B2"
+    },
+    {
+      "en": "Can accounting book this receipt in March or does the accrual belong in April?",
+      "pl": "Czy księgowość może zaksięgować ten dowód w marcu, czy rozliczenie międzyokresowe należy do kwietnia?",
+      "de": "Kann die Buchhaltung diesen Beleg im März buchen oder gehört die Abgrenzung in den April?",
+      "level": "B2"
+    },
+    {
+      "en": "The engineers did not replace the entire turbine, but rather they overhauled the damaged bearings.",
+      "pl": "Inżynierowie nie wymienili całej turbiny, lecz wyremontowali uszkodzone łożyska.",
+      "de": "Die Ingenieure tauschten nicht die gesamte Turbine aus, sondern sie überholten die beschädigten Lager.",
+      "level": "B2"
+    },
+    {
+      "en": "The train drivers' union is threatening a strike because the second round of talks brought no progress.",
+      "pl": "Związek zawodowy maszynistów grozi strajkiem, ponieważ druga runda rozmów nie przyniosła postępu.",
+      "de": "Die Gewerkschaft der Lokführer droht mit einem Streik, denn die zweite Verhandlungsrunde brachte keinen Fortschritt.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum restricts visitor numbers during peak hours and tickets are only sold online.",
+      "pl": "Muzeum ogranicza liczbę zwiedzających w godzinach szczytu, a bilety są sprzedawane wyłącznie online.",
+      "de": "Das Museum begrenzt die Besucherzahl zu Stoßzeiten und die Tickets werden nur online verkauft.",
+      "level": "B2"
+    },
+    {
+      "en": "The software update fixes the security gap, but all users have to restart their devices.",
+      "pl": "Aktualizacja oprogramowania usuwa lukę bezpieczeństwa, ale wszyscy użytkownicy muszą ponownie uruchomić swoje urządzenia.",
+      "de": "Das Software-Update schließt die Sicherheitslücke, aber alle Nutzer müssen ihre Geräte neu starten.",
+      "level": "B2"
+    },
+    {
+      "en": "We are adjusting the budget forecast now because raw material prices rose unexpectedly in February.",
+      "pl": "Korygujemy teraz prognozę budżetową, ponieważ ceny surowców wzrosły nieoczekiwanie w lutym.",
+      "de": "Wir passen die Budgetprognose jetzt an, denn die Rohstoffpreise stiegen im Februar unerwartet.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist does not rely on anonymous rumours, but rather she verifies every source with official files.",
+      "pl": "Dziennikarka nie polega na anonimowych plotkach, lecz weryfikuje każde źródło na podstawie oficjalnych akt.",
+      "de": "Die Journalistin verlässt sich nicht auf anonyme Gerüchte, sondern sie prüft jede Quelle anhand offizieller Akten.",
+      "level": "B2"
+    },
+    {
+      "en": "The regional court dismissed the claim or both parties reached an out-of-court settlement.",
+      "pl": "Sąd rejonowy oddalił pozew albo obie strony zawarły ugodę pozasądową.",
+      "de": "Das Landgericht wies die Klage ab oder beide Parteien schlossen einen außergerichtlichen Vergleich.",
+      "level": "B2"
+    },
+    {
+      "en": "The energy supplier lowered gas prices in spring, but electricity tariffs remained at the winter level.",
+      "pl": "Dostawca energii obniżył wiosną ceny gazu, ale taryfy za prąd pozostały na poziomie zimowym.",
+      "de": "Der Energieversorger senkte im Frühjahr die Gaspreise, aber die Stromtarife blieben auf dem Winterniveau.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller reviews every cost centre monthly because deviations must be explained before the closing.",
+      "pl": "Kontroler przegląda co miesiąc każde miejsce powstawania kosztów, ponieważ odchylenia muszą zostać wyjaśnione przed zamknięciem.",
+      "de": "Der Controller prüft jeden Monat jede Kostenstelle, denn Abweichungen müssen vor dem Abschluss erklärt werden.",
+      "level": "B2"
+    },
+    {
+      "en": "The city council approves the bike lane project and construction begins in early September.",
+      "pl": "Rada miasta zatwierdza projekt ścieżki rowerowej, a budowa rozpoczyna się na początku września.",
+      "de": "Der Stadtrat genehmigt das Radwegprojekt und der Bau beginnt Anfang September.",
+      "level": "B2"
+    },
+    {
+      "en": "The vendor is not granting a price discount, but rather he is extending the payment term to sixty days.",
+      "pl": "Dostawca nie udziela rabatu cenowego, lecz wydłuża termin płatności do sześćdziesięciu dni.",
+      "de": "Der Lieferant gewährt keinen Preisnachlass, sondern er verlängert das Zahlungsziel auf sechzig Tage.",
+      "level": "B2"
+    },
+    {
+      "en": "The research institute published promising test results, but independent scientists are urging caution.",
+      "pl": "Instytut badawczy opublikował obiecujące wyniki testów, ale niezależni naukowcy apelują o ostrożność.",
+      "de": "Das Forschungsinstitut veröffentlichte vielversprechende Testergebnisse, aber unabhängige Wissenschaftler mahnen zur Vorsicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The hotel chain is investing in solar panels because energy expenses doubled last year.",
+      "pl": "Sieć hotelowa inwestuje w panele słoneczne, ponieważ wydatki na energię podwoiły się w zeszłym roku.",
+      "de": "Die Hotelkette investiert in Solaranlagen, denn die Energieausgaben verdoppelten sich im vergangenen Jahr.",
+      "level": "B2"
+    },
+    {
+      "en": "Either the management board revises the strategy or the major shareholders demand a special meeting.",
+      "pl": "Albo zarząd zrewiduje strategię, albo główni akcjonariusze zażądają nadzwyczajnego walnego zgromadzenia.",
+      "de": "Der Vorstand überarbeitet die Strategie oder die Großaktionäre fordern eine außerordentliche Hauptversammlung.",
+      "level": "B2"
+    },
+    {
+      "en": "The theatre cancelled the premiere at short notice, but ticket holders received a full refund.",
+      "pl": "Teatr odwołał premierę w ostatniej chwili, ale posiadacze biletów otrzymali pełny zwrot pieniędzy.",
+      "de": "Das Theater sagte die Premiere kurzfristig ab, aber die Karteninhaber erhielten den vollen Preis zurück.",
+      "level": "B2"
+    },
+    {
+      "en": "The audit team does not simply accept the inventory list, but rather it performs random physical counts.",
+      "pl": "Zespół audytowy nie przyjmuje po prostu spisu z natury, lecz przeprowadza wyrywkowe przeliczenia fizyczne.",
+      "de": "Das Prüfungsteam übernimmt die Inventurliste nicht einfach, sondern es führt stichprobenartige Zählungen vor Ort durch.",
+      "level": "B2"
+    },
+    {
+      "en": "The start-up attracts international investors and its workforce grows by forty people within six months.",
+      "pl": "Start-up przyciąga międzynarodowych inwestorów, a jego załoga powiększa się o czterdzieści osób w ciągu sześciu miesięcy.",
+      "de": "Das Start-up gewinnt internationale Investoren und seine Belegschaft wächst innerhalb von sechs Monaten um vierzig Personen.",
+      "level": "B2"
+    },
+    {
+      "en": "We cannot close the fiscal year yet because two foreign subsidiaries have not delivered their trial balances.",
+      "pl": "Nie możemy jeszcze zamknąć roku obrotowego, ponieważ dwie spółki zagraniczne nie dostarczyły swoich obrotówek.",
+      "de": "Wir können das Geschäftsjahr noch nicht abschließen, denn zwei ausländische Tochtergesellschaften haben ihre Summen- und Saldenlisten noch nicht geliefert.",
+      "level": "B2"
+    },
+    {
+      "en": "The festival attracts thousands of visitors, but local residents complain about nightly noise.",
+      "pl": "Festiwal przyciąga tysiące gości, ale lokalni mieszkańcy skarżą się na nocny hałas.",
+      "de": "Das Festival zieht tausende Besucher an, aber Anwohner klagen über nächtlichen Lärm.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline is not reducing routes to Munich, but rather it is deploying larger aircraft on Mondays.",
+      "pl": "Linia lotnicza nie redukuje połączeń do Monachium, lecz kieruje w poniedziałki większe samoloty.",
+      "de": "Die Fluggesellschaft streicht keine Verbindungen nach München, sondern sie setzt montags größere Flugzeuge ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry publishes the annual environmental report and opposition parties demand stricter targets.",
+      "pl": "Ministerstwo publikuje doroczny raport środowiskowy, a partie opozycyjne domagają się ostrzejszych celów.",
+      "de": "Das Ministerium veröffentlicht den jährlichen Umweltbericht und die Oppositionsparteien fordern strengere Ziele.",
+      "level": "B2"
+    },
+    {
+      "en": "The insurance company covers the water damage, but the policyholder pays the agreed deductible.",
+      "pl": "Towarzystwo ubezpieczeniowe pokrywa szkodę wodną, ale ubezpieczony płaci uzgodniony udział własny.",
+      "de": "Die Versicherung übernimmt den Wasserschaden, aber der Versicherungsnehmer trägt den vereinbarten Selbstbehalt.",
+      "level": "B2"
+    },
+    {
+      "en": "The team stores all contracts centrally because external auditors need fast access to original documents.",
+      "pl": "Zespół przechowuje wszystkie umowy centralnie, ponieważ zewnętrzni audytorzy potrzebują szybkiego dostępu do oryginałów dokumentów.",
+      "de": "Das Team speichert alle Verträge zentral, denn externe Prüfer brauchen schnellen Zugriff auf die Originaldokumente.",
+      "level": "B2"
+    },
+    {
+      "en": "Do we hedge the currency risk with a forward contract or do we accept the spot market fluctuation?",
+      "pl": "Czy zabezpieczamy ryzyko walutowe kontraktem terminowym, czy akceptujemy wahania na rynku kasowym?",
+      "de": "Sichern wir das Währungsrisiko über ein Termingeschäft ab oder akzeptieren wir die Schwankung am Kassamarkt?",
+      "level": "B2"
+    },
+    {
+      "en": "The orchestra performs two contemporary works, but the audience responds most warmly to Beethoven.",
+      "pl": "Orkiestra wykonuje dwa utwory współczesne, ale publiczność reaguje najcieplej na Beethovena.",
+      "de": "Das Orchester spielt zwei zeitgenössische Werke, aber das Publikum reagiert auf Beethoven am herzlichsten.",
+      "level": "B2"
+    },
+    {
+      "en": "The architect does not demolish the historic facade, but rather she integrates it into the glass extension.",
+      "pl": "Architektka nie wyburza historycznej fasady, lecz wkomponowuje ją w przeszkloną rozbudowę.",
+      "de": "Die Architektin reißt die historische Fassade nicht ab, sondern sie integriert sie in den gläsernen Anbau.",
+      "level": "B2"
+    },
+    {
+      "en": "The pharmaceutical company tests the active ingredient in three clinics and an independent ethics committee monitors every phase.",
+      "pl": "Firma farmaceutyczna testuje substancję czynną w trzech klinikach, a niezależna komisja etyczna monitoruje każdy etap.",
+      "de": "Das Pharmaunternehmen testet den Wirkstoff in drei Kliniken und eine unabhängige Ethikkommission überwacht jede Phase.",
+      "level": "B2"
+    },
+    {
+      "en": "The parliamentary committee summons two former ministers because crucial minutes disappeared from the registry.",
+      "pl": "Komisja parlamentarna wzywa dwóch byłych ministrów, ponieważ kluczowe protokoły zniknęły z rejestru.",
+      "de": "Der Untersuchungsausschuss lädt zwei ehemalige Minister vor, denn entscheidende Protokolle verschwanden aus der Registratur.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulatory authority welcomes the bank's restructuring plan, but it insists on a higher core capital ratio.",
+      "pl": "Organ nadzoru z zadowoleniem przyjmuje plan restrukturyzacji banku, ale nalega na wyższy współczynnik kapitału podstawowego.",
+      "de": "Die Aufsichtsbehörde begrüßt den Sanierungsplan der Bank, aber sie besteht auf einer höheren Kernkapitalquote.",
+      "level": "C1"
+    },
+    {
+      "en": "The group is not recognising a provision for restructuring yet, but rather it discloses a contingent liability in the notes.",
+      "pl": "Grupa nie tworzy jeszcze rezerwy restrukturyzacyjnej, lecz ujawnia zobowiązanie warunkowe w informacji dodatkowej.",
+      "de": "Der Konzern bildet noch keine Rückstellung für die Umstrukturierung, sondern er legt eine Eventualverbindlichkeit im Anhang offen.",
+      "level": "C1"
+    },
+    {
+      "en": "The federal states agree on unified educational standards and the federal government provides digital infrastructure funds.",
+      "pl": "Kraje związkowe uzgadniają jednolite standardy edukacyjne, a rząd federalny zapewnia środki na infrastrukturę cyfrową.",
+      "de": "Die Bundesländer einigen sich auf einheitliche Bildungsstandards und der Bund stellt Mittel für die digitale Infrastruktur bereit.",
+      "level": "C1"
+    },
+    {
+      "en": "The analyst downgrades the shares to neutral because rising interest rates burden the company's refinancing.",
+      "pl": "Analityk obniża rekomendację akcji do neutralnej, ponieważ rosnące stopy procentowe obciążają refinansowanie spółki.",
+      "de": "Der Analyst stuft die Aktie auf neutral herab, denn steigende Zinsen belasten die Refinanzierung des Unternehmens.",
+      "level": "C1"
+    },
+    {
+      "en": "The Supreme Administrative Court upholds the building permit, but it imposes strict noise protection conditions on the operator.",
+      "pl": "Naczelny Sąd Administracyjny podtrzymuje pozwolenie na budowę, ale nakłada na operatora surowe wymogi ochrony przed hałasem.",
+      "de": "Das Oberverwaltungsgericht bestätigt die Baugenehmigung, aber es erteilt dem Betreiber strenge Auflagen zum Lärmschutz.",
+      "level": "C1"
+    },
+    {
+      "en": "Do the consolidated financial statements comply with IFRS rules or must the subsidiary adjust its lease accounting?",
+      "pl": "Czy skonsolidowane sprawozdanie finansowe jest zgodne z MSSF, czy spółka zależna musi skorygować ujęcie leasingu?",
+      "de": "Entspricht der Konzernabschluss den IFRS-Vorgaben oder muss die Tochtergesellschaft ihre Leasingbilanzierung anpassen?",
+      "level": "C1"
+    },
+    {
+      "en": "The investigative reporters did not rely on leaked spreadsheets, but rather they reconstructed the ownership structure from land registries.",
+      "pl": "Dziennikarze śledczy nie polegali na wyciekłych arkuszach kalkulacyjnych, lecz odtworzyli strukturę własnościową z ksiąg wieczystych.",
+      "de": "Die Investigativjournalisten stützten sich nicht auf durchgestochene Tabellen, sondern sie rekonstruierten die Eigentümerstruktur aus Grundbüchern.",
+      "level": "C1"
+    },
+    {
+      "en": "The coalition delays the tax reform until autumn because the budgetary impact has not yet been fully quantified.",
+      "pl": "Koalicja opóźnia reformę podatkową do jesieni, ponieważ skutki budżetowe nie zostały jeszcze w pełni oszacowane.",
+      "de": "Die Koalition verschiebt die Steuerreform bis zum Herbst, denn die haushaltspolitischen Auswirkungen sind noch nicht vollständig beziffert.",
+      "level": "C1"
+    },
+    {
+      "en": "The software provider guarantees ninety-nine percent availability and an independent expert audits the data centre annually.",
+      "pl": "Dostawca oprogramowania gwarantuje dziewięćdziesiąt dziewięć procent dostępności, a niezależny ekspert przeprowadza coroczny audyt centrum danych.",
+      "de": "Der Softwareanbieter garantiert eine Verfügbarkeit von neunundneunzig Prozent und ein unabhängiger Sachverständiger prüft das Rechenzentrum jährlich.",
+      "level": "C1"
+    },
+    {
+      "en": "The merger promises significant procurement synergies, but competition authorities are examining market dominance in Southern Germany.",
+      "pl": "Fuzja obiecuje znaczące synergie zakupowe, ale organy ochrony konkurencji badają dominację rynkową w południowych Niemczech.",
+      "de": "Die Fusion verspricht erhebliche Einkaufssynergien, aber die Kartellbehörden prüfen die Marktbeherrschung in Süddeutschland.",
+      "level": "C1"
+    },
+    {
+      "en": "The university does not abolish the classic humanities degree, but rather it combines it with applied data analysis.",
+      "pl": "Uniwersytet nie likwiduje klasycznego kierunku humanistycznego, lecz łączy go ze stosowaną analizą danych.",
+      "de": "Die Universität schafft den klassischen geisteswissenschaftlichen Studiengang nicht ab, sondern sie verknüpft ihn mit angewandter Datenanalyse.",
+      "level": "C1"
+    },
+    {
+      "en": "The treasury department settles the maturing bond early because current credit spreads offer a rare refinancing window.",
+      "pl": "Dział skarbu spłaca zapadające obligacje przed terminem, ponieważ obecne spready kredytowe stwarzają rzadkie okno refinansowania.",
+      "de": "Die Treasury-Abteilung löst die fällige Anleihe vorzeitig ab, denn die aktuellen Kreditspreads bieten ein seltenes Refinanzierungsfenster.",
+      "level": "C1"
+    },
+    {
+      "en": "The trade ministry restricts exports of dual-use components and customs officers check every consignment at the port.",
+      "pl": "Ministerstwo handlu ogranicza eksport komponentów podwójnego zastosowania, a celnicy kontrolują każdą przesyłkę w porcie.",
+      "de": "Das Wirtschaftsministerium beschränkt den Export von Gütern mit doppeltem Verwendungszweck und der Zoll kontrolliert jede Sendung im Hafen.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipality preserves the historic waterworks, but a cultural foundation assumes responsibility for ongoing maintenance.",
+      "pl": "Gmina zachowuje zabytkowe wodociągi, ale fundacja kulturalna przejmuje odpowiedzialność za bieżące utrzymanie.",
+      "de": "Die Kommune erhält das historische Wasserwerk, aber eine Kulturstiftung übernimmt die Verantwortung für die laufende Instandhaltung.",
+      "level": "C1"
+    },
+    {
+      "en": "We must recognise an impairment loss on goodwill now because the cash-generating unit missed its medium-term targets again.",
+      "pl": "Musimy ująć teraz odpis z tytułu utraty wartości firmy, ponieważ ośrodek wypracowujący środki pieniężne ponownie nie osiągnął celów średnioterminowych.",
+      "de": "Wir müssen jetzt eine Wertminderung auf den Geschäfts- oder Firmenwert erfassen, denn die zahlungsmittelgenerierende Einheit verfehlte ihre Mittelfristziele erneut.",
+      "level": "C1"
+    },
+    {
+      "en": "The historian does not interpret the treaty as a diplomatic victory, but rather she views it as a fragile truce.",
+      "pl": "Historyczka nie interpretuje traktatu jako dyplomatycznego zwycięstwa, lecz postrzega go jako kruche zawieszenie broni.",
+      "de": "Die Historikerin deutet den Vertrag nicht als diplomatischen Sieg, sondern sie betrachtet ihn als brüchigen Waffenstillstand.",
+      "level": "C1"
+    },
+    {
+      "en": "The energy grid operator expands cross-border interconnectors or industrial regions face costly bottlenecks during peak wind generation.",
+      "pl": "Operator sieci energetycznej rozbudowuje połączenia transgraniczne albo regiony przemysłowe staną w obliczu kosztownych wąskich gardeł w szczytach generacji wiatrowej.",
+      "de": "Der Netzbetreiber baut die grenzüberschreitenden Kuppelstellen aus oder Industrieregionen drohen bei starker Windstromeinspeisung teure Engpässe.",
+      "level": "C1"
+    },
+    {
+      "en": "The clinical study confirms the efficacy of the therapy, but long-term side effects require further observation over five years.",
+      "pl": "Badanie kliniczne potwierdza skuteczność terapii, ale długofalowe skutki uboczne wymagają dalszej obserwacji przez pięć lat.",
+      "de": "Die klinische Studie bestätigt die Wirksamkeit der Therapie, aber langfristige Nebenwirkungen erfordern eine weitere Beobachtung über fünf Jahre.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor reviews the internal control system and the audit committee evaluates the management letter in December.",
+      "pl": "Biegły rewident bada system kontroli wewnętrznej, a komitet audytu ocenia list do zarządu w grudniu.",
+      "de": "Der Abschlussprüfer prüft das interne Kontrollsystem und der Prüfungsausschuss bewertet den Prüfungsbericht an den Vorstand im Dezember.",
+      "level": "C1"
+    },
+    {
+      "en": "The Federal Constitutional Court does not declare the climate budget unconstitutional in principle, but rather it prohibits the retroactive reallocation of emergency credits.",
+      "pl": "Federalny Trybunał Konstytucyjny nie uznaje budżetu klimatycznego za niekonstytucyjny co do zasady, lecz zakazuje wstecznego przesuwania kredytów kryzysowych.",
+      "de": "Das Bundesverfassungsgericht erklärt den Klimahaushalt nicht grundsätzlich für verfassungswidrig, sondern es untersagt die rückwirkende Umwidmung von Notkrediten.",
+      "level": "C2"
+    },
+    {
+      "en": "The group restates the comparative cash flow statement because operating leases had previously been misclassified as financing activities.",
+      "pl": "Grupa przekształca porównawczy rachunek przepływów pieniężnych, ponieważ leasing operacyjny był wcześniej błędnie klasyfikowany jako działalność finansowa.",
+      "de": "Der Konzern passt die Vorjahreszahlen in der Kapitalflussrechnung an, denn operative Leasingverhältnisse waren zuvor fälschlicherweise dem Finanzierungsbereich zugeordnet worden.",
+      "level": "C2"
+    },
+    {
+      "en": "The editorial board defends journalistic independence unconditionally, but it concedes serious procedural errors in the fact-checking of the report.",
+      "pl": "Kolegium redakcyjne bezwarunkowo broni niezależności dziennikarskiej, ale przyznaje, że przy weryfikacji faktów w tym reportażu doszło do poważnych błędów proceduralnych.",
+      "de": "Die Chefredaktion verteidigt die journalistische Unabhängigkeit vorbehaltlos, aber sie räumt gravierende Verfahrensfehler bei der Faktenprüfung der Reportage ein.",
+      "level": "C2"
+    },
+    {
+      "en": "The insolvency administrator continues core production temporarily and simultaneously a corporate finance consultancy sounds out strategic bidders.",
+      "pl": "Syndyk tymczasowo kontynuuje główną produkcję, a równocześnie firma doradztwa finansowego sonduje inwestorów strategicznych.",
+      "de": "Der Insolvenzverwalter führt die Kernproduktion vorläufig fort und gleichzeitig sondiert eine Transaktionsberatung strategische Bieter.",
+      "level": "C2"
+    },
+    {
+      "en": "Does the holding company treat the intra-group loan as equity under tax law or does it deduct the interest expense within the statutory interest barrier?",
+      "pl": "Czy spółka holdingowa traktuje pożyczkę wewnątrzgrupową jako kapitał własny na gruncie podatkowym, czy odlicza koszty odsetek w ramach ustawowej bariery odsetkowej?",
+      "de": "Behandelt die Holdinggesellschaft das konzerninterne Darlehen steuerrechtlich als Eigenkapital oder zieht sie den Zinsaufwand im Rahmen der gesetzlichen Zinsschranke ab?",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher does not deny the validity of empirical data, but rather he questions the unspoken normative assumptions behind technological progress.",
+      "pl": "Filozof nie zaprzecza ważności danych empirycznych, lecz kwestionuje niewypowiedziane założenia normatywne stojące za postępem technicznym.",
+      "de": "Der Philosoph bestreitet nicht die Aussagekraft empirischer Daten, sondern er hinterfragt die unausgesprochenen normativen Annahmen hinter dem technischen Fortschritt.",
+      "level": "C2"
+    },
+    {
+      "en": "The central bank's monetary policy committee leaves the deposit facility unchanged because wage settlements in the services sector continue to fuel domestic price pressure.",
+      "pl": "Komitet polityki pieniężnej banku centralnego pozostawia stopę depozytową bez zmian, ponieważ porozumienia płacowe w sektorze usług nadal podsycają wewnętrzną presję cenową.",
+      "de": "Der geldpolitische Rat der Zentralbank belässt den Einlagensatz unverändert, denn die Tarifabschlüsse im Dienstleistungssektor treiben den binnenwirtschaftlichen Preisdruck weiter an.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary mediation committee brokers a compromise on hospital funding, but several state governors still threaten a blockade in the upper chamber.",
+      "pl": "Parlamentarna komisja mediacyjna wynegocjowuje kompromis w sprawie finansowania szpitali, ale kilku premierów krajów związkowych nadal grozi blokadą w izbie wyższej.",
+      "de": "Der Vermittlungsausschuss handelt einen Kompromiss zur Krankenhausfinanzierung aus, aber mehrere Ministerpräsidenten drohen im Bundesrat weiterhin mit einer Blockade.",
+      "level": "C2"
+    },
+    {
+      "en": "The auditor does not accept management's optimistic revenue projections uncritically, but rather she subjects the valuation model to a rigorous sensitivity analysis.",
+      "pl": "Biegła rewident nie przyjmuje bezkrytycznie optymistycznych prognoz przychodów zarządu, lecz poddaje model wyceny rygorystycznej analizie wrażliwości.",
+      "de": "Die Wirtschaftsprüferin übernimmt die optimistischen Umsatzprognosen des Vorstands nicht unkritisch, sondern sie unterzieht das Bewertungsmodell einer strengen Sensitivitätsanalyse.",
+      "level": "C2"
+    },
+    {
+      "en": "The curator restores the medieval palimpsest under multispectral light and classicists decipher the erased legal commentary beneath the liturgical text.",
+      "pl": "Konserwator odrestaurowuje średniowieczny palimpsest w świetle wielospektralnym, a filolodzy klasyczni odczytują zatarty komentarz prawny pod tekstem liturgicznym.",
+      "de": "Der Restaurator bearbeitet den mittelalterlichen Palimpsest unter multispektralem Licht und Altphilologen entziffern den ausradierten Rechtskommentar unter dem liturgischen Text.",
+      "level": "C2"
+    }
+  ]
+}
