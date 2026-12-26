@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "028",
+    "code": "028",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Dative Personal Pronouns: mir, dir, ihm, ihr, uns, euch, ihnen",
+      "pl": "Zaimki osobowe w celowniku: mir, dir, ihm, ihr, uns, euch, ihnen"
+    },
+    "subtitle": "Personalpronomen im Dativ (mir, dir, ihm, ihr…)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, personal pronouns change their form according to the grammatical role they play in a sentence. While English uses the same object pronoun for both direct and indirect objects (<em>She sees <strong>me</strong></em> and <em>She gives <strong>me</strong> the file</em>), German strictly separates the <strong>accusative</strong> (direct object) from the <strong>dative</strong> (indirect recipient, beneficiary, or partner in specific verb structures). For Polish speakers, this distinction feels intuitive because Polish separates <em>mnie</em> from <em>mi/tobie</em>. Mastering German dative pronouns early prevents constant errors in requests, emails, and business conversations.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Dative personal pronouns answer the question <em>Wem?</em> (To whom / for whom?). The forms are <strong>mir</strong> (me), <strong>dir</strong> (you, sg.), <strong>ihm</strong> (him / it), <strong>ihr</strong> (her), <strong>uns</strong> (us), <strong>euch</strong> (you, pl.), <strong>ihnen</strong> (them), and <strong>Ihnen</strong> (you, formal). They appear as indirect objects, after dative verbs, and after dative prepositions.</div>",
+        "<h3>1. The complete pronoun system and three classic look-alikes</h3><p>German personal pronouns follow a clear three-case pattern across nominative, accusative, and dative. Unlike English, German marks every singular dative form distinctly, though <em>er</em> and <em>es</em> share <strong>ihm</strong>. In the first and second person plural, <strong>uns</strong> and <strong>euch</strong> are identical in the accusative and dative, so the verb or preposition tells you which case is active.</p><ul><li><em>Er dankt <strong>mir</strong> für die schnelle Antwort.</em> (<em>danken</em> requires the dative <em>mir</em>, never <em>mich</em>.)</li><li><em>Die Chefin schickt <strong>ihr</strong> heute den Entwurf.</em> (<em>ihr</em> is the feminine singular dative of <em>sie</em>.)</li><li><em>Ich schreibe <strong>Ihnen</strong> morgen eine Bestätigung.</em> (Capital <em>Ihnen</em> always marks formal address.)</li></ul><p>Watch out for three look-alikes. First, <strong>ihr</strong> means both nominative plural <em>you all</em> (<em>Ihr arbeitet</em>) and dative singular <em>to her</em> (<em>Ich helfe ihr</em>). Second, <strong>ihm</strong> serves both masculine <em>er</em> and neuter <em>es</em> (<em>das Team → ihm</em>). Third, <strong>ihnen</strong> (to them) and <strong>Ihnen</strong> (to you, formal) sound identical, so capitalization in writing carries the distinction.</p>",
+        "<table><thead><tr><th>Person</th><th>Nominative</th><th>Accusative</th><th>Dative</th><th>Dative Example</th></tr></thead><tbody><tr><td>1st sg.</td><td class='de'>ich</td><td class='de'>mich</td><td class='de'><strong>mir</strong></td><td class='de'>Sie hilft <strong>mir</strong>.</td></tr><tr><td>2nd sg. (inf.)</td><td class='de'>du</td><td class='de'>dich</td><td class='de'><strong>dir</strong></td><td class='de'>Ich danke <strong>dir</strong>.</td></tr><tr><td>3rd sg. (m./n.)</td><td class='de'>er / es</td><td class='de'>ihn / es</td><td class='de'><strong>ihm</strong></td><td class='de'>Das gehört <strong>ihm</strong>.</td></tr><tr><td>3rd sg. (f.)</td><td class='de'>sie</td><td class='de'>sie</td><td class='de'><strong>ihr</strong></td><td class='de'>Ich gebe <strong>ihr</strong> Zeit.</td></tr><tr><td>1st pl.</td><td class='de'>wir</td><td class='de'>uns</td><td class='de'><strong>uns</strong></td><td class='de'>Er folgt <strong>uns</strong>.</td></tr><tr><td>2nd pl. (inf.)</td><td class='de'>ihr</td><td class='de'>euch</td><td class='de'><strong>euch</strong></td><td class='de'>Passt das <strong>euch</strong>?</td></tr><tr><td>3rd pl. / Formal</td><td class='de'>sie / Sie</td><td class='de'>sie / Sie</td><td class='de'><strong>ihnen / Ihnen</strong></td><td class='de'>Wir vertrauen <strong>Ihnen</strong>.</td></tr></tbody></table>",
+        "<h3>2. The three main triggers for dative personal pronouns</h3><p>A personal pronoun takes the dative in three core situations. First, with <strong>ditransitive verbs</strong> that express giving, sending, or telling something (accusative) to someone (dative), such as <em>geben</em>, <em>schicken</em>, <em>zeigen</em>, <em>erklären</em>, <em>empfehlen</em>, and <em>überweisen</em>. Second, a group of <strong>pure dative verbs</strong> governs a person directly in the dative without an accusative object: <em>helfen</em>, <em>danken</em>, <em>gehören</em>, <em>gefallen</em>, <em>passen</em>, <em>folgen</em>, <em>vertrauen</em>, <em>fehlen</em>, and <em>schmecken</em>. Notice that with <em>gefallen</em> and <em>schmecken</em>, the person experiencing the feeling stands in the dative (<em>Das gefällt <strong>mir</strong></em>).</p><p>Third, <strong>dative prepositions</strong>—<em>aus, bei, mit, nach, seit, von, zu, gegenüber</em>—always force a pronoun into the dative (<em>mit <strong>ihm</strong></em>, <em>bei <strong>uns</strong></em>, <em>zu <strong>Ihnen</strong></em>), as do static two-way prepositions answering <em>Wo?</em> (<em>vor mir</em>, <em>neben ihr</em>). Common idioms also put the experiencer in the dative: <em>Wie geht es <strong>Ihnen</strong>?</em>, <em>Es tut <strong>mir</strong> leid</em>, and <em><strong>Mir</strong> ist kalt</em>.</p>",
+        "<table><thead><tr><th>Trigger Type</th><th>Key Verbs / Prepositions</th><th>Correct Sentence</th><th>Why Dative?</th></tr></thead><tbody><tr><td>Indirect object</td><td class='de'>geben, schicken, zeigen, überweisen</td><td class='de'>Wir schicken <strong>ihm</strong> den Bericht.</td><td>Recipient of the action</td></tr><tr><td>Pure dative verbs</td><td class='de'>helfen, danken, gefallen, gehören</td><td class='de'>Der Plan gefällt <strong>uns</strong>.</td><td>Verb governs dative directly</td></tr><tr><td>Dative prepositions</td><td class='de'>mit, bei, von, zu, nach, seit, aus</td><td class='de'>Kommst du mit <strong>mir</strong>?</td><td>Preposition requires dative</td></tr><tr><td>Experiencer idioms</td><td class='de'>es geht, leidtun, fehlen, klar sein</td><td class='de'>Wie geht es <strong>dir</strong>?</td><td>Person affected stands in dative</td></tr></tbody></table>",
+        "<h3>3. Word order when pronouns meet nouns or other pronouns</h3><p>In Polish, a dative pronoun usually precedes an accusative pronoun (<em>Dam ci go</em>), whereas English places the direct object before <em>to + pronoun</em> (<em>I give it to you</em>). German applies a strict two-part rule. Whenever <strong>one object is a pronoun and the other is a noun</strong>, the pronoun comes first. However, whenever <strong>both objects are personal pronouns</strong>, the <strong>accusative pronoun must precede the dative pronoun</strong>.</p><ul><li><em>Ich gebe <strong>dir</strong> den Schlüssel.</em> (Pronoun before noun: <em>dir</em> comes first.)</li><li><em>Ich gebe ihn <strong>dem Kollegen</strong>.</em> (Pronoun before noun: accusative <em>ihn</em> comes first.)</li><li><em>Ich gebe ihn <strong>dir</strong>. / Sie erklärt es <strong>uns</strong>.</em> (Two pronouns: <strong>accusative before dative</strong>.)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: using mich/dich after dative verbs, or reversing two pronouns</strong><p>✗ Ich danke <strong>dich</strong> für die Hilfe. / Wie geht es <strong>dich</strong>? / Er schickt <strong>mir</strong> es morgen.</p><p>✓ Ich danke <strong>dir</strong> für die Hilfe. / Wie geht es <strong>dir</strong>? / Er schickt es <strong>mir</strong> morgen.</p><p>Never translate English <em>me/you</em> into <em>mich/dich</em> after <em>helfen, danken, gefallen</em>, or <em>es geht</em>, and always place <em>es/ihn/sie</em> ahead of the dative pronoun.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the Wem-test and 1–2 pronoun order</strong><p>Ask <em>Wem?</em> (To/for whom?) or check for a dative preposition (<em>mit, bei, von, zu</em>). If the pronoun refers to the recipient or beneficiary, lock in the dative form. When two pronouns meet, lock in the accusative object first and the dative recipient second.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Singular forms</strong><p><em>mir, dir, ihm</em> (m./n.), <em>ihr</em> (f.)</p></div><div class='tile'><strong>Plural &amp; formal</strong><p><em>uns, euch, ihnen</em> (pl.), <em>Ihnen</em> (formal)</p></div><div class='tile'><strong>Pure dative verbs</strong><p><em>helfen, danken, gefallen, gehören, passen</em></p></div><div class='tile'><strong>Two-pronoun order</strong><p>Accusative first: <em>Ich zeige es dir.</em></p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim zaimki osobowe zmieniają formę w zależności od roli w zdaniu. Podczas gdy angielski używa jednej formy dla obu dopełnień (<em>She sees <strong>me</strong></em> i <em>She gives <strong>me</strong> the file</em>), niemiecki ściśle oddziela <strong>biernik</strong> (dopełnienie bliższe) od <strong>celownika</strong> (odbiorca, beneficjent lub dopełnienie wybranych czasowników). Dla Polaków to rozróżnienie jest naturalne, bo odróżniamy <em>mnie</em> od <em>mi/tobie</em>. Opanowanie niemieckiego celownika chroni przed błędami w prośbach, mailach i rozmowach biznesowych.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Zaimki osobowe w celowniku odpowiadają na pytanie <em>Wem?</em> (Komu / czemu?). Ich formy to: <strong>mir</strong> (mi/mnie), <strong>dir</strong> (ci/tobie), <strong>ihm</strong> (mu/jemu), <strong>ihr</strong> (jej), <strong>uns</strong> (nam), <strong>euch</strong> (wam), <strong>ihnen</strong> (im) oraz <strong>Ihnen</strong> (Panu/Pani/Państwu). Pojawiają się jako dopełnienia dalsze, po czasownikach celownikowych i po przyimkach celownikowych.</div>",
+        "<h3>1. Pełny system zaimków i trzy mylące formy</h3><p>Niemieckie zaimki osobowe tworzą przejrzysty układ w trzech przypadkach: mianowniku, bierniku i celowniku. Wszystkie formy celownika w liczbie pojedynczej są wyraźnie oznaczone, przy czym <em>er</em> oraz <em>es</em> dzielą formę <strong>ihm</strong>. W pierwszej i drugiej osobie liczby mnogiej <strong>uns</strong> oraz <strong>euch</strong> wyglądają identycznie w bierniku i celowniku, więc o przypadku decyduje czasownik lub przyimek.</p><ul><li><em>Er dankt <strong>mir</strong> für die schnelle Antwort.</em> (<em>danken</em> wymaga celownika <em>mir</em>, nigdy <em>mich</em>.)</li><li><em>Die Chefin schickt <strong>ihr</strong> heute den Entwurf.</em> (<em>ihr</em> to celownik l. poj. rodzaju żeńskiego od <em>sie</em>.)</li><li><em>Ich schreibe <strong>Ihnen</strong> morgen eine Bestätigung.</em> (Wielka litera w <em>Ihnen</em> oznacza formę grzecznościową.)</li></ul><p>Uważaj na trzy podchwytliwe formy. Po pierwsze, <strong>ihr</strong> oznacza zarówno <em>wy</em> w mianowniku (<em>Ihr arbeitet</em>), jak i <em>jej</em> w celowniku (<em>Ich helfe ihr</em>). Po drugie, <strong>ihm</strong> odnosi się do rodzaju męskiego i nijakiego (<em>das Team → ihm</em>). Po trzecie, <strong>ihnen</strong> (im) i <strong>Ihnen</strong> (Panu/Pani) brzmią tak samo, więc w piśmie decyduje wielka litera.</p>",
+        "<table><thead><tr><th>Osoba</th><th>Mianownik</th><th>Biernik</th><th>Celownik</th><th>Przykład w celowniku</th></tr></thead><tbody><tr><td>1. os. l. poj.</td><td class='de'>ich</td><td class='de'>mich</td><td class='de'><strong>mir</strong></td><td class='de'>Sie hilft <strong>mir</strong>.</td></tr><tr><td>2. os. l. poj.</td><td class='de'>du</td><td class='de'>dich</td><td class='de'><strong>dir</strong></td><td class='de'>Ich danke <strong>dir</strong>.</td></tr><tr><td>3. os. l. poj. (m./n.)</td><td class='de'>er / es</td><td class='de'>ihn / es</td><td class='de'><strong>ihm</strong></td><td class='de'>Das gehört <strong>ihm</strong>.</td></tr><tr><td>3. os. l. poj. (ż.)</td><td class='de'>sie</td><td class='de'>sie</td><td class='de'><strong>ihr</strong></td><td class='de'>Ich gebe <strong>ihr</strong> Zeit.</td></tr><tr><td>1. os. l. mn.</td><td class='de'>wir</td><td class='de'>uns</td><td class='de'><strong>uns</strong></td><td class='de'>Er folgt <strong>uns</strong>.</td></tr><tr><td>2. os. l. mn.</td><td class='de'>ihr</td><td class='de'>euch</td><td class='de'><strong>euch</strong></td><td class='de'>Passt das <strong>euch</strong>?</td></tr><tr><td>3. os. l. mn. / grzeczn.</td><td class='de'>sie / Sie</td><td class='de'>sie / Sie</td><td class='de'><strong>ihnen / Ihnen</strong></td><td class='de'>Wir vertrauen <strong>Ihnen</strong>.</td></tr></tbody></table>",
+        "<h3>2. Trzy główne sytuacje wymagające celownika</h3><p>Zaimek osobowy stoi w celowniku w trzech podstawowych sytuacjach. Po pierwsze, przy <strong>czasownikach dwudopełnieniowych</strong> wyrażających dawanie, wysyłanie lub wyjaśnianie czegoś (biernik) komuś (celownik), takich jak <em>geben</em>, <em>schicken</em>, <em>zeigen</em>, <em>erklären</em>, <em>empfehlen</em> i <em>überweisen</em>. Po drugie, grupa <strong>czystych czasowników celownikowych</strong> łączy się bezpośrednio z osobą w celowniku bez biernika: <em>helfen</em>, <em>danken</em>, <em>gehören</em>, <em>gefallen</em>, <em>passen</em>, <em>folgen</em>, <em>vertrauen</em>, <em>fehlen</em> oraz <em>schmecken</em>. Zwróć uwagę na konstrukcję <em>Das gefällt <strong>mir</strong></em>, w której osoba odczuwająca stoi w celowniku.</p><p>Po trzecie, <strong>przyimki celownikowe</strong>—<em>aus, bei, mit, nach, seit, von, zu, gegenüber</em>—zawsze wymuszają celownik (<em>mit <strong>ihm</strong></em>, <em>bei <strong>uns</strong></em>, <em>zu <strong>Ihnen</strong></em>), podobnie jak przyimki miejsca odpowiadające na pytanie <em>Wo?</em> (<em>vor mir</em>, <em>neben ihr</em>). Celownika wymagają też częste zwroty opisujące stan: <em>Wie geht es <strong>Ihnen</strong>?</em>, <em>Es tut <strong>mir</strong> leid</em> i <em><strong>Mir</strong> ist kalt</em>.</p>",
+        "<table><thead><tr><th>Typ wyzwalacza</th><th>Przykładowe czasowniki / przyimki</th><th>Poprawne zdanie</th><th>Dlaczego celownik?</th></tr></thead><tbody><tr><td>Dopełnienie dalsze</td><td class='de'>geben, schicken, zeigen, überweisen</td><td class='de'>Wir schicken <strong>ihm</strong> den Bericht.</td><td>Odbiorca czynności</td></tr><tr><td>Czasowniki celownikowe</td><td class='de'>helfen, danken, gefallen, gehören</td><td class='de'>Der Plan gefällt <strong>uns</strong>.</td><td>Czasownik rządzi celownikiem</td></tr><tr><td>Przyimki celownikowe</td><td class='de'>mit, bei, von, zu, nach, seit, aus</td><td class='de'>Kommst du mit <strong>mir</strong>?</td><td>Przyimek wymaga celownika</td></tr><tr><td>Zwroty odczuć</td><td class='de'>es geht, leidtun, fehlen, klar sein</td><td class='de'>Wie geht es <strong>dir</strong>?</td><td>Osoba doświadczająca w celowniku</td></tr></tbody></table>",
+        "<h3>3. Szyk wyrazów, gdy zaimek spotyka rzeczownik lub inny zaimek</h3><p>Po polsku celownik zwykle wyprzedza biernik (<em>Dam ci go</em>), natomiast w niemieckim obowiązuje ścisła dwuczęściowa zasada. Gdy <strong>jedno dopełnienie jest zaimkiem, a drugie rzeczownikiem</strong>, zaimek zawsze stoi przed rzeczownikiem. Jednak gdy <strong>oba dopełnienia są zaimkami osobowymi</strong>, <strong>zaimek w bierniku musi stać przed zaimkiem w celowniku</strong>.</p><ul><li><em>Ich gebe <strong>dir</strong> den Schlüssel.</em> (Zaimek przed rzeczownikiem: <em>dir</em> na pierwszym miejscu.)</li><li><em>Ich gebe ihn <strong>dem Kollegen</strong>.</em> (Zaimek przed rzeczownikiem: biernik <em>ihn</em> na pierwszym miejscu.)</li><li><em>Ich gebe ihn <strong>dir</strong>. / Sie erklärt es <strong>uns</strong>.</em> (Dwa zaimki: <strong>biernik przed celownikiem</strong>.)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: mich/dich po czasownikach celownikowych lub zły szyk dwóch zaimków</strong><p>✗ Ich danke <strong>dich</strong> für die Hilfe. / Wie geht es <strong>dich</strong>? / Er schickt <strong>mir</strong> es morgen.</p><p>✓ Ich danke <strong>dir</strong> für die Hilfe. / Wie geht es <strong>dir</strong>? / Er schickt es <strong>mir</strong> morgen.</p><p>Nigdy nie używaj <em>mich/dich</em> po <em>helfen, danken, gefallen</em> czy <em>es geht</em>, i zawsze stawiaj <em>es/ihn/sie</em> przed zaimkiem w celowniku.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test Wem? oraz szyk 1–2</strong><p>Zadaj pytanie <em>Wem?</em> (Komu?) lub sprawdź przyimek (<em>mit, bei, von, zu</em>). Jeśli zaimek oznacza odbiorcę lub beneficjenta, wybierz formę celownika. Gdy w zdaniu spotykają się dwa zaimki osobowe, najpierw postaw rzecz w bierniku, a potem osobę w celowniku.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Liczba pojedyncza</strong><p><em>mir, dir, ihm</em> (m./n.), <em>ihr</em> (ż.)</p></div><div class='tile'><strong>Mnoga i grzecznościowa</strong><p><em>uns, euch, ihnen</em> (lm.), <em>Ihnen</em> (Pan/Pani)</p></div><div class='tile'><strong>Czasowniki celownikowe</strong><p><em>helfen, danken, gefallen, gehören, passen</em></p></div><div class='tile'><strong>Szyk dwóch zaimków</strong><p>Najpierw biernik: <em>Ich zeige es dir.</em></p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Kannst du **mir** bitte helfen?",
+      "en": "Can you (informal sg.) please help me?",
+      "pl": "Czy możesz mi pomóc?",
+      "level": "A1"
+    },
+    {
+      "de": "Wie geht es **Ihnen**, Herr Weber?",
+      "en": "How are you (formal), Mr. Weber?",
+      "pl": "Jak się Pan ma, panie Weber?",
+      "level": "A1"
+    },
+    {
+      "de": "Die Jacke passt **ihr** sehr gut.",
+      "en": "The jacket fits her very well.",
+      "pl": "Kurtka bardzo dobrze jej pasuje.",
+      "level": "A1"
+    },
+    {
+      "de": "Ich schicke **dir** heute Abend die Fotos.",
+      "en": "I will send you (informal sg.) the photos this evening.",
+      "pl": "Wyślę ci dziś wieczorem te zdjęcia.",
+      "level": "A2"
+    },
+    {
+      "de": "Der neue Tisch gefällt **uns** wirklich gut.",
+      "en": "We really like the new table.",
+      "pl": "Nowy stół naprawdę nam się podoba.",
+      "level": "A2"
+    },
+    {
+      "de": "Kommst du morgen mit **ihm** ins Kino?",
+      "en": "Are you (informal sg.) coming to the cinema with him tomorrow?",
+      "pl": "Czy idziesz jutro z nim do kina?",
+      "level": "A2"
+    },
+    {
+      "de": "Die Kollegin erklärt **euch** gleich das neue Programm.",
+      "en": "The colleague will explain the new programme to you (plural) right away.",
+      "pl": "Koleżanka zaraz wyjaśni wam nowy program.",
+      "level": "B1"
+    },
+    {
+      "de": "Das Fahrrad gehört **ihm**, aber er fährt selten damit.",
+      "en": "The bicycle belongs to him, but he rarely rides it.",
+      "pl": "Ten rower należy do niego, ale rzadko nim jeździ.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir danken **Ihnen** herzlich für die pünktliche Lieferung.",
+      "en": "We thank you (formal) warmly for the punctual delivery.",
+      "pl": "Serdecznie dziękujemy Państwu za punktualną dostawę.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Nachbarn haben **uns** ihren alten Schlüssel gegeben.",
+      "en": "The neighbours gave us their old key.",
+      "pl": "Sąsiedzi dali nam swój stary klucz.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Bank teilt **ihnen** die neuen Kreditkonditionen schriftlich mit.",
+      "en": "The bank informs them of the new loan terms in writing.",
+      "pl": "Bank przekazuje im na piśmie nowe warunki kredytu.",
+      "level": "B2"
+    },
+    {
+      "de": "Bei **mir** liegt bereits der unterschriebene Vertrag auf dem Tisch.",
+      "en": "The signed contract is already lying on the desk in my office.",
+      "pl": "U mnie na biurku leży już podpisana umowa.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Zeuge widerspricht **ihr** vor Gericht in einem wichtigen Punkt.",
+      "en": "The witness contradicts her in court on an important point.",
+      "pl": "Świadek przeczy jej przed sądem w ważnej kwestii.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Abteilung überweist **dir** die Reisekosten bis Freitag.",
+      "en": "The department will transfer the travel expenses to you (informal sg.) by Friday.",
+      "pl": "Dział przeleje ci koszty podróży do piątku.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand spricht **ihm** das volle Vertrauen für die Umstrukturierung aus.",
+      "en": "The executive board expresses its full confidence in him for the restructuring.",
+      "pl": "Zarząd wyraża mu pełne zaufanie w kwestii restrukturyzacji.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Aufsichtsbehörde setzt **ihnen** eine verbindliche Frist zur Stellungnahme.",
+      "en": "The supervisory authority sets them a binding deadline to submit a statement.",
+      "pl": "Organ nadzoru wyznacza im wiążący termin na zajęcie stanowiska.",
+      "level": "C1"
+    },
+    {
+      "de": "Aus Sicht der Redaktion fehlt **uns** eine langfristige Energiestrategie.",
+      "en": "From the editorial board's perspective, we lack a long-term energy strategy.",
+      "pl": "Zdaniem redakcji brakuje nam długofalowej strategii energetycznej.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Abschlussprüfer bescheinigt **ihnen** ein ordnungsgemäßes internes Kontrollsystem.",
+      "en": "The statutory auditor certifies to them a proper internal control system.",
+      "pl": "Biegły rewident poświadcza im prawidłowy system kontroli wewnętrznej.",
+      "level": "C2"
+    },
+    {
+      "de": "Das Verfassungsgericht folgt **ihr** in der Auslegung des umstrittenen Artikels.",
+      "en": "The constitutional court agrees with her in the interpretation of the controversial article.",
+      "pl": "Sąd konstytucyjny zgadza się z nią w kwestii wykładni spornego artykułu.",
+      "level": "C2"
+    },
+    {
+      "de": "Gegenüber **uns** räumte der Ausschuss schwerwiegende Verfahrensfehler ein.",
+      "en": "Towards us, the committee admitted serious procedural errors.",
+      "pl": "Wobec nas komisja przyznała się do poważnych błędów proceduralnych.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "He helps me with the homework.",
+      "pl": "On pomaga mi w pracy domowej.",
+      "de": "Er hilft mir bei den Hausaufgaben.",
+      "level": "A2"
+    },
+    {
+      "en": "I am giving you (informal sg.) my phone number.",
+      "pl": "Daję ci mój numer telefonu.",
+      "de": "Ich gebe dir meine Telefonnummer.",
+      "level": "A2"
+    },
+    {
+      "en": "The soup tastes very good to us.",
+      "pl": "Zupa bardzo nam smakuje.",
+      "de": "Die Suppe schmeckt uns sehr gut.",
+      "level": "A2"
+    },
+    {
+      "en": "She buys him a warm scarf.",
+      "pl": "Ona kupuje mu ciepły szalik.",
+      "de": "Sie kauft ihm einen warmen Schal.",
+      "level": "A2"
+    },
+    {
+      "en": "How are you (plural)?",
+      "pl": "Jak się macie?",
+      "de": "Wie geht es euch?",
+      "level": "A2"
+    },
+    {
+      "en": "The dog follows her into the park.",
+      "pl": "Pies idzie za nią do parku.",
+      "de": "Der Hund folgt ihr in den Park.",
+      "level": "A2"
+    },
+    {
+      "en": "We are writing them a short postcard.",
+      "pl": "Piszemy im krótką pocztówkę.",
+      "de": "Wir schreiben ihnen eine kurze Postkarte.",
+      "level": "A2"
+    },
+    {
+      "en": "I am very sorry about that.",
+      "pl": "Bardzo mi przykro z tego powodu.",
+      "de": "Das tut mir sehr leid.",
+      "level": "A2"
+    },
+    {
+      "en": "The bag belongs to you (formal).",
+      "pl": "Ta torba należy do Pani.",
+      "de": "Die Tasche gehört Ihnen.",
+      "level": "A2"
+    },
+    {
+      "en": "Are you (informal sg.) coming with us to the station?",
+      "pl": "Czy idziesz z nami na dworzec?",
+      "de": "Kommst du mit uns zum Bahnhof?",
+      "level": "A2"
+    },
+    {
+      "en": "Can you (formal) send me the invoice by email?",
+      "pl": "Czy może Pan wysłać mi fakturę e-mailem?",
+      "de": "Können Sie mir die Rechnung per E-Mail schicken?",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor advises him to get plenty of sleep.",
+      "pl": "Lekarz radzi mu dużo spać.",
+      "de": "Der Arzt rät ihm, viel zu schlafen.",
+      "level": "B1"
+    },
+    {
+      "en": "The new flat in the city centre pleases her very much.",
+      "pl": "Nowe mieszkanie w centrum bardzo jej się podoba.",
+      "de": "Die neue Wohnung im Zentrum gefällt ihr sehr gut.",
+      "level": "B1"
+    },
+    {
+      "en": "We thank you (plural) for the quick invitation.",
+      "pl": "Dziękujemy wam za szybkie zaproszenie.",
+      "de": "Wir danken euch für die schnelle Einladung.",
+      "level": "B1"
+    },
+    {
+      "en": "The colleague is bringing us the keys from reception.",
+      "pl": "Kolega przynosi nam klucze z recepcji.",
+      "de": "Der Kollege bringt uns die Schlüssel von der Rezeption.",
+      "level": "B1"
+    },
+    {
+      "en": "Do the shoes fit you (informal sg.) well?",
+      "pl": "Czy te buty dobrze ci pasują?",
+      "de": "Passen dir die Schuhe gut?",
+      "level": "B1"
+    },
+    {
+      "en": "I trust them completely in this matter.",
+      "pl": "W tej sprawie całkowicie im ufam.",
+      "de": "Ich vertraue ihnen in dieser Sache völlig.",
+      "level": "B1"
+    },
+    {
+      "en": "She explains the new train timetable to him.",
+      "pl": "Ona wyjaśnia mu nowy rozkład jazdy pociągów.",
+      "de": "Sie erklärt ihm den neuen Zugfahrplan.",
+      "level": "B1"
+    },
+    {
+      "en": "The landlord sends us a letter about the heating costs.",
+      "pl": "Wynajmujący wysyła nam pismo w sprawie kosztów ogrzewania.",
+      "de": "Der Vermieter schickt uns einen Brief über die Heizkosten.",
+      "level": "B1"
+    },
+    {
+      "en": "May I offer you (formal) a cup of tea?",
+      "pl": "Czy mogę zaproponować Pani filiżankę herbaty?",
+      "de": "Darf ich Ihnen eine Tasse Tee anbieten?",
+      "level": "B1"
+    },
+    {
+      "en": "My old laptop is missing; I need it for the meeting.",
+      "pl": "Brakuje mi mojego starego laptopa; potrzebuję go na spotkanie.",
+      "de": "Mir fehlt mein alter Laptop; ich brauche ihn für die Besprechung.",
+      "level": "B1"
+    },
+    {
+      "en": "The technician is coming to us this afternoon.",
+      "pl": "Technik przyjdzie dziś po południu do nas.",
+      "de": "Der Techniker kommt heute Nachmittag zu uns.",
+      "level": "B1"
+    },
+    {
+      "en": "He shows her the quickest way to the airport.",
+      "pl": "On pokazuje jej najszybszą drogę na lotnisko.",
+      "de": "Er zeigt ihr den schnellsten Weg zum Flughafen.",
+      "level": "B1"
+    },
+    {
+      "en": "The project gives me a lot of pleasure.",
+      "pl": "Ten projekt sprawia mi wiele radości.",
+      "de": "Das Projekt macht mir viel Freude.",
+      "level": "B1"
+    },
+    {
+      "en": "The assistant reserves two seats for them.",
+      "pl": "Asystent rezerwuje im dwa miejsca.",
+      "de": "Der Assistent reserviert ihnen zwei Plätze.",
+      "level": "B1"
+    },
+    {
+      "en": "She stayed with me until the rain stopped.",
+      "pl": "Ona została u mnie, aż przestało padać.",
+      "de": "Sie blieb bei mir, bis der Regen aufhörte.",
+      "level": "B1"
+    },
+    {
+      "en": "The calm atmosphere in the office pleases them very much.",
+      "pl": "Spokojna atmosfera w biurze bardzo im się podoba.",
+      "de": "Die ruhige Atmosphäre im Büro gefällt ihnen sehr.",
+      "level": "B1"
+    },
+    {
+      "en": "I will return the book to you (informal sg.) next Monday.",
+      "pl": "Oddam ci książkę w przyszły poniedziałek.",
+      "de": "Ich gebe dir das Buch am nächsten Montag zurück.",
+      "level": "B1"
+    },
+    {
+      "en": "The waiter recommends the fresh fish to you (plural).",
+      "pl": "Kelner poleca wam świeżą rybę.",
+      "de": "Der Kellner empfiehlt euch den frischen Fisch.",
+      "level": "B1"
+    },
+    {
+      "en": "She sends it to me right after the meeting.",
+      "pl": "Ona wysyła mi to zaraz po spotkaniu.",
+      "de": "Sie schickt es mir direkt nach dem Treffen.",
+      "level": "B1"
+    },
+    {
+      "en": "The journalist sends her the interview questions in advance.",
+      "pl": "Dziennikarz wysyła jej pytania do wywiadu z wyprzedzeniem.",
+      "de": "Der Journalist schickt ihr die Interviewfragen im Voraus.",
+      "level": "B2"
+    },
+    {
+      "en": "The software automatically suggests a strong password to you (informal sg.).",
+      "pl": "Oprogramowanie automatycznie proponuje ci silne hasło.",
+      "de": "Die Software schlägt dir automatisch ein starkes Passwort vor.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller sends us the monthly variance analysis.",
+      "pl": "Kontroler wysyła nam miesięczną analizę odchyleń.",
+      "de": "Der Controller schickt uns die monatliche Abweichungsanalyse.",
+      "level": "B2"
+    },
+    {
+      "en": "This clause in the rental contract does not seem fair to me.",
+      "pl": "Ten zapis w umowie najmu nie wydaje mi się sprawiedliwy.",
+      "de": "Diese Klausel im Mietvertrag erscheint mir nicht fair.",
+      "level": "B2"
+    },
+    {
+      "en": "The municipality grants them a subsidy for solar panels.",
+      "pl": "Gmina przyznaje im dotację na panele słoneczne.",
+      "de": "Die Gemeinde gewährt ihnen einen Zuschuss für Solaranlagen.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank confirms the new credit limit to you (formal) today.",
+      "pl": "Bank potwierdza dziś Panu nowy limit kredytowy.",
+      "de": "Die Bank bestätigt Ihnen heute den neuen Kreditrahmen.",
+      "level": "B2"
+    },
+    {
+      "en": "The eyewitness describes the exact course of the accident to him.",
+      "pl": "Naoczny świadek opisuje mu dokładny przebieg wypadku.",
+      "de": "Der Augenzeuge beschreibt ihm den genauen Unfallhergang.",
+      "level": "B2"
+    },
+    {
+      "en": "Our supplier owes us a refund for the damaged goods.",
+      "pl": "Nasz dostawca jest nam winien zwrot pieniędzy za uszkodzony towar.",
+      "de": "Unser Lieferant schuldet uns eine Erstattung für die beschädigte Ware.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum director shows them the newly restored paintings.",
+      "pl": "Dyrektor muzeum pokazuje im świeżo odrestaurowane obrazy.",
+      "de": "Der Museumsdirektor zeigt ihnen die neu restaurierten Gemälde.",
+      "level": "B2"
+    },
+    {
+      "en": "I am sending it to him by registered mail.",
+      "pl": "Wysyłam mu to listem poleconym.",
+      "de": "Ich schicke es ihm per Einschreiben.",
+      "level": "B2"
+    },
+    {
+      "en": "The weather forecast promises us sunny weather for the weekend.",
+      "pl": "Prognoza pogody obiecuje nam słoneczną pogodę na weekend.",
+      "de": "Der Wetterbericht verspricht uns sonniges Wetter für das Wochenende.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting transfers the net salary to her at the end of the month.",
+      "pl": "Księgowość przelewa jej wynagrodzenie netto na koniec miesiąca.",
+      "de": "Die Buchhaltung überweist ihr das Nettogehalt am Monatsende.",
+      "level": "B2"
+    },
+    {
+      "en": "The professor recommends a specialist article on climate policy to them.",
+      "pl": "Profesor poleca im artykuł specjalistyczny na temat polityki klimatycznej.",
+      "de": "Der Professor empfiehlt ihnen einen Fachartikel zur Klimapolitik.",
+      "level": "B2"
+    },
+    {
+      "en": "This solution makes sense to me.",
+      "pl": "To rozwiązanie wydaje mi się logiczne.",
+      "de": "Diese Lösung leuchtet mir ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO presents the quarterly figures to us in detail.",
+      "pl": "Dyrektor finansowy szczegółowo przedstawia nam wyniki kwartalne.",
+      "de": "Der Finanzvorstand präsentiert uns die Quartalszahlen im Detail.",
+      "level": "B2"
+    },
+    {
+      "en": "The police forbid him to enter the cordoned-off area.",
+      "pl": "Policja zabrania mu wstępu na odgrodzony teren.",
+      "de": "Die Polizei verbietet ihm den Zutritt zum abgesperrten Bereich.",
+      "level": "B2"
+    },
+    {
+      "en": "The university offers you (plural) an exchange semester in Vienna.",
+      "pl": "Uniwersytet oferuje wam semestr wymiany w Wiedniu.",
+      "de": "Die Universität bietet euch ein Austauschsemester in Wien an.",
+      "level": "B2"
+    },
+    {
+      "en": "The tax advisor explains the new deduction rule to me.",
+      "pl": "Doradca podatkowy wyjaśnia mi nową zasadę odliczeń.",
+      "de": "Der Steuerberater erklärt mir die neue Abzugsregel.",
+      "level": "B2"
+    },
+    {
+      "en": "The rescue team brings them warm blankets and hot tea.",
+      "pl": "Zespół ratunkowy przynosi im ciepłe koce i gorącą herbatę.",
+      "de": "Das Rettungsteam bringt ihnen warme Decken und heißen Tee.",
+      "level": "B2"
+    },
+    {
+      "en": "The high energy prices are causing us major problems.",
+      "pl": "Wysokie ceny energii sprawiają nam poważne problemy.",
+      "de": "Die hohen Energiepreise bereiten uns große Probleme.",
+      "level": "B2"
+    },
+    {
+      "en": "She answers him politely despite the sharp criticism.",
+      "pl": "Ona odpowiada mu uprzejmie mimo ostrej krytyki.",
+      "de": "Sie antwortet ihm höflich trotz der scharfen Kritik.",
+      "level": "B2"
+    },
+    {
+      "en": "We hand the missing bank statements over to him immediately.",
+      "pl": "Natychmiast przekazujemy mu brakujące wyciągi bankowe.",
+      "de": "Wir übergeben ihm sofort die fehlenden Kontoauszüge.",
+      "level": "B2"
+    },
+    {
+      "en": "The IT department gives you (formal) temporary access to the archive.",
+      "pl": "Dział IT daje Panu tymczasowy dostęp do archiwum.",
+      "de": "Die IT-Abteilung gibt Ihnen vorübergehend Zugriff auf das Archiv.",
+      "level": "B2"
+    },
+    {
+      "en": "The train conductor gives her clear information about the connecting train.",
+      "pl": "Konduktor udziela jej jasnej informacji o pociągu przesiadkowym.",
+      "de": "Der Schaffner gibt ihr eine klare Auskunft über den Anschlusszug.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary reports the liquidity surplus to us every Friday.",
+      "pl": "Spółka zależna zgłasza nam nadwyżkę płynności w każdy piątek.",
+      "de": "Die Tochtergesellschaft meldet uns jeden Freitag den Liquiditätsüberschuss.",
+      "level": "B2"
+    },
+    {
+      "en": "He disagrees with her on the environmental reform.",
+      "pl": "On sprzeciwia się jej w sprawie reformy środowiskowej.",
+      "de": "Er widerspricht ihr bei der Umweltreform.",
+      "level": "B2"
+    },
+    {
+      "en": "The editorial office owes them a public correction.",
+      "pl": "Redakcja jest im winna publiczne sprostowanie.",
+      "de": "Die Redaktion schuldet ihnen eine öffentliche Richtigstellung.",
+      "level": "B2"
+    },
+    {
+      "en": "We guarantee you (plural) transparent pricing without hidden fees.",
+      "pl": "Gwarantujemy wam przejrzyste ceny bez ukrytych opłat.",
+      "de": "Wir garantieren euch transparente Preise ohne versteckte Gebühren.",
+      "level": "B2"
+    },
+    {
+      "en": "The coach gives us clear tactical instructions before the match.",
+      "pl": "Trener daje nam jasne wskazówki taktyczne przed meczem.",
+      "de": "Der Trainer gibt uns vor dem Spiel klare taktische Anweisungen.",
+      "level": "B2"
+    },
+    {
+      "en": "The customer service team apologizes to me for the long delay.",
+      "pl": "Dział obsługi klienta przeprasza mnie za długie opóźnienie.",
+      "de": "Das Kundendienstteam entschuldigt sich bei mir für die lange Verzögerung.",
+      "level": "B2"
+    },
+    {
+      "en": "The management board approves a higher travel budget for her.",
+      "pl": "Zarząd zatwierdza jej wyższy budżet podróżny.",
+      "de": "Der Vorstand genehmigt ihr ein höheres Reisebudget.",
+      "level": "B2"
+    },
+    {
+      "en": "The loud traffic noise makes concentrating difficult for me.",
+      "pl": "Głośny ruch uliczny utrudnia mi koncentrację.",
+      "de": "Der laute Straßenverkehr erschwert mir die Konzentration.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline refunds them the ticket price within fourteen days.",
+      "pl": "Linia lotnicza zwraca im cenę biletu w ciągu czternastu dni.",
+      "de": "Die Fluggesellschaft erstattet ihnen den Ticketpreis innerhalb von vierzehn Tagen.",
+      "level": "B2"
+    },
+    {
+      "en": "The doctor prescribes him a new medication against allergies.",
+      "pl": "Lekarz przepisuje mu nowy lek na alergię.",
+      "de": "Der Arzt verschreibt ihm ein neues Medikament gegen Allergien.",
+      "level": "B2"
+    },
+    {
+      "en": "I leave the final decision to you (informal sg.).",
+      "pl": "Zostawiam ci ostateczną decyzję.",
+      "de": "Ich überlasse dir die endgültige Entscheidung.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank charges us a small fee for the international transfer.",
+      "pl": "Bank pobiera od nas niewielką opłatę za przelew międzynarodowy.",
+      "de": "Die Bank berechnet uns eine kleine Gebühr für die Auslandsüberweisung.",
+      "level": "B2"
+    },
+    {
+      "en": "The historian shows her an unpublished letter from 1920.",
+      "pl": "Historyk pokazuje jej niepublikowany list z 1920 roku.",
+      "de": "Der Historiker zeigt ihr einen unveröffentlichten Brief aus dem Jahr 1920.",
+      "level": "B2"
+    },
+    {
+      "en": "The insurance company pays him compensation after the storm damage.",
+      "pl": "Towarzystwo ubezpieczeniowe wypłaca mu odszkodowanie po szkodach burzowych.",
+      "de": "Die Versicherung zahlt ihm nach dem Sturmschaden eine Entschädigung.",
+      "level": "B2"
+    },
+    {
+      "en": "She sends it to you (formal) as a signed PDF file.",
+      "pl": "Ona wysyła to Panu jako podpisany plik PDF.",
+      "de": "Sie sendet es Ihnen als signierte PDF-Datei.",
+      "level": "B2"
+    },
+    {
+      "en": "The architecture of the old town hall impresses us every time.",
+      "pl": "Architektura starego ratusza za każdym razem robi na nas wrażenie.",
+      "de": "Die Architektur des alten Rathauses imponiert uns jedes Mal.",
+      "level": "B2"
+    },
+    {
+      "en": "The constitutional court denies him the right to appeal.",
+      "pl": "Sąd konstytucyjny odmawia mu prawa do odwołania.",
+      "de": "Das Verfassungsgericht verweigert ihm das Recht auf Berufung.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator grants them an extension until the end of the quarter.",
+      "pl": "Organ nadzoru przyznaje im przedłużenie terminu do końca kwartału.",
+      "de": "Die Aufsichtsbehörde gewährt ihnen eine Fristverlängerung bis zum Quartalsende.",
+      "level": "C1"
+    },
+    {
+      "en": "This strict data-protection requirement seems excessive to us.",
+      "pl": "Ten surowy wymóg ochrony danych wydaje nam się nadmierny.",
+      "de": "Diese strenge Datenschutzvorgabe erscheint uns übertrieben.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry entrusts her with the coordination of the energy transition.",
+      "pl": "Ministerstwo powierza jej koordynację transformacji energetycznej.",
+      "de": "Das Ministerium vertraut ihr die Koordination der Energiewende an.",
+      "level": "C1"
+    },
+    {
+      "en": "The group discloses the contingent liabilities to them in the notes.",
+      "pl": "Grupa kapitałowa ujawnia im zobowiązania warunkowe w informacji dodatkowej.",
+      "de": "Der Konzern legt ihnen die Eventualverbindlichkeiten im Anhang offen.",
+      "level": "C1"
+    },
+    {
+      "en": "No plausible explanation for the measurement error occurs to me.",
+      "pl": "Nie przychodzi mi do głowy żadne wiarygodne wyjaśnienie błędu pomiaru.",
+      "de": "Mir fällt keine plausible Erklärung für den Messfehler ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The external auditor reports a material valuation risk to you (formal).",
+      "pl": "Zewnętrzny audytor zgłasza Panu istotne ryzyko wyceny.",
+      "de": "Der externe Prüfer meldet Ihnen ein wesentliches Bewertungsrisiko.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor attributes a central role in the fraud case to him.",
+      "pl": "Prokurator przypisuje mu centralną rolę w sprawie o oszustwo.",
+      "de": "Die Staatsanwaltschaft schreibt ihm eine zentrale Rolle im Betrugsfall zu.",
+      "level": "C1"
+    },
+    {
+      "en": "The research institute provides us with reliable long-term data.",
+      "pl": "Instytut badawczy dostarcza nam wiarygodnych danych długoterminowych.",
+      "de": "Das Forschungsinstitut liefert uns zuverlässige Langzeitdaten.",
+      "level": "C1"
+    },
+    {
+      "en": "The syndicate bank confirms the refinancing facility to her in writing.",
+      "pl": "Bank konsorcjalny potwierdza jej na piśmie linię refinansowania.",
+      "de": "Die Konsortialbank bestätigt ihr schriftlich die Refinanzierungslinie.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipal utility guarantees them an uninterrupted heat supply.",
+      "pl": "Przedsiębiorstwo komunalne gwarantuje im nieprzerwane dostawy ciepła.",
+      "de": "Der kommunale Versorger garantiert ihnen eine unterbrechungsfreie Wärmeversorgung.",
+      "level": "C1"
+    },
+    {
+      "en": "It is clear to me that this reform requires broad parliamentary support.",
+      "pl": "Jest dla mnie jasne, że ta reforma wymaga szerokiego poparcia parlamentarnego.",
+      "de": "Mir ist klar, dass diese Reform eine breite parlamentarische Unterstützung erfordert.",
+      "level": "C1"
+    },
+    {
+      "en": "The parent company grants us an intercompany loan at market rates.",
+      "pl": "Spółka matka udziela nam pożyczki wewnątrzgrupowej na warunkach rynkowych.",
+      "de": "Die Muttergesellschaft gewährt uns ein konzerninternes Darlehen zu Marktkonditionen.",
+      "level": "C1"
+    },
+    {
+      "en": "The diplomat conveys the compromise proposal to them behind closed doors.",
+      "pl": "Dyplomata przekazuje im propozycję kompromisu za zamkniętymi drzwiami.",
+      "de": "Der Diplomat übermittelt ihnen den Kompromissvorschlag hinter verschlossenen Türen.",
+      "level": "C1"
+    },
+    {
+      "en": "The environmental agency imposes strict emission limits on him.",
+      "pl": "Agencja ochrony środowiska nakłada na niego surowe limity emisji.",
+      "de": "Das Umweltamt erlegt ihm strenge Emissionsgrenzwerte auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The analyst team demonstrates to us how interest rate hikes affect cash flow.",
+      "pl": "Zespół analityków pokazuje nam, jak podwyżki stóp procentowych wpływają na przepływy pieniężne.",
+      "de": "Das Analystenteam zeigt uns auf, wie sich Zinserhöhungen auf den Cashflow auswirken.",
+      "level": "C1"
+    },
+    {
+      "en": "The university senate awards her an honorary doctorate for her life's work.",
+      "pl": "Senat uczelni przyznaje jej doktorat honoris causa za całokształt twórczości.",
+      "de": "Der Senat verleiht ihr die Ehrendoktorwürde für ihr Lebenswerk.",
+      "level": "C1"
+    },
+    {
+      "en": "The compliance officer advises you (plural) against signing the side letter.",
+      "pl": "Oficer ds. zgodności odradza wam podpisanie listu dodatkowego.",
+      "de": "Der Compliance-Beauftragte rät euch davon ab, die Nebenabrede zu unterzeichnen.",
+      "level": "C1"
+    },
+    {
+      "en": "The court ruling leaves him little room for a renewed objection.",
+      "pl": "Orzeczenie sądu pozostawia mu niewiele pola na ponowny sprzeciw.",
+      "de": "Das Gerichtsurteil lässt ihm wenig Spielraum für einen erneuten Einspruch.",
+      "level": "C1"
+    },
+    {
+      "en": "The archive grants us access to the previously classified diplomatic files.",
+      "pl": "Archiwum udziela nam dostępu do wcześniej utajnionych akt dyplomatycznych.",
+      "de": "Das Archiv gewährt uns Zugang zu den bisher geheimen diplomatischen Akten.",
+      "level": "C1"
+    },
+    {
+      "en": "The Supreme Court denies them any retroactive claim to compensation.",
+      "pl": "Sąd Najwyższy odmawia im jakiegokolwiek roszczenia wstecznego o odszkodowanie.",
+      "de": "Der Oberste Gerichtshof spricht ihnen jeden rückwirkenden Entschädigungsanspruch ab.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee assigns her the lead role in the forensic investigation.",
+      "pl": "Komitet audytu powierza jej wiodącą rolę w dochodzeniu śledczym.",
+      "de": "Der Prüfungsausschuss überträgt ihr die Federführung bei der forensischen Untersuchung.",
+      "level": "C2"
+    },
+    {
+      "en": "A methodological flaw in the comparative study immediately caught my eye.",
+      "pl": "Od razu rzucił mi się w oczy błąd metodologiczny w badaniu porównawczym.",
+      "de": "Ein methodischer Mangel in der Vergleichsstudie fiel mir sofort ins Auge.",
+      "level": "C2"
+    },
+    {
+      "en": "The supervisory authority explicitly prohibits them from distributing dividends this year.",
+      "pl": "Organ nadzoru wyraźnie zabrania im wypłaty dywidendy w tym roku.",
+      "de": "Die Aufsichtsbehörde untersagt ihnen ausdrücklich die Ausschüttung von Dividenden in diesem Jahr.",
+      "level": "C2"
+    },
+    {
+      "en": "Despite persistent criticism, the majority of the parliament follows him on fiscal policy.",
+      "pl": "Mimo uporczywej krytyki większość parlamentu podąża za nim w kwestii polityki fiskalnej.",
+      "de": "Trotz anhaltender Kritik folgt ihm die Mehrheit des Parlaments in der Fiskalpolitik.",
+      "level": "C2"
+    },
+    {
+      "en": "The statutory auditor submits it to you (formal) prior to the supervisory board meeting.",
+      "pl": "Biegły rewident przedkłada to Panu przed posiedzeniem rady nadzorczej.",
+      "de": "Der Abschlussprüfer legt es Ihnen vor der Aufsichtsratssitzung vor.",
+      "level": "C2"
+    },
+    {
+      "en": "In his sharp reply, the philosopher contradicts her on every fundamental premise.",
+      "pl": "W swojej ostrej odpowiedzi filozof przeczy jej w każdej fundamentalnej przesłance.",
+      "de": "In seiner scharfen Erwiderung widerspricht ihr der Philosoph in jeder grundlegenden Prämisse.",
+      "level": "C2"
+    },
+    {
+      "en": "The central bank signals to us that monetary tightening remains unavoidable.",
+      "pl": "Bank centralny sygnalizuje nam, że zacieśnienie polityki pieniężnej pozostaje nieuniknione.",
+      "de": "Die Zentralbank signalisiert uns, dass eine geldpolitische Straffung unvermeidlich bleibt.",
+      "level": "C2"
+    },
+    {
+      "en": "The linguistic manuscript seemed authentic to him only after careful paleographic analysis.",
+      "pl": "Rękopis językowy wydał mu się autentyczny dopiero po dokładnej analizie paleograficznej.",
+      "de": "Die sprachwissenschaftliche Handschrift erschien ihm erst nach sorgfältiger paläografischer Analyse authentisch.",
+      "level": "C2"
+    },
+    {
+      "en": "The parliamentary commission guarantees them full legal protection for their testimony.",
+      "pl": "Komisja parlamentarna gwarantuje im pełną ochronę prawną za złożone zeznania.",
+      "de": "Der parlamentarische Untersuchungsausschuss sichert ihnen vollen Rechtsschutz für ihre Aussage zu.",
+      "level": "C2"
+    }
+  ]
+}

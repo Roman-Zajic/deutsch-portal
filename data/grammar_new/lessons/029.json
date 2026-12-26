@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "029",
+    "code": "029",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Core Dative-Only Verbs: helfen, danken, gefallen, gehören",
+      "pl": "Podstawowe czasowniki z celownikiem: helfen, danken, gefallen, gehören"
+    },
+    "subtitle": "Verben mit Dativ"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, most action verbs take a direct object in the accusative case. However, a small, high-frequency group of verbs breaks that pattern completely: they govern the <strong>dative case</strong> (<em>Dativ</em>) even when they have only one object. Four of the most important dative-only verbs in everyday speech, workplace emails, and financial reporting are <strong>helfen</strong> (to help), <strong>danken</strong> (to thank), <strong>gefallen</strong> (to please / to appeal to), and <strong>gehören</strong> (to belong to). Learning these four early prevents one of the stubbornest German mistakes—putting <em>mich</em>, <em>dich</em>, or <em>den</em> after verbs that strictly require <em>mir</em>, <em>dir</em>, or <em>dem</em>.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> The verbs <em>helfen</em>, <em>danken</em>, <em>gefallen</em>, and <em>gehören</em> <strong>never</strong> take an accusative object. The person, company, or institution receiving the help, thanks, impression, or ownership always stands in the <strong>dative</strong>: <em>dem</em> (m/n), <em>der</em> (f), <em>den + -n</em> (pl), or <em>mir / dir / ihm / ihr / uns / euch / ihnen / Ihnen</em>.</div>",
+        "<h3>1. Why these verbs reject the accusative</h3><p>English offers almost no visible clue here because <em>I help him</em> and <em>I see him</em> use the exact same pronoun form. In German, however, the dative marks a <strong>beneficiary or recipient</strong> rather than a physical target acted upon directly. When you help or thank someone, you do something <em>for</em> or <em>to</em> that person; when something pleases you or belongs to you, you are the receiver of that impression or ownership. If you speak Polish, your instinct with <em>helfen</em> (<em>pomagać komuś</em>), <em>danken</em> (<em>dziękować komuś</em>), and <em>gefallen</em> (<em>podobać się komuś</em>) already points straight to the dative. Watch out for <em>gehören</em>, though: unlike Polish <em>należeć do + dopełniacz</em> or English <em>belong to</em>, German <em>gehören</em> takes a <strong>bare dative with no preposition</strong>.</p><ul><li><em>Ich <strong>helfe meinem Kollegen</strong>.</em> (never <em>meinen Kollegen</em>)</li><li><em>Wir <strong>danken der Prüferin</strong> für den Bericht.</em> (feminine dative article <em>der</em>)</li><li><em>Das Gebäude <strong>gehört einer Bank</strong>.</em> (no <em>zu</em>—bare dative <em>einer Bank</em>)</li></ul><p>Also note that <em>helfen</em> and <em>gefallen</em> change their stem vowel in the 2nd and 3rd person singular present tense: <em>du hilfst, er/sie/es hilft</em> and <em>du gefällst, er/sie/es gefällt</em>.</p>",
+        "<table><thead><tr><th>Verb</th><th>Meaning</th><th>Key Present Forms</th><th>Example</th></tr></thead><tbody><tr><td class='de'><strong>helfen</strong></td><td>to help</td><td class='de'>helfe, <strong>hilfst, hilft</strong>, helfen</td><td class='de'>Sie <strong>hilft dem</strong> Kunden.</td></tr><tr><td class='de'><strong>danken</strong></td><td>to thank</td><td class='de'>danke, dankst, dankt, danken</td><td class='de'>Wir <strong>danken Ihnen</strong>.</td></tr><tr><td class='de'><strong>gefallen</strong></td><td>to please / appeal to</td><td class='de'>gefalle, <strong>gefällst, gefällt</strong></td><td class='de'>Der Plan <strong>gefällt mir</strong>.</td></tr><tr><td class='de'><strong>gehören</strong></td><td>to belong to</td><td class='de'>gehöre, gehörst, gehört</td><td class='de'>Das Konto <strong>gehört uns</strong>.</td></tr></tbody></table>",
+        "<h3>2. Dative articles and personal pronouns at a glance</h3><p>Unlike the accusative, where only masculine singular changes, the dative visibly marks <strong>every gender and the plural</strong>. Masculine and neuter share <em>dem / einem / meinem</em>, feminine shifts to <em>der / einer / meiner</em>, and plural takes <em>den / meinen</em> plus an extra <strong>-n</strong> on the noun itself whenever the plural does not already end in <em>-n</em> or <em>-s</em> (<em>den Kindern</em>, <em>den Mitarbeitern</em>, <em>den Banken</em>).</p><p>Personal pronouns also switch to dedicated dative forms: <strong>mir</strong> (to me), <strong>dir</strong> (to you, sg.), <strong>ihm</strong> (to him/it), <strong>ihr</strong> (to her), <strong>uns</strong> (to us), <strong>euch</strong> (to you, pl.), <strong>ihnen</strong> (to them), and <strong>Ihnen</strong> (to you, formal). Notice that only <em>uns</em> and <em>euch</em> look the same in accusative and dative; every singular form and the 3rd-person plural change completely.</p>",
+        "<table><thead><tr><th>Category</th><th>Nominative</th><th>Accusative</th><th>Dative (Required here!)</th></tr></thead><tbody><tr><td>Masculine / Neuter</td><td class='de'>der / das / ein</td><td class='de'>den / das / einen</td><td class='de'><strong>dem / einem / meinem</strong></td></tr><tr><td>Feminine</td><td class='de'>die / eine</td><td class='de'>die / eine</td><td class='de'><strong>der / einer / meiner</strong></td></tr><tr><td>Plural</td><td class='de'>die / meine</td><td class='de'>die / meine</td><td class='de'><strong>den / meinen (+ -n)</strong></td></tr><tr><td>Personal Pronouns</td><td class='de'>ich / du / er / sie / wir / sie / Sie</td><td class='de'>mich / dich / ihn / sie / uns / sie / Sie</td><td class='de'><strong>mir / dir / ihm / ihr / uns / ihnen / Ihnen</strong></td></tr></tbody></table>",
+        "<h3>3. Subject flip with gefallen and word-order flexibility</h3><p>English learners often trip over <strong>gefallen</strong> because English says <em>I like the report</em> (person = subject), whereas German says <em>Der Bericht gefällt mir</em> (literally: <em>The report pleases to me</em>). The <strong>thing or person being liked is the nominative subject</strong>, so the verb agrees with it (<em>Der Bericht <strong>gefällt</strong> mir</em> vs. <em>Die Zahlen <strong>gefallen</strong> mir</em>). Because the dative case clearly marks the receiver, German frequently moves the dative phrase to position 1 for emphasis: <em><strong>Mir</strong> gefällt das Konzept</em> or <em><strong>Dem Vorstand</strong> hilft diese Analyse</em>.</p><ul><li><em><strong>Uns</strong> gefallen die neuen Konditionen.</em> (plural subject <em>die neuen Konditionen</em> → <em>gefallen</em>; dative experiencer <em>uns</em> in position 1)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: accusative after helfen/danken, or reversing gefallen</strong><p>✗ Ich danke <strong>dich</strong>. / Sie hilft <strong>den</strong> Kollegen (sg.). / Ich <strong>gefalle</strong> das Buch. / Das gehört <strong>zu mir</strong>.</p><p>✓ Ich danke <strong>dir</strong>. / Sie hilft <strong>dem</strong> Kollegen. / Das Buch <strong>gefällt mir</strong>. / Das gehört <strong>mir</strong>.</p><p>Always check both the case ending (<em>dem/der/den -n</em> or <em>mir/dir/Ihnen</em>) and, for <em>gefallen</em>, make sure the verb matches the item liked.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the Wem? test</strong><p>Replace the object with the question <em>Wem?</em> (To whom?). <em>Wem hilfst du?</em> → <em>dem Nachbarn</em>. <em>Wem gefällt die Bilanz?</em> → <em>dem Prüfer</em>. <em>Wem gehört die Firma?</em> → <em>einer Holding</em>. Whenever <em>Wem?</em> fits naturally, lock in the dative endings <strong>-m, -r, -n (+ -n)</strong>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Four core verbs</strong><p><em>helfen, danken, gefallen, gehören</em> always take Dative.</p></div><div class='tile'><strong>Dative articles</strong><p><em>dem</em> (m/n), <em>der</em> (f), <em>den + -n</em> (pl)</p></div><div class='tile'><strong>Dative pronouns</strong><p><em>mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen</em></p></div><div class='tile'><strong>gefallen logic</strong><p>Item liked = Nominative; person = Dative (<em>Es gefällt mir</em>).</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim większość czasowników czynnościowych łączy się z dopełnieniem w bierniku. Niewielka, lecz bardzo częsta grupa czasowników całkowicie przełamuje ten schemat: wymaga <strong>celownika</strong> (<em>Dativ</em>), nawet jeśli w zdaniu występuje tylko jedno dopełnienie. Cztery najważniejsze z nich w codziennych rozmowach, korespondencji biurowej i raportach finansowych to <strong>helfen</strong> (pomagać), <strong>danken</strong> (dziękować), <strong>gefallen</strong> (podobać się) oraz <strong>gehören</strong> (należeć do). Wczesne utrwalenie tej czwórki chroni przed jednym z najczęstszych błędów—używaniem form <em>mich</em>, <em>dich</em> czy <em>den</em> zamiast <em>mir</em>, <em>dir</em> i <em>dem</em>.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Czasowniki <em>helfen</em>, <em>danken</em>, <em>gefallen</em> oraz <em>gehören</em> <strong>nigdy</strong> nie łączą się z biernikiem. Osoba, firma lub instytucja otrzymująca pomoc, podziękowanie, wrażenie czy prawo własności zawsze stoi w <strong>celowniku</strong>: <em>dem</em> (m/n), <em>der</em> (ż), <em>den + -n</em> (lm) lub <em>mir / dir / ihm / ihr / uns / euch / ihnen / Ihnen</em>.</div>",
+        "<h3>1. Dlaczego te czasowniki odrzucają biernik</h3><p>W języku niemieckim celownik oznacza <strong>odbiorcę lub beneficjenta</strong> czynności, a nie obiekt fizycznie przekształcany. Dla osoby mówiącej po polsku intuicja przy czasownikach <em>helfen</em> (<em>pomagać komuś</em>), <em>danken</em> (<em>dziękować komuś</em>) oraz <em>gefallen</em> (<em>podobać się komuś</em>) jest ogromnym ułatwieniem, ponieważ wszystkie trzy również w polskim rządzą celownikiem. Uważaj jednak na <strong>gehören</strong>: w przeciwieństwie do polskiego <em>należeć do + dopełniacz</em> czy angielskiego <em>belong to</em>, niemieckie <em>gehören</em> przyjmuje <strong>czysty celownik bez żadnego przyimka</strong>.</p><ul><li><em>Ich <strong>helfe meinem Kollegen</strong>.</em> (nigdy <em>meinen Kollegen</em>)</li><li><em>Wir <strong>danken der Prüferin</strong> für den Bericht.</em> (żeński rodzajnik celownika <em>der</em>)</li><li><em>Das Gebäude <strong>gehört einer Bank</strong>.</em> (bez <em>zu</em>—czysty celownik <em>einer Bank</em>)</li></ul><p>Pamiętaj też, że <em>helfen</em> oraz <em>gefallen</em> zmieniają samogłoskę tematyczną w 2. i 3. osobie l. poj. czasu teraźniejszego: <em>du hilfst, er/sie/es hilft</em> oraz <em>du gefällst, er/sie/es gefällt</em>.</p>",
+        "<table><thead><tr><th>Czasownik</th><th>Znaczenie</th><th>Kluczowe formy teraźniejsze</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'><strong>helfen</strong></td><td>pomagać</td><td class='de'>helfe, <strong>hilfst, hilft</strong>, helfen</td><td class='de'>Sie <strong>hilft dem</strong> Kunden.</td></tr><tr><td class='de'><strong>danken</strong></td><td>dziękować</td><td class='de'>danke, dankst, dankt, danken</td><td class='de'>Wir <strong>danken Ihnen</strong>.</td></tr><tr><td class='de'><strong>gefallen</strong></td><td>podobać się</td><td class='de'>gefalle, <strong>gefällst, gefällt</strong></td><td class='de'>Der Plan <strong>gefällt mir</strong>.</td></tr><tr><td class='de'><strong>gehören</strong></td><td>należeć do</td><td class='de'>gehöre, gehörst, gehört</td><td class='de'>Das Konto <strong>gehört uns</strong>.</td></tr></tbody></table>",
+        "<h3>2. Rodzajniki i zaimki w celowniku w skrócie</h3><p>W przeciwieństwie do biernika, w którym zmienia się wyłącznie rodzaj męski, celownik wyraźnie oznacza <strong>każdy rodzaj oraz liczbę mnogą</strong>. Rodzaj męski i nijaki dzielą formę <em>dem / einem / meinem</em>, rodzaj żeński przyjmuje <em>der / einer / meiner</em>, a liczba mnoga otrzymuje <em>den / meinen</em> oraz dodatkowe <strong>-n</strong> na końcu samego rzeczownika, jeśli jego liczba mnoga nie kończy się już na <em>-n</em> lub <em>-s</em> (<em>den Kindern</em>, <em>den Mitarbeitern</em>, <em>den Banken</em>).</p><p>Zaimki osobowe również przechodzą na odrębne formy celownika: <strong>mir</strong> (mi), <strong>dir</strong> (ci), <strong>ihm</strong> (jemu), <strong>ihr</strong> (jej), <strong>uns</strong> (nam), <strong>euch</strong> (wam), <strong>ihnen</strong> (im) oraz <strong>Ihnen</strong> (Panu/Pani/Państwu). Jedynie <em>uns</em> i <em>euch</em> brzmią tak samo jak w bierniku; cała reszta zmienia się całkowicie.</p>",
+        "<table><thead><tr><th>Kategoria</th><th>Mianownik</th><th>Biernik</th><th>Celownik (Wymagany tutaj!)</th></tr></thead><tbody><tr><td>Męski / Nijaki</td><td class='de'>der / das / ein</td><td class='de'>den / das / einen</td><td class='de'><strong>dem / einem / meinem</strong></td></tr><tr><td>Żeński</td><td class='de'>die / eine</td><td class='de'>die / eine</td><td class='de'><strong>der / einer / meiner</strong></td></tr><tr><td>Liczba mnoga</td><td class='de'>die / meine</td><td class='de'>die / meine</td><td class='de'><strong>den / meinen (+ -n)</strong></td></tr><tr><td>Zaimki osobowe</td><td class='de'>ich / du / er / sie / wir / sie / Sie</td><td class='de'>mich / dich / ihn / sie / uns / sie / Sie</td><td class='de'><strong>mir / dir / ihm / ihr / uns / ihnen / Ihnen</strong></td></tr></tbody></table>",
+        "<h3>3. Szyk zdania i logika czasownika gefallen</h3><p>Podobnie jak w polskim (<em>Ten raport mi się podoba</em>), przy czasowniku <strong>gefallen</strong> to <strong>rzecz lub osoba, która się podoba, jest podmiotem w mianowniku</strong>, więc czasownik odmienia się przez nią (<em>Der Bericht <strong>gefällt</strong> mir</em> vs. <em>Die Zahlen <strong>gefallen</strong> mir</em>). Osoba odbierająca wrażenie stoi w celowniku. Ponieważ celownik wyraźnie oznacza odbiorcę, niemiecki często przesuwa frazę celownikową na pierwszą pozycję dla podkreślenia sensu: <em><strong>Mir</strong> gefällt das Konzept</em> lub <em><strong>Dem Vorstand</strong> hilft diese Analyse</em>.</p><ul><li><em><strong>Uns</strong> gefallen die neuen Konditionen.</em> (podmiot w l. mn. <em>die neuen Konditionen</em> → <em>gefallen</em>; odbiorca <em>uns</em> na początku zdania)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: biernik po helfen/danken albo dodanie przyimka zu po gehören</strong><p>✗ Ich danke <strong>dich</strong>. / Sie hilft <strong>den</strong> Kollegen (l. poj.). / Ich <strong>gefalle</strong> das Buch. / Das gehört <strong>zu mir</strong>.</p><p>✓ Ich danke <strong>dir</strong>. / Sie hilft <strong>dem</strong> Kollegen. / Das Buch <strong>gefällt mir</strong>. / Das gehört <strong>mir</strong>.</p><p>Zawsze sprawdzaj końcówkę celownika (<em>dem/der/den -n</em> albo <em>mir/dir/Ihnen</em>), a przy <em>gefallen</em> dopasuj czasownik do przedmiotu oceny.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test Wem?</strong><p>Zastąp dopełnienie pytaniem <em>Wem?</em> (Komu? Czemu?). <em>Wem hilfst du?</em> → <em>dem Nachbarn</em>. <em>Wem gefällt die Bilanz?</em> → <em>dem Prüfer</em>. <em>Wem gehört die Firma?</em> → <em>einer Holding</em>. Gdy pasuje <em>Wem?</em>, od razu sięgnij po końcówki celownika <strong>-m, -r, -n (+ -n)</strong>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Cztery główne czasowniki</strong><p><em>helfen, danken, gefallen, gehören</em> zawsze łączą się z celownikiem.</p></div><div class='tile'><strong>Rodzajniki celownika</strong><p><em>dem</em> (m/n), <em>der</em> (ż), <em>den + -n</em> (lm)</p></div><div class='tile'><strong>Zaimki celownika</strong><p><em>mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen</em></p></div><div class='tile'><strong>Logika gefallen</strong><p>Rzecz oceniana = Mianownik; odbiorca = Celownik (<em>Es gefällt mir</em>).</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **helfe meiner Mutter**.",
+      "en": "I am helping my mother.",
+      "pl": "Pomagam mojej mamie.",
+      "level": "A1"
+    },
+    {
+      "de": "Das Buch **gehört mir**.",
+      "en": "The book belongs to me.",
+      "pl": "Ta książka należy do mnie.",
+      "level": "A1"
+    },
+    {
+      "de": "Die Stadt **gefällt uns**.",
+      "en": "We like the city.",
+      "pl": "To miasto nam się podoba.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir **danken dem Kellner** für den Service.",
+      "en": "We thank the waiter for the service.",
+      "pl": "Dziękujemy kelnerowi za obsługę.",
+      "level": "A2"
+    },
+    {
+      "de": "Der blaue Mantel **gefällt meiner Schwester**.",
+      "en": "My sister likes the blue coat.",
+      "pl": "Niebieski płaszcz podoba się mojej siostrze.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Tasche auf dem Stuhl **gehört einem Gast**.",
+      "en": "The bag on the chair belongs to a guest.",
+      "pl": "Torba na krześle należy do gościa.",
+      "level": "A2"
+    },
+    {
+      "de": "Die neue Kollegin **hilft den Praktikanten** bei der Arbeit.",
+      "en": "The new female colleague helps the interns with their work.",
+      "pl": "Nowa koleżanka pomaga stażystom w pracy.",
+      "level": "B1"
+    },
+    {
+      "de": "Das klare Konzept **gefällt dem Abteilungsleiter**.",
+      "en": "The department head likes the clear concept.",
+      "pl": "Przejrzysta koncepcja podoba się kierownikowi działu.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir **danken der Ärztin** für die schnelle Hilfe.",
+      "en": "We thank the female doctor for the quick help.",
+      "pl": "Dziękujemy lekarce za szybką pomoc.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Parkplatz hinter dem Gebäude **gehört unserer Firma**.",
+      "en": "The car park behind the building belongs to our company.",
+      "pl": "Parking za budynkiem należy do naszej firmy.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Wirtschaftsprüfer **hilft dem Unternehmen** bei der Umstellung.",
+      "en": "The statutory auditor helps the company with the transition.",
+      "pl": "Biegły rewident pomaga przedsiębiorstwu przy zmianie systemu.",
+      "level": "B2"
+    },
+    {
+      "de": "Die neue Regelung **gefällt vielen Verbänden** nicht.",
+      "en": "Many associations do not like the new regulation.",
+      "pl": "Nowa regulacja nie podoba się wielu stowarzyszeniom.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand **dankt den Mitarbeitern** für ihren Einsatz.",
+      "en": "The executive board thanks the employees for their commitment.",
+      "pl": "Zarząd dziękuje pracownikom za ich zaangażowanie.",
+      "level": "B2"
+    },
+    {
+      "de": "Die wertvollen Patente **gehören einer Tochtergesellschaft**.",
+      "en": "The valuable patents belong to a subsidiary.",
+      "pl": "Cenne patenty należą do spółki zależnej.",
+      "level": "B2"
+    },
+    {
+      "de": "Diese gezielte Förderung **hilft mittelständischen Betrieben** in der Krise.",
+      "en": "This targeted funding helps medium-sized enterprises in the crisis.",
+      "pl": "To ukierunkowane wsparcie pomaga średnim przedsiębiorstwom w kryzysie.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Entwurf zum Haushaltsgesetz **gefällt der Opposition** kaum.",
+      "en": "The draft budget act hardly pleases the opposition.",
+      "pl": "Projekt ustawy budżetowej ledwo podoba się opozycji.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Aufsichtsbehörde **dankt den Banken** für die fristgerechte Meldung.",
+      "en": "The supervisory authority thanks the banks for the timely report.",
+      "pl": "Organ nadzoru dziękuje bankom za terminowe zgłoszenie.",
+      "level": "C1"
+    },
+    {
+      "de": "Die umfassende Restrukturierung **hilft dem angeschlagenen Konzern** nachhaltig.",
+      "en": "The comprehensive restructuring helps the troubled group sustainably.",
+      "pl": "Kompleksowa restrukturyzacja trwale pomaga osłabionej grupie kapitałowej.",
+      "level": "C2"
+    },
+    {
+      "de": "Die umstrittene Kapitalerhöhung **gefällt den institutionellen Anlegern** überhaupt nicht.",
+      "en": "The controversial capital increase does not please institutional investors at all.",
+      "pl": "Kontrowersyjne podwyższenie kapitału w ogóle nie podoba się inwestorom instytucjonalnym.",
+      "level": "C2"
+    },
+    {
+      "de": "Die historischen Liegenschaften **gehören einer gemeinnützigen Stiftung**.",
+      "en": "The historic properties belong to a charitable foundation.",
+      "pl": "Zabytkowe nieruchomości należą do fundacji pożytku publicznego.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I am helping my brother.",
+      "pl": "Pomagam mojemu bratu.",
+      "de": "Ich helfe meinem Bruder.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal) like the new apartment?",
+      "pl": "Czy podoba ci się nowe mieszkanie?",
+      "de": "Gefällt dir die neue Wohnung?",
+      "level": "A2"
+    },
+    {
+      "en": "The red bicycle belongs to the child.",
+      "pl": "Czerwony rower należy do dziecka.",
+      "de": "Das rote Fahrrad gehört dem Kind.",
+      "level": "A2"
+    },
+    {
+      "en": "We thank our aunt for the cake.",
+      "pl": "Dziękujemy naszej cioci za ciasto.",
+      "de": "Wir danken unserer Tante für den Kuchen.",
+      "level": "A2"
+    },
+    {
+      "en": "She helps her grandmother in the garden.",
+      "pl": "Ona pomaga swojej babci w ogrodzie.",
+      "de": "Sie hilft ihrer Großmutter im Garten.",
+      "level": "A2"
+    },
+    {
+      "en": "The small dog belongs to me.",
+      "pl": "Ten mały pies należy do mnie.",
+      "de": "Der kleine Hund gehört mir.",
+      "level": "A2"
+    },
+    {
+      "en": "We like the quiet hotel very much.",
+      "pl": "Ten cichy hotel bardzo nam się podoba.",
+      "de": "Das ruhige Hotel gefällt uns sehr.",
+      "level": "A2"
+    },
+    {
+      "en": "He thanks his friends for the invitation.",
+      "pl": "On dziękuje swoim przyjaciołom za zaproszenie.",
+      "de": "Er dankt seinen Freunden für die Einladung.",
+      "level": "A2"
+    },
+    {
+      "en": "The key on the table belongs to you (plural).",
+      "pl": "Klucz na stole należy do was.",
+      "de": "Der Schlüssel auf dem Tisch gehört euch.",
+      "level": "A2"
+    },
+    {
+      "en": "The waiter helps the old man.",
+      "pl": "Kelner pomaga starszemu panu.",
+      "de": "Der Kellner hilft dem alten Mann.",
+      "level": "A2"
+    },
+    {
+      "en": "The technician helps the female customer at the computer.",
+      "pl": "Technik pomaga klientce przy komputerze.",
+      "de": "Der Techniker hilft der Kundin am Computer.",
+      "level": "B1"
+    },
+    {
+      "en": "We thank you (formal) for your quick reply.",
+      "pl": "Dziękujemy Panu za szybką odpowiedź.",
+      "de": "Wir danken Ihnen für Ihre schnelle Antwort.",
+      "level": "B1"
+    },
+    {
+      "en": "Do you (plural) like the new office?",
+      "pl": "Czy podoba wam się nowe biuro?",
+      "de": "Gefällt euch das neue Büro?",
+      "level": "B1"
+    },
+    {
+      "en": "The suitcase at the reception belongs to a female colleague.",
+      "pl": "Walizka na recepcji należy do koleżanki.",
+      "de": "Der Koffer an der Rezeption gehört einer Kollegin.",
+      "level": "B1"
+    },
+    {
+      "en": "The sports club helps the children.",
+      "pl": "Klub sportowy pomaga dzieciom.",
+      "de": "Der Sportverein hilft den Kindern.",
+      "level": "B1"
+    },
+    {
+      "en": "My parents like the quiet village in Bavaria.",
+      "pl": "Moim rodzicom podoba się spokojna wioska w Bawarii.",
+      "de": "Meinen Eltern gefällt das ruhige Dorf in Bayern.",
+      "level": "B1"
+    },
+    {
+      "en": "The director thanks the female assistant for the preparation.",
+      "pl": "Dyrektor dziękuje asystentce za przygotowanie.",
+      "de": "Der Direktor dankt der Assistentin für die Vorbereitung.",
+      "level": "B1"
+    },
+    {
+      "en": "This dark coat belongs to my father.",
+      "pl": "Ten ciemny płaszcz należy do mojego ojca.",
+      "de": "Dieser dunkle Mantel gehört meinem Vater.",
+      "level": "B1"
+    },
+    {
+      "en": "She helps her neighbour with the heavy boxes.",
+      "pl": "Ona pomaga swojemu sąsiadowi z ciężkimi pudłami.",
+      "de": "Sie hilft ihrem Nachbarn bei den schweren Kisten.",
+      "level": "B1"
+    },
+    {
+      "en": "The guests like the bright conference room.",
+      "pl": "Gościom podoba się jasna sala konferencyjna.",
+      "de": "Der helle Konferenzraum gefällt den Gästen.",
+      "level": "B1"
+    },
+    {
+      "en": "We thank the firefighters for their quick intervention.",
+      "pl": "Dziękujemy strażakom za ich szybką interwencję.",
+      "de": "Wir danken den Feuerwehrleuten für ihren schnellen Einsatz.",
+      "level": "B1"
+    },
+    {
+      "en": "The small house by the lake belongs to an older couple.",
+      "pl": "Mały dom nad jeziorem należy do starszej pary.",
+      "de": "Das kleine Haus am See gehört einem älteren Paar.",
+      "level": "B1"
+    },
+    {
+      "en": "I am happy to help you (formal) with the luggage.",
+      "pl": "Chętnie pomogę Pani z bagażem.",
+      "de": "Ich helfe Ihnen gern mit dem Gepäck.",
+      "level": "B1"
+    },
+    {
+      "en": "He likes the modern design of the website.",
+      "pl": "Podoba mu się nowoczesny design strony internetowej.",
+      "de": "Ihm gefällt das moderne Design der Website.",
+      "level": "B1"
+    },
+    {
+      "en": "The patients thank the doctor for his patience.",
+      "pl": "Pacjenci dziękują lekarzowi za jego cierpliwość.",
+      "de": "Die Patienten danken dem Arzt für seine Geduld.",
+      "level": "B1"
+    },
+    {
+      "en": "All laptops in this room belong to the school.",
+      "pl": "Wszystkie laptopy w tym pokoju należą do szkoły.",
+      "de": "Alle Laptops in diesem Raum gehören der Schule.",
+      "level": "B1"
+    },
+    {
+      "en": "A clear overview helps the accounting department.",
+      "pl": "Przejrzyste zestawienie pomaga działowi księgowości.",
+      "de": "Eine klare Übersicht hilft der Buchhaltung.",
+      "level": "B1"
+    },
+    {
+      "en": "The young employees like the flexible working hours.",
+      "pl": "Młodym pracownikom podobają się elastyczne godziny pracy.",
+      "de": "Die flexiblen Arbeitszeiten gefallen den jungen Mitarbeitern.",
+      "level": "B1"
+    },
+    {
+      "en": "The landlord thanks the tenant for the punctual payment.",
+      "pl": "Wynajmujący dziękuje najemcy za terminową płatność.",
+      "de": "Der Vermieter dankt dem Mieter für die pünktliche Zahlung.",
+      "level": "B1"
+    },
+    {
+      "en": "The two parking spaces belong to our neighbour.",
+      "pl": "Te dwa miejsca parkingowe należą do naszego sąsiada.",
+      "de": "Die zwei Parkplätze gehören unserem Nachbarn.",
+      "level": "B1"
+    },
+    {
+      "en": "Regular exercise helps people in old age.",
+      "pl": "Regularny ruch pomaga ludziom w podeszłym wieku.",
+      "de": "Regelmäßige Bewegung hilft den Menschen im Alter.",
+      "level": "B2"
+    },
+    {
+      "en": "Many visitors like the new exhibition in the city museum.",
+      "pl": "Wielu odwiedzającym podoba się nowa wystawa w muzeum miejskim.",
+      "de": "Die neue Ausstellung im Stadtmuseum gefällt vielen Besuchern.",
+      "level": "B2"
+    },
+    {
+      "en": "The digital invoicing system helps the finance team every month.",
+      "pl": "Cyfrowy system fakturowania pomaga zespołowi finansowemu co miesiąc.",
+      "de": "Das digitale Rechnungssystem hilft dem Finanzteam jeden Monat.",
+      "level": "B2"
+    },
+    {
+      "en": "The mayor thanks the volunteers for their commitment.",
+      "pl": "Burmistrz dziękuje wolontariuszom za ich zaangażowanie.",
+      "de": "Der Bürgermeister dankt den Freiwilligen für ihr Engagement.",
+      "level": "B2"
+    },
+    {
+      "en": "This subsidiary belongs to a Swiss holding company.",
+      "pl": "Ta spółka zależna należy do szwajcarskiego holdingu.",
+      "de": "Diese Tochtergesellschaft gehört einer Schweizer Holding.",
+      "level": "B2"
+    },
+    {
+      "en": "The readers like the clear structure of the article.",
+      "pl": "Czytelnikom podoba się przejrzysta struktura artykułu.",
+      "de": "Die klare Struktur des Artikels gefällt den Lesern.",
+      "level": "B2"
+    },
+    {
+      "en": "The emergency doctor helps the injured cyclist immediately.",
+      "pl": "Lekarz pogotowia natychmiast pomaga rannemu rowerzyście.",
+      "de": "Der Notarzt hilft dem verletzten Radfahrer sofort.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO thanks the controller for the detailed forecast.",
+      "pl": "Dyrektor finansowy dziękuje kontrolerowi za szczegółową prognozę.",
+      "de": "Der Finanzvorstand dankt dem Controller für die detaillierte Prognose.",
+      "level": "B2"
+    },
+    {
+      "en": "The historic theatre building belongs to the city.",
+      "pl": "Zabytkowy budynek teatru należy do miasta.",
+      "de": "Das historische Theatergebäude gehört der Stadt.",
+      "level": "B2"
+    },
+    {
+      "en": "A realistic budget helps every project manager.",
+      "pl": "Realistyczny budżet pomaga każdemu kierownikowi projektu.",
+      "de": "Ein realistischer Haushalt hilft jedem Projektleiter.",
+      "level": "B2"
+    },
+    {
+      "en": "The residents like the strict noise protection rules.",
+      "pl": "Mieszkańcom podobają się surowe przepisy o ochronie przed hałasem.",
+      "de": "Die strengen Lärmschutzregeln gefallen den Anwohnern.",
+      "level": "B2"
+    },
+    {
+      "en": "The shareholders like the stable cash flow.",
+      "pl": "Akcjonariuszom podobają się stabilne przepływy pieniężne.",
+      "de": "Der stabile Cashflow gefällt den Aktionären.",
+      "level": "B2"
+    },
+    {
+      "en": "The university thanks the sponsor for the generous donation.",
+      "pl": "Uniwersytet dziękuje sponsorowi za hojną darowiznę.",
+      "de": "Die Universität dankt dem Sponsor für die großzügige Spende.",
+      "level": "B2"
+    },
+    {
+      "en": "The forest near the border belongs to the state.",
+      "pl": "Las w pobliżu granicy należy do państwa.",
+      "de": "Der Wald nahe der Grenze gehört dem Staat.",
+      "level": "B2"
+    },
+    {
+      "en": "Early warning systems help the coastal regions during storms.",
+      "pl": "Systemy wczesnego ostrzegania pomagają regionom przybrzeżnym podczas burz.",
+      "de": "Frühwarnsysteme helfen den Küstenregionen bei Stürmen.",
+      "level": "B2"
+    },
+    {
+      "en": "The lower interest rates help private borrowers.",
+      "pl": "Niższe stopy procentowe pomagają prywatnym kredytobiorcom.",
+      "de": "Die niedrigeren Zinsen helfen privaten Kreditnehmern.",
+      "level": "B2"
+    },
+    {
+      "en": "The coach does not like the jury's decision at all.",
+      "pl": "Decyzja jury wcale nie podoba się trenerowi.",
+      "de": "Die Entscheidung der Jury gefällt dem Trainer überhaupt nicht.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank thanks the corporate client for the long-standing cooperation.",
+      "pl": "Bank dziękuje klientowi korporacyjnemu za wieloletnią współpracę.",
+      "de": "Die Bank dankt dem Firmenkunden für die langjährige Zusammenarbeit.",
+      "level": "B2"
+    },
+    {
+      "en": "The rare manuscripts belong to the national library.",
+      "pl": "Rzadkie rękopisy należą do biblioteki narodowej.",
+      "de": "Die seltenen Handschriften gehören der Nationalbibliothek.",
+      "level": "B2"
+    },
+    {
+      "en": "Modern software helps the police with data analysis.",
+      "pl": "Nowoczesne oprogramowanie pomaga policji w analizie danych.",
+      "de": "Moderne Software hilft der Polizei bei der Datenanalyse.",
+      "level": "B2"
+    },
+    {
+      "en": "The majority of shares belong to a German family business.",
+      "pl": "Większość akcji należy do niemieckiego przedsiębiorstwa rodzinnego.",
+      "de": "Die Mehrheit der Aktien gehört einem deutschen Familienunternehmen.",
+      "level": "B2"
+    },
+    {
+      "en": "Many commuters in the district like the new cycle path.",
+      "pl": "Wielu dojeżdżającym do pracy w dzielnicy podoba się nowa ścieżka rowerowa.",
+      "de": "Der neue Radweg gefällt vielen Pendlern im Stadtteil.",
+      "level": "B2"
+    },
+    {
+      "en": "Automated bank reconciliation helps accounting during month-end closing.",
+      "pl": "Zautomatyzowane uzgadnianie wyciągów bankowych pomaga księgowości podczas zamknięcia miesiąca.",
+      "de": "Der automatische Kontoabgleich hilft der Buchhaltung beim Monatsabschluss.",
+      "level": "B2"
+    },
+    {
+      "en": "The orchestra thanks the audience for the warm applause.",
+      "pl": "Orkiestra dziękuje publiczności za gorące brawa.",
+      "de": "Das Orchester dankt dem Publikum für den warmen Applaus.",
+      "level": "B2"
+    },
+    {
+      "en": "The old mill belongs to a local agricultural cooperative.",
+      "pl": "Stary młyn należy do lokalnej spółdzielni rolniczej.",
+      "de": "Die alte Mühle gehört einer lokalen Agrargenossenschaft.",
+      "level": "B2"
+    },
+    {
+      "en": "The supervisory board likes the cautious cost forecast.",
+      "pl": "Radzie nadzorczej podoba się ostrożna prognoza kosztów.",
+      "de": "Die vorsichtige Kostenprognose gefällt dem Aufsichtsrat.",
+      "level": "B2"
+    },
+    {
+      "en": "Targeted language courses help new specialists with rapid integration.",
+      "pl": "Ukierunkowane kursy językowe pomagają nowym specjalistom w szybkiej integracji.",
+      "de": "Gezielte Sprachkurse helfen neuen Fachkräften bei der schnellen Integration.",
+      "level": "B2"
+    },
+    {
+      "en": "The external auditor thanks the finance department for the complete documentation.",
+      "pl": "Zewnętrzny audytor dziękuje działowi finansowemu za kompletną dokumentację.",
+      "de": "Der externe Prüfer dankt der Finanzabteilung für die vollständige Dokumentation.",
+      "level": "B2"
+    },
+    {
+      "en": "Many citizens like the new climate proposal.",
+      "pl": "Wielu obywatelom podoba się nowa propozycja klimatyczna.",
+      "de": "Der neue Klimavorschlag gefällt vielen Bürgern.",
+      "level": "B2"
+    },
+    {
+      "en": "The valuable paintings belong to a private collector from Munich.",
+      "pl": "Cenne obrazy należą do prywatnego kolekcjonera z Monachium.",
+      "de": "Die wertvollen Gemälde gehören einem privaten Sammler aus München.",
+      "level": "B2"
+    },
+    {
+      "en": "Reliable liquidity planning helps medium-sized companies in difficult phases.",
+      "pl": "Niezawodne planowanie płynności pomaga średnim firmom w trudnych fazach.",
+      "de": "Eine verlässliche Liquiditätsplanung hilft mittelständischen Unternehmen in schwierigen Phasen.",
+      "level": "B2"
+    },
+    {
+      "en": "The research team thanks the laboratory for the rapid evaluation.",
+      "pl": "Zespół badawczy dziękuje laboratorium za szybką ocenę.",
+      "de": "Das Forschungsteam dankt dem Labor für die rasche Auswertung.",
+      "level": "B2"
+    },
+    {
+      "en": "The renovated sports hall belongs to the municipality.",
+      "pl": "Wyremontowana hala sportowa należy do gminy.",
+      "de": "Die sanierte Sporthalle gehört der Gemeinde.",
+      "level": "B2"
+    },
+    {
+      "en": "Long-term investors like the higher dividend.",
+      "pl": "Długoterminowym inwestorom podoba się wyższa dywidenda.",
+      "de": "Die höhere Dividende gefällt langfristigen Investoren.",
+      "level": "B2"
+    },
+    {
+      "en": "The detailed manual helps beginners with every installation.",
+      "pl": "Szczegółowa instrukcja pomaga początkującym przy każdej instalacji.",
+      "de": "Das ausführliche Handbuch hilft Anfängern bei jeder Installation.",
+      "level": "B2"
+    },
+    {
+      "en": "This commercial property belongs to an international real estate fund.",
+      "pl": "Ta nieruchomość komercyjna należy do międzynarodowego funduszu nieruchomości.",
+      "de": "Diese Gewerbeimmobilie gehört einem internationalen Immobilienfonds.",
+      "level": "B2"
+    },
+    {
+      "en": "The editorial team thanks all subscribers for their loyalty.",
+      "pl": "Redakcja dziękuje wszystkim prenumeratorom za ich lojalność.",
+      "de": "Die Redaktion dankt allen Abonnenten für ihre Treue.",
+      "level": "B2"
+    },
+    {
+      "en": "Young architects like the minimalist architecture.",
+      "pl": "Młodym architektom podoba się minimalistyczna architektura.",
+      "de": "Die minimalistische Architektur gefällt jungen Architekten.",
+      "level": "B2"
+    },
+    {
+      "en": "A transparent risk matrix helps management with clear decisions.",
+      "pl": "Przejrzysta macierz ryzyka pomaga zarządowi przy podejmowaniu jasnych decyzji.",
+      "de": "Eine transparente Risikomatrix hilft der Geschäftsführung bei klaren Entscheidungen.",
+      "level": "B2"
+    },
+    {
+      "en": "The regional transport company thanks the passengers for their understanding during the construction work.",
+      "pl": "Regionalne przedsiębiorstwo transportowe dziękuje pasażerom za wyrozumiałość podczas prac budowlanych.",
+      "de": "Der regionale Verkehrsbetrieb dankt den Fahrgästen für ihr Verständnis während der Bauarbeiten.",
+      "level": "B2"
+    },
+    {
+      "en": "The independent expert opinion helps parliament in assessing the reform.",
+      "pl": "Niezależna ekspertyza pomaga parlamentowi w ocenie reformy.",
+      "de": "Das unabhängige Gutachten hilft dem Parlament bei der Bewertung der Reform.",
+      "level": "C1"
+    },
+    {
+      "en": "Conservative analysts do not like the high valuation of intangible assets.",
+      "pl": "Konserwatywnym analitykom nie podoba się wysoka wycena wartości niematerialnych.",
+      "de": "Die hohe Bewertung immaterieller Vermögenswerte gefällt konservativen Analysten nicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional court thanks the expert committee for its thorough statement.",
+      "pl": "Sąd konstytucyjny dziękuje komisji ekspertów za jej wnikliwe stanowisko.",
+      "de": "Das Verfassungsgericht dankt dem Sachverständigenausschuss für seine gründliche Stellungnahme.",
+      "level": "C1"
+    },
+    {
+      "en": "All voting rights in this subsidiary belong exclusively to the parent group.",
+      "pl": "Wszystkie prawa głosu w tej spółce zależnej należą wyłącznie do spółki matki.",
+      "de": "Alle Stimmrechte an dieser Tochtergesellschaft gehören ausschließlich dem Mutterkonzern.",
+      "level": "C1"
+    },
+    {
+      "en": "The newly adopted infrastructure programme helps structurally weak municipalities.",
+      "pl": "Nowo przyjęty program infrastrukturalny pomaga słabym strukturalnie gminom.",
+      "de": "Das neu beschlossene Infrastrukturprogramm hilft strukturschwachen Kommunen.",
+      "level": "C1"
+    },
+    {
+      "en": "The governing coalition does not like the sharp commentary on energy policy.",
+      "pl": "Koalicji rządzącej nie podoba się ostry komentarz dotyczący polityki energetycznej.",
+      "de": "Der scharfe Kommentar zur Energiepolitik gefällt der Regierungskoalition nicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The audit committee thanks internal audit for the timely risk report.",
+      "pl": "Komitet audytu dziękuje audytowi wewnętrznemu za terminowy raport ryzyka.",
+      "de": "Der Prüfungsausschuss dankt der Innenrevision für den fristgerechten Risikobericht.",
+      "level": "C1"
+    },
+    {
+      "en": "The disputed domain rights belong to a European media group.",
+      "pl": "Sporne prawa do domeny należą do europejskiej grupy medialnej.",
+      "de": "Die umstrittenen Domainrechte gehören einem europäischen Medienkonzern.",
+      "level": "C1"
+    },
+    {
+      "en": "Transparent procurement rules help the authorities in the fight against corruption.",
+      "pl": "Przejrzyste zasady zamówień pomagają organom publicznym w walce z korupcją.",
+      "de": "Transparente Vergaberegeln helfen den Behörden im Kampf gegen Korruption.",
+      "level": "C1"
+    },
+    {
+      "en": "Institutional investors like the revised IFRS disclosures.",
+      "pl": "Inwestorom instytucjonalnym podobają się zmienione ujawnienia według MSSF.",
+      "de": "Die überarbeiteten IFRS-Angaben gefallen den institutionellen Investoren.",
+      "level": "C1"
+    },
+    {
+      "en": "The cultural foundation thanks the museum directors for their active support.",
+      "pl": "Fundacja kulturalna dziękuje dyrektorom muzeów za ich czynne wsparcie.",
+      "de": "Die Kulturstiftung dankt den Museumsdirektoren für ihre tatkräftige Unterstützung.",
+      "level": "C1"
+    },
+    {
+      "en": "This credit facility belongs to a syndicate of five international banks.",
+      "pl": "Ta linia kredytowa należy do konsorcjum pięciu międzynarodowych banków.",
+      "de": "Diese Kreditlinie gehört einem Konsortium aus fünf internationalen Banken.",
+      "level": "C1"
+    },
+    {
+      "en": "Unified data standards help European research institutes in exchanging findings.",
+      "pl": "Jednolite standardy danych pomagają europejskim instytutom badawczym w wymianie wyników.",
+      "de": "Einheitliche Datenstandards helfen europäischen Forschungsinstituten beim Austausch von Ergebnissen.",
+      "level": "C1"
+    },
+    {
+      "en": "Large platform operators do not like the tightened data protection directive.",
+      "pl": "Dużym operatorom platform nie podoba się zaostrzona dyrektywa o ochronie danych.",
+      "de": "Die verschärfte Datenschutzrichtlinie gefällt großen Plattformbetreibern nicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The Chief Risk Officer thanks the treasury team for the precise sensitivity analysis.",
+      "pl": "Dyrektor ds. ryzyka dziękuje zespołowi skarbu za precyzyjną analizę wrażliwości.",
+      "de": "Der Risikovorstand dankt dem Treasury-Team für die präzise Sensitivitätsanalyse.",
+      "level": "C1"
+    },
+    {
+      "en": "The coastal protection fund belongs jointly to two neighbouring federal states.",
+      "pl": "Fundusz ochrony wybrzeża należy wspólnie do dwóch sąsiednich krajów związkowych.",
+      "de": "Der Küstenschutzfonds gehört zwei benachbarten Bundesländern gemeinsam.",
+      "level": "C1"
+    },
+    {
+      "en": "High-resolution satellite images help climate researchers in measuring glacier retreat.",
+      "pl": "Zdjęcia satelitarne o wysokiej rozdzielczości pomagają klimatologom w pomiarze cofania się lodowców.",
+      "de": "Hochauflösende Satellitenbilder helfen Klimaforschern bei der Messung des Gletscherrückgangs.",
+      "level": "C1"
+    },
+    {
+      "en": "Neither landlords nor tenants like the compromise on tenancy law.",
+      "pl": "Ani wynajmującym, ani najemcom nie podoba się kompromis w sprawie prawa najmu.",
+      "de": "Der Kompromiss im Mietrecht gefällt weder Vermietern noch Mietern.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator thanks the insurance sector for the constructive consultation.",
+      "pl": "Organ nadzoru dziękuje sektorowi ubezpieczeniowemu za konstruktywne konsultacje.",
+      "de": "Die Aufsichtsbehörde dankt der Versicherungsbranche für die konstruktive Konsultation.",
+      "level": "C1"
+    },
+    {
+      "en": "The archive of the former ministry belongs to the Federal Archives.",
+      "pl": "Archiwum byłego ministerstwa należy do Archiwum Federalnego.",
+      "de": "Das Archiv des ehemaligen Ministeriums gehört dem Bundesarchiv.",
+      "level": "C1"
+    },
+    {
+      "en": "The early debt restructuring helps the heavily indebted conglomerate preserve its solvency.",
+      "pl": "Wczesna restrukturyzacja zadłużenia pomaga mocno zadłużonemu koncernowi w utrzymaniu wypłacalności.",
+      "de": "Die frühzeitige Umschuldung hilft dem hochverschuldeten Mischkonzern beim Erhalt seiner Zahlungsfähigkeit.",
+      "level": "C2"
+    },
+    {
+      "en": "Constitutional scholars do not like the Supreme Court's narrow interpretation of the provision.",
+      "pl": "Konstytucjonalistom nie podoba się wąska wykładnia przepisu dokonana przez Sąd Najwyższy.",
+      "de": "Die enge Auslegung der Vorschrift durch den Obersten Gerichtshof gefällt Verfassungsrechtlern nicht.",
+      "level": "C2"
+    },
+    {
+      "en": "The Academy of Sciences thanks the outgoing president for decades of visionary leadership.",
+      "pl": "Akademia Nauk dziękuje ustępującemu prezesowi za dekady wizjonerskiego przywództwa.",
+      "de": "Die Akademie der Wissenschaften dankt dem scheidenden Präsidenten für jahrzehntelange weitsichtige Führung.",
+      "level": "C2"
+    },
+    {
+      "en": "The subordinated receivables belong to a specialised credit fund.",
+      "pl": "Podporządkowane wierzytelności należą do wyspecjalizowanego funduszu kredytowego.",
+      "de": "Die nachrangigen Forderungen gehören einem spezialisierten Kreditfonds.",
+      "level": "C2"
+    },
+    {
+      "en": "Harmonised reporting obligations help supervisory authorities in the early detection of systemic risks.",
+      "pl": "Zharmonizowane obowiązki sprawozdawcze pomagają organom nadzoru we wczesnym wykrywaniu ryzyk systemowych.",
+      "de": "Harmonisierte Meldepflichten helfen den Aufsichtsbehörden bei der Früherkennung systemischer Risiken.",
+      "level": "C2"
+    },
+    {
+      "en": "Activist shareholders do not like the unexpectedly cautious earnings guidance.",
+      "pl": "Aktywistycznym akcjonariuszom nie podoba się nieoczekiwanie ostrożna prognoza zysków.",
+      "de": "Die unerwartet vorsichtige Gewinnprognose gefällt aktivistischen Aktionären nicht.",
+      "level": "C2"
+    },
+    {
+      "en": "The investigative committee thanks the whistleblowers for their courageous and substantiated testimony.",
+      "pl": "Komisja śledcza dziękuje sygnalistom za ich odważne i udokumentowane zeznania.",
+      "de": "Der Untersuchungsausschuss dankt den Hinweisgebern für ihre mutige und belegte Aussage.",
+      "level": "C2"
+    },
+    {
+      "en": "The newly discovered correspondence belongs to a renowned literary archive in Zurich.",
+      "pl": "Nowo odkryta korespondencja należy do renomowanego archiwum literackiego w Zurychu.",
+      "de": "Der neu entdeckte Briefwechsel gehört einem renommierten Nachlassarchiv in Zürich.",
+      "level": "C2"
+    },
+    {
+      "en": "Granular segment reporting helps statutory auditors in assessing cross-subsidisation risks.",
+      "pl": "Szczegółowa sprawozdawczość segmentowa pomaga biegłym rewidentom w ocenie ryzyka subsydiowania skrośnego.",
+      "de": "Eine granulare Segmentberichterstattung hilft Abschlussprüfern bei der Einschätzung von Quersubventionierungsrisiken.",
+      "level": "C2"
+    },
+    {
+      "en": "Stability-oriented economists like the central bank's uncompromising stance.",
+      "pl": "Ekonomistom zorientowanym na stabilność podoba się bezkompromisowe stanowisko banku centralnego.",
+      "de": "Die kompromisslose Haltung der Zentralbank gefällt stabilitätsorientierten Ökonomen.",
+      "level": "C2"
+    }
+  ]
+}
