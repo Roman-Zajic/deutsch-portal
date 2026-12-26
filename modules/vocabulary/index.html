@@ -961,6 +961,9 @@ window.renderGrid = function() {
       && (lvl.length === 0 || lvl.includes(item.level));
   });
 
+  // Newest words first, so today's additions are at the top.
+  filtered.sort((a, b) => String(b.creationDate || '').localeCompare(String(a.creationDate || '')) || String(b.id || '').localeCompare(String(a.id || '')));
+
   filtered.forEach(item => {
     const card = document.createElement('div');
     card.className = 'vocab-card';
