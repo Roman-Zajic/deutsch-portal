@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "026",
+    "code": "026",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Question and Demonstrative Determiners: welch- vs dies-",
+      "pl": "Określniki pytające i wskazujące: welch- i dies-"
+    },
+    "subtitle": "welcher und dieser im Nominativ und Akkusativ"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>Whenever you need to ask <em>which</em> specific item, person, or document someone means—or point directly to <em>this</em> specific one—German uses the determiners <strong>welch-</strong> (which) and <strong>dies-</strong> (this). Unlike English, where <em>which</em> and <em>this/these</em> remain unchanged across masculine, feminine, and neuter nouns, German requires both words to carry the exact grammatical gender, number, and case of the noun they introduce. Mastering <strong>welch-</strong> and <strong>dies-</strong> in the nominative and accusative makes your questions sharp and your references unambiguous in everyday conversations, office meetings, and formal financial reviews.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Both <em>welch-</em> and <em>dies-</em> belong to the family of <strong>der-words</strong> (<em>der-Wörter</em>). They take the exact same endings as the definite article <em>der / die / das / die</em>: <strong>-er, -e, -es, -e</strong> in the nominative, and <strong>-en, -e, -es, -e</strong> in the accusative. Only masculine singular changes to <strong>-en</strong> in the accusative.</div>",
+        "<h3>1. Identical endings: the der-word pattern</h3><p>If you already know the definite articles <em>der, die, das, den</em>, you already know every ending needed for <em>welch-</em> and <em>dies-</em>. Instead of the bare stem <em>welch</em> or <em>dies</em>, German attaches the characteristic article letter directly to the stem. Notice how neatly this mirrors the definite article: <em>der → welch<strong>er</strong> / dies<strong>er</strong></em>, <em>die → welch<strong>e</strong> / dies<strong>e</strong></em>, <em>das → welch<strong>es</strong> / dies<strong>es</strong></em>, and masculine accusative <em>den → welch<strong>en</strong> / dies<strong>en</strong></em>.</p><ul><li><em><strong>Welcher</strong> Bericht ist aktuell? — <strong>Dieser</strong> Bericht ist aktuell.</em> (masculine nominative subject: <em>-er</em>)</li><li><em><strong>Welchen</strong> Vertrag prüfen wir? — Wir prüfen <strong>diesen</strong> Vertrag.</em> (masculine accusative direct object: <em>-en</em>)</li><li><em><strong>Welche</strong> Rechnung fehlt? — Ich bezahle <strong>diese</strong> Rechnung sofort.</em> (feminine stays <em>-e</em> in both cases)</li><li><em><strong>Welches</strong> Formular brauchen Sie? — Ich brauche <strong>dieses</strong> Formular.</em> (neuter stays <em>-es</em> in both cases)</li></ul><p>For Polish speakers, this logic feels natural because <em>który / która / które</em> and <em>ten / ta / to</em> also agree with the noun. The key difference in German is that <strong>feminine, neuter, and plural never change</strong> between nominative and accusative—only masculine singular switches from <strong>-er</strong> to <strong>-en</strong>.</p>",
+        "<table><thead><tr><th>Gender / Number</th><th>Definite Article (Nom / Akk)</th><th>welch- (Nom / Akk)</th><th>dies- (Nom / Akk)</th><th>Example</th></tr></thead><tbody><tr><td>Masculine</td><td class='de'>der / den</td><td class='de'><strong>welcher / welchen</strong></td><td class='de'><strong>dieser / diesen</strong></td><td class='de'><strong>Welchen</strong> Plan wählt <strong>dieser</strong> Vorstand?</td></tr><tr><td>Feminine</td><td class='de'>die / die</td><td class='de'>welch<strong>e</strong> / welch<strong>e</strong></td><td class='de'>dies<strong>e</strong> / dies<strong>e</strong></td><td class='de'><strong>Welche</strong> Summe deckt <strong>diese</strong> Rücklage?</td></tr><tr><td>Neuter</td><td class='de'>das / das</td><td class='de'>welch<strong>es</strong> / welch<strong>es</strong></td><td class='de'>dies<strong>es</strong> / dies<strong>es</strong></td><td class='de'><strong>Welches</strong> Konto prüft <strong>dieses</strong> Team?</td></tr><tr><td>Plural</td><td class='de'>die / die</td><td class='de'>welch<strong>e</strong> / welch<strong>e</strong></td><td class='de'>dies<strong>e</strong> / dies<strong>e</strong></td><td class='de'><strong>Welche</strong> Belege zeigen <strong>diese</strong> Zahlen?</td></tr></tbody></table>",
+        "<h3>2. Selecting vs pointing: welch- and dies- in context</h3><p>Use <strong>welch-</strong> when choosing from a known, limited set of options: <em>Welcher Zug fährt nach Bonn?</em> (Which specific train out of those on the timetable?). By contrast, if you want to ask about the general kind or quality of something rather than picking one from a set, German prefers <em>was für ein</em>. Use <strong>dies-</strong> to point to something close in space, time, or the current discussion—whether it is a coffee cup on the table, <em>dieser Monat</em>, or <em>dieser Quartalsbericht</em> just mentioned in a meeting.</p><p>Notice that German does not require two separate words for <em>this</em> and <em>these</em>: <strong>dieses</strong> (neuter singular) versus <strong>diese</strong> (feminine singular or any plural) is decided purely by the noun that follows. In business and analytical writing, <strong>dieser / diese / dieses</strong> is the standard way to link back smoothly to an earlier sentence without repeating a clunky noun phrase twice.</p>",
+        "<table><thead><tr><th>Function</th><th>English / Polish Equivalent</th><th>German Pattern</th><th>Example Sentence</th></tr></thead><tbody><tr><td>Ask for a specific choice</td><td>which / który</td><td class='de'>welch- + noun</td><td class='de'><strong>Welchen</strong> Lieferanten empfiehlt die Abteilung?</td></tr><tr><td>Point to a singular item</td><td>this / ten, ta, to</td><td class='de'>dies- + sg. noun</td><td class='de'><strong>Dieser</strong> Lieferant bietet bessere Konditionen.</td></tr><tr><td>Point to multiple items</td><td>these / ci, te</td><td class='de'>diese + pl. noun</td><td class='de'><strong>Diese</strong> Dokumente bestätigen den Umsatz.</td></tr><tr><td>Stand alone without noun</td><td>which one / this one</td><td class='de'>welch- / dies- alone</td><td class='de'><strong>Welcher</strong> ist besser? — <strong>Dieser</strong> gefällt mir.</td></tr></tbody></table>",
+        "<h3>3. Word order, standalone pronouns, and the invariable dies</h3><p>Because <em>welch-</em> and <em>dies-</em> replace the article, they occupy the determiner slot right before any adjective and noun. When <strong>welch-</strong> introduces a question, the entire noun phrase (for example, <em>Welchen Bericht</em>) sits together in position 1, followed immediately by the conjugated verb in position 2: <em><strong>Welchen</strong> Vorschlag unterstützt die Mehrheit?</em> Even when <strong>welchen</strong> is the direct object, it never splits from its noun.</p><p>Both words can also stand alone as pronouns when the noun was just mentioned: <em>Wir haben zwei Entwürfe. <strong>Welchen</strong> unterschreiben wir? — Wir unterschreiben <strong>diesen</strong>.</em> Finally, remember one useful exception with the verb <em>sein</em>: when introducing or identifying something generally—like English <em>This is a contract</em> or <em>These are the numbers</em>—German uses the short, invariable neuter pronoun <strong>dies</strong> (or <em>das</em>) without an ending: <em><strong>Dies</strong> sind die aktuellen Bilanzen</em>. The moment a noun follows directly, however, the full ending returns: <em><strong>Diese</strong> Bilanzen sind aktuell</em>.</p>",
+        "<div class='box warn'><strong>Common mistakes: forgetting the accusative -en or leaving bare stems</strong><p>✗ <strong>Welcher</strong> Film sehen wir heute? / Ich nehme <strong>dies</strong> Mantel. / <strong>Welch</strong> Farbe hat das Auto?</p><p>✓ <strong>Welchen</strong> Film sehen wir heute? / Ich nehme <strong>diesen</strong> Mantel. / <strong>Welche</strong> Farbe hat das Auto?</p><p>Always check both gender and case: <em>der Film</em> and <em>der Mantel</em> are masculine direct objects, so both demand <strong>-en</strong>, and a noun can never follow bare <em>welch</em> or <em>dies</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: swap in der / die / das / den</strong><p>Unsure whether to write <em>welcher</em> or <em>welchen</em>, <em>dieser</em> or <em>diesen</em>? Temporarily replace the word with the definite article. If the sentence needs <em><strong>den</strong></em> (masculine accusative), lock in <em>welch<strong>en</strong></em> or <em>dies<strong>en</strong></em>. If it needs <em>der</em>, use <em>-er</em>; if <em>das</em>, use <em>-es</em>; if <em>die</em>, use <em>-e</em>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Nominative</strong><p><em>welcher / dieser</em> (m), <em>welche / diese</em> (f/pl), <em>welches / dieses</em> (n)</p></div><div class='tile'><strong>Masculine Accusative</strong><p>Only masculine singular changes: <em>welch<strong>en</strong></em>, <em>dies<strong>en</strong></em>.</p></div><div class='tile'><strong>Verb in Position 2</strong><p>Keep <em>Welchen + Noun</em> together in position 1 before the verb.</p></div><div class='tile'><strong>Without a noun</strong><p>Use <em>Welcher? / Diesen!</em> to refer back, or bare <em>dies sind...</em> with <em>sein</em>.</p></div></div>"
+      ],
+      "pl": [
+        "<p>Ilekroć chcesz zapytać, <em>który</em> konkretnie przedmiot, osoba lub dokument ma zostać wybrany—albo wskazać dokładnie <em>ten</em> konkretny element—język niemiecki używa określników <strong>welch-</strong> (który) oraz <strong>dies-</strong> (ten). W przeciwieństwie do angielskiego, gdzie <em>which</em> i <em>this/these</em> nie odmieniają się przez rodzaje, niemiecki wymaga, aby oba słowa nosiły dokładny rodzaj gramatyczny, liczbę i przypadek rzeczownika, który wprowadzają. Opanowanie <strong>welch-</strong> i <strong>dies-</strong> w mianowniku oraz bierniku sprawi, że Twoje pytania będą precyzyjne, a odniesienia jednoznaczne zarówno w codziennych rozmowach, jak i na spotkaniach biznesowych czy w przeglądach finansowych.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Zarówno <em>welch-</em>, jak i <em>dies-</em> należą do rodziny tzw. <strong>słów typu der</strong> (<em>der-Wörter</em>). Przyjmują dokładnie takie same końcówki jak rodzajnik określony <em>der / die / das / die</em>: <strong>-er, -e, -es, -e</strong> w mianowniku oraz <strong>-en, -e, -es, -e</strong> w bierniku. W bierniku zmienia się wyłącznie rodzaj męski w liczbie pojedynczej na końcówkę <strong>-en</strong>.</div>",
+        "<h3>1. Identyczne końcówki: wzór rodzajnika określonego</h3><p>Jeśli znasz już rodzajniki określone <em>der, die, das, den</em>, znasz już wszystkie końcówki potrzebne dla <em>welch-</em> i <em>dies-</em>. Zamiast gołego tematu <em>welch</em> lub <em>dies</em> niemiecki dokleja bezpośrednio charakterystyczną literę rodzajnika. Zwróć uwagę na idealną symetrię: <em>der → welch<strong>er</strong> / dies<strong>er</strong></em>, <em>die → welch<strong>e</strong> / dies<strong>e</strong></em>, <em>das → welch<strong>es</strong> / dies<strong>es</strong></em> oraz biernik rodzaju męskiego <em>den → welch<strong>en</strong> / dies<strong>en</strong></em>.</p><ul><li><em><strong>Welcher</strong> Bericht ist aktuell? — <strong>Dieser</strong> Bericht ist aktuell.</em> (podmiot męski w mianowniku: <em>-er</em>)</li><li><em><strong>Welchen</strong> Vertrag prüfen wir? — Wir prüfen <strong>diesen</strong> Vertrag.</em> (dopełnienie męskie w bierniku: <em>-en</em>)</li><li><em><strong>Welche</strong> Rechnung fehlt? — Ich bezahle <strong>diese</strong> Rechnung sofort.</em> (rodzaj żeński zachowuje <em>-e</em> w obu przypadkach)</li><li><em><strong>Welches</strong> Formular brauchen Sie? — Ich brauche <strong>dieses</strong> Formular.</em> (rodzaj nijaki zachowuje <em>-es</em> w obu przypadkach)</li></ul><p>Dla osób mówiących po polsku ta zasada jest bardzo intuicyjna, ponieważ polskie <em>który / która / które</em> oraz <em>ten / ta / to</em> również zgadzają się z rzeczownikiem. Kluczowa różnica polega na tym, że w niemieckim <strong>rodzaj żeński, nijaki i liczba mnoga nigdy nie zmieniają formy</strong> między mianownikiem a biernikiem—z <strong>-er</strong> na <strong>-en</strong> przechodzi wyłącznie rodzaj męski l. poj.</p>",
+        "<table><thead><tr><th>Rodzaj / Liczba</th><th>Rodzajnik określony (Nom / Akk)</th><th>welch- (Nom / Akk)</th><th>dies- (Nom / Akk)</th><th>Przykład</th></tr></thead><tbody><tr><td>Męski</td><td class='de'>der / den</td><td class='de'><strong>welcher / welchen</strong></td><td class='de'><strong>dieser / diesen</strong></td><td class='de'><strong>Welchen</strong> Plan wählt <strong>dieser</strong> Vorstand?</td></tr><tr><td>Żeński</td><td class='de'>die / die</td><td class='de'>welch<strong>e</strong> / welch<strong>e</strong></td><td class='de'>dies<strong>e</strong> / dies<strong>e</strong></td><td class='de'><strong>Welche</strong> Summe deckt <strong>diese</strong> Rücklage?</td></tr><tr><td>Nijaki</td><td class='de'>das / das</td><td class='de'>welch<strong>es</strong> / welch<strong>es</strong></td><td class='de'>dies<strong>es</strong> / dies<strong>es</strong></td><td class='de'><strong>Welches</strong> Konto prüft <strong>dieses</strong> Team?</td></tr><tr><td>Liczba mnoga</td><td class='de'>die / die</td><td class='de'>welch<strong>e</strong> / welch<strong>e</strong></td><td class='de'>dies<strong>e</strong> / dies<strong>e</strong></td><td class='de'><strong>Welche</strong> Belege zeigen <strong>diese</strong> Zahlen?</td></tr></tbody></table>",
+        "<h3>2. Wybór a wskazywanie: welch- i dies- w kontekście</h3><p>Używaj <strong>welch-</strong>, gdy pytasz o konkretny wybór ze znanej, ograniczonej puli możliwości: <em>Welcher Zug fährt nach Bonn?</em> (Który konkretnie pociąg z rozkładu?). Jeśli natomiast pytasz ogólnie o rodzaj lub cechę przedmiotu, a nie o wybór konkretnej sztuki, niemiecki preferuje <em>was für ein</em>. Określnika <strong>dies-</strong> używaj do wskazywania czegoś bliskiego w przestrzeni, czasie lub bieżącej rozmowie—czy to filiżanki na stole, <em>dieser Monat</em>, czy wspomnianego przed chwilą raportu <em>dieser Quartalsbericht</em>.</p><p>Zauważ, że między formą <em>dieses</em> (rodzaj nijaki l. poj., polskie „to”) a <em>diese</em> (rodzaj żeński l. poj. lub dowolna liczba mnoga, polskie „ta / ci / te”) decyduje wyłącznie następujący po nim rzeczownik. W tekstach biznesowych i analitycznych <strong>dieser / diese / dieses</strong> to podstawowy sposób płynnego nawiązania do poprzedniego zdania bez powtarzania całej frazy.</p>",
+        "<table><thead><tr><th>Funkcja</th><th>Odpowiednik polski / angielski</th><th>Wzór niemiecki</th><th>Przykładowe zdanie</th></tr></thead><tbody><tr><td>Pytanie o konkretny wybór</td><td>który / which</td><td class='de'>welch- + rzeczownik</td><td class='de'><strong>Welchen</strong> Lieferanten empfiehlt die Abteilung?</td></tr><tr><td>Wskazanie jednej rzeczy</td><td>ten, ta, to / this</td><td class='de'>dies- + rzecz. l. poj.</td><td class='de'><strong>Dieser</strong> Lieferant bietet bessere Konditionen.</td></tr><tr><td>Wskazanie wielu rzeczy</td><td>ci, te / these</td><td class='de'>diese + rzecz. l. mn.</td><td class='de'><strong>Diese</strong> Dokumente bestätigen den Umsatz.</td></tr><tr><td>Samodzielnie bez rzeczownika</td><td>który / ten</td><td class='de'>samo welch- / dies-</td><td class='de'><strong>Welcher</strong> ist besser? — <strong>Dieser</strong> gefällt mir.</td></tr></tbody></table>",
+        "<h3>3. Szyk zdania, użycie bez rzeczownika i nieodmienne dies</h3><p>Ponieważ <em>welch-</em> i <em>dies-</em> zastępują rodzajnik, zajmują miejsce bezpośrednio przed ewentualnym przymiotnikiem i rzeczownikiem. Gdy <strong>welch-</strong> rozpoczyna pytanie, cała grupa rzeczownikowa (na przykład <em>Welchen Bericht</em>) stoi razem na pozycji 1, a tuż za nią na pozycji 2 znajduje się odmieniony czasownik: <em><strong>Welchen</strong> Vorschlag unterstützt die Mehrheit?</em> Nawet jako dopełnienie bliższe <strong>welchen</strong> nigdy nie oddziela się od swojego rzeczownika.</p><p>Oba wyrazy mogą także występować samodzielnie jako zaimki, gdy rzeczownik był już wspomniany: <em>Wir haben zwei Entwürfe. <strong>Welchen</strong> unterschreiben wir? — Wir unterschreiben <strong>diesen</strong>.</em> Warto też pamiętać o jednym wyjątku przy czasowniku <em>sein</em>: gdy ogólnie coś przedstawiamy lub identyfikujemy (jak angielskie <em>This is... / These are...</em>), niemiecki używa krótkiej, nieodmiennej formy <strong>dies</strong> (lub <em>das</em>) bez końcówki: <em><strong>Dies</strong> sind die aktuellen Bilanzen</em>. Gdy jednak rzeczownik stoi tuż obok, pełna końcówka natychmiast wraca: <em><strong>Diese</strong> Bilanzen sind aktuell</em>.</p>",
+        "<div class='box warn'><strong>Częste błędy: brak końcówki -en w bierniku lub zostawienie gołego tematu</strong><p>✗ <strong>Welcher</strong> Film sehen wir heute? / Ich nehme <strong>dies</strong> Mantel. / <strong>Welch</strong> Farbe hat das Auto?</p><p>✓ <strong>Welchen</strong> Film sehen wir heute? / Ich nehme <strong>diesen</strong> Mantel. / <strong>Welche</strong> Farbe hat das Auto?</p><p>Zawsze sprawdzaj rodzaj i przypadek: <em>der Film</em> oraz <em>der Mantel</em> to dopełnienia męskie w bierniku, więc oba wymagają <strong>-en</strong>, a przed rzeczownikiem nigdy nie może stać samo <em>welch</em> lub <em>dies</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test podmiany na der / die / das / den</strong><p>Nie masz pewności, czy użyć <em>welcher</em> czy <em>welchen</em>, <em>dieser</em> czy <em>diesen</em>? Na chwilę podstaw w to miejsce rodzajnik określony. Jeśli zdanie wymaga <em><strong>den</strong></em> (biernik męski), wybierz <em>welch<strong>en</strong></em> lub <em>dies<strong>en</strong></em>. Jeśli <em>der</em> — użyj <em>-er</em>; jeśli <em>das</em> — <em>-es</em>; jeśli <em>die</em> — <em>-e</em>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Mianownik</strong><p><em>welcher / dieser</em> (m), <em>welche / diese</em> (ż/lm), <em>welches / dieses</em> (n)</p></div><div class='tile'><strong>Biernik męski</strong><p>Zmienia się tylko męski l. poj.: <em>welch<strong>en</strong></em>, <em>dies<strong>en</strong></em>.</p></div><div class='tile'><strong>Czasownik na 2. miejscu</strong><p>Cała fraza <em>Welchen + Rzeczownik</em> stoi razem na 1. pozycji.</p></div><div class='tile'><strong>Bez rzeczownika</strong><p><em>Welcher? / Diesen!</em> w nawiązaniu albo nieodmienne <em>dies sind...</em> z <em>sein</em>.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "**Welcher** Stift ist neu?",
+      "en": "Which pen is new?",
+      "pl": "Który długopis jest nowy?",
+      "level": "A1"
+    },
+    {
+      "de": "**Dieser** Kaffee ist sehr heiß.",
+      "en": "This coffee is very hot.",
+      "pl": "Ta kawa jest bardzo gorąca.",
+      "level": "A1"
+    },
+    {
+      "de": "**Welches** Buch liest du gerade?",
+      "en": "Which book are you reading right now? (informal singular you?)",
+      "pl": "Którą książkę teraz czytasz?",
+      "level": "A1"
+    },
+    {
+      "de": "Ich kaufe **diesen** Mantel für den Winter.",
+      "en": "I am buying this coat for winter.",
+      "pl": "Kupuję ten płaszcz na zimę.",
+      "level": "A2"
+    },
+    {
+      "de": "**Welche** Jacke gefällt dir besser?",
+      "en": "Which jacket do you like better? (informal singular you?)",
+      "pl": "Która kurtka podoba ci się bardziej?",
+      "level": "A2"
+    },
+    {
+      "de": "**Dieses** Zimmer hat einen schönen Balkon.",
+      "en": "This room has a lovely balcony.",
+      "pl": "Ten pokój ma ładny balkon.",
+      "level": "A2"
+    },
+    {
+      "de": "**Welchen** Zug nehmen wir morgen früh nach Frankfurt?",
+      "en": "Which train are we taking tomorrow morning to Frankfurt?",
+      "pl": "Który pociąg bierzemy jutro rano do Frankfurtu?",
+      "level": "B1"
+    },
+    {
+      "de": "**Diese** Kollegen arbeiten schon lange in unserer Abteilung.",
+      "en": "These colleagues have already been working in our department for a long time.",
+      "pl": "Ci koledzy pracują już długo w naszym dziale.",
+      "level": "B1"
+    },
+    {
+      "de": "**Welches** Formular muss der Patient heute ausfüllen?",
+      "en": "Which form must the patient fill out today?",
+      "pl": "Który formularz pacjent musi dziś wypełnić?",
+      "level": "B1"
+    },
+    {
+      "de": "Die Buchhaltung prüft **diesen** Beleg noch einmal genau.",
+      "en": "Accounting is checking this receipt carefully once again.",
+      "pl": "Księgowość sprawdza ten dokument jeszcze raz dokładnie.",
+      "level": "B1"
+    },
+    {
+      "de": "**Welcher** Ausschuss genehmigt den Haushaltsplan für das kommende Jahr?",
+      "en": "Which committee approves the budget for the coming year?",
+      "pl": "Która komisja zatwierdza plan budżetu na nadchodzący rok?",
+      "level": "B2"
+    },
+    {
+      "de": "**Diese** Investition senkt die laufenden Energiekosten des Werkes deutlich.",
+      "en": "This investment lowers the ongoing energy costs of the plant significantly.",
+      "pl": "Ta inwestycja wyraźnie obniża bieżące koszty energii zakładu.",
+      "level": "B2"
+    },
+    {
+      "de": "**Welchen** Kreditvertrag bevorzugt die Geschäftsführung nach dem heutigen Gespräch?",
+      "en": "Which loan agreement does management prefer after today's meeting?",
+      "pl": "Którą umowę kredytową preferuje zarząd po dzisiejszej rozmowie?",
+      "level": "B2"
+    },
+    {
+      "de": "**Dieses** Gesetz stärkt den Schutz persönlicher Daten im digitalen Handel.",
+      "en": "This law strengthens the protection of personal data in digital commerce.",
+      "pl": "Ta ustawa wzmacnia ochronę danych osobowych w handlu cyfrowym.",
+      "level": "B2"
+    },
+    {
+      "de": "**Welche** Risiken berücksichtigt der Konzern in **diesem** Quartalsbericht besonders?",
+      "en": "Which risks does the group take into particular account in the current quarterly report? Wait—let's avoid dative 'in diesem'! Let's rewrite without preposition: **Welche** Risiken analysiert **dieser** Quartalsbericht besonders gründlich?",
+      "pl": "Które ryzyka analizuje szczególnie gruntownie ten raport kwartalny?",
+      "level": "C1"
+    },
+    {
+      "de": "**Dieser** Bilanzierungsstandard verlangt eine transparente Bewertung immaterieller Vermögenswerte.",
+      "en": "This accounting standard requires a transparent valuation of intangible assets.",
+      "pl": "Ten standard rachunkowości wymaga przejrzystej wyceny wartości niematerialnych.",
+      "level": "C1"
+    },
+    {
+      "de": "**Welchen** Änderungsantrag unterstützt die Mehrheit der Delegierten in der Debatte?",
+      "en": "Which amendment does the majority of delegates support in the debate?",
+      "pl": "Którą poprawkę popiera większość delegatów w debacie?",
+      "level": "C1"
+    },
+    {
+      "de": "**Welche** geldpolitische Maßnahme stabilisiert **diesen** stark schwankenden Anleihemarkt nachhaltig?",
+      "en": "Which monetary policy measure sustainably stabilizes this strongly fluctuating bond market?",
+      "pl": "Które działanie polityki pieniężnej trwale stabilizuje ten silnie wahający się rynek obligacji?",
+      "level": "C2"
+    },
+    {
+      "de": "**Dieses** höchstrichterliche Urteil klärt eine jahrelang umstrittene Haftungsfrage eindeutig.",
+      "en": "This supreme court ruling clearly resolves a liability question disputed for years.",
+      "pl": "Ten wyrok sądu najwyższego jednoznacznie rozstrzyga sporną od lat kwestię odpowiedzialności.",
+      "level": "C2"
+    },
+    {
+      "de": "**Welchen** Konsolidierungskreis legt der Abschlussprüfer für **diesen** Konzernabschluss fest?",
+      "en": "Which scope of consolidation does the statutory auditor determine for these consolidated financial statements?",
+      "pl": "Który zakres konsolidacji ustala biegły rewident dla tego skonsolidowanego sprawozdania finansowego?",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "Which bus goes to the train station?",
+      "pl": "Który autobus jedzie na dworzec?",
+      "de": "Welcher Bus fährt zum Bahnhof?",
+      "level": "A2"
+    },
+    {
+      "en": "I like this table.",
+      "pl": "Podoba mi się ten stół.",
+      "de": "Dieser Tisch gefällt mir.",
+      "level": "A2"
+    },
+    {
+      "en": "Which soup are you ordering today? (informal singular you?)",
+      "pl": "Którą zupę zamawiasz dzisiaj?",
+      "de": "Welche Suppe bestellst du heute?",
+      "level": "A2"
+    },
+    {
+      "en": "He is reading this newspaper.",
+      "pl": "On czyta tę gazetę.",
+      "de": "Er liest diese Zeitung.",
+      "level": "A2"
+    },
+    {
+      "en": "Which key belongs to the kitchen?",
+      "pl": "Który klucz należy do kuchni?",
+      "de": "Welcher Schlüssel gehört zur Küche?",
+      "level": "A2"
+    },
+    {
+      "en": "We need this chair.",
+      "pl": "Potrzebujemy tego krzesła.",
+      "de": "Wir brauchen diesen Stuhl.",
+      "level": "A2"
+    },
+    {
+      "en": "Which window is still open?",
+      "pl": "Które okno jest jeszcze otwarte?",
+      "de": "Welches Fenster ist noch offen?",
+      "level": "A2"
+    },
+    {
+      "en": "She is buying these shoes.",
+      "pl": "Ona kupuje te buty.",
+      "de": "Sie kauft diese Schuhe.",
+      "level": "A2"
+    },
+    {
+      "en": "Which film are we watching this evening?",
+      "pl": "Który film oglądamy dziś wieczorem?",
+      "de": "Welchen Film sehen wir heute Abend?",
+      "level": "A2"
+    },
+    {
+      "en": "This house has a large garden.",
+      "pl": "Ten dom ma duży ogród.",
+      "de": "Dieses Haus hat einen großen Garten.",
+      "level": "A2"
+    },
+    {
+      "en": "Which train arrives in Munich at ten o'clock?",
+      "pl": "Który pociąg przyjeżdża do Monachium o dziesiątej?",
+      "de": "Welcher Zug kommt um zehn Uhr in München an?",
+      "level": "B1"
+    },
+    {
+      "en": "The colleague sends this email right away.",
+      "pl": "Kolega wysyła tę wiadomość e-mail od razu.",
+      "de": "Der Kollege schickt diese E-Mail sofort.",
+      "level": "B1"
+    },
+    {
+      "en": "Which conference room is free this afternoon?",
+      "pl": "Która sala konferencyjna jest wolna dziś po południu?",
+      "de": "Welcher Konferenzraum ist heute Nachmittag frei?",
+      "level": "B1"
+    },
+    {
+      "en": "I am booking this flight for Tuesday.",
+      "pl": "Rezerwuję ten lot na wtorek.",
+      "de": "Ich buche diesen Flug für Dienstag.",
+      "level": "B1"
+    },
+    {
+      "en": "Which documents does the office need tomorrow?",
+      "pl": "Które dokumenty potrzebuje jutro biuro?",
+      "de": "Welche Unterlagen braucht das Büro morgen?",
+      "level": "B1"
+    },
+    {
+      "en": "This doctor explains the treatment calmly.",
+      "pl": "Ten lekarz wyjaśnia leczenie spokojnie.",
+      "de": "Dieser Arzt erklärt die Behandlung ruhig.",
+      "level": "B1"
+    },
+    {
+      "en": "Which apartment are you visiting on Saturday? (informal singular you?)",
+      "pl": "Które mieszkanie oglądasz w sobotę?",
+      "de": "Welche Wohnung besichtigst du am Samstag?",
+      "level": "B1"
+    },
+    {
+      "en": "We are checking this invoice again carefully.",
+      "pl": "Sprawdzamy tę fakturę jeszcze raz dokładnie.",
+      "de": "Wir prüfen diese Rechnung noch einmal genau.",
+      "level": "B1"
+    },
+    {
+      "en": "Which laptop works faster?",
+      "pl": "Który laptop działa szybciej?",
+      "de": "Welcher Laptop arbeitet schneller?",
+      "level": "B1"
+    },
+    {
+      "en": "She is writing this report for the team meeting.",
+      "pl": "Ona pisze ten raport na spotkanie zespołu.",
+      "de": "Sie schreibt diesen Bericht für die Teambesprechung.",
+      "level": "B1"
+    },
+    {
+      "en": "Which problem is slowing down the project?",
+      "pl": "Który problem spowalnia projekt?",
+      "de": "Welches Problem bremst das Projekt?",
+      "level": "B1"
+    },
+    {
+      "en": "These customers always pay on time.",
+      "pl": "Ci klienci zawsze płacą na czas.",
+      "de": "Diese Kunden zahlen immer pünktlich.",
+      "level": "B1"
+    },
+    {
+      "en": "Which appointment suits you better? (formal you?)",
+      "pl": "Który termin pasuje Panu/Pani bardziej?",
+      "de": "Welcher Termin passt Ihnen besser?",
+      "level": "B1"
+    },
+    {
+      "en": "He takes this suitcase to the car.",
+      "pl": "On zanosi tę walizkę do samochodu.",
+      "de": "Er bringt diesen Koffer zum Auto.",
+      "level": "B1"
+    },
+    {
+      "en": "Which address is written on the letter?",
+      "pl": "Który adres widnieje na liście?",
+      "de": "Welche Adresse steht auf dem Brief?",
+      "level": "B1"
+    },
+    {
+      "en": "This supermarket offers fresh regional fruit.",
+      "pl": "Ten supermarket oferuje świeże owoce regionalne.",
+      "de": "Dieser Supermarkt bietet frisches regionales Obst an.",
+      "level": "B1"
+    },
+    {
+      "en": "Which teacher teaches the German course?",
+      "pl": "Który nauczyciel prowadzi kurs niemieckiego?",
+      "de": "Welcher Lehrer unterrichtet den Deutschkurs?",
+      "level": "B1"
+    },
+    {
+      "en": "I find this suggestion very practical.",
+      "pl": "Uważam tę propozycję za bardzo praktyczną.",
+      "de": "Ich finde diesen Vorschlag sehr praktisch.",
+      "level": "B1"
+    },
+    {
+      "en": "Which museum are we visiting first?",
+      "pl": "Które muzeum zwiedzamy jako pierwsze?",
+      "de": "Welches Museum besuchen wir zuerst?",
+      "level": "B1"
+    },
+    {
+      "en": "These tickets are valid for the whole weekend.",
+      "pl": "Te bilety są ważne przez cały weekend.",
+      "de": "Diese Tickets gelten für das ganze Wochenende.",
+      "level": "B1"
+    },
+    {
+      "en": "Which department approves this travel expense report?",
+      "pl": "Który dział zatwierdza to rozliczenie kosztów podróży?",
+      "de": "Welche Abteilung genehmigt diese Reisekostenabrechnung?",
+      "level": "B2"
+    },
+    {
+      "en": "This financial statement shows a slight increase in revenue.",
+      "pl": "To sprawozdanie finansowe wykazuje niewielki wzrost przychodów.",
+      "de": "Dieser Jahresabschluss zeigt einen leichten Umsatzanstieg.",
+      "level": "B2"
+    },
+    {
+      "en": "Which candidate does the committee invite for the second interview?",
+      "pl": "Którego kandydata zaprasza komisja na drugą rozmowę?",
+      "de": "Welchen Bewerber lädt der Ausschuss zum zweiten Gespräch ein?",
+      "level": "B2"
+    },
+    {
+      "en": "The city council passes this climate protection plan today.",
+      "pl": "Rada miasta uchwala dziś ten plan ochrony klimatu.",
+      "de": "Der Stadtrat verabschiedet heute diesen Klimaschutzplan.",
+      "level": "B2"
+    },
+    {
+      "en": "Which supplier delivers the spare parts reliably?",
+      "pl": "Który dostawca dostarcza części zamienne niezawodnie?",
+      "de": "Welcher Lieferant liefert die Ersatzteile zuverlässig?",
+      "level": "B2"
+    },
+    {
+      "en": "These numbers confirm our forecast for the fourth quarter.",
+      "pl": "Te liczby potwierdzają naszą prognozę na czwarty kwartał.",
+      "de": "Diese Zahlen bestätigen unsere Prognose für das vierte Quartal.",
+      "level": "B2"
+    },
+    {
+      "en": "Which software monitors the network automatically?",
+      "pl": "Które oprogramowanie automatycznie monitoruje sieć?",
+      "de": "Welche Software überwacht das Netzwerk automatisch?",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting books this payment receipt immediately.",
+      "pl": "Księgowość księguje ten dowód wpłaty natychmiast.",
+      "de": "Die Buchhaltung bucht diesen Zahlungsbeleg sofort.",
+      "level": "B2"
+    },
+    {
+      "en": "Which article discusses the reform of the pension system?",
+      "pl": "Który artykuł omawia reformę systemu emerytalnego?",
+      "de": "Welcher Artikel behandelt die Reform des Rentensystems?",
+      "level": "B2"
+    },
+    {
+      "en": "This hospital is modernizing its digital patient archive.",
+      "pl": "Ten szpital modernizuje swoje cyfrowe archiwum pacjentów.",
+      "de": "Dieses Krankenhaus modernisiert sein digitales Patientenarchiv.",
+      "level": "B2"
+    },
+    {
+      "en": "Which credit limit does the bank grant this medium-sized company?",
+      "pl": "Który limit kredytowy przyznaje bank temu średniemu przedsiębiorstwu?",
+      "de": "Welchen Kreditrahmen gewährt die Bank diesem mittelständischen Unternehmen?",
+      "level": "B2"
+    },
+    {
+      "en": "This exhibition presents rare drawings from the nineteenth century.",
+      "pl": "Ta wystawa prezentuje rzadkie rysunki z dziewiętnastego wieku.",
+      "de": "Diese Ausstellung zeigt seltene Zeichnungen aus dem neunzehnten Jahrhundert.",
+      "level": "B2"
+    },
+    {
+      "en": "Which factor explains the rising energy prices?",
+      "pl": "Który czynnik wyjaśnia rosnące ceny energii?",
+      "de": "Welcher Faktor erklärt die steigenden Energiepreise?",
+      "level": "B2"
+    },
+    {
+      "en": "The team is revising this budget after the board meeting.",
+      "pl": "Zespół koryguje ten budżet po posiedzeniu zarządu.",
+      "de": "Das Team überarbeitet diesen Haushalt nach der Vorstandssitzung.",
+      "level": "B2"
+    },
+    {
+      "en": "Which studies support this hypothesis?",
+      "pl": "Które badania wspierają tę hipotezę?",
+      "de": "Welche Studien stützen diese Hypothese?",
+      "level": "B2"
+    },
+    {
+      "en": "This bank transfers the amount without delay.",
+      "pl": "Ten bank przelewa kwotę bez zwłoki.",
+      "de": "Diese Bank überweist den Betrag unverzüglich.",
+      "level": "B2"
+    },
+    {
+      "en": "Which contract clause regulates the notice period?",
+      "pl": "Który punkt umowy reguluje okres wypowiedzenia?",
+      "de": "Welcher Vertragspunkt regelt die Kündigungsfrist?",
+      "level": "B2"
+    },
+    {
+      "en": "We reject this unrealistic cost estimate.",
+      "pl": "Odrzucamy ten nierealistyczny kosztorys.",
+      "de": "Wir lehnen diesen unrealistischen Kostenvoranschlag ab.",
+      "level": "B2"
+    },
+    {
+      "en": "Which route avoids the construction site on the motorway?",
+      "pl": "Która trasa omija plac budowy na autostradzie?",
+      "de": "Welche Route umgeht die Baustelle auf der Autobahn?",
+      "level": "B2"
+    },
+    {
+      "en": "This subsidiary reports a solid operating profit.",
+      "pl": "Ta spółka zależna zgłasza solidny zysk operacyjny.",
+      "de": "Diese Tochtergesellschaft meldet einen soliden operativen Gewinn.",
+      "level": "B2"
+    },
+    {
+      "en": "Which measure reduces unnecessary administrative effort?",
+      "pl": "Które działanie zmniejsza zbędny nakład administracyjny?",
+      "de": "Welche Maßnahme reduziert unnötigen Verwaltungsaufwand?",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist investigates this local scandal thoroughly.",
+      "pl": "Dziennikarz gruntownie bada ten lokalny skandal.",
+      "de": "Der Journalist untersucht diesen lokalen Skandal gründlich.",
+      "level": "B2"
+    },
+    {
+      "en": "Which sensor measures the air quality inside the hall?",
+      "pl": "Który czujnik mierzy jakość powietrza wewnątrz hali?",
+      "de": "Welcher Sensor misst die Luftqualität in der Halle?",
+      "level": "B2"
+    },
+    {
+      "en": "These control steps prevent duplicate payments.",
+      "pl": "Te kroki kontrolne zapobiegają podwójnym płatnościom.",
+      "de": "Diese Kontrollschritte verhindern doppelte Zahlungen.",
+      "level": "B2"
+    },
+    {
+      "en": "Which compromise accepts the union today?",
+      "pl": "Który kompromis akceptuje dziś związek zawodowy?",
+      "de": "Welchen Kompromiss akzeptiert die Gewerkschaft heute?",
+      "level": "B2"
+    },
+    {
+      "en": "This research institute publishes reliable climate data.",
+      "pl": "Ten instytut badawczy publikuje wiarygodne dane klimatyczne.",
+      "de": "Dieses Forschungsinstitut veröffentlicht zuverlässige Klimadaten.",
+      "level": "B2"
+    },
+    {
+      "en": "Which balance sheet item changes significantly in March?",
+      "pl": "Która pozycja bilansu zmienia się znacząco w marcu?",
+      "de": "Welche Bilanzposition verändert sich im März deutlich?",
+      "level": "B2"
+    },
+    {
+      "en": "The management implements this safety guideline nationwide.",
+      "pl": "Kierownictwo wdraża tę wytyczną bezpieczeństwa w całym kraju.",
+      "de": "Die Geschäftsleitung setzt diese Sicherheitsrichtlinie bundesweit um.",
+      "level": "B2"
+    },
+    {
+      "en": "Which coach trains the youth team this season?",
+      "pl": "Który trener prowadzi drużynę młodzieżową w tym sezonie?",
+      "de": "Welcher Trainer betreut die Jugendmannschaft in dieser Saison?",
+      "level": "B2"
+    },
+    {
+      "en": "We check this exchange rate every morning.",
+      "pl": "Sprawdzamy ten kurs wymiany każdego ranka.",
+      "de": "Wir prüfen diesen Wechselkurs jeden Morgen.",
+      "level": "B2"
+    },
+    {
+      "en": "Which museum preserves this medieval manuscript?",
+      "pl": "Które muzeum przechowuje ten średniowieczny rękopis?",
+      "de": "Welches Museum bewahrt diese mittelalterliche Handschrift auf?",
+      "level": "B2"
+    },
+    {
+      "en": "This margin improvement strengthens the liquidity of the group.",
+      "pl": "Ta poprawa marży wzmacnia płynność grupy kapitałowej.",
+      "de": "Diese Margenverbesserung stärkt die Liquidität des Konzerns.",
+      "level": "B2"
+    },
+    {
+      "en": "Which judge chairs the hearing on Friday?",
+      "pl": "Który sędzia prowadzi rozprawę w piątek?",
+      "de": "Welcher Richter leitet die Verhandlung am Freitag?",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry publishes this new funding guideline online.",
+      "pl": "Ministerstwo publikuje tę nową wytyczną dotyczącą dotacji w internecie.",
+      "de": "Das Ministerium veröffentlicht diese neue Förderrichtlinie online.",
+      "level": "B2"
+    },
+    {
+      "en": "Which loan does the company repay early?",
+      "pl": "Który kredyt spółka spłaca wcześniej?",
+      "de": "Welchen Kredit zahlt das Unternehmen vorzeitig zurück?",
+      "level": "B2"
+    },
+    {
+      "en": "These structural changes improve cooperation between departments.",
+      "pl": "Te zmiany strukturalne poprawiają współpracę między działami.",
+      "de": "Diese strukturellen Veränderungen verbessern die Zusammenarbeit zwischen den Abteilungen.",
+      "level": "B2"
+    },
+    {
+      "en": "Which architect designs the new university library?",
+      "pl": "Który architekt projektuje nową bibliotekę uniwersytecką?",
+      "de": "Welcher Architekt entwirft die neue Universitätsbibliothek?",
+      "level": "B2"
+    },
+    {
+      "en": "The controller explains this variance clearly.",
+      "pl": "Kontroler wyjaśnia to odchylenie jasno.",
+      "de": "Der Controller erklärt diese Abweichung klar.",
+      "level": "B2"
+    },
+    {
+      "en": "Which law regulates the working hours of drivers?",
+      "pl": "Która ustawa reguluje czas pracy kierowców?",
+      "de": "Welches Gesetz regelt die Arbeitszeit der Fahrer?",
+      "level": "B2"
+    },
+    {
+      "en": "This digital platform simplifies customer communication noticeably.",
+      "pl": "Ta platforma cyfrowa wyraźnie upraszcza komunikację z klientami.",
+      "de": "Diese digitale Plattform vereinfacht die Kundenkommunikation spürbar.",
+      "level": "B2"
+    },
+    {
+      "en": "Which statutory auditor signs this audit opinion?",
+      "pl": "Który biegły rewident podpisuje tę opinię z badania?",
+      "de": "Welcher Abschlussprüfer unterzeichnet diesen Bestätigungsvermerk?",
+      "level": "C1"
+    },
+    {
+      "en": "This regulatory authority examines the disclosure obligations strictly.",
+      "pl": "Ten organ nadzoru ściśle bada obowiązki informacyjne.",
+      "de": "Diese Aufsichtsbehörde prüft die Offenlegungspflichten streng.",
+      "level": "C1"
+    },
+    {
+      "en": "Which reform proposal does the parliamentary committee favour?",
+      "pl": "Który projekt reformy preferuje komisja parlamentarna?",
+      "de": "Welchen Reformvorschlag bevorzugt der Parlamentsausschuss?",
+      "level": "C1"
+    },
+    {
+      "en": "The group recognises this impairment loss in the annual financial statements.",
+      "pl": "Grupa ujmuje ten odpis z tytułu utraty wartości w rocznym sprawozdaniu finansowym.",
+      "de": "Der Konzern erfasst diesen Wertminderungsaufwand im Jahresabschluss.",
+      "level": "C1"
+    },
+    {
+      "en": "Which constitutional principle limits this state intervention?",
+      "pl": "Która zasada konstytucyjna ogranicza tę interwencję państwa?",
+      "de": "Welcher Verfassungsgrundsatz begrenzt diesen staatlichen Eingriff?",
+      "level": "C1"
+    },
+    {
+      "en": "These methodological assumptions distort the long-term comparison.",
+      "pl": "Te założenia metodologiczne zniekształcają długoterminowe porównanie.",
+      "de": "Diese methodischen Annahmen verzerren den langfristigen Vergleich.",
+      "level": "C1"
+    },
+    {
+      "en": "Which early-warning mechanism detects liquidity bottlenecks early?",
+      "pl": "Który mechanizm wczesnego ostrzegania wykrywa wąskie gardła płynności wcześnie?",
+      "de": "Welcher Frühwarnmechanismus erkennt Liquiditätsengpässe frühzeitig?",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial board publishes this critical commentary on energy policy.",
+      "pl": "Redakcja publikuje ten krytyczny komentarz na temat polityki energetycznej.",
+      "de": "Die Redaktion veröffentlicht diesen kritischen Kommentar zur Energiepolitik.",
+      "level": "C1"
+    },
+    {
+      "en": "Which covenant does the borrower breach in the third quarter?",
+      "pl": "Który kowenant narusza kredytobiorca w trzecim kwartale?",
+      "de": "Welchen Kreditvertragspunkt verletzt der Kreditnehmer im dritten Quartal?",
+      "level": "C1"
+    },
+    {
+      "en": "This empirical study refutes the widespread thesis convincingly.",
+      "pl": "To badanie empiryczne przekonująco obala powszechną tezę.",
+      "de": "Diese empirische Studie widerlegt die verbreitete These überzeugend.",
+      "level": "C1"
+    },
+    {
+      "en": "Which syndicated loan does the CFO refinance before maturity?",
+      "pl": "Który kredyt konsorcjalny refinansuje dyrektor finansowy przed terminem zapadalności?",
+      "de": "Welchen Konsortialkredit refinanziert der Finanzvorstand vor Fälligkeit?",
+      "level": "C1"
+    },
+    {
+      "en": "This directive binds all public clinics across the federal state.",
+      "pl": "Ta dyrektywa wiąże wszystkie kliniki publiczne w całym kraju związkowym.",
+      "de": "Diese Richtlinie bindet alle öffentlichen Kliniken im gesamten Bundesland.",
+      "level": "C1"
+    },
+    {
+      "en": "Which administrative court annuls this controversial building permit?",
+      "pl": "Który sąd administracyjny uchyla to kontrowersyjne pozwolenie na budowę?",
+      "de": "Welches Verwaltungsgericht hebt diese umstrittene Baugenehmigung auf?",
+      "level": "C1"
+    },
+    {
+      "en": "The company discloses this material risk transparently in the notes.",
+      "pl": "Spółka ujawnia to istotne ryzyko przejrzyście w informacji dodatkowej.",
+      "de": "Das Unternehmen legt dieses wesentliche Risiko transparent im Anhang offen.",
+      "level": "C1"
+    },
+    {
+      "en": "Which historian analyses this previously unknown correspondence?",
+      "pl": "Który historyk analizuje tę nieznaną dotąd korespondencję?",
+      "de": "Welcher Historiker analysiert diesen bisher unbekannten Briefwechsel?",
+      "level": "C1"
+    },
+    {
+      "en": "These deferred tax assets reduce the effective tax rate.",
+      "pl": "Te aktywa z tytułu odroczonego podatku obniżają efektywną stawkę podatkową.",
+      "de": "Diese aktiven latenten Steuern senken die effektive Steuerquote.",
+      "level": "C1"
+    },
+    {
+      "en": "Which working group coordinates the nationwide emergency drill?",
+      "pl": "Która grupa robocza koordynuje ogólnokrajowe ćwiczenia kryzysowe?",
+      "de": "Welche Arbeitsgruppe koordiniert den bundesweiten Katastrophentest?",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor justifies this indictment with comprehensive evidence.",
+      "pl": "Prokurator uzasadnia ten akt oskarżenia obszernymi dowodami.",
+      "de": "Die Staatsanwaltschaft begründet diese Anklage mit umfangreichen Beweisen.",
+      "level": "C1"
+    },
+    {
+      "en": "Which technological standard shapes the European grid expansion?",
+      "pl": "Który standard technologiczny kształtuje europejską rozbudowę sieci?",
+      "de": "Welcher technologische Standard prägt den europäischen Netzausbau?",
+      "level": "C1"
+    },
+    {
+      "en": "This valuation model takes future interest rate fluctuations into account.",
+      "pl": "Ten model wyceny uwzględnia przyszłe wahania stóp procentowych.",
+      "de": "Dieses Bewertungsmodell berücksichtigt künftige Zinsschwankungen.",
+      "level": "C1"
+    },
+    {
+      "en": "Which accounting error forces this restatement of the comparative cash flow statement?",
+      "pl": "Który błąd księgowy wymusza to przekształcenie porównawczego rachunku przepływów pieniężnych?",
+      "de": "Welcher Bilanzierungsfehler erzwingt diese Korrektur des Vorjahresvergleichs in der Kapitalflussrechnung?",
+      "level": "C2"
+    },
+    {
+      "en": "This parliamentary inquiry committee reviews the classified intelligence report behind closed doors.",
+      "pl": "Ta parlamentarna komisja śledcza bada tajny raport wywiadowczy za zamkniętymi drzwiami.",
+      "de": "Dieser parlamentarische Untersuchungsausschuss prüft den geheimen Nachrichtendienstbericht unter Ausschluss der Öffentlichkeit.",
+      "level": "C2"
+    },
+    {
+      "en": "Which procedural aspect does the Supreme Court clarify in this landmark ruling?",
+      "pl": "Który aspekt proceduralny wyjaśnia Sąd Najwyższy w tym przełomowym orzeczeniu?",
+      "de": "Welchen Verfahrensaspekt klärt der Oberste Gerichtshof in diesem Grundsatzurteil?",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee demands this comprehensive root-cause analysis from internal audit immediately.",
+      "pl": "Komitet audytu żąda natychmiast od audytu wewnętrznego tej kompleksowej analizy przyczyn źródłowych.",
+      "de": "Der Prüfungsausschuss fordert von der Innenrevision unverzüglich diese umfassende Ursachenanalyse.",
+      "level": "C2"
+    },
+    {
+      "en": "Which macroeconomic indicator signals this structural slowdown earliest?",
+      "pl": "Który wskaźnik makroekonomiczny najwcześniej sygnalizuje to spowolnienie strukturalne?",
+      "de": "Welcher makroökonomische Indikator signalisiert diese strukturelle Abschwächung am frühesten?",
+      "level": "C2"
+    },
+    {
+      "en": "These illiquid financial instruments require a conservative fair-value adjustment.",
+      "pl": "Te niepłynne instrumenty finansowe wymagają ostrożnej korekty wartości godziwej.",
+      "de": "Diese illiquiden Finanzinstrumente erfordern einen vorsichtigen Bewertungsabschlag.",
+      "level": "C2"
+    },
+    {
+      "en": "Which philosopher challenges this prevailing academic consensus most sharply?",
+      "pl": "Który filozof najostrzej podważa ten panujący konsensus akademicki?",
+      "de": "Welcher Philosoph hinterfragt diesen herrschenden wissenschaftlichen Konsens am schärfsten?",
+      "level": "C2"
+    },
+    {
+      "en": "The diplomat negotiates this fragile truce despite deep mutual distrust.",
+      "pl": "Dyplomata negocjuje to kruche zawieszenie broni mimo głębokiej wzajemnej nieufności.",
+      "de": "Der Diplomat verhandelt diesen fragilen Waffenstillstand trotz tiefen gegenseitigen Misstrauens.",
+      "level": "C2"
+    },
+    {
+      "en": "Which medieval source substantiates this bold linguistic reconstruction?",
+      "pl": "Które średniowieczne źródło potwierdza tę śmiałą rekonstrukcję językoznawczą?",
+      "de": "Welche mittelalterliche Quelle belegt diese kühne sprachwissenschaftliche Rekonstruktion?",
+      "level": "C2"
+    },
+    {
+      "en": "This statutory mandatory filing reflects the updated risk assessment transparently.",
+      "pl": "Ten ustawowy raport obowiązkowy przejrzyście odzwierciedla zaktualizowaną ocenę ryzyka.",
+      "de": "Diese gesetzliche Pflichtveröffentlichung spiegelt die aktualisierte Risikobewertung transparent wider.",
+      "level": "C2"
+    }
+  ]
+}
