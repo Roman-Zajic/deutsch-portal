@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "030",
+    "code": "030",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Accusative prepositions: durch, für, gegen, ohne, um",
+      "pl": "Przyimki z biernikiem: durch, für, gegen, ohne, um"
+    },
+    "subtitle": "Präpositionen mit Akkusativ"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, prepositions act as grammatical bosses: every preposition dictates the exact case of the noun or pronoun that follows it. While some prepositions switch between dative and accusative depending on location or movement, five core prepositions—<strong>durch</strong> (through/by), <strong>für</strong> (for), <strong>gegen</strong> (against/around), <strong>ohne</strong> (without), and <strong>um</strong> (around/at)—<strong>always</strong> trigger the accusative case, with zero exceptions. Mastering these five words gives you instant grammatical certainty in everyday conversation and formal reporting alike.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> After <em>durch, für, gegen, ohne,</em> and <em>um</em>, the following noun phrase or pronoun <strong>must</strong> stand in the accusative case. For masculine singular nouns, this changes <em>der → den</em>, <em>ein → einen</em>, <em>kein → keinen</em>, and <em>mein → meinen</em>. Feminine, neuter, and plural nouns stay unchanged, while personal pronouns switch to <em>mich, dich, ihn, sie, es, uns, euch, sie/Sie</em>.</div>",
+        "<h3>1. The five accusative prepositions and their core meanings</h3><p>Unlike English, where prepositions never alter articles, or Polish, where these concepts span several different cases (<em>przez</em> + accusative, <em>dla</em> + genitive, <em>bez</em> + genitive), German bundles all five prepositions into one predictable accusative group. Even when a Polish speaker instinctively reaches for the genitive after <em>bez</em> or <em>dla</em>, German strictly requires the accusative after <em>ohne</em> and <em>für</em>.</p><ul><li><strong>durch</strong> (through, across, by means of): <em>Wir gehen <strong>durch den</strong> Park.</em> / <em><strong>Durch einen</strong> Fehler steigt der Verlust.</em></li><li><strong>für</strong> (for, on behalf of, for a period): <em>Das Geschenk ist <strong>für meinen</strong> Vater.</em> / <em>Wir planen <strong>für den</strong> Monat Mai.</em></li><li><strong>gegen</strong> (against, approximately): <em>Das Team spielt <strong>gegen den</strong> Meister.</em> / <em>Ich komme <strong>gegen</strong> acht Uhr.</em></li><li><strong>ohne</strong> (without): <em>Sie reist <strong>ohne einen</strong> Koffer.</em> / <em>Wir handeln <strong>ohne</strong> Risiko.</em></li><li><strong>um</strong> (around, at [clock time], by [difference]): <em>Alle sitzen <strong>um den</strong> Tisch.</em> / <em>Der Umsatz wächst <strong>um einen</strong> Prozentpunkt.</em></li></ul><p>Notice the time contrast: <em>um</em> states an exact clock time (<em>um 9 Uhr</em>), whereas <em>gegen</em> states an approximate time (<em>gegen 9 Uhr</em>).</p>",
+        "<table><thead><tr><th>Preposition</th><th>Main Meanings</th><th>Contraction</th><th>Example (Masculine Akk.)</th></tr></thead><tbody><tr><td class='de'><strong>durch</strong></td><td>through, by means of</td><td class='de'>durchs (durch das)</td><td class='de'>Er fährt <strong>durch den</strong> Tunnel.</td></tr><tr><td class='de'><strong>für</strong></td><td>for, on behalf of</td><td class='de'>fürs (für das)</td><td class='de'>Das ist <strong>für einen</strong> Kunden.</td></tr><tr><td class='de'><strong>gegen</strong></td><td>against, around (time)</td><td class='de'>—</td><td class='de'>Sie stimmt <strong>gegen den</strong> Antrag.</td></tr><tr><td class='de'><strong>ohne</strong></td><td>without</td><td class='de'>—</td><td class='de'>Ich gehe <strong>ohne meinen</strong> Schirm.</td></tr><tr><td class='de'><strong>um</strong></td><td>around, at (time), by (amount)</td><td class='de'>ums (um das)</td><td class='de'>Wir bitten <strong>um einen</strong> Termin.</td></tr></tbody></table>",
+        "<h3>2. Contractions with das and accusative personal pronouns</h3><p>In everyday speech and journalism, <em>durch</em>, <em>für</em>, and <em>um</em> frequently merge with the neuter article <em>das</em> into <strong>durchs</strong>, <strong>fürs</strong>, and <strong>ums</strong> (<em>Wir gehen durchs Zentrum</em>; <em>Danke fürs Warten</em>). In formal legal or regulatory writing, however, the uncontracted forms <em>durch das</em>, <em>für das</em>, and <em>um das</em> remain standard. Note that <em>gegen</em> and <em>ohne</em> never contract with <em>das</em>.</p><p>When an accusative preposition governs a person rather than a noun, you must choose an <strong>accusative personal pronoun</strong>—never a nominative or dative pronoun. Pay special attention to third-person masculine (<em>ihn</em>, never <em>er</em> or <em>ihm</em>) and first/second-person singular (<em>mich</em>, <em>dich</em>):</p><ul><li><em>Ist das Paket <strong>für mich</strong> oder <strong>für ihn</strong>?</em> (for me / for him)</li><li><em>Wir können das Projekt <strong>ohne dich</strong> nicht starten.</em> (without you)</li><li><em>Die Mehrheit stimmt <strong>gegen sie</strong>.</em> (against her / against them)</li></ul>",
+        "<table><thead><tr><th>Nominative</th><th>Accusative Pronoun</th><th>Example with Preposition</th><th>Translation</th></tr></thead><tbody><tr><td class='de'>ich / du</td><td class='de'><strong>mich / dich</strong></td><td class='de'>Das ist <strong>für mich</strong>. / <strong>ohne dich</strong></td><td>for me / without you (sg.)</td></tr><tr><td class='de'>er / sie / es</td><td class='de'><strong>ihn / sie / es</strong></td><td class='de'>Ich bin <strong>gegen ihn</strong>. / <strong>für es</strong></td><td>against him / for it</td></tr><tr><td class='de'>wir / ihr</td><td class='de'><strong>uns / euch</strong></td><td class='de'>Sie sorgt <strong>für uns</strong>. / <strong>um euch</strong></td><td>for us / around you (pl.)</td></tr><tr><td class='de'>sie / Sie</td><td class='de'><strong>sie / Sie</strong></td><td class='de'>Wir arbeiten <strong>für Sie</strong>.</td><td>for you (formal)</td></tr></tbody></table>",
+        "<h3>3. Zero articles after ohne and fixed verb-preposition pairs</h3><p>One subtle feature sets <strong>ohne</strong> apart: when expressing a general or abstract absence, German routinely omits the article altogether (<em>ohne Erfolg</em>, <em>ohne Zweifel</em>, <em>ohne Genehmigung</em>). However, as soon as you specify a concrete masculine noun or add an adjective, the accusative ending reappears immediately (<em>ohne <strong>einen</strong> gültigen Pass</em>, <em>ohne <strong>großen</strong> Aufwand</em>).</p><p>In addition, many essential verbs pair directly with these prepositions and follow the exact same accusative rule: <em>bitten um</em> (to ask for), <em>sich kümmern um</em> (to take care of), <em>sich interessieren für</em> (to be interested in), <em>kämpfen gegen</em> (to fight against), and <em>verstoßen gegen</em> (to violate).</p><ul><li><em>Der Vorstand bittet <strong>um einen</strong> klaren Bericht.</em> (asking for a masculine noun → <em>um einen</em>)</li><li><em>Die Klausel verstößt <strong>gegen den</strong> geltenden Vertrag.</em> (violating a masculine noun → <em>gegen den</em>)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: slipping into dative after ohne/für, or dropping -en</strong><p>✗ Ich trinke Kaffee <strong>ohne dem</strong> Zucker. / Das ist <strong>für meinem</strong> Chef. / Wir fahren <strong>durch ein</strong> langen Tunnel.</p><p>✓ Ich trinke Kaffee <strong>ohne</strong> Zucker. / Das ist <strong>für meinen</strong> Chef. / Wir fahren <strong>durch einen</strong> langen Tunnel.</p><p>Because <em>mit</em> (with) takes the dative, learners often mistakenly put <em>ohne</em> in the dative too. Remember the contrast: <em>mit + Dativ</em>, but <em>ohne + Akkusativ</em>!</p></div>",
+        "<div class='box tip'><strong>Memory aid: the DOGFU acronym</strong><p>Memorise all five accusative prepositions with <strong>DOGFU</strong>: <strong>D</strong>urch, <strong>O</strong>hne, <strong>G</strong>egen, <strong>F</strong>ür, <strong>U</strong>m. Whenever one of these five appears, lock onto the accusative <strong>-n</strong> for masculine singular (<em>den / einen / keinen / meinen</em>) and accusative pronouns (<em>mich, dich, ihn</em>).</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>The 5 DOGFU words</strong><p><em>durch, ohne, gegen, für, um</em> → always Accusative.</p></div><div class='tile'><strong>Masculine marker</strong><p><em>den, einen, keinen, meinen</em> (never <em>dem / einem</em>).</p></div><div class='tile'><strong>Contractions</strong><p><em>durchs, fürs, ums</em> (= <em>+ das</em>); never with <em>gegen/ohne</em>.</p></div><div class='tile'><strong>Contrast with mit</strong><p><em>mit dem Zug</em> (Dative) vs. <em>ohne den Zug</em> (Accusative).</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim przyimki działają jak językowi zwierzchnicy: każdy przyimek narzuca dokładny przypadek stojącemu po nim rzeczownikowi lub zaimkowi. Podczas gdy część przyimków przełącza się między celownikiem a biernikiem w zależności od miejsca lub ruchu, pięć kluczowych przyimków—<strong>durch</strong> (przez/dzięki), <strong>für</strong> (dla/za), <strong>gegen</strong> (przeciwko/około), <strong>ohne</strong> (bez) oraz <strong>um</strong> (wokół/o)—<strong>zawsze</strong> wymaga biernika, bez żadnych wyjątków. Opanowanie tej piątki daje natychmiastową pewność zarówno w codziennej rozmowie, jak i w formalnych raportach.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Po <em>durch, für, gegen, ohne</em> oraz <em>um</em> występująca dalej fraza rzeczownikowa lub zaimek <strong>muszą</strong> stać w bierniku. W rodzaju męskim l. poj. zmienia to <em>der → den</em>, <em>ein → einen</em>, <em>kein → keinen</em> i <em>mein → meinen</em>. Rodzaj żeński, nijaki oraz liczba mnoga pozostają bez zmian, a zaimki osobowe przybierają formy <em>mich, dich, ihn, sie, es, uns, euch, sie/Sie</em>.</div>",
+        "<h3>1. Pięć przyimków z biernikiem i ich główne znaczenia</h3><p>W przeciwieństwie do języka angielskiego, gdzie przyimki nie zmieniają rodzajników, oraz polskiego, gdzie te znaczenia rozkładają się na różne przypadki (<em>przez</em> + biernik, <em>dla</em> + dopełniacz, <em>bez</em> + dopełniacz), niemiecki skupia całą piątkę w jednej przewidywalnej grupie biernika. Nawet gdy po polsku po <em>bez</em> lub <em>dla</em> odruchowo wybieramy dopełniacz, po <em>ohne</em> i <em>für</em> po niemiecku zawsze stoi biernik.</p><ul><li><strong>durch</strong> (przez, wskutek, dzięki): <em>Wir gehen <strong>durch den</strong> Park.</em> / <em><strong>Durch einen</strong> Fehler steigt der Verlust.</em></li><li><strong>für</strong> (dla, na rzecz, na okres): <em>Das Geschenk ist <strong>für meinen</strong> Vater.</em> / <em>Wir planen <strong>für den</strong> Monat Mai.</em></li><li><strong>gegen</strong> (przeciwko, w, około): <em>Das Team spielt <strong>gegen den</strong> Meister.</em> / <em>Ich komme <strong>gegen</strong> acht Uhr.</em></li><li><strong>ohne</strong> (bez): <em>Sie reist <strong>ohne einen</strong> Koffer.</em> / <em>Wir handeln <strong>ohne</strong> Risiko.</em></li><li><strong>um</strong> (wokół, o [godzina], o [różnica]): <em>Alle sitzen <strong>um den</strong> Tisch.</em> / <em>Der Umsatz wächst <strong>um einen</strong> Prozentpunkt.</em></li></ul><p>Zwróć uwagę na różnicę czasową: <em>um</em> podaje dokładną godzinę (<em>um 9 Uhr</em>), natomiast <em>gegen</em> oznacza porę przybliżoną (<em>gegen 9 Uhr</em>).</p>",
+        "<table><thead><tr><th>Przyimek</th><th>Główne znaczenia</th><th>Ściągnięcie</th><th>Przykład (Męski Akk.)</th></tr></thead><tbody><tr><td class='de'><strong>durch</strong></td><td>przez, dzięki</td><td class='de'>durchs (durch das)</td><td class='de'>Er fährt <strong>durch den</strong> Tunnel.</td></tr><tr><td class='de'><strong>für</strong></td><td>dla, na rzecz</td><td class='de'>fürs (für das)</td><td class='de'>Das ist <strong>für einen</strong> Kunden.</td></tr><tr><td class='de'><strong>gegen</strong></td><td>przeciwko, około (czas)</td><td class='de'>—</td><td class='de'>Sie stimmt <strong>gegen den</strong> Antrag.</td></tr><tr><td class='de'><strong>ohne</strong></td><td>bez</td><td class='de'>—</td><td class='de'>Ich gehe <strong>ohne meinen</strong> Schirm.</td></tr><tr><td class='de'><strong>um</strong></td><td>wokół, o (godz./wartość)</td><td class='de'>ums (um das)</td><td class='de'>Wir bitten <strong>um einen</strong> Termin.</td></tr></tbody></table>",
+        "<h3>2. Ściągnięcia z das oraz zaimki osobowe w bierniku</h3><p>W codziennej mowie i prasie przyimki <em>durch</em>, <em>für</em> i <em>um</em> często łączą się z rodzajnikiem nijakim <em>das</em> w formy <strong>durchs</strong>, <strong>fürs</strong> oraz <strong>ums</strong> (<em>Wir gehen durchs Zentrum</em>; <em>Danke fürs Warten</em>). W pismach prawniczych i regulacyjnych standardem pozostają jednak pełne formy <em>durch das</em>, <em>für das</em> i <em>um das</em>. Przyimki <em>gegen</em> i <em>ohne</em> nigdy nie łączą się z <em>das</em>.</p><p>Gdy po przyimku z biernikiem stoi osoba zamiast rzeczownika, musisz użyć <strong>zaimka osobowego w bierniku</strong>—nigdy w mianowniku ani celowniku. Zwróć szczególną uwagę na 3. osobę liczby pojedynczej rodzaju męskiego (<em>ihn</em>, nigdy <em>er</em> ani <em>ihm</em>) oraz 1. i 2. osobę l. poj. (<em>mich</em>, <em>dich</em>):</p><ul><li><em>Ist das Paket <strong>für mich</strong> oder <strong>für ihn</strong>?</em> (dla mnie / dla niego)</li><li><em>Wir können das Projekt <strong>ohne dich</strong> nicht starten.</em> (bez ciebie)</li><li><em>Die Mehrheit stimmt <strong>gegen sie</strong>.</em> (przeciwko niej / przeciwko nim)</li></ul>",
+        "<table><thead><tr><th>Mianownik</th><th>Zaimek w bierniku</th><th>Przykład z przyimkiem</th><th>Tłumaczenie</th></tr></thead><tbody><tr><td class='de'>ich / du</td><td class='de'><strong>mich / dich</strong></td><td class='de'>Das ist <strong>für mich</strong>. / <strong>ohne dich</strong></td><td>dla mnie / bez ciebie</td></tr><tr><td class='de'>er / sie / es</td><td class='de'><strong>ihn / sie / es</strong></td><td class='de'>Ich bin <strong>gegen ihn</strong>. / <strong>für es</strong></td><td>przeciwko niemu / za tym</td></tr><tr><td class='de'>wir / ihr</td><td class='de'><strong>uns / euch</strong></td><td class='de'>Sie sorgt <strong>für uns</strong>. / <strong>um euch</strong></td><td>dla nas / wokół was</td></tr><tr><td class='de'>sie / Sie</td><td class='de'><strong>sie / Sie</strong></td><td class='de'>Wir arbeiten <strong>für Sie</strong>.</td><td>dla Pana / Pani / Państwa</td></tr></tbody></table>",
+        "<h3>3. Brak rodzajnika po ohne i stałe połączenia czasownikowe</h3><p>Jedna subtelna cecha wyróżnia <strong>ohne</strong>: gdy wyrażamy ogólny lub abstrakcyjny brak czegoś, niemiecki bardzo często całkowicie pomija rodzajnik (<em>ohne Erfolg</em>, <em>ohne Zweifel</em>, <em>ohne Genehmigung</em>). Gdy jednak wskazujesz konkretny przedmiot rodzaju męskiego lub dodajesz przymiotnik, końcówka biernika wraca natychmiast (<em>ohne <strong>einen</strong> gültigen Pass</em>, <em>ohne <strong>großen</strong> Aufwand</em>).</p><p>Ponadto wiele ważnych czasowników łączy się na stałe z tymi przyimkami, zachowując dokładnie tę samą regułę biernika: <em>bitten um</em> (prosić o), <em>sich kümmern um</em> (troszczyć się o), <em>sich interessieren für</em> (interesować się), <em>kämpfen gegen</em> (walczyć przeciwko) oraz <em>verstoßen gegen</em> (naruszać).</p><ul><li><em>Der Vorstand bittet <strong>um einen</strong> klaren Bericht.</em> (prośba o rzeczownik męski → <em>um einen</em>)</li><li><em>Die Klausel verstößt <strong>gegen den</strong> geltenden Vertrag.</em> (naruszenie rzeczownika męskiego → <em>gegen den</em>)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: użycie celownika po ohne/für lub pominięcie -en</strong><p>✗ Ich trinke Kaffee <strong>ohne dem</strong> Zucker. / Das ist <strong>für meinem</strong> Chef. / Wir fahren <strong>durch ein</strong> langen Tunnel.</p><p>✓ Ich trinke Kaffee <strong>ohne</strong> Zucker. / Das ist <strong>für meinen</strong> Chef. / Wir fahren <strong>durch einen</strong> langen Tunnel.</p><p>Ponieważ <em>mit</em> (z) łączy się z celownikiem, uczący się często błędnie przenoszą celownik także na <em>ohne</em>. Zapamiętaj kontrast: <em>mit + Dativ</em>, ale <em>ohne + Akkusativ</em>!</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: skrót DOGFU</strong><p>Zapamiętaj wszystkie pięć przyimków biernikowych za pomocą hasła <strong>DOGFU</strong>: <strong>D</strong>urch, <strong>O</strong>hne, <strong>G</strong>egen, <strong>F</strong>ür, <strong>U</strong>m. Gdy tylko pojawi się któryś z nich, natychmiast włącz końcówkę <strong>-n</strong> dla rodzaju męskiego l. poj. (<em>den / einen / keinen / meinen</em>) i zaimki w bierniku (<em>mich, dich, ihn</em>).</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Piątka DOGFU</strong><p><em>durch, ohne, gegen, für, um</em> → zawsze Biernik.</p></div><div class='tile'><strong>Znacznik męski</strong><p><em>den, einen, keinen, meinen</em> (nigdy <em>dem / einem</em>).</p></div><div class='tile'><strong>Ściągnięcia</strong><p><em>durchs, fürs, ums</em> (= <em>+ das</em>); nigdy z <em>gegen/ohne</em>.</p></div><div class='tile'><strong>Kontrast z mit</strong><p><em>mit dem Zug</em> (Celownik) vs. <em>ohne den Zug</em> (Biernik).</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Das Geschenk ist **für meinen Vater**.",
+      "en": "The gift is for my father.",
+      "pl": "Prezent jest dla mojego ojca.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir gehen **durch den Park**.",
+      "en": "We are walking through the park.",
+      "pl": "Idziemy przez park.",
+      "level": "A1"
+    },
+    {
+      "de": "Der Brief ist **für dich**.",
+      "en": "The letter is for you (informal).",
+      "pl": "List jest dla ciebie.",
+      "level": "A1"
+    },
+    {
+      "de": "Alle Freunde sitzen **um den Tisch**.",
+      "en": "All the friends are sitting around the table.",
+      "pl": "Wszyscy przyjaciele siedzą wokół stołu.",
+      "level": "A2"
+    },
+    {
+      "de": "Er fährt heute **ohne seinen Schlüssel** los.",
+      "en": "He leaves today without his key.",
+      "pl": "On wyjeżdża dziś bez swojego klucza.",
+      "level": "A2"
+    },
+    {
+      "de": "Der Ball fliegt **gegen den Zaun**.",
+      "en": "The ball flies against the fence.",
+      "pl": "Piłka leci w płot.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Radfahrerin fährt **durch einen langen Tunnel**.",
+      "en": "The cyclist rides through a long tunnel.",
+      "pl": "Rowerzystka jedzie przez długi tunel.",
+      "level": "B1"
+    },
+    {
+      "de": "Ich kann das Projekt **ohne ihn** nicht beenden.",
+      "en": "I cannot finish the project without him.",
+      "pl": "Nie mogę zakończyć tego projektu bez niego.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Nachbarn stimmen **gegen den neuen Plan**.",
+      "en": "The neighbours vote against the new plan.",
+      "pl": "Sąsiedzi głosują przeciwko nowemu planowi.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Buchhaltung bittet **um einen aktuellen Beleg**.",
+      "en": "Accounting asks for a current receipt.",
+      "pl": "Księgowość prosi o aktualny dowód księgowy.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Umsatz steigt **durch den neuen Vertrag** deutlich.",
+      "en": "Revenue rises significantly through the new contract.",
+      "pl": "Obrót wyraźnie rośnie dzięki nowej umowie.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Bank vergibt keinen Kredit **ohne einen festen Bürgen**.",
+      "en": "The bank does not grant a loan without a solid guarantor.",
+      "pl": "Bank nie udziela kredytu bez pewnego poręczyciela.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Bürgerinitiative demonstriert **gegen den Ausbau** der Autobahn.",
+      "en": "The citizens' initiative is demonstrating against the expansion of the motorway.",
+      "pl": "Inicjatywa obywatelska demonstruje przeciwko rozbudowie autostrady.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Finanzvorstand wirbt **für einen vorsichtigen Haushalt**.",
+      "en": "The CFO is advocating for a cautious budget.",
+      "pl": "Dyrektor finansowy zabiega o ostrożny budżet.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Aufsichtsbehörde schreitet **gegen den schwerwiegenden Verstoß** ein.",
+      "en": "The supervisory authority intervenes against the serious violation.",
+      "pl": "Organ nadzoru podejmuje działania przeciwko poważnemu naruszeniu.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Forschungsergebnisse gewinnen **durch diesen detaillierten Vergleich** an Aussagekraft.",
+      "en": "The research results gain explanatory power through this detailed comparison.",
+      "pl": "Wyniki badań zyskują na wymowności dzięki temu szczegółowemu porównaniu.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Konzern erweitert sein Portfolio **um einen profitablen Geschäftsbereich**.",
+      "en": "The group expands its portfolio by a profitable business division.",
+      "pl": "Grupa kapitałowa rozszerza swój portfel o rentowny obszar działalności.",
+      "level": "C1"
+    },
+    {
+      "de": "**Ohne einen lückenlosen Nachweis** lehnt das Gericht den Antrag ab.",
+      "en": "Without seamless proof, the court rejects the application.",
+      "pl": "Bez kompletnego dowodu sąd odrzuca wniosek.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Kapitalmarktteilnehmer sichern sich **gegen einen plötzlichen Zinsanstieg** ab.",
+      "en": "Capital market participants hedge against a sudden rise in interest rates.",
+      "pl": "Uczestnicy rynku kapitałowego zabezpieczają się przed nagłym wzrostem stóp procentowych.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Vorstand kämpft **um das Vertrauen** der institutionellen Anleger.",
+      "en": "The executive board is fighting for the trust of institutional investors.",
+      "pl": "Zarząd walczy o zaufanie inwestorów instytucjonalnych.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "He buys flowers for his mother.",
+      "pl": "On kupuje kwiaty dla swojej matki.",
+      "de": "Er kauft Blumen für seine Mutter.",
+      "level": "A2"
+    },
+    {
+      "en": "We walk through the quiet forest.",
+      "pl": "Idziemy przez cichy las.",
+      "de": "Wir gehen durch den ruhigen Wald.",
+      "level": "A2"
+    },
+    {
+      "en": "She never leaves the house without her coat.",
+      "pl": "Ona nigdy nie wychodzi z domu bez swojego płaszcza.",
+      "de": "Sie verlässt das Haus nie ohne ihren Mantel.",
+      "level": "A2"
+    },
+    {
+      "en": "I have a small gift for you (informal).",
+      "pl": "Mam dla ciebie mały prezent.",
+      "de": "Ich habe ein kleines Geschenk für dich.",
+      "level": "A2"
+    },
+    {
+      "en": "The children run around the garden.",
+      "pl": "Dzieci biegają wokół ogrodu.",
+      "de": "Die Kinder laufen um den Garten.",
+      "level": "A2"
+    },
+    {
+      "en": "The car drives against the tree.",
+      "pl": "Samochód uderza w drzewo.",
+      "de": "Das Auto fährt gegen den Baum.",
+      "level": "A2"
+    },
+    {
+      "en": "I am cooking soup for him tonight.",
+      "pl": "Gotuję dla niego zupę dziś wieczorem.",
+      "de": "Ich koche heute Abend Suppe für ihn.",
+      "level": "A2"
+    },
+    {
+      "en": "He travels without his passport.",
+      "pl": "On podróżuje bez swojego paszportu.",
+      "de": "Er reist ohne seinen Pass.",
+      "level": "A2"
+    },
+    {
+      "en": "The train arrives at eight o'clock.",
+      "pl": "Pociąg przyjeżdża o ósmej.",
+      "de": "Der Zug kommt um acht Uhr an.",
+      "level": "A2"
+    },
+    {
+      "en": "She is looking through the window.",
+      "pl": "Ona patrzy przez okno.",
+      "de": "Sie schaut durch das Fenster.",
+      "level": "A2"
+    },
+    {
+      "en": "The colleague sends a message for the boss.",
+      "pl": "Kolega wysyła wiadomość dla szefa.",
+      "de": "Der Kollege schickt eine Nachricht für den Chef.",
+      "level": "B1"
+    },
+    {
+      "en": "We drive through the city centre in the morning.",
+      "pl": "Rano jedziemy przez centrum miasta.",
+      "de": "Wir fahren morgens durch das Stadtzentrum.",
+      "level": "B1"
+    },
+    {
+      "en": "She takes a tablet against the pain.",
+      "pl": "Ona bierze tabletkę przeciwko bólowi.",
+      "de": "Sie nimmt eine Tablette gegen den Schmerz.",
+      "level": "B1"
+    },
+    {
+      "en": "He signs the rental contract without a lawyer.",
+      "pl": "On podpisuje umowę najmu bez prawnika.",
+      "de": "Er unterschreibt den Mietvertrag ohne einen Anwalt.",
+      "level": "B1"
+    },
+    {
+      "en": "The meeting starts around ten o'clock.",
+      "pl": "Spotkanie zaczyna się około dziesiątej.",
+      "de": "Die Besprechung beginnt gegen zehn Uhr.",
+      "level": "B1"
+    },
+    {
+      "en": "I am asking the waiter for the bill.",
+      "pl": "Proszę kelnera o rachunek.",
+      "de": "Ich bitte den Kellner um die Rechnung.",
+      "level": "B1"
+    },
+    {
+      "en": "The guests gather around the large fireplace.",
+      "pl": "Goście zbierają się wokół dużego kominka.",
+      "de": "Die Gäste versammeln sich um den großen Kamin.",
+      "level": "B1"
+    },
+    {
+      "en": "We cannot organise the trip without you (plural).",
+      "pl": "Nie możemy zorganizować wycieczki bez was.",
+      "de": "Wir können die Reise ohne euch nicht organisieren.",
+      "level": "B1"
+    },
+    {
+      "en": "She buys a new printer for her colleague.",
+      "pl": "Ona kupuje nową drukarkę dla swojego kolegi.",
+      "de": "Sie kauft einen neuen Drucker für ihren Kollegen.",
+      "level": "B1"
+    },
+    {
+      "en": "He walks through the old district without a city map.",
+      "pl": "On spaceruje przez starą dzielnicę bez planu miasta.",
+      "de": "Er spaziert ohne einen Stadtplan durch den alten Stadtteil.",
+      "level": "B1"
+    },
+    {
+      "en": "The team works for a fair salary.",
+      "pl": "Zespół pracuje dla sprawiedliwego wynagrodzenia.",
+      "de": "Das Team arbeitet für ein faires Gehalt.",
+      "level": "B1"
+    },
+    {
+      "en": "They play against the strongest club in the league.",
+      "pl": "Oni grają przeciwko najsilniejszemu klubowi w lidze.",
+      "de": "Sie spielen gegen den stärksten Verein der Liga.",
+      "level": "B1"
+    },
+    {
+      "en": "The train passes through a mountain valley.",
+      "pl": "Pociąg przejeżdża przez górską dolinę.",
+      "de": "Der Zug fährt durch ein Bergtal.",
+      "level": "B1"
+    },
+    {
+      "en": "I need the signature for our manager.",
+      "pl": "Potrzebuję podpisu dla naszego kierownika.",
+      "de": "Ich brauche die Unterschrift für unseren Leiter.",
+      "level": "B1"
+    },
+    {
+      "en": "She enters the building without her badge.",
+      "pl": "Ona wchodzi do budynku bez swojego identyfikatora.",
+      "de": "Sie betritt das Gebäude ohne ihren Ausweis.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor recommends regular walks against stress.",
+      "pl": "Lekarz zaleca regularne spacery przeciwko stresowi.",
+      "de": "Der Arzt empfiehlt regelmäßige Spaziergänge gegen den Stress.",
+      "level": "B1"
+    },
+    {
+      "en": "The tourists walk around the medieval cathedral.",
+      "pl": "Turyści spacerują wokół średniowiecznej katedry.",
+      "de": "Die Touristen gehen um die mittelalterliche Kathedrale.",
+      "level": "B1"
+    },
+    {
+      "en": "We reserve the hotel room for two guests.",
+      "pl": "Rezerwujemy pokój hotelowy dla dwóch gości.",
+      "de": "Wir reservieren das Hotelzimmer für zwei Gäste.",
+      "level": "B1"
+    },
+    {
+      "en": "He pays the invoice through an online bank.",
+      "pl": "On opłaca fakturę przez bank internetowy.",
+      "de": "Er bezahlt die Rechnung durch eine Onlinebank.",
+      "level": "B1"
+    },
+    {
+      "en": "The customer asks for an exchange of the coat.",
+      "pl": "Klient prosi o wymianę płaszcza.",
+      "de": "Der Kunde bittet um einen Umtausch des Mantels.",
+      "level": "B1"
+    },
+    {
+      "en": "The parliament votes against the controversial tax increase.",
+      "pl": "Parlament głosuje przeciwko kontrowersyjnej podwyżce podatków.",
+      "de": "Das Parlament stimmt gegen die umstrittene Steuererhöhung.",
+      "level": "B2"
+    },
+    {
+      "en": "The company reduces costs through automated processes.",
+      "pl": "Spółka obniża koszty dzięki zautomatyzowanym procesom.",
+      "de": "Das Unternehmen senkt die Kosten durch automatisierte Prozesse.",
+      "level": "B2"
+    },
+    {
+      "en": "No bank opens a business account without a valid passport.",
+      "pl": "Żaden bank nie otwiera rachunku firmowego bez ważnego paszportu.",
+      "de": "Keine Bank eröffnet ein Geschäftskonto ohne einen gültigen Reisepass.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist investigates the scandal for a weekly newspaper.",
+      "pl": "Dziennikarz bada skandal dla tygodnika.",
+      "de": "Der Journalist untersucht den Skandal für eine Wochenzeitung.",
+      "level": "B2"
+    },
+    {
+      "en": "The share price falls by five percent today.",
+      "pl": "Kurs akcji spada dziś o pięć procent.",
+      "de": "Der Aktienkurs fällt heute um fünf Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "The city builds a barrier against the high water.",
+      "pl": "Miasto buduje barierę przeciwko wysokiej wodzie.",
+      "de": "Die Stadt baut eine Schutzmauer gegen das Hochwasser.",
+      "level": "B2"
+    },
+    {
+      "en": "The technician repairs the network without a long interruption.",
+      "pl": "Technik naprawia sieć bez długiej przerwy.",
+      "de": "Der Techniker repariert das Netz ohne eine lange Unterbrechung.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee asks for an additional expert opinion.",
+      "pl": "Komisja prosi o dodatkową opinię eksperta.",
+      "de": "Der Ausschuss bittet um ein zusätzliches Gutachten.",
+      "level": "B2"
+    },
+    {
+      "en": "Many families save electricity through modern heating systems.",
+      "pl": "Wiele rodzin oszczędza prąd dzięki nowoczesnym systemom grzewczym.",
+      "de": "Viele Familien sparen Strom durch moderne Heizungssysteme.",
+      "level": "B2"
+    },
+    {
+      "en": "The driver acts against the traffic regulations.",
+      "pl": "Kierowca działa wbrew przepisom ruchu drogowego.",
+      "de": "Der Fahrer handelt gegen die Verkehrsregeln.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting books the travel expenses for the sales department.",
+      "pl": "Księgowość księguje koszty podróży dla działu sprzedaży.",
+      "de": "Die Buchhaltung bucht die Reisekosten für den Vertrieb.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum secures the painting against theft.",
+      "pl": "Muzeum zabezpiecza obraz przed kradzieżą.",
+      "de": "Das Museum sichert das Gemälde gegen Diebstahl ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The researcher achieves a breakthrough through a new method.",
+      "pl": "Badacz osiąga przełom dzięki nowej metodzie.",
+      "de": "Der Forscher erzielt einen Durchbruch durch eine neue Methode.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier refuses delivery without an advance payment.",
+      "pl": "Dostawca odmawia dostawy bez zaliczki.",
+      "de": "Der Lieferant verweigert die Lieferung ohne eine Vorauszahlung.",
+      "level": "B2"
+    },
+    {
+      "en": "The trade union fights for a shorter working week.",
+      "pl": "Związek zawodowy walczy o krótszy tydzień pracy.",
+      "de": "Die Gewerkschaft kämpft für eine kürzere Arbeitswoche.",
+      "level": "B2"
+    },
+    {
+      "en": "The interest rate rises by two percentage points.",
+      "pl": "Stopa procentowa rośnie o dwa punkty procentowe.",
+      "de": "Der Zinssatz steigt um zwei Prozentpunkte.",
+      "level": "B2"
+    },
+    {
+      "en": "The police patrol around the central square.",
+      "pl": "Policja patroluje wokół głównego placu.",
+      "de": "Die Polizei patrouilliert um den zentralen Platz.",
+      "level": "B2"
+    },
+    {
+      "en": "The software protects the database against external attacks.",
+      "pl": "Oprogramowanie chroni bazę danych przed zewnętrznymi atakami.",
+      "de": "Die Software schützt die Datenbank gegen externe Angriffe.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor cannot issue a certificate without the missing ledger.",
+      "pl": "Biegły rewident nie może wydać zaświadczenia bez brakującej księgi.",
+      "de": "Der Prüfer kann ohne das fehlende Buch keine Bescheinigung ausstellen.",
+      "level": "B2"
+    },
+    {
+      "en": "The university offers a scholarship for talented students.",
+      "pl": "Uniwersytet oferuje stypendium dla utalentowanych studentów.",
+      "de": "Die Universität bietet ein Stipendium für begabte Studierende an.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline compensates passengers through a travel voucher.",
+      "pl": "Linia lotnicza rekompensuje pasażerom stratę poprzez bon podróżny.",
+      "de": "Die Fluggesellschaft entschädigt die Passagiere durch einen Reisegutschein.",
+      "level": "B2"
+    },
+    {
+      "en": "The court rules against the former managing director.",
+      "pl": "Sąd orzeka przeciwko byłemu dyrektorowi zarządzającemu.",
+      "de": "Das Gericht entscheidet gegen den ehemaligen Geschäftsführer.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital buys modern equipment for the intensive care unit.",
+      "pl": "Szpital kupuje nowoczesny sprzęt dla oddziału intensywnej terapii.",
+      "de": "Das Krankenhaus kauft moderne Geräte für die Intensivstation.",
+      "level": "B2"
+    },
+    {
+      "en": "The farmer plants trees around the entire field.",
+      "pl": "Rolnik sadzi drzewa wokół całego pola.",
+      "de": "Der Landwirt pflanzt Bäume um das gesamte Feld.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO presents a plan for the upcoming fiscal year.",
+      "pl": "Dyrektor finansowy przedstawia plan na nadchodzący rok obrotowy.",
+      "de": "Der Finanzvorstand präsentiert einen Plan für das kommende Geschäftsjahr.",
+      "level": "B2"
+    },
+    {
+      "en": "The athlete competes for the national team.",
+      "pl": "Sportowiec startuje dla reprezentacji narodowej.",
+      "de": "Der Sportler startet für die Nationalmannschaft.",
+      "level": "B2"
+    },
+    {
+      "en": "The agency publishes a warning against fraudulent emails.",
+      "pl": "Agencja publikuje ostrzeżenie przed fałszywymi e-mailami.",
+      "de": "Die Behörde veröffentlicht eine Warnung gegen betrügerische E-Mails.",
+      "level": "B2"
+    },
+    {
+      "en": "No company achieves sustainable growth without a clear strategy.",
+      "pl": "Żadna firma nie osiąga trwałego wzrostu bez jasnej strategii.",
+      "de": "Kein Unternehmen erzielt nachhaltiges Wachstum ohne eine klare Strategie.",
+      "level": "B2"
+    },
+    {
+      "en": "The electricity consumption drops by ten percent in winter.",
+      "pl": "Zużycie energii elektrycznej spada zimą o dziesięć procent.",
+      "de": "Der Stromverbrauch sinkt im Winter um zehn Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "The architect modifies the design through a bright glass facade.",
+      "pl": "Architekt modyfikuje projekt poprzez jasną szklaną fasadę.",
+      "de": "Der Architekt verändert den Entwurf durch eine helle Glasfassade.",
+      "level": "B2"
+    },
+    {
+      "en": "The debtor asks for an extension of the payment deadline.",
+      "pl": "Dłużnik prosi o przedłużenie terminu płatności.",
+      "de": "Der Schuldner bittet um eine Verlängerung der Zahlungsfrist.",
+      "level": "B2"
+    },
+    {
+      "en": "The mayor campaigns for better public transport.",
+      "pl": "Burmistrz prowadzi kampanię na rzecz lepszego transportu publicznego.",
+      "de": "Der Bürgermeister wirbt für einen besseren öffentlichen Nahverkehr.",
+      "level": "B2"
+    },
+    {
+      "en": "The railway routes traffic through a temporary bypass.",
+      "pl": "Kolej kieruje ruch przez tymczasowy objazd.",
+      "de": "Die Bahn leitet den Verkehr durch eine provisorische Umleitung.",
+      "level": "B2"
+    },
+    {
+      "en": "The tenant protests against the unannounced rent increase.",
+      "pl": "Najemca protestuje przeciwko niezapowiedzianej podwyżce czynszu.",
+      "de": "Der Mieter protestiert gegen die unangekündigte Mieterhöhung.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary transfers the dividend without any deductions.",
+      "pl": "Spółka zależna przelewa dywidendę bez żadnych potrąceń.",
+      "de": "Die Tochtergesellschaft überweist die Dividende ohne einen Abzug.",
+      "level": "B2"
+    },
+    {
+      "en": "The premiere begins around eight o'clock in the evening.",
+      "pl": "Premiera zaczyna się około ósmej wieczorem.",
+      "de": "Die Premiere beginnt abends gegen acht Uhr.",
+      "level": "B2"
+    },
+    {
+      "en": "The editorial office checks every source through an independent team.",
+      "pl": "Redakcja weryfikuje każde źródło przez niezależny zespół.",
+      "de": "Die Redaktion prüft jede Quelle durch ein unabhängiges Team.",
+      "level": "B2"
+    },
+    {
+      "en": "The client pays a small fee for the express transfer.",
+      "pl": "Klient płaci niewielką opłatę za przelew ekspresowy.",
+      "de": "Der Kunde zahlt eine kleine Gebühr für die Eilüberweisung.",
+      "level": "B2"
+    },
+    {
+      "en": "The cyclists ride around the calm lake on Sunday.",
+      "pl": "Rowerzyści jadą w niedzielę wokół spokojnego jeziora.",
+      "de": "Die Radfahrer fahren am Sonntag um den ruhigen See.",
+      "level": "B2"
+    },
+    {
+      "en": "The manager signs the approval without a second glance.",
+      "pl": "Kierownik podpisuje zatwierdzenie bez drugiego spojrzenia.",
+      "de": "Der Manager unterschreibt die Freigabe ohne einen zweiten Blick.",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry justifies the budget cuts through demographic change.",
+      "pl": "Ministerstwo uzasadnia cięcia budżetowe zmianami demograficznymi.",
+      "de": "Das Ministerium begründet die Haushaltskürzungen durch den demografischen Wandel.",
+      "level": "C1"
+    },
+    {
+      "en": "The group hedges its foreign currency risk against sharp fluctuations.",
+      "pl": "Grupa zabezpiecza swoje ryzyko walutowe przed gwałtownymi wahaniami.",
+      "de": "Der Konzern sichert sein Währungsrisiko gegen starke Schwankungen ab.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional court rules against an unrestricted retention of data.",
+      "pl": "Trybunał Konstytucyjny orzeka przeciwko nieograniczonemu przechowywaniu danych.",
+      "de": "Das Verfassungsgericht urteilt gegen eine uneingeschränkte Vorratsdatenspeicherung.",
+      "level": "C1"
+    },
+    {
+      "en": "Without a binding legal basis, the authority cannot impose the fine.",
+      "pl": "Bez wiążącej podstawy prawnej urząd nie może nałożyć grzywny.",
+      "de": "Ohne eine verbindliche Rechtsgrundlage kann die Behörde das Bußgeld nicht verhängen.",
+      "level": "C1"
+    },
+    {
+      "en": "The operating margin improves by one and a half percentage points.",
+      "pl": "Marża operacyjna poprawia się o półtora punktu procentowego.",
+      "de": "Die operative Marge verbessert sich um anderthalb Prozentpunkte.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial criticises the reform through a sharp economic analysis.",
+      "pl": "Artykuł redakcyjny krytykuje reformę poprzez ostrą analizę ekonomiczną.",
+      "de": "Der Leitartikel kritisiert die Reform durch eine scharfe Wirtschaftsanalyse.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator initiates proceedings against the regional credit institution.",
+      "pl": "Organ nadzoru wszczyna postępowanie przeciwko regionalnej instytucji kredytowej.",
+      "de": "Die Aufsichtsbehörde leitet ein Verfahren gegen das regionale Kreditinstitut ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The research institute advocates for stricter climate targets in industry.",
+      "pl": "Instytut badawczy opowiada się za surowszymi celami klimatycznymi w przemyśle.",
+      "de": "Das Forschungsinstitut plädiert für strengere Klimaziele in der Industrie.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor refuses an opinion without full inventory records.",
+      "pl": "Biegły rewident odmawia wydania opinii bez pełnej dokumentacji inwentaryzacyjnej.",
+      "de": "Der Abschlussprüfer verweigert ein Testat ohne einen vollständigen Inventurnachweis.",
+      "level": "C1"
+    },
+    {
+      "en": "The diplomatic talks revolve around a peaceful border settlement.",
+      "pl": "Rozmowy dyplomatyczne obracają się wokół pokojowego uregulowania granicy.",
+      "de": "Die diplomatischen Gespräche drehen sich um eine friedliche Grenzregelung.",
+      "level": "C1"
+    },
+    {
+      "en": "The holding company reduces its net debt through an asset sale.",
+      "pl": "Spółka holdingowa zmniejsza swoje zadłużenie netto poprzez sprzedaż aktywów.",
+      "de": "Die Holdinggesellschaft reduziert ihre Nettoverschuldung durch einen Vermögensverkauf.",
+      "level": "C1"
+    },
+    {
+      "en": "The data protection officer speaks out against unencrypted cloud storage.",
+      "pl": "Inspektor ochrony danych wypowiada się przeciwko nieszyfrowanemu przechowywaniu w chmurze.",
+      "de": "Der Datenschutzbeauftragte spricht sich gegen eine unverschlüsselte Cloudspeicherung aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The committee requests a formal statement for the parliamentary hearing.",
+      "pl": "Komisja zwraca się o formalne stanowisko na przesłuchanie parlamentarne.",
+      "de": "Der Ausschuss bittet für die parlamentarische Anhörung um eine formelle Stellungnahme.",
+      "level": "C1"
+    },
+    {
+      "en": "The university increases its research funding by twelve million euros.",
+      "pl": "Uniwersytet zwiększa finansowanie badań o dwanaście milionów euro.",
+      "de": "Die Universität erhöht ihre Forschungsförderung um zwölf Millionen Euro.",
+      "level": "C1"
+    },
+    {
+      "en": "The borrower violates a binding loan covenant.",
+      "pl": "Kredytobiorca narusza wiążący kowenant kredytowy.",
+      "de": "Der Kreditnehmer verstößt gegen eine verbindliche Kreditklausel.",
+      "level": "C1"
+    },
+    {
+      "en": "Through a targeted structural reform, the municipality avoids insolvency.",
+      "pl": "Poprzez ukierunkowaną reformę strukturalną gmina unika niewypłacalności.",
+      "de": "Durch eine gezielte Strukturreform vermeidet die Kommune die Insolvenz.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor collects evidence for a comprehensive indictment.",
+      "pl": "Prokurator zbiera dowody do obszernego aktu oskarżenia.",
+      "de": "Der Staatsanwalt sammelt Beweise für eine umfassende Anklageschrift.",
+      "level": "C1"
+    },
+    {
+      "en": "Without an explicit board resolution, the merger remains invalid.",
+      "pl": "Bez wyraźnej uchwały zarządu fuzja pozostaje nieważna.",
+      "de": "Ohne einen ausdrücklichen Vorstandsbeschluss bleibt die Fusion unwirksam.",
+      "level": "C1"
+    },
+    {
+      "en": "The environmental coalition mobilises citizens against the planned coal mine.",
+      "pl": "Koalicja ekologiczna mobilizuje obywateli przeciwko planowanej kopalni węgla.",
+      "de": "Das Umweltbündnis mobilisiert die Bürger gegen den geplanten Kohletagebau.",
+      "level": "C1"
+    },
+    {
+      "en": "The historian interprets the treaty through recently discovered diaries.",
+      "pl": "Historyk interpretuje traktat przez pryzmat niedawno odkrytych dzienników.",
+      "de": "Der Historiker deutet den Vertrag durch kürzlich entdeckte Tagebücher.",
+      "level": "C1"
+    },
+    {
+      "en": "Through a conservative valuation adjustment, the bank strengthens its core capital.",
+      "pl": "Poprzez ostrożną korektę wyceny bank wzmacnia swój kapitał podstawowy.",
+      "de": "Durch eine konservative Wertberichtigung stärkt die Bank ihr Kernkapital.",
+      "level": "C2"
+    },
+    {
+      "en": "The constitutional scholar argues against an erosion of parliamentary oversight.",
+      "pl": "Konstytucjonalista argumentuje przeciwko erozji nadzoru parlamentarnego.",
+      "de": "Der Staatsrechtler argumentiert gegen eine Aushöhlung der parlamentarischen Kontrolle.",
+      "level": "C2"
+    },
+    {
+      "en": "Without a rigorous materiality threshold, the audit report loses its focus.",
+      "pl": "Bez rygorystycznego progu istotności sprawozdanie z badania traci swoją ostrość.",
+      "de": "Ohne einen strengen Wesentlichkeitsschwellenwert verliert der Prüfungsbericht seine Schärfe.",
+      "level": "C2"
+    },
+    {
+      "en": "The central bank fights against persistent inflation through restrictive monetary policy.",
+      "pl": "Bank centralny walczy z uporczywą inflacją poprzez restrykcyjną politykę pieniężną.",
+      "de": "Die Zentralbank kämpft durch eine restriktive Geldpolitik gegen eine hartnäckige Inflation.",
+      "level": "C2"
+    },
+    {
+      "en": "The treaty revision shifts the institutional balance by a narrow margin.",
+      "pl": "Rewizja traktatu przesuwa równowagę instytucjonalną o niewielki margines.",
+      "de": "Die Vertragsrevision verschiebt das institutionelle Gleichgewicht um eine knappe Marge.",
+      "level": "C2"
+    },
+    {
+      "en": "For an accurate fair-value measurement, management relies on observable market inputs.",
+      "pl": "W celu dokładnego pomiaru wartości godziwej zarząd opiera się na obserwowalnych danych rynkowych.",
+      "de": "Für eine präzise Bewertung zum beizulegenden Zeitwert stützt sich das Management auf beobachtbare Marktdaten.",
+      "level": "C2"
+    },
+    {
+      "en": "The administrative decree blatantly violates a fundamental constitutional principle.",
+      "pl": "Rozporządzenie administracyjne rażąco narusza podstawową zasadę konstytucyjną.",
+      "de": "Die Verwaltungsverordnung verstößt eklatant gegen einen tragenden Verfassungsgrundsatz.",
+      "level": "C2"
+    },
+    {
+      "en": "The linguist traces the lexical shift through three centuries of chancery records.",
+      "pl": "Językoznawca śledzi przesunięcie leksykalne poprzez trzy stulecia akt kancelaryjnych.",
+      "de": "Der Sprachwissenschaftler verfolgt den Bedeutungswandel durch drei Jahrhunderte Kanzleiakten.",
+      "level": "C2"
+    },
+    {
+      "en": "Without a verifiable provenance trail, the museum withdraws the sculpture from exhibition.",
+      "pl": "Bez weryfikowalnego pochodzenia muzeum wycofuje rzeźbę z wystawy.",
+      "de": "Ohne einen überprüfbaren Herkunftsnachweis zieht das Museum die Skulptur aus der Ausstellung zurück.",
+      "level": "C2"
+    },
+    {
+      "en": "The regulatory framework expands by an explicit sustainability reporting mandate.",
+      "pl": "Ramy regulacyjne rozszerzają się o wyraźny obowiązek raportowania zrównoważonego rozwoju.",
+      "de": "Der Regulierungsrahmen erweitert sich um eine ausdrückliche Nachhaltigkeitsberichtspflicht.",
+      "level": "C2"
+    }
+  ]
+}
