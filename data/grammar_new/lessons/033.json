@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "033",
+    "code": "033",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Cardinal numbers, ordinal numbers and dates",
+      "pl": "Liczebniki główne, porządkowe i daty"
+    },
+    "subtitle": "Zahlen, Ordinalzahlen und Datum"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>Numbers and dates appear in almost every conversation, contract, and financial report, yet German builds them differently from both English and Polish. While English reads forty-two from left to right, German reverses two-digit numbers from 21 to 99 and links them with <em>und</em>. Likewise, German ordinal numbers split cleanly at twenty and carry regular adjective endings inside date phrases. Mastering these patterns early prevents costly misunderstandings when quoting prices, booking travel, or reading statutory deadlines.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Cardinal numbers from 21 to 99 place the ones before the tens (<em>einundzwanzig</em>). Ordinal numbers add <strong>-te</strong> from 1 to 19 (with irregulars <em>erste, dritte, siebte, achte</em>) and <strong>-ste</strong> from 20 upwards. Dates use the masculine nominative (<em>der erste Mai</em>) or dative <em>am</em> plus <strong>-en</strong> (<em>am ersten Mai</em>).</div>",
+        "<h3>1. Cardinal numbers: inverted tens and large figures</h3><p>German numbers from 0 to 12 have unique stems, and 13 to 19 simply attach <em>-zehn</em> (note the shortened stems <em>sechzehn</em> and <em>siebzehn</em>). From 21 to 99, however, German flips the order: you always say the single digit first, followed by <em>und</em> and the multiple of ten, written as <strong>one continuous word</strong>. Notice also that standalone <em>eins</em> drops its <strong>-s</strong> inside compounds (<em>einundzwanzig</em>) and before nouns (<em>ein Euro</em>). Hundreds and thousands combine directly into single words up to 999,999, whereas <em>eine Million</em> and <em>eine Milliarde</em> are capitalized feminine nouns written separately.</p><ul><li><em><strong>vierunddreißig</strong></em> (34: literally four-and-thirty, written as one word)</li><li><em><strong>dreihundertsiebenundachtzig</strong></em> (387: hundred first, then inverted tens)</li><li><em><strong>zwei Millionen fünfhunderttausend</strong></em> (2,500,000: plural noun <em>Millionen</em> separated by spaces)</li></ul>",
+        "<table><thead><tr><th>Range</th><th>Cardinal (<em>Kardinalzahl</em>)</th><th>Ordinal (<em>Ordinalzahl</em>)</th><th>Key Irregularity / Rule</th></tr></thead><tbody><tr><td>1–10</td><td class='de'>eins, drei, sieben, acht</td><td class='de'><strong>erste, dritte, siebte, achte</strong></td><td>Four irregular stems; <em>achte</em> has one <em>t</em></td></tr><tr><td>11–19</td><td class='de'>sechzehn, siebzehn</td><td class='de'>sechzehnte, siebzehnte</td><td>Suffix <strong>-te</strong>; shortened stems for 16 &amp; 17</td></tr><tr><td>20–99</td><td class='de'>einundzwanzig, dreißig</td><td class='de'>einundzwanzigste, dreißigste</td><td>Suffix <strong>-ste</strong>; <em>dreißig</em> takes <em>ß</em></td></tr><tr><td>100+</td><td class='de'>einhundert, eintausend</td><td class='de'>hundertste, tausendste</td><td>Written as one word under one million</td></tr></tbody></table>",
+        "<h3>2. Ordinal numbers: -te versus -ste and adjective endings</h3><p>Ordinal numbers (first, second, third) order floors, quarters, rankings, and calendar days. In German, numbers <strong>1 to 19 take -te</strong> and numbers <strong>20 and above take -ste</strong>. Three stems change unpredictably—<em>eins → erste</em>, <em>drei → dritte</em>, and <em>sieben → siebte</em>—while <em>acht</em> simply adds <em>-e</em> (<em>achte</em>). Whenever a digit is followed by a period in German (<em>am 3. Mai</em>, <em>im 4. Quartal</em>), that period turns the digit into an ordinal.</p><p>Crucially, ordinals behave like <strong>regular adjectives</strong> and must adopt the case ending required by the preceding article or preposition. After <em>der</em> in the nominative, they end in <strong>-e</strong> (<em>der siebte Stock</em>); after dative prepositions such as <em>am</em> (<em>an dem</em>), <em>im</em> (<em>in dem</em>), <em>vom</em>, or <em>zum</em>, they always take <strong>-en</strong> (<em>am siebten Mai</em>, <em>im dritten Quartal</em>).</p><ul><li><em>Das Büro liegt im <strong>fünften</strong> Stock.</em> (<em>im</em> = <em>in dem</em>, dative → <em>-en</em> ending)</li><li><em>Wir analysieren das <strong>zweite</strong> Halbjahr.</em> (neuter accusative after <em>das</em> → <em>-e</em> ending)</li><li><em>Sie belegt den <strong>einundzwanzigsten</strong> Platz.</em> (masculine accusative after <em>den</em> → <em>-en</em> ending)</li></ul>",
+        "<h3>3. Expressing dates and years accurately</h3><p>Every German date relies on the implied masculine noun <em>der Tag</em> (the day), which explains why dates use masculine articles. When stating today's date, use the <strong>nominative</strong>: <em>Heute ist der dritte Oktober</em>. When specifying <strong>when</strong> something happens, combine <em>an + dem → am</em> with the <strong>dative -en</strong> ending: <em>am dritten Oktober</em>. Ranges and deadlines follow the exact same dative pattern with <em>vom ... bis zum</em> or <em>ab dem</em>.</p><p>Years follow two distinct patterns. Years up to 1999 are read in hundreds (<em>neunzehnhundertneunundachtzig</em> for 1989), whereas years from 2000 onward are read in thousands (<em>zweitausendfünfundzwanzig</em> for 2025). Unlike English and Polish, German <strong>never</strong> places the preposition <em>in</em> directly before a bare year: say <em>2025</em> or <em>im Jahr 2025</em>, never <em>in 2025</em>.</p><ul><li><em>Heute ist <strong>der vierzehnte</strong> Juli.</em> (stating the date → nominative)</li><li><em>Die Frist endet <strong>am dreißigsten</strong> September.</em> (event on a date → dative <em>am ...-en</em>)</li><li><em><strong>Im Jahr zweitausendvierundzwanzig</strong> stieg der Gewinn.</em> (never <em>in zweitausendvierundzwanzig</em>)</li></ul>",
+        "<table><thead><tr><th>Function</th><th>Structure</th><th>German Example</th><th>English Meaning</th></tr></thead><tbody><tr><td>Naming a date</td><td class='de'>der + Ordinal <em>-e</em></td><td class='de'>Heute ist <strong>der erste</strong> April.</td><td>Today is April 1st.</td></tr><tr><td>On a specific date</td><td class='de'>am + Ordinal <em>-en</em></td><td class='de'>Wir starten <strong>am achten</strong> Mai.</td><td>We start on May 8th.</td></tr><tr><td>Date range</td><td class='de'>vom ... bis zum ... <em>-en</em></td><td class='de'><strong>Vom zehnten bis zum zwanzigsten</strong> Juni.</td><td>From June 10th to 20th.</td></tr><tr><td>Year reference</td><td class='de'>bare year / im Jahr</td><td class='de'><strong>Zweitausendfünfundzwanzig</strong> / <strong>im Jahr</strong> ...</td><td>In 2025 / in the year 2025.</td></tr></tbody></table>",
+        "<div class='box warn'><strong>Common mistakes: translating English year prepositions and forgetting dative -en</strong><p>✗ Die Reform beginnt <strong>in</strong> zweitausendfünfundzwanzig. / Wir treffen uns <strong>am dritte</strong> Mai. / Er zahlt <strong>vierzig zwei</strong> Euro.</p><p>✓ Die Reform beginnt <strong>im Jahr</strong> zweitausendfünfundzwanzig. / Wir treffen uns <strong>am dritten</strong> Mai. / Er zahlt <strong>zweiundvierzig</strong> Euro.</p><p>Never use <em>in</em> directly before a year, always add <strong>-en</strong> after <em>am/vom/zum</em>, and invert two-digit numbers with <em>und</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the 19/20 split and the dot rule</strong><p>Ask two quick questions: First, is the ordinal under 20? If yes, use <strong>-te</strong> (checking the four irregulars <em>erste, dritte, siebte, achte</em>); if 20 or higher, use <strong>-ste</strong>. Second, does the phrase start with <em>am, im, vom,</em> or <em>zum</em>? Then lock in the final <strong>-n</strong>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>21–99 inversion</strong><p>Ones + <em>und</em> + tens: <em>fünfundsechzig</em> (65)</p></div><div class='tile'><strong>Ordinals 1–19 vs 20+</strong><p><em>erste, dritte, siebte, achte</em>; 20+ takes <em>-ste</em></p></div><div class='tile'><strong>Dates with am</strong><p>Always dative <em>-en</em>: <em>am einundzwanzigsten März</em></p></div><div class='tile'><strong>Years without in</strong><p>Use bare year or <em>im Jahr 2026</em> (never <em>in 2026</em>)</p></div></div>"
+      ],
+      "pl": [
+        "<p>Liczby i daty pojawiają się w niemal każdej rozmowie, umowie i raporcie finansowym, ale język niemiecki buduje je inaczej niż angielski i polski. Podczas gdy po polsku czytamy czterdzieści dwa od lewej do prawej, niemiecki odwraca liczby dwucyfrowe od 21 do 99 i łączy je spójnikiem <em>und</em>. Podobnie liczebniki porządkowe dzielą się wyraźnie na granicy dwudziestki i otrzymują końcówki przymiotnikowe w datach. Opanowanie tych reguł chroni przed kosztownymi pomyłkami przy podawaniu cen, rezerwacji podróży i czytaniu terminów ustawowych.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Liczebniki główne od 21 do 99 stawiają jedności przed dziesiątkami (<em>einundzwanzig</em>). Liczebniki porządkowe dodają <strong>-te</strong> od 1 do 19 (z nieregularnymi <em>erste, dritte, siebte, achte</em>) oraz <strong>-ste</strong> od 20 wzwyż. Daty używają mianownika rodzaju męskiego (<em>der erste Mai</em>) lub celownika z <em>am</em> i końcówką <strong>-en</strong> (<em>am ersten Mai</em>).</div>",
+        "<h3>1. Liczebniki główne: odwrócone dziesiątki i duże liczby</h3><p>Niemieckie liczby od 0 do 12 mają własne tematy, a 13–19 dodają <em>-zehn</em> (zwróć uwagę na skrócone formy <em>sechzehn</em> i <em>siebzehn</em>). Od 21 do 99 niemiecki odwraca kolejność: zawsze podajesz najpierw cyfrę jedności, potem <em>und</em> i dziesiątkę, pisząc całość jako <strong>jeden ciągły wyraz</strong>. Samodzielne <em>eins</em> traci końcówkę <strong>-s</strong> w złożeniach (<em>einundzwanzig</em>) i przed rzeczownikami (<em>ein Euro</em>). Setki i tysiące łączą się w jeden wyraz aż do 999 999, natomiast <em>eine Million</em> i <em>eine Milliarde</em> to wielkoliterowe rzeczowniki rodzaju żeńskiego pisane osobno.</p><ul><li><em><strong>vierunddreißig</strong></em> (34: dosłownie cztery-i-trzydzieści, pisane łącznie)</li><li><em><strong>dreihundertsiebenundachtzig</strong></em> (387: najpierw setki, potem odwrócone dziesiątki)</li><li><em><strong>zwei Millionen fünfhunderttausend</strong></em> (2 500 000: rzeczownik <em>Millionen</em> pisany ze spacjami)</li></ul>",
+        "<table><thead><tr><th>Zakres</th><th>Liczebnik główny (<em>Kardinalzahl</em>)</th><th>Liczebnik porządkowy (<em>Ordinalzahl</em>)</th><th>Kluczowa nieregularność / zasada</th></tr></thead><tbody><tr><td>1–10</td><td class='de'>eins, drei, sieben, acht</td><td class='de'><strong>erste, dritte, siebte, achte</strong></td><td>Cztery nieregularne tematy; <em>achte</em> ma jedno <em>t</em></td></tr><tr><td>11–19</td><td class='de'>sechzehn, siebzehn</td><td class='de'>sechzehnte, siebzehnte</td><td>Przyrostek <strong>-te</strong>; skrócone tematy dla 16 i 17</td></tr><tr><td>20–99</td><td class='de'>einundzwanzig, dreißig</td><td class='de'>einundzwanzigste, dreißigste</td><td>Przyrostek <strong>-ste</strong>; <em>dreißig</em> z literą <em>ß</em></td></tr><tr><td>100+</td><td class='de'>einhundert, eintausend</td><td class='de'>hundertste, tausendste</td><td>Pisownia łączna poniżej miliona</td></tr></tbody></table>",
+        "<h3>2. Liczebniki porządkowe: -te kontra -ste oraz odmiana przymiotnikowa</h3><p>Liczebniki porządkowe (pierwszy, drugi, trzeci) porządkują piętra, kwartały, miejsca w rankingu i dni kalendarza. Po niemiecku liczby <strong>od 1 do 19 przyjmują -te</strong>, a od <strong>20 wzwyż przyjmują -ste</strong>. Trzy tematy zmieniają się nieregularnie—<em>eins → erste</em>, <em>drei → dritte</em> oraz <em>sieben → siebte</em>—natomiast <em>acht</em> dodaje samo <em>-e</em> (<em>achte</em>). Kropka po cyfrze (<em>am 3. Mai</em>, <em>im 4. Quartal</em>) zawsze zamienia cyfrę w liczebnik porządkowy.</p><p>Co najważniejsze, liczebniki porządkowe zachowują się jak <strong>zwykłe przymiotniki</strong> i przyjmują końcówkę przypadka wymaganą przez rodzajnik lub przyimek. Po <em>der</em> w mianowniku kończą się na <strong>-e</strong> (<em>der siebte Stock</em>), a po przyimkach celownika takich jak <em>am</em> (<em>an dem</em>), <em>im</em> (<em>in dem</em>), <em>vom</em> lub <em>zum</em> zawsze przyjmują <strong>-en</strong> (<em>am siebten Mai</em>, <em>im dritten Quartal</em>).</p><ul><li><em>Das Büro liegt im <strong>fünften</strong> Stock.</em> (<em>im</em> = <em>in dem</em>, celownik → końcówka <em>-en</em>)</li><li><em>Wir analysieren das <strong>zweite</strong> Halbjahr.</em> (biernik r. nijakiego po <em>das</em> → końcówka <em>-e</em>)</li><li><em>Sie belegt den <strong>einundzwanzigsten</strong> Platz.</em> (biernik r. męskiego po <em>den</em> → końcówka <em>-en</em>)</li></ul>",
+        "<h3>3. Poprawne wyrażanie dat i lat</h3><p>Każda niemiecka data opiera się na domyślnym rzeczowniku męskim <em>der Tag</em> (dzień), dlatego daty przyjmują rodzajnik męski. Podając dzisiejszą datę, używaj <strong>mianownika</strong>: <em>Heute ist der dritte Oktober</em>. Określając, <strong>kiedy</strong> coś się dzieje, połącz <em>an + dem → am</em> z końcówką <strong>celownika -en</strong>: <em>am dritten Oktober</em>. Zakresy dat i terminy z <em>vom ... bis zum</em> lub <em>ab dem</em> działają według tego samego wzoru celownikowego.</p><p>Lata mają dwa odrębne schematy. Lata do 1999 roku czytamy w setkach (<em>neunzehnhundertneunundachtzig</em> dla 1989), natomiast lata od 2000 roku czytamy w tysiącach (<em>zweitausendfünfundzwanzig</em> dla 2025). W przeciwieństwie do angielskiego i polskiego, niemiecki <strong>nigdy</strong> nie stawia przyimka <em>in</em> bezpośrednio przed samą liczbą roku: mówimy <em>2025</em> albo <em>im Jahr 2025</em>, nigdy <em>in 2025</em>.</p><ul><li><em>Heute ist <strong>der vierzehnte</strong> Juli.</em> (podanie daty → mianownik)</li><li><em>Die Frist endet <strong>am dreißigsten</strong> September.</em> (wydarzenie w danym dniu → celownik <em>am ...-en</em>)</li><li><em><strong>Im Jahr zweitausendvierundzwanzig</strong> stieg der Gewinn.</em> (nigdy <em>in zweitausendvierundzwanzig</em>)</li></ul>",
+        "<table><thead><tr><th>Funkcja</th><th>Konstrukcja</th><th>Niemiecki przykład</th><th>Polskie znaczenie</th></tr></thead><tbody><tr><td>Podanie daty</td><td class='de'>der + liczebnik <em>-e</em></td><td class='de'>Heute ist <strong>der erste</strong> April.</td><td>Dziś jest pierwszy kwietnia.</td></tr><tr><td>W konkretnym dniu</td><td class='de'>am + liczebnik <em>-en</em></td><td class='de'>Wir starten <strong>am achten</strong> Mai.</td><td>Zaczynamy ósmego maja.</td></tr><tr><td>Zakres dat</td><td class='de'>vom ... bis zum ... <em>-en</em></td><td class='de'><strong>Vom zehnten bis zum zwanzigsten</strong> Juni.</td><td>Od dziesiątego do dwudziestego czerwca.</td></tr><tr><td>Odniesienie do roku</td><td class='de'>sam rok / im Jahr</td><td class='de'><strong>Zweitausendfünfundzwanzig</strong> / <strong>im Jahr</strong> ...</td><td>W 2025 roku / w roku 2025.</td></tr></tbody></table>",
+        "<div class='box warn'><strong>Częste błędy: kalkowanie przyimka przed rokiem i pomijanie -en w celowniku</strong><p>✗ Die Reform beginnt <strong>in</strong> zweitausendfünfundzwanzig. / Wir treffen uns <strong>am dritte</strong> Mai. / Er zahlt <strong>vierzig zwei</strong> Euro.</p><p>✓ Die Reform beginnt <strong>im Jahr</strong> zweitausendfünfundzwanzig. / Wir treffen uns <strong>am dritten</strong> Mai. / Er zahlt <strong>zweiundvierzig</strong> Euro.</p><p>Nigdy nie używaj <em>in</em> bezpośrednio przed rokiem, zawsze dodawaj <strong>-en</strong> po <em>am/vom/zum</em> i odwracaj liczby dwucyfrowe przez <em>und</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: granica 19/20 i reguła kropki</strong><p>Zadaj dwa szybkie pytania: Po pierwsze, czy liczebnik porządkowy jest poniżej 20? Jeśli tak, użyj <strong>-te</strong> (pamiętając o czterech wyjątkach <em>erste, dritte, siebte, achte</em>); od 20 wzwyż użyj <strong>-ste</strong>. Po drugie, czy fraza zaczyna się od <em>am, im, vom</em> lub <em>zum</em>? Wtedy na końcu zawsze dodaj <strong>-n</strong>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Inwersja 21–99</strong><p>Jedności + <em>und</em> + dziesiątki: <em>fünfundsechzig</em> (65)</p></div><div class='tile'><strong>Porządkowe 1–19 vs 20+</strong><p><em>erste, dritte, siebte, achte</em>; od 20+ <em>-ste</em></p></div><div class='tile'><strong>Daty z am</strong><p>Zawsze celownik <em>-en</em>: <em>am einundzwanzigsten März</em></p></div><div class='tile'><strong>Lata bez in</strong><p>Sam rok lub <em>im Jahr 2026</em> (nigdy <em>in 2026</em>)</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich bin **einundzwanzig** Jahre alt.",
+      "en": "I am twenty-one years old.",
+      "pl": "Mam dwadzieścia jeden lat.",
+      "level": "A1"
+    },
+    {
+      "de": "Heute ist **der erste** Mai.",
+      "en": "Today is May first.",
+      "pl": "Dziś jest pierwszy maja.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir kaufen **zwölf** Äpfel und **sechzehn** Brötchen.",
+      "en": "We are buying twelve apples and sixteen bread rolls.",
+      "pl": "Kupujemy dwanaście jabłek i szesnaście bułek.",
+      "level": "A1"
+    },
+    {
+      "de": "Mein Geburtstag ist **am dritten** Oktober.",
+      "en": "My birthday is on October third.",
+      "pl": "Moje urodziny są trzeciego października.",
+      "level": "A2"
+    },
+    {
+      "de": "Das Hotel hat **hundertfünfundzwanzig** Zimmer.",
+      "en": "The hotel has one hundred and twenty-five rooms.",
+      "pl": "Hotel ma sto dwadzieścia pięć pokoi.",
+      "level": "A2"
+    },
+    {
+      "de": "Wir wohnen im **siebten** Stock.",
+      "en": "We live on the seventh floor.",
+      "pl": "Mieszkamy na siódmym piętrze.",
+      "level": "A2"
+    },
+    {
+      "de": "Der Vertrag beginnt **am fünfzehnten** Januar **zweitausendfünfundzwanzig**.",
+      "en": "The contract begins on January fifteenth, twenty twenty-five.",
+      "pl": "Umowa rozpoczyna się piętnastego stycznia dwa tysiące dwudziestego piątego roku.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Stadt hat rund **dreihundertvierzigtausend** Einwohner.",
+      "en": "The city has around three hundred and forty thousand inhabitants.",
+      "pl": "Miasto liczy około trzystu czterdziestu tysięcy mieszkańców.",
+      "level": "B1"
+    },
+    {
+      "de": "**Vom achten bis zum zwanzigsten** August bleibt das Büro geschlossen.",
+      "en": "From August eighth to twentieth, the office remains closed.",
+      "pl": "Od ósmego do dwudziestego sierpnia biuro pozostaje zamknięte.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Zahlung geht **am dreißigsten** Juni auf dem Konto ein.",
+      "en": "The payment arrives in the account on June thirtieth.",
+      "pl": "Płatność wpływa na konto trzydziestego czerwca.",
+      "level": "B1"
+    },
+    {
+      "de": "Im **dritten** Quartal stieg der Umsatz auf **zwei Millionen** Euro.",
+      "en": "In the third quarter, revenue rose to two million euros.",
+      "pl": "W trzecim kwartale przychody wzrosły do dwóch milionów euro.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Konferenz findet **vom elften bis zum dreizehnten** November statt.",
+      "en": "The conference takes place from November eleventh to thirteenth.",
+      "pl": "Konferencja odbywa się od jedenastego do trzynastego listopada.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Gemeinde investiert **vierhundertfünfzigtausend** Euro in den Hochwasserschutz.",
+      "en": "The municipality is investing four hundred and fifty thousand euros in flood protection.",
+      "pl": "Gmina inwestuje czterysta pięćdziesiąt tysięcy euro w ochronę przeciwpowodziową.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Bericht erscheint jährlich **am einunddreißigsten** März.",
+      "en": "The report is published annually on March thirty-first.",
+      "pl": "Raport ukazuje się co roku trzydziestego pierwszego marca.",
+      "level": "B2"
+    },
+    {
+      "de": "Zum Bilanzstichtag **am einunddreißigsten** Dezember belaufen sich die Verbindlichkeiten auf **eine Milliarde** Euro.",
+      "en": "As of the balance sheet date on December thirty-first, liabilities amount to one billion euros.",
+      "pl": "Na dzień bilansowy trzydziestego pierwszego grudnia zobowiązania wynoszą jeden miliard euro.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Grundgesetz trat **am dreiundzwanzigsten** Mai **neunzehnhundertneunundvierzig** in Kraft.",
+      "en": "The Basic Law entered into force on May twenty-third, nineteen forty-nine.",
+      "pl": "Ustawa zasadnicza weszła w życie dwudziestego trzeciego maja tysiąc dziewięćset czterdziestego dziewiątego roku.",
+      "level": "C1"
+    },
+    {
+      "de": "Zum **ersten** Mal seit **achtzehn** Jahren verzeichnet der Konzern einen Überschuss.",
+      "en": "For the first time in eighteen years, the group records a surplus.",
+      "pl": "Po raz pierwszy od osiemnastu lat grupa kapitałowa odnotowuje nadwyżkę.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Anleihe wird **am vierzehnten** Oktober **zweitausenddreißig** zu **einhundert** Prozent getilgt.",
+      "en": "The bond will be redeemed at one hundred percent on October fourteenth, twenty thirty.",
+      "pl": "Obligacja zostanie wykupiona w stu procentach czternastego października dwa tysiące trzydziestego roku.",
+      "level": "C2"
+    },
+    {
+      "de": "Im **neunzehnten** Jahrhundert prägten **zwei** grundlegende Reformen das europäische Handelsrecht.",
+      "en": "In the nineteenth century, two fundamental reforms shaped European commercial law.",
+      "pl": "W dziewiętnastym wieku dwie fundamentalne reformy ukształtowały europejskie prawo handlowe.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Abschlussprüfer testiert den Konzernabschluss **am siebenundzwanzigsten** Februar **zweitausendsechsundzwanzig**.",
+      "en": "The statutory auditor certifies the consolidated financial statements on February twenty-seventh, twenty twenty-six.",
+      "pl": "Biegły rewident poświadcza skonsolidowane sprawozdanie finansowe dwudziestego siódmego lutego dwa tysiące dwudziestego szóstego roku.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "The book has 48 pages.",
+      "pl": "Książka ma 48 stron.",
+      "de": "Das Buch hat achtundvierzig Seiten.",
+      "level": "A2"
+    },
+    {
+      "en": "Today is April 5th.",
+      "pl": "Dziś jest 5 kwietnia.",
+      "de": "Heute ist der fünfte April.",
+      "level": "A2"
+    },
+    {
+      "en": "He lives on the 3rd floor.",
+      "pl": "On mieszka na 3. piętrze.",
+      "de": "Er wohnt im dritten Stock.",
+      "level": "A2"
+    },
+    {
+      "en": "We are travelling on July 12th.",
+      "pl": "Podróżujemy 12 lipca.",
+      "de": "Wir reisen am zwölften Juli.",
+      "level": "A2"
+    },
+    {
+      "en": "The jacket costs 79 euros.",
+      "pl": "Kurtka kosztuje 79 euro.",
+      "de": "Die Jacke kostet neunundsiebzig Euro.",
+      "level": "A2"
+    },
+    {
+      "en": "She has 24 students in her class.",
+      "pl": "Ona ma 24 uczniów w swojej klasie.",
+      "de": "Sie hat vierundzwanzig Schüler in ihrer Klasse.",
+      "level": "A2"
+    },
+    {
+      "en": "My brother arrives on August 8th.",
+      "pl": "Mój brat przyjeżdża 8 sierpnia.",
+      "de": "Mein Bruder kommt am achten August an.",
+      "level": "A2"
+    },
+    {
+      "en": "The train arrives on platform 17.",
+      "pl": "Pociąg przyjeżdża na peron 17.",
+      "de": "Der Zug kommt auf Gleis siebzehn an.",
+      "level": "A2"
+    },
+    {
+      "en": "We need 36 chairs for the room.",
+      "pl": "Potrzebujemy 36 krzeseł do pokoju.",
+      "de": "Wir brauchen sechsunddreißig Stühle für den Raum.",
+      "level": "A2"
+    },
+    {
+      "en": "The course starts on September 1st.",
+      "pl": "Kurs zaczyna się 1 września.",
+      "de": "Der Kurs beginnt am ersten September.",
+      "level": "A2"
+    },
+    {
+      "en": "The exhibition opens on November 16th.",
+      "pl": "Wystawa otwiera się 16 listopada.",
+      "de": "Die Ausstellung eröffnet am sechzehnten November.",
+      "level": "B1"
+    },
+    {
+      "en": "The bridge is 650 metres long.",
+      "pl": "Most ma 650 metrów długości.",
+      "de": "Die Brücke ist sechshundertfünfzig Meter lang.",
+      "level": "B1"
+    },
+    {
+      "en": "Today is March 23rd, 2025.",
+      "pl": "Dziś jest 23 marca 2025 roku.",
+      "de": "Heute ist der dreiundzwanzigste März zweitausendfünfundzwanzig.",
+      "level": "B1"
+    },
+    {
+      "en": "She is taking the 2nd train to Munich.",
+      "pl": "Ona jedzie 2. pociągiem do Monachium.",
+      "de": "Sie nimmt den zweiten Zug nach München.",
+      "level": "B1"
+    },
+    {
+      "en": "The company employs 180 people.",
+      "pl": "Firma zatrudnia 180 osób.",
+      "de": "Das Unternehmen beschäftigt einhundertachtzig Mitarbeiter.",
+      "level": "B1"
+    },
+    {
+      "en": "Our meeting takes place on May 21st.",
+      "pl": "Nasze spotkanie odbywa się 21 maja.",
+      "de": "Unser Treffen findet am einundzwanzigsten Mai statt.",
+      "level": "B1"
+    },
+    {
+      "en": "He has been living in Vienna since May 7th.",
+      "pl": "On mieszka w Wiedniu od 7 maja.",
+      "de": "Er wohnt seit dem siebten Mai in Wien.",
+      "level": "B1"
+    },
+    {
+      "en": "We booked 14 nights in the mountains.",
+      "pl": "Zarezerwowaliśmy 14 nocy w górach.",
+      "de": "Wir haben vierzehn Nächte in den Bergen gebucht.",
+      "level": "B1"
+    },
+    {
+      "en": "The invoice is due on October 29th.",
+      "pl": "Termin płatności faktury przypada 29 października.",
+      "de": "Die Rechnung ist am neunundzwanzigsten Oktober fällig.",
+      "level": "B1"
+    },
+    {
+      "en": "This is my 4th visit to Hamburg.",
+      "pl": "To moja 4. wizyta w Hamburgu.",
+      "de": "Das ist mein vierter Besuch in Hamburg.",
+      "level": "B1"
+    },
+    {
+      "en": "The village has 1,450 inhabitants.",
+      "pl": "Wieś ma 1450 mieszkańców.",
+      "de": "Das Dorf hat eintausendvierhundertfünfzig Einwohner.",
+      "level": "B1"
+    },
+    {
+      "en": "The pharmacy stays open from June 2nd to June 14th.",
+      "pl": "Apteka jest otwarta od 2 do 14 czerwca.",
+      "de": "Die Apotheke bleibt vom zweiten bis zum vierzehnten Juni geöffnet.",
+      "level": "B1"
+    },
+    {
+      "en": "He finished the race in 11th place.",
+      "pl": "On ukończył bieg na 11. miejscu.",
+      "de": "Er beendete das Rennen auf dem elften Platz.",
+      "level": "B1"
+    },
+    {
+      "en": "The flight ticket costs 395 euros.",
+      "pl": "Bilet lotniczy kosztuje 395 euro.",
+      "de": "Das Flugticket kostet dreihundertfünfundneunzig Euro.",
+      "level": "B1"
+    },
+    {
+      "en": "She was born in 1994.",
+      "pl": "Ona urodziła się w 1994 roku.",
+      "de": "Sie wurde neunzehnhundertvierundneunzig geboren.",
+      "level": "B1"
+    },
+    {
+      "en": "We are moving into the new flat on February 19th.",
+      "pl": "Przeprowadzamy się do nowego mieszkania 19 lutego.",
+      "de": "Wir ziehen am neunzehnten Februar in die neue Wohnung ein.",
+      "level": "B1"
+    },
+    {
+      "en": "The museum celebrates its 50th anniversary today.",
+      "pl": "Muzeum obchodzi dziś swoje 50. lecie.",
+      "de": "Das Museum feiert heute sein fünfzigstes Jubiläum.",
+      "level": "B1"
+    },
+    {
+      "en": "I ordered 63 folders for the office.",
+      "pl": "Zamówiłem 63 segregatory do biura.",
+      "de": "Ich habe dreiundsechzig Ordner für das Büro bestellt.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor's practice closes on December 24th.",
+      "pl": "Gabinet lekarski zamyka się 24 grudnia.",
+      "de": "Die Arztpraxis schließt am vierundzwanzigsten Dezember.",
+      "level": "B1"
+    },
+    {
+      "en": "Only 27 guests answered the invitation.",
+      "pl": "Tylko 27 gości odpowiedziało na zaproszenie.",
+      "de": "Nur siebenundzwanzig Gäste antworteten auf die Einladung.",
+      "level": "B1"
+    },
+    {
+      "en": "The parliament passed the law on November 18th, 2024.",
+      "pl": "Parlament uchwalił ustawę 18 listopada 2024 roku.",
+      "de": "Das Parlament verabschiedete das Gesetz am achtzehnten November zweitausendvierundzwanzig.",
+      "level": "B2"
+    },
+    {
+      "en": "The quarterly report covers the period from January 1st to March 31st.",
+      "pl": "Raport kwartalny obejmuje okres od 1 stycznia do 31 marca.",
+      "de": "Der Quartalsbericht umfasst den Zeitraum vom ersten Januar bis zum einunddreißigsten März.",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry approved a budget of 12 million euros.",
+      "pl": "Ministerstwo zatwierdziło budżet w wysokości 12 milionów euro.",
+      "de": "Das Ministerium genehmigte ein Budget von zwölf Millionen Euro.",
+      "level": "B2"
+    },
+    {
+      "en": "In the 2nd quarter, operating costs fell by 14 percent.",
+      "pl": "W 2. kwartale koszty operacyjne spadły o 14 procent.",
+      "de": "Im zweiten Quartal sanken die Betriebskosten um vierzehn Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline is cancelling 85 flights on Friday.",
+      "pl": "Linia lotnicza odwołuje w piątek 85 lotów.",
+      "de": "Die Fluggesellschaft streicht am Freitag fünfundachtzig Flüge.",
+      "level": "B2"
+    },
+    {
+      "en": "The new regulation enters into force on July 1st, 2026.",
+      "pl": "Nowe rozporządzenie wchodzi w życie 1 lipca 2026 roku.",
+      "de": "Die neue Verordnung tritt am ersten Juli zweitausendsechsundzwanzig in Kraft.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting checks all receipts until April 15th.",
+      "pl": "Księgowość sprawdza wszystkie dowody księgowe do 15 kwietnia.",
+      "de": "Die Buchhaltung prüft alle Belege bis zum fünfzehnten April.",
+      "level": "B2"
+    },
+    {
+      "en": "More than 740,000 commuters use the railway line every year.",
+      "pl": "Ponad 740 000 osób dojeżdżających do pracy korzysta rocznie z tej linii kolejowej.",
+      "de": "Mehr als siebenhundertvierzigtausend Pendler nutzen jährlich die Bahnlinie.",
+      "level": "B2"
+    },
+    {
+      "en": "The festival is taking place for the 25th time this summer.",
+      "pl": "Festiwal odbywa się tego lata po raz 25.",
+      "de": "Das Festival findet diesen Sommer zum fünfundzwanzigsten Mal statt.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank increased the interest rate on June 9th.",
+      "pl": "Bank podniósł stopę procentową 9 czerwca.",
+      "de": "Die Bank erhöhte den Zinssatz am neunten Juni.",
+      "level": "B2"
+    },
+    {
+      "en": "The study examined 2,300 households across Germany.",
+      "pl": "Badanie objęło 2300 gospodarstw domowych w całych Niemczech.",
+      "de": "Die Studie untersuchte zweitausenddreihundert Haushalte in ganz Deutschland.",
+      "level": "B2"
+    },
+    {
+      "en": "We are closing the fiscal year on December 31st.",
+      "pl": "Zamykamy rok obrotowy 31 grudnia.",
+      "de": "Wir schließen das Geschäftsjahr am einunddreißigsten Dezember ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The court scheduled the 3rd hearing for October 22nd.",
+      "pl": "Sąd wyznaczył 3. rozprawę na 22 października.",
+      "de": "Das Gericht setzte die dritte Anhörung für den zweiundzwanzigsten Oktober an.",
+      "level": "B2"
+    },
+    {
+      "en": "In the year 2023, solar energy generated 62 billion kilowatt-hours.",
+      "pl": "W roku 2023 energia słoneczna wytworzyła 62 miliardy kilowatogodzin.",
+      "de": "Im Jahr zweitausenddreiundzwanzig erzeugte die Solarenergie zweiundsechzig Milliarden Kilowattstunden.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary reported a profit of 890,000 euros.",
+      "pl": "Spółka zależna wykazała zysk w wysokości 890 000 euro.",
+      "de": "Die Tochtergesellschaft meldete einen Gewinn von achthundertneunzigtausend Euro.",
+      "level": "B2"
+    },
+    {
+      "en": "The library expanded its digital archive on August 13th.",
+      "pl": "Biblioteka rozszerzyła swoje archiwum cyfrowe 13 sierpnia.",
+      "de": "Die Bibliothek erweiterte ihr digitales Archiv am dreizehnten August.",
+      "level": "B2"
+    },
+    {
+      "en": "The contract remains valid from May 1st to April 30th.",
+      "pl": "Umowa obowiązuje od 1 maja do 30 kwietnia.",
+      "de": "Der Vertrag gilt vom ersten Mai bis zum dreißigsten April.",
+      "level": "B2"
+    },
+    {
+      "en": "Almost 58 percent of respondents support the reform.",
+      "pl": "Prawie 58 procent ankietowanych popiera reformę.",
+      "de": "Fast achtundfünfzig Prozent der Befragten unterstützen die Reform.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO presented the 4th revision of the budget.",
+      "pl": "Dyrektor finansowy przedstawił 4. korektę budżetu.",
+      "de": "Der Finanzvorstand präsentierte die vierte Überarbeitung des Haushalts.",
+      "level": "B2"
+    },
+    {
+      "en": "The construction project begins on March 6th and ends in 2028.",
+      "pl": "Projekt budowlany rozpoczyna się 6 marca i kończy w 2028 roku.",
+      "de": "Das Bauprojekt beginnt am sechsten März und endet zweitausendachtundzwanzig.",
+      "level": "B2"
+    },
+    {
+      "en": "The software detects 99 percent of suspicious transactions.",
+      "pl": "Oprogramowanie wykrywa 99 procent podejrzanych transakcji.",
+      "de": "Die Software erkennt neunundneunzig Prozent der verdächtigen Transaktionen.",
+      "level": "B2"
+    },
+    {
+      "en": "The orchestra is celebrating its 120th season in Cologne.",
+      "pl": "Orkiestra świętuje swój 120. sezon w Kolonii.",
+      "de": "Das Orchester feiert seine einhundertzwanzigste Saison in Köln.",
+      "level": "B2"
+    },
+    {
+      "en": "The loan must be repaid by September 17th.",
+      "pl": "Pożyczka musi zostać spłacona do 17 września.",
+      "de": "Das Darlehen muss bis zum siebzehnten September zurückgezahlt werden.",
+      "level": "B2"
+    },
+    {
+      "en": "Around 4,800 engineers work at the research centre.",
+      "pl": "Około 4800 inżynierów pracuje w centrum badawczym.",
+      "de": "Rund viertausendachthundert Ingenieure arbeiten im Forschungszentrum.",
+      "level": "B2"
+    },
+    {
+      "en": "The newspaper published the interview on January 28th.",
+      "pl": "Gazeta opublikowała wywiad 28 stycznia.",
+      "de": "Die Zeitung veröffentlichte das Interview am achtundzwanzigsten Januar.",
+      "level": "B2"
+    },
+    {
+      "en": "The company issued 500,000 new shares in the year 2024.",
+      "pl": "Spółka wyemitowała 500 000 nowych akcji w roku 2024.",
+      "de": "Das Unternehmen gab im Jahr zweitausendvierundzwanzig fünfhunderttausend neue Aktien aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The city is renovating 32 schools over the next five years.",
+      "pl": "Miasto remontuje 32 szkoły w ciągu najbliższych pięciu lat.",
+      "de": "Die Stadt saniert zweiunddreißig Schulen in den nächsten fünf Jahren.",
+      "level": "B2"
+    },
+    {
+      "en": "The tax office expects the declaration by July 31st.",
+      "pl": "Urząd skarbowy oczekuje deklaracji do 31 lipca.",
+      "de": "Das Finanzamt erwartet die Erklärung bis zum einunddreißigsten Juli.",
+      "level": "B2"
+    },
+    {
+      "en": "In the 1st half of the year, exports rose by 7 percent.",
+      "pl": "W 1. połowie roku eksport wzrósł o 7 procent.",
+      "de": "Im ersten Halbjahr stiegen die Exporte um sieben Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "The institute recorded the highest temperature since 1954.",
+      "pl": "Instytut odnotował najwyższą temperaturę od 1954 roku.",
+      "de": "Das Institut verzeichnete die höchste Temperatur seit neunzehnhundertvierundfünfzig.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital treats around 95,000 patients per year.",
+      "pl": "Szpital leczy około 95 000 pacjentów rocznie.",
+      "de": "Das Krankenhaus behandelt rund fünfundneunzigtausend Patienten pro Jahr.",
+      "level": "B2"
+    },
+    {
+      "en": "The board approved the dividend payment on May 11th.",
+      "pl": "Zarząd zatwierdził wypłatę dywidendy 11 maja.",
+      "de": "Der Vorstand genehmigte die Dividendenzahlung am elften Mai.",
+      "level": "B2"
+    },
+    {
+      "en": "We are reducing administrative costs by 260,000 euros.",
+      "pl": "Redukujemy koszty administracyjne o 260 000 euro.",
+      "de": "Wir senken die Verwaltungskosten um zweihundertsechzigtausend Euro.",
+      "level": "B2"
+    },
+    {
+      "en": "The 8th chapter explains the rules of data protection.",
+      "pl": "8. rozdział wyjaśnia zasady ochrony danych.",
+      "de": "Das achte Kapitel erklärt die Regeln des Datenschutzes.",
+      "level": "B2"
+    },
+    {
+      "en": "The tunnel opened on December 4th, 1998.",
+      "pl": "Tunel został otwarty 4 grudnia 1998 roku.",
+      "de": "Der Tunnel wurde am vierten Dezember neunzehnhundertachtundneunzig eröffnet.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier grants a 3 percent discount until November 25th.",
+      "pl": "Dostawca udziela 3-procentowego rabatu do 25 listopada.",
+      "de": "Der Lieferant gewährt bis zum fünfundzwanzigsten November drei Prozent Rabatt.",
+      "level": "B2"
+    },
+    {
+      "en": "More than 19,000 volunteers participated in the clean-up campaign.",
+      "pl": "Ponad 19 000 wolontariuszy wzięło udział w akcji sprzątania.",
+      "de": "Mehr als neunzehntausend Freiwillige nahmen an der Aufräumaktion teil.",
+      "level": "B2"
+    },
+    {
+      "en": "The reserve covers 100 percent of the expected claims.",
+      "pl": "Rezerwa pokrywa 100 procent przewidywanych roszczeń.",
+      "de": "Die Rücklage deckt einhundert Prozent der erwarteten Forderungen.",
+      "level": "B2"
+    },
+    {
+      "en": "The summit takes place from February 10th to February 12th.",
+      "pl": "Szczyt odbywa się od 10 do 12 lutego.",
+      "de": "Der Gipfel findet vom zehnten bis zum zwölften Februar statt.",
+      "level": "B2"
+    },
+    {
+      "en": "The university welcomed its 30,000th student this autumn.",
+      "pl": "Uniwersytet powitał tej jesieni swojego 30 000. studenta.",
+      "de": "Die Universität begrüßte diesen Herbst ihren dreißigtausendsten Studierenden.",
+      "level": "B2"
+    },
+    {
+      "en": "The regulator published its 6th directive on banking supervision on March 14th.",
+      "pl": "Organ nadzoru opublikował 14 marca swoją 6. dyrektywę w sprawie nadzoru bankowego.",
+      "de": "Die Aufsichtsbehörde veröffentlichte am vierzehnten März ihre sechste Richtlinie zur Bankenaufsicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The group refinanced liabilities totalling 450 million euros on September 20th.",
+      "pl": "Grupa zrefinansowała 20 września zobowiązania o łącznej wartości 450 milionów euro.",
+      "de": "Der Konzern refinanzierte am zwanzigsten September Verbindlichkeiten von insgesamt vierhundertfünfzig Millionen Euro.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional court annulled the provision enacted on June 15th, 2021.",
+      "pl": "Sąd konstytucyjny uchylił przepis przyjęty 15 czerwca 2021 roku.",
+      "de": "Das Verfassungsgericht hob die am fünfzehnten Juni zweitausendeinundzwanzig erlassene Vorschrift auf.",
+      "level": "C1"
+    },
+    {
+      "en": "In the 21st century, demographic change is reshaping labour markets.",
+      "pl": "W 21. wieku zmiany demograficzne przekształcają rynki pracy.",
+      "de": "Im einundzwanzigsten Jahrhundert verändert der demografische Wandel die Arbeitsmärkte.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor reviewed 1,250 individual transactions between October 1st and November 30th.",
+      "pl": "Biegły rewident zbadał 1250 pojedynczych transakcji między 1 października a 30 listopada.",
+      "de": "Der Abschlussprüfer prüfte zwischen dem ersten Oktober und dem dreißigsten November eintausendzweihundertfünfzig Einzeltransaktionen.",
+      "level": "C1"
+    },
+    {
+      "en": "The foundation has awarded 75 research grants since 1987.",
+      "pl": "Fundacja przyznała od 1987 roku 75 grantów badawczych.",
+      "de": "Die Stiftung hat seit neunzehnhundertsiebenundachtzig fünfundsiebzig Forschungsstipendien vergeben.",
+      "level": "C1"
+    },
+    {
+      "en": "The holding company recognised an impairment loss of 38 million euros on December 31st.",
+      "pl": "Spółka holdingowa ujęła 31 grudnia odpis aktualizujący w wysokości 38 milionów euro.",
+      "de": "Die Holdinggesellschaft erfasste am einunddreißigsten Dezember eine Wertminderung von achtunddreißig Millionen Euro.",
+      "level": "C1"
+    },
+    {
+      "en": "The treaty entered into force on August 1st, 1975.",
+      "pl": "Traktat wszedł w życie 1 sierpnia 1975 roku.",
+      "de": "Der Vertrag trat am ersten August neunzehnhundertfünfundsiebzig in Kraft.",
+      "level": "C1"
+    },
+    {
+      "en": "The commission submitted its 12th progress report on environmental policy.",
+      "pl": "Komisja przedłożyła swoje 12. sprawozdanie z postępów w polityce ochrony środowiska.",
+      "de": "Die Kommission legte ihren zwölften Fortschrittsbericht zur Umweltpolitik vor.",
+      "level": "C1"
+    },
+    {
+      "en": "Capital reserves rose from 210 million to 275 million euros.",
+      "pl": "Kapitały zapasowe wzrosły z 210 milionów do 275 milionów euro.",
+      "de": "Die Kapitalrücklagen stiegen von zweihundertzehn Millionen auf zweihundertfünfundsiebzig Millionen Euro.",
+      "level": "C1"
+    },
+    {
+      "en": "The archive preserved over 64,000 manuscripts from the 17th century.",
+      "pl": "Archiwum zachowało ponad 64 000 rękopisów z 17. wieku.",
+      "de": "Das Archiv bewahrte über vierundsechzigtausend Handschriften aus dem siebzehnten Jahrhundert auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The central bank adjusted its forecast for the 3rd time within twelve months.",
+      "pl": "Bank centralny skorygował swoją prognozę po raz 3. w ciągu dwunastu miesięcy.",
+      "de": "Die Zentralbank passte ihre Prognose zum dritten Mal innerhalb von zwölf Monaten an.",
+      "level": "C1"
+    },
+    {
+      "en": "From April 1st, 2027, 4,200 municipalities must publish digital budget plans.",
+      "pl": "Od 1 kwietnia 2027 roku 4200 gmin musi publikować cyfrowe plany budżetowe.",
+      "de": "Ab dem ersten April zweitausendsiebenundzwanzig müssen viertausendzweihundert Gemeinden digitale Haushaltspläne veröffentlichen.",
+      "level": "C1"
+    },
+    {
+      "en": "The merger created an industrial group with 83,000 employees.",
+      "pl": "Fuzja utworzyła grupę przemysłową zatrudniającą 83 000 pracowników.",
+      "de": "Die Fusion schuf einen Industriekonzern mit dreiundachtzigtausend Beschäftigten.",
+      "level": "C1"
+    },
+    {
+      "en": "The historian reconstructed the trade routes of the 15th century.",
+      "pl": "Historyk zrekonstruował szlaki handlowe z 15. wieku.",
+      "de": "Der Historiker rekonstruierte die Handelsrouten des fünfzehnten Jahrhunderts.",
+      "level": "C1"
+    },
+    {
+      "en": "Net cash flow amounted to 164 million euros in the year 2024.",
+      "pl": "Przepływy pieniężne netto wyniosły 164 miliony euro w roku 2024.",
+      "de": "Der Netto-Cashflow belief sich im Jahr zweitausendvierundzwanzig auf einhundertvierundsechzig Millionen Euro.",
+      "level": "C1"
+    },
+    {
+      "en": "The parliamentary committee summoned 19 witnesses between May 4th and June 26th.",
+      "pl": "Komisja parlamentarna wezwała 19 świadków między 4 maja a 26 czerwca.",
+      "de": "Der parlamentarische Ausschuss lud zwischen dem vierten Mai und dem sechsundzwanzigsten Juni neunzehn Zeugen vor.",
+      "level": "C1"
+    },
+    {
+      "en": "The observatory measured 312 clear nights at the mountain station.",
+      "pl": "Obserwatorium zmierzyło 312 bezchmurnych nocy na stacji górskiej.",
+      "de": "Das Observatorium maß dreihundertzwölf klare Nächte an der Bergstation.",
+      "level": "C1"
+    },
+    {
+      "en": "The syndicated loan expires on January 31st, 2029.",
+      "pl": "Kredyt konsorcjalny wygasa 31 stycznia 2029 roku.",
+      "de": "Der Konsortialkredit läuft am einunddreißigsten Januar zweitausendneunundzwanzig aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The delegation signed the 9th bilateral protocol on energy security.",
+      "pl": "Delegacja podpisała 9. dwustronny protokół w sprawie bezpieczeństwa energetycznego.",
+      "de": "Die Delegation unterzeichnete das neunte bilaterale Protokoll zur Energiesicherheit.",
+      "level": "C1"
+    },
+    {
+      "en": "The Supreme Court clarified in its ruling of October 17th, 2024, the calculation of statutory interest.",
+      "pl": "Sąd Najwyższy wyjaśnił w orzeczeniu z 17 października 2024 roku sposób obliczania odsetek ustawowych.",
+      "de": "Der Oberste Gerichtshof klärte in seinem Urteil vom siebzehnten Oktober zweitausendvierundzwanzig die Berechnung der gesetzlichen Zinsen.",
+      "level": "C2"
+    },
+    {
+      "en": "Deferred tax liabilities increased by 29 million euros as of December 31st.",
+      "pl": "Rezerwy z tytułu odroczonego podatku dochodowego wzrosły na dzień 31 grudnia o 29 milionów euro.",
+      "de": "Die passiven latenten Steuern erhöhten sich zum einunddreißigsten Dezember um neunundzwanzig Millionen Euro.",
+      "level": "C2"
+    },
+    {
+      "en": "In the 18th century, 47 European academies exchanged astronomical observations.",
+      "pl": "W 18. wieku 47 europejskich akademii wymieniało się obserwacjami astronomicznymi.",
+      "de": "Im achtzehnten Jahrhundert tauschten siebenundvierzig europäische Akademien astronomische Beobachtungen aus.",
+      "level": "C2"
+    },
+    {
+      "en": "The prospectus covers 150 million bearer bonds maturing on May 15th, 2032.",
+      "pl": "Prospekt emisyjny obejmuje 150 milionów obligacji na okaziciela zapadających 15 maja 2032 roku.",
+      "de": "Der Wertpapierprospekt umfasst einhundertfünfzig Millionen Inhaberschuldverschreibungen mit Fälligkeit am fünfzehnten Mai zweitausendzweiunddreißig.",
+      "level": "C2"
+    },
+    {
+      "en": "The committee revised the 14th paragraph of the procedural code on November 3rd.",
+      "pl": "Komisja znowelizowała 3 listopada 14. paragraf kodeksu postępowania.",
+      "de": "Der Ausschuss überarbeitete am dritten November den vierzehnten Paragrafen der Verfahrensordnung.",
+      "level": "C2"
+    },
+    {
+      "en": "Between 1968 and 1991, 240 archaeological sites were catalogued in the valley.",
+      "pl": "Między 1968 a 1991 rokiem skatalogowano w dolinie 240 stanowisk archeologicznych.",
+      "de": "Zwischen neunzehnhundertachtundsechzig und neunzehnhunderteinundneunzig wurden zweihundertvierzig archäologische Stätten im Tal katalogisiert.",
+      "level": "C2"
+    },
+    {
+      "en": "The insurer restated its comparative figures for the 4th quarter by 13 million euros.",
+      "pl": "Ubezpieczyciel skorygował dane porównawcze za 4. kwartał o 13 milionów euro.",
+      "de": "Der Versicherer korrigierte seine Vergleichszahlen für das vierte Quartal um dreizehn Millionen Euro.",
+      "level": "C2"
+    },
+    {
+      "en": "The curator dated the 2nd folio edition to February 28th, 1623.",
+      "pl": "Kurator datował 2. wydanie folio na 28 lutego 1623 roku.",
+      "de": "Der Kurator datierte die zweite Folio-Ausgabe auf den achtundzwanzigsten Februar sechzehnhundertdreiundzwanzig.",
+      "level": "C2"
+    },
+    {
+      "en": "The supervisory authority imposed a fine of 56 million euros on July 8th, 2025.",
+      "pl": "Organ nadzorczy nałożył 8 lipca 2025 roku karę pieniężną w wysokości 56 milionów euro.",
+      "de": "Die Aufsichtsbehörde verhängte am achten Juli zweitausendfünfundzwanzig ein Bußgeld von sechsundfünfzig Millionen Euro.",
+      "level": "C2"
+    },
+    {
+      "en": "After 37 months of negotiations, the treaty took effect on September 1st.",
+      "pl": "Po 37 miesiącach negocjacji traktat wszedł w życie 1 września.",
+      "de": "Nach siebenunddreißig Monaten Verhandlungen trat das Abkommen am ersten September in Kraft.",
+      "level": "C2"
+    }
+  ]
+}

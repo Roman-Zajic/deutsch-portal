@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "035",
+    "code": "035",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Modal verbs wollen, dürfen and sollen in the present tense",
+      "pl": "Czasowniki modalne wollen, dürfen i sollen w czasie teraźniejszym"
+    },
+    "subtitle": "Modalverben: wollen, dürfen und sollen"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, <strong>modal verbs</strong> express a speaker's attitude toward an action—whether someone wants to do it, is allowed to do it, or is expected to do it. Unlike normal main verbs, modals reshape the entire architecture of a German sentence. Today's three verbs—<strong>wollen</strong> (to want to), <strong>dürfen</strong> (to be allowed to / may), and <strong>sollen</strong> (to be supposed to / should)—appear constantly in everyday life, workplace instructions, legal regulations, and financial reporting. Because their meanings and negations do not always align neatly with English or Polish instincts, learning their exact logic early saves you from embarrassing misunderstandings.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> In the present tense singular (<em>ich</em>, <em>du</em>, <em>er/sie/es</em>), <strong>wollen</strong> and <strong>dürfen</strong> change their stem vowel (<em>o → i</em> and <em>ü → a</em>), while <strong>sollen</strong> keeps its vowel. Across all three verbs, the <strong>1st and 3rd person singular are identical</strong> and have no ending: <em>ich/er will</em>, <em>ich/er darf</em>, <em>ich/er soll</em>.</div>",
+        "<h3>1. Present-tense conjugation: why singular and plural split</h3><p>German modal verbs belong to an old group of verbs whose singular forms look irregular, whereas the plural forms remain completely regular. For <strong>wollen</strong>, the singular stem shifts from <em>woll-</em> to <strong>will-</strong>. For <strong>dürfen</strong>, the umlaut disappears in the singular, shifting from <em>dürf-</em> to <strong>darf-</strong>. Only <strong>sollen</strong> keeps the same stem <em>soll-</em> everywhere. In the plural (<em>wir</em>, <em>ihr</em>, <em>sie/Sie</em>), all three verbs simply take the standard endings on the infinitive stem.</p><ul><li><em>Ich <strong>will</strong> heute den Vertrag prüfen, aber wir <strong>wollen</strong> nichts überstürzen.</em> (singular stem <em>will</em> vs. plural stem <em>wollen</em>)</li><li><em>Er <strong>darf</strong> das Büro betreten, doch ihr <strong>dürft</strong> keine Fotos machen.</em> (singular stem <em>darf</em> vs. plural stem <em>dürft</em>)</li><li><em>Sie <strong>soll</strong> den Bericht abgeben, und Sie <strong>sollen</strong> ihn unterschreiben.</em> (identical stem <em>soll-</em>; note <em>sie</em> = she vs. <em>Sie</em> = formal you)</li></ul><p>Notice the golden symmetry of every German modal verb: <em>ich</em> and <em>er/sie/es</em> never take an <em>-e</em> or <em>-t</em> ending. Writing <em>ich wille</em> or <em>er darft</em> is one of the fastest ways to sound unnatural, so lock in the zero-ending pattern right from the start.</p>",
+        "<table><thead><tr><th>Pronoun</th><th>wollen (want to)</th><th>dürfen (may / allowed to)</th><th>sollen (supposed to / should)</th></tr></thead><tbody><tr><td>ich</td><td class='de'><strong>will</strong></td><td class='de'><strong>darf</strong></td><td class='de'><strong>soll</strong></td></tr><tr><td>du</td><td class='de'><strong>willst</strong></td><td class='de'><strong>darfst</strong></td><td class='de'><strong>sollst</strong></td></tr><tr><td>er / sie / es</td><td class='de'><strong>will</strong></td><td class='de'><strong>darf</strong></td><td class='de'><strong>soll</strong></td></tr><tr><td>wir</td><td class='de'>wollen</td><td class='de'>dürfen</td><td class='de'>sollen</td></tr><tr><td>ihr</td><td class='de'>wollt</td><td class='de'>dürft</td><td class='de'>sollt</td></tr><tr><td>sie / Sie</td><td class='de'>wollen</td><td class='de'>dürfen</td><td class='de'>sollen</td></tr></tbody></table>",
+        "<h3>2. Meaning nuances and classic English/Polish traps</h3><p>Each of these three verbs carries a specific communicative charge that often surprises learners. First, <strong>wollen</strong> expresses a firm intention or personal wish (<em>chcieć / zamierzać</em>), not the English future tense <em>will</em>. Saying <em>Ich will morgen bezahlen</em> means <em>I want/intend to pay tomorrow</em>, never a neutral future prediction. Furthermore, in direct requests at a café or office, <em>Ich will...</em> sounds blunt; Germans soften it to <em>Ich möchte...</em> and reserve <em>will</em> for clear decisions, goals, and strategic plans.</p><p>Second, <strong>dürfen</strong> expresses permission, legal authorisation, or a right (<em>móc / mieć pozwolenie</em>). Its negated form <strong>nicht dürfen</strong> is crucial: it means <strong>must not / is prohibited</strong> (<em>nie wolno</em>), NOT <em>don't have to</em>. If a compliance rule says <em>Mitarbeiter dürfen Kundendaten nicht weitergeben</em>, it strictly forbids sharing client data.</p><p>Third, <strong>sollen</strong> conveys an external expectation, instruction, recommendation, or duty coming from another person, a rule, or a guideline (<em>mieć coś zrobić / powinien</em>). In journalism and finance, <em>sollen</em> also reports unverified claims or target benchmarks—for example, <em>Die Kosten sollen sinken</em> (Costs are expected/supposed to fall).</p><ul><li><em>Wir <strong>wollen</strong> die Filiale bis Juni eröffnen.</em> (firm intention: we want/plan to open the branch)</li><li><em>Besucher <strong>dürfen</strong> hier nicht parken.</em> (prohibition: visitors must not park here)</li><li><em>Der Prüfer <strong>soll</strong> die Belege noch heute kontrollieren.</em> (assignment/duty: the auditor is supposed to check the receipts today)</li></ul>",
+        "<table><thead><tr><th>Modal Verb</th><th>Core Meaning</th><th>Negated Meaning (with <em>nicht / kein</em>)</th><th>Typical Context</th></tr></thead><tbody><tr><td class='de'><strong>wollen</strong></td><td>Firm wish, intention, plan</td><td class='de'><em>nicht wollen</em> = refuse / not want to</td><td>Goals, negotiations, personal choices</td></tr><tr><td class='de'><strong>dürfen</strong></td><td>Permission, right, authorisation</td><td class='de'><em>nicht dürfen</em> = <strong>must not / forbidden</strong></td><td>Rules, safety, compliance, polite questions</td></tr><tr><td class='de'><strong>sollen</strong></td><td>External duty, instruction, recommendation</td><td class='de'><em>nicht sollen</em> = supposed not to / shouldn't</td><td>Assignments, medical advice, targets, reports</td></tr></tbody></table>",
+        "<h3>3. The sentence bracket (Satzklammer) and word order</h3><p>Whenever a modal verb teams up with another verb, German builds a <strong>sentence bracket</strong> (<em>Satzklammer</em>). The conjugated modal verb occupies <strong>Position 2</strong> in a main clause (or Position 1 in a yes/no question), while the second verb stands at the <strong>very end of the clause in its raw infinitive form</strong>—without <em>zu</em>. Everything else—time, place, manner, and objects—sits comfortably inside that bracket.</p><ul><li><em>Die Bank <strong>will</strong> morgen einen neuen Kredit <strong>genehmigen</strong>.</em> (Position 2: <em>will</em> ... end: <em>genehmigen</em>)</li><li><em><strong>Darf</strong> ich kurz eine Frage zur Bilanz <strong>stellen</strong>?</em> (yes/no question: modal first, infinitive last)</li><li><em>Der Arzt sagt, dass der Patient viel Wasser trinken <strong>soll</strong>.</em> (in a subordinate clause with <em>dass</em> or <em>weil</em>, the conjugated modal moves to the very end after the infinitive)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: confusing wollen with future will, misreading nicht dürfen, or adding zu</strong><p>✗ Ich <strong>wille</strong> das wissen. / Du <strong>darfst</strong> nicht zahlen (= you don't have to). / Sie soll heute <strong>zu</strong> arbeiten.</p><p>✓ Ich <strong>will</strong> das wissen. / Du <strong>musst</strong> nicht zahlen (= no obligation) vs. Du <strong>darfst</strong> hier nicht rauchen (= forbidden). / Sie soll heute <strong>arbeiten</strong>.</p><p>Remember: modal verbs never take <em>zu</em> before the infinitive, <em>ich/er/sie/es</em> never take an ending, and <em>nicht dürfen</em> always signals a ban.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the three-question check</strong><p>Before choosing a modal, ask yourself: (1) Does the drive come from inside the subject? Use <strong>wollen</strong>. (2) Is it about permission or a ban? Use <strong>dürfen</strong>. (3) Does someone else expect, order, or advise it? Use <strong>sollen</strong>. Then check the bracket: modal in slot 2, bare infinitive at the end.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Singular vowel shift</strong><p><em>ich will</em>, <em>ich darf</em>, <em>ich soll</em> (no ending on 1st/3rd sg.)</p></div><div class='tile'><strong>nicht dürfen = ban</strong><p>Means <em>must not / nie wolno</em>, never <em>don't have to</em>.</p></div><div class='tile'><strong>wollen ≠ future</strong><p>Expresses intention (<em>want to</em>), not neutral future.</p></div><div class='tile'><strong>Satzklammer</strong><p>Modal in Position 2 + bare infinitive at the end.</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim <strong>czasowniki modalne</strong> wyrażają stosunek mówiącego do czynności—czy ktoś chce ją wykonać, ma na nią pozwolenie, czy też jest ona od niego oczekiwana. W odróżnieniu od zwykłych czasowników głównych, modale zmieniają całą architekturę zdania niemieckiego. Dzisiejsze trzy czasowniki—<strong>wollen</strong> (chcieć / zamierzać), <strong>dürfen</strong> (móc / mieć pozwolenie) oraz <strong>sollen</strong> (mieć coś zrobić / powinien)—pojawiają się nieustannie w życiu codziennym, poleceniach służbowych, przepisach prawa i raportach finansowych. Ponieważ ich znaczenia oraz przeczenia nie zawsze pokrywają się z polską lub angielską intuicją, wczesne opanowanie tej logiki chroni przed poważnymi nieporozumieniami.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> W liczbie pojedynczej czasu teraźniejszego (<em>ich</em>, <em>du</em>, <em>er/sie/es</em>) czasowniki <strong>wollen</strong> i <strong>dürfen</strong> zmieniają samogłoskę rdzenną (<em>o → i</em> oraz <em>ü → a</em>), natomiast <strong>sollen</strong> zachowuje tę samą samogłoskę. We wszystkich trzech czasownikach <strong>1. i 3. osoba liczby pojedynczej są identyczne</strong> i nie mają żadnej końcówki: <em>ich/er will</em>, <em>ich/er darf</em>, <em>ich/er soll</em>.</div>",
+        "<h3>1. Odmiana w czasie teraźniejszym: podział na liczbę pojedynczą i mnogą</h3><p>Niemieckie czasowniki modalne należą do dawnej grupy czasowników, w której liczba pojedyncza wygląda nieregularnie, natomiast liczba mnoga pozostaje w pełni regularna. W czasowniku <strong>wollen</strong> temat w liczbie pojedynczej zmienia się z <em>woll-</em> na <strong>will-</strong>. W czasowniku <strong>dürfen</strong> w liczbie pojedynczej znika przegłos, a temat zmienia się z <em>dürf-</em> na <strong>darf-</strong>. Jedynie <strong>sollen</strong> zachowuje temat <em>soll-</em> w każdej osobie. W liczbie mnogiej (<em>wir</em>, <em>ihr</em>, <em>sie/Sie</em>) wszystkie trzy czasowniki przyjmują zwykłe końcówki przy temacie bezokolicznika.</p><ul><li><em>Ich <strong>will</strong> heute den Vertrag prüfen, aber wir <strong>wollen</strong> nichts überstürzen.</em> (temat l. poj. <em>will</em> vs. temat l. mn. <em>wollen</em>)</li><li><em>Er <strong>darf</strong> das Büro betreten, doch ihr <strong>dürft</strong> keine Fotos machen.</em> (temat l. poj. <em>darf</em> vs. temat l. mn. <em>dürft</em>)</li><li><em>Sie <strong>soll</strong> den Bericht abgeben, und Sie <strong>sollen</strong> ihn unterschreiben.</em> (ten sam temat <em>soll-</em>; zwróć uwagę na <em>sie</em> = ona vs. <em>Sie</em> = Pan/Pani/Państwo)</li></ul><p>Zapamiętaj żelazną symetrię każdego niemieckiego czasownika modalnego: <em>ich</em> oraz <em>er/sie/es</em> nigdy nie dostają końcówki <em>-e</em> ani <em>-t</em>. Formy <em>ich wille</em> lub <em>er darft</em> należą do najczęstszych błędów początkujących, dlatego od razu utrwal brak końcówki.</p>",
+        "<table><thead><tr><th>Zaimek</th><th>wollen (chcieć)</th><th>dürfen (mieć pozwolenie)</th><th>sollen (mieć / powinien)</th></tr></thead><tbody><tr><td>ich</td><td class='de'><strong>will</strong></td><td class='de'><strong>darf</strong></td><td class='de'><strong>soll</strong></td></tr><tr><td>du</td><td class='de'><strong>willst</strong></td><td class='de'><strong>darfst</strong></td><td class='de'><strong>sollst</strong></td></tr><tr><td>er / sie / es</td><td class='de'><strong>will</strong></td><td class='de'><strong>darf</strong></td><td class='de'><strong>soll</strong></td></tr><tr><td>wir</td><td class='de'>wollen</td><td class='de'>dürfen</td><td class='de'>sollen</td></tr><tr><td>ihr</td><td class='de'>wollt</td><td class='de'>dürft</td><td class='de'>sollt</td></tr><tr><td>sie / Sie</td><td class='de'>wollen</td><td class='de'>dürfen</td><td class='de'>sollen</td></tr></tbody></table>",
+        "<h3>2. Niuanse znaczeniowe i pułapki dla uczących się</h3><p>Każdy z tych trzech czasowników ma własny odcień znaczeniowy, który często zaskakuje uczących się. Po pierwsze, <strong>wollen</strong> wyraża zdecydowany zamiar lub silną wolę (<em>chcieć / zamierzać</em>), a nie angielski czas przyszły <em>will</em>. Zdanie <em>Ich will morgen bezahlen</em> znaczy <em>Chcę / zamierzam zapłacić jutro</em>, a nie neutralną zapowiedź przyszłości. Ponadto w bezpośrednich prośbach w kawiarni czy biurze <em>Ich will...</em> brzmi zbyt ostro; Niemcy łagodzą je formą <em>Ich möchte...</em>, a <em>will</em> rezerwują dla jasnych decyzji, celów i planów strategicznych.</p><p>Po drugie, <strong>dürfen</strong> oznacza pozwolenie, uprawnienie lub zgodę prawną (<em>móc / mieć prawo / wolno</em>). Kluczowe jest jego zaprzeczenie <strong>nicht dürfen</strong>: oznacza ono <strong>zakaz</strong> (<em>nie wolno</em>), a NIE brak obowiązku. Gdy regulamin stanowi <em>Mitarbeiter dürfen Kundendaten nicht weitergeben</em>, oznacza to bezwzględny zakaz przekazywania danych klientów.</p><p>Po trzecie, <strong>sollen</strong> wyraża oczekiwanie z zewnątrz, polecenie, zalecenie albo obowiązek wynikający z cudzej decyzji lub wytycznych (<em>mieć coś zrobić / powinien</em>). W dziennikarstwie i finansach <em>sollen</em> służy też do podawania prognoz lub niepotwierdzonych informacji—na przykład <em>Die Kosten sollen sinken</em> (Koszty mają spaść).</p><ul><li><em>Wir <strong>wollen</strong> die Filiale bis Juni eröffnen.</em> (zdecydowany zamiar: chcemy otworzyć oddział do czerwca)</li><li><em>Besucher <strong>dürfen</strong> hier nicht parken.</em> (zakaz: odwiedzającym nie wolno tu parkować)</li><li><em>Der Prüfer <strong>soll</strong> die Belege noch heute kontrollieren.</em> (polecenie/zadanie: rewident ma sprawdzić dokumenty jeszcze dziś)</li></ul>",
+        "<table><thead><tr><th>Czasownik modalny</th><th>Główne znaczenie</th><th>Znaczenie z przeczeniem (<em>nicht / kein</em>)</th><th>Typowy kontekst</th></tr></thead><tbody><tr><td class='de'><strong>wollen</strong></td><td>Zdecydowana chęć, zamiar, plan</td><td class='de'><em>nicht wollen</em> = nie chcieć / odmawiać</td><td>Cele, negocjacje, własne decyzje</td></tr><tr><td class='de'><strong>dürfen</strong></td><td>Pozwolenie, prawo, uprawnienie</td><td class='de'><em>nicht dürfen</em> = <strong>nie wolno (zakaz)</strong></td><td>Przepisy, BHP, compliance, uprzejme pytania</td></tr><tr><td class='de'><strong>sollen</strong></td><td>Polecenie z zewnątrz, zalecenie, powinność</td><td class='de'><em>nicht sollen</em> = nie powinien / nie ma robić</td><td>Zadania, zalecenia lekarskie, cele, raporty</td></tr></tbody></table>",
+        "<h3>3. Klamra zdaniowa (Satzklammer) i szyk wyrazów</h3><p>Gdy czasownik modalny łączy się z innym czasownikiem, język niemiecki tworzy <strong>klamrę zdaniową</strong> (<em>Satzklammer</em>). Odmieniony czasownik modalny zajmuje <strong>2. miejsce</strong> w zdaniu oznajmującym (lub 1. miejsce w pytaniu o rozstrzygnięcie), natomiast drugi czasownik wędruje na <strong>sam koniec zdania w czystym bezokoliczniku</strong>—bez cząstki <em>zu</em>. Wszystkie pozostałe elementy—okoliczniki czasu, miejsca, sposobu oraz dopełnienia—znajdują się wewnątrz tej klamry.</p><ul><li><em>Die Bank <strong>will</strong> morgen einen neuen Kredit <strong>genehmigen</strong>.</em> (2. miejsce: <em>will</em> ... koniec: <em>genehmigen</em>)</li><li><em><strong>Darf</strong> ich kurz eine Frage zur Bilanz <strong>stellen</strong>?</em> (pytanie tak/nie: modal na początku, bezokolicznik na końcu)</li><li><em>Der Arzt sagt, dass der Patient viel Wasser trinken <strong>soll</strong>.</em> (w zdaniu podrzędnym z <em>dass</em> lub <em>weil</em> odmieniony modal przesuwa się na sam koniec za bezokolicznik)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: mylenie nicht dürfen z brakiem obowiązku lub dodawanie zu</strong><p>✗ Ich <strong>wille</strong> das wissen. / Du <strong>darfst</strong> nicht zahlen (= nie musisz). / Sie soll heute <strong>zu</strong> arbeiten.</p><p>✓ Ich <strong>will</strong> das wissen. / Du <strong>musst</strong> nicht zahlen (= brak obowiązku) vs. Du <strong>darfst</strong> hier nicht rauchen (= zakaz). / Sie soll heute <strong>arbeiten</strong>.</p><p>Pamiętaj: czasowniki modalne nigdy nie łączą się z <em>zu</em> przed bezokolicznikiem, formy <em>ich/er/sie/es</em> nie mają końcówek, a <em>nicht dürfen</em> zawsze oznacza zakaz.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test trzech pytań</strong><p>Zanim wybierzesz czasownik modalny, zapytaj: (1) Czy inicjatywa płynie ze środka podmiotu? Użyj <strong>wollen</strong>. (2) Czy chodzi o pozwolenie lub zakaz? Użyj <strong>dürfen</strong>. (3) Czy oczekuje, nakazuje lub radzi to ktoś z zewnątrz? Użyj <strong>sollen</strong>. Potem sprawdź klamrę: modal na 2. miejscu, goły bezokolicznik na końcu.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Zmiana samogłoski w l. poj.</strong><p><em>ich will</em>, <em>ich darf</em>, <em>ich soll</em> (bez końcówki w 1. i 3. os.)</p></div><div class='tile'><strong>nicht dürfen = zakaz</strong><p>Oznacza <em>nie wolno</em>, nigdy <em>nie musisz</em>.</p></div><div class='tile'><strong>wollen = zamiar</strong><p>Wyraża chęć i plan, nie neutralną przyszłość.</p></div><div class='tile'><strong>Satzklammer</strong><p>Modal na 2. miejscu + bezokolicznik bez <em>zu</em> na końcu.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **will** heute früher nach Hause **gehen**.",
+      "en": "I want to go home earlier today.",
+      "pl": "Chcę dziś wcześniej pójść do domu.",
+      "level": "A1"
+    },
+    {
+      "de": "**Darf** ich das Fenster **öffnen**?",
+      "en": "May I open the window?",
+      "pl": "Czy mogę otworzyć okno?",
+      "level": "A1"
+    },
+    {
+      "de": "Du **sollst** viel Wasser **trinken**.",
+      "en": "You (informal) should drink a lot of water.",
+      "pl": "Powinieneś pić dużo wody.",
+      "level": "A1"
+    },
+    {
+      "de": "Mein Bruder **will** am Wochenende ein Auto **mieten**.",
+      "en": "My brother wants to rent a car at the weekend.",
+      "pl": "Mój brat chce wynająć samochód na weekend.",
+      "level": "A2"
+    },
+    {
+      "de": "Hier **darf** man nicht **fotografieren**.",
+      "en": "One is not allowed to take photos here.",
+      "pl": "Tutaj nie wolno robić zdjęć.",
+      "level": "A2"
+    },
+    {
+      "de": "Wir **sollen** die Formulare bis Freitag **ausfüllen**.",
+      "en": "We are supposed to fill out the forms by Friday.",
+      "pl": "Mamy wypełnić formularze do piątku.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Firma **will** im Herbst zwei neue Mitarbeiter **einstellen**.",
+      "en": "The company wants to hire two new employees in autumn.",
+      "pl": "Firma chce zatrudnić jesienią dwóch nowych pracowników.",
+      "level": "B1"
+    },
+    {
+      "de": "Gäste **dürfen** ihre Fahrräder im Hof **abstellen**.",
+      "en": "Guests are allowed to park their bicycles in the courtyard.",
+      "pl": "Goście mogą zostawiać swoje rowery na dziedzińcu.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Assistent **soll** den Termin mit dem Kunden **verschieben**.",
+      "en": "The assistant is supposed to postpone the appointment with the client.",
+      "pl": "Asystent ma przełożyć spotkanie z klientem.",
+      "level": "B1"
+    },
+    {
+      "de": "Ihr **wollt** den alten Vertrag wirklich nicht **verlängern**?",
+      "en": "Do you (plural) really not want to extend the old contract?",
+      "pl": "Naprawdę nie chcecie przedłużyć starej umowy?",
+      "level": "B1"
+    },
+    {
+      "de": "Die Stadt **will** den öffentlichen Nahverkehr bis nächstes Jahr deutlich **ausbauen**.",
+      "en": "The city wants to expand public transport significantly by next year.",
+      "pl": "Miasto chce znacznie rozbudować transport publiczny do przyszłego roku.",
+      "level": "B2"
+    },
+    {
+      "de": "Sensible Kundendaten **dürfen** ohne Zustimmung nicht **gespeichert** werden.",
+      "en": "Sensitive customer data must not be stored without consent.",
+      "pl": "Wrażliwych danych klientów nie wolno przechowywać bez zgody.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Buchhaltung **soll** alle offenen Reisekosten bis Monatsende **prüfen**.",
+      "en": "Accounting is supposed to check all open travel expenses by the end of the month.",
+      "pl": "Księgowość ma sprawdzić wszystkie otwarte koszty podróży do końca miesiąca.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand **will** die Dividende trotz sinkender Umsätze stabil **halten**.",
+      "en": "The executive board intends to keep the dividend stable despite falling revenues.",
+      "pl": "Zarząd zamierza utrzymać dywidendę na stabilnym poziomie mimo spadających przychodów.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Regierung **will** ein strenges Gesetz zur Cybersicherheit **durchsetzen**.",
+      "en": "The government wants to push through a strict law on cybersecurity.",
+      "pl": "Rząd chce przeforsować surową ustawę o cyberbezpieczeństwie.",
+      "level": "C1"
+    },
+    {
+      "de": "Unternehmensberater **dürfen** bei demselben Mandanten keine gesetzliche Abschlussprüfung **übernehmen**.",
+      "en": "Management consultants are not permitted to take on a statutory audit for the same client.",
+      "pl": "Doradcy biznesowi nie mogą podejmować się ustawowego badania sprawozdania u tego samego klienta.",
+      "level": "C1"
+    },
+    {
+      "de": "Die neue Richtlinie **soll** die Transparenz auf den europäischen Kapitalmärkten **stärken**.",
+      "en": "The new directive is intended to strengthen transparency on European capital markets.",
+      "pl": "Nowa dyrektywa ma wzmocnić przejrzystość na europejskich rynkach kapitałowych.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Aufsichtsbehörde **will** künftig strengere Eigenkapitalanforderungen für Regionalbanken **verhängen**.",
+      "en": "The supervisory authority intends to impose stricter capital requirements on regional banks in the future.",
+      "pl": "Organ nadzoru zamierza w przyszłości nałożyć surowsze wymogi kapitałowe na banki regionalne.",
+      "level": "C2"
+    },
+    {
+      "de": "Vertrauliche Insiderinformationen **dürfen** vor der Ad-hoc-Mitteilung keinesfalls an Dritte **gelangen**.",
+      "en": "Confidential inside information must under no circumstances reach third parties before the ad-hoc announcement.",
+      "pl": "Poufne informacje wewnętrzne w żadnym razie nie mogą trafić do osób trzecich przed komunikatem bieżącym.",
+      "level": "C2"
+    },
+    {
+      "de": "Die geplante Steuerreform **soll** langfristig sowohl die Investitionsbereitschaft als auch die Wettbewerbsfähigkeit **fördern**.",
+      "en": "The planned tax reform is meant to foster both investment willingness and competitiveness in the long term.",
+      "pl": "Planowana reforma podatkowa ma w długiej perspektywie wspierać zarówno skłonność do inwestycji, jak i konkurencyjność.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I want to drink a coffee.",
+      "pl": "Chcę wypić kawę.",
+      "de": "Ich will einen Kaffee trinken.",
+      "level": "A2"
+    },
+    {
+      "en": "May I sit here?",
+      "pl": "Czy mogę tu usiąść?",
+      "de": "Darf ich hier sitzen?",
+      "level": "A2"
+    },
+    {
+      "en": "She is supposed to buy bread.",
+      "pl": "Ona ma kupić chleb.",
+      "de": "Sie soll Brot kaufen.",
+      "level": "A2"
+    },
+    {
+      "en": "He wants to stay at home today.",
+      "pl": "On chce zostać dziś w domu.",
+      "de": "Er will heute zu Hause bleiben.",
+      "level": "A2"
+    },
+    {
+      "en": "We are not allowed to park here.",
+      "pl": "Nie wolno nam tu parkować.",
+      "de": "Wir dürfen hier nicht parken.",
+      "level": "A2"
+    },
+    {
+      "en": "You (informal) should call your mother.",
+      "pl": "Powinieneś zadzwonić do swojej mamy.",
+      "de": "Du sollst deine Mutter anrufen.",
+      "level": "A2"
+    },
+    {
+      "en": "They want to travel to Berlin tomorrow.",
+      "pl": "Oni chcą jutro pojechać do Berlina.",
+      "de": "Sie wollen morgen nach Berlin fahren.",
+      "level": "A2"
+    },
+    {
+      "en": "Children are not allowed to drink coffee.",
+      "pl": "Dzieciom nie wolno pić kawy.",
+      "de": "Kinder dürfen keinen Kaffee trinken.",
+      "level": "A2"
+    },
+    {
+      "en": "I am supposed to wait at the entrance.",
+      "pl": "Mam poczekać przy wejściu.",
+      "de": "Ich soll am Eingang warten.",
+      "level": "A2"
+    },
+    {
+      "en": "Do you (informal) want to cook soup tonight?",
+      "pl": "Czy chcesz dziś wieczorem ugotować zupę?",
+      "de": "Willst du heute Abend Suppe kochen?",
+      "level": "A2"
+    },
+    {
+      "en": "The colleague wants to finish the presentation before noon.",
+      "pl": "Kolega chce ukończyć prezentację przed południem.",
+      "de": "Der Kollege will die Präsentation vor Mittag beenden.",
+      "level": "B1"
+    },
+    {
+      "en": "Patients are not allowed to eat anything before the examination.",
+      "pl": "Pacjentom nie wolno nic jeść przed badaniem.",
+      "de": "Patienten dürfen vor der Untersuchung nichts essen.",
+      "level": "B1"
+    },
+    {
+      "en": "We are supposed to send the signed invoice by email.",
+      "pl": "Mamy wysłać podpisaną fakturę e-mailem.",
+      "de": "Wir sollen die unterschriebene Rechnung per E-Mail schicken.",
+      "level": "B1"
+    },
+    {
+      "en": "She wants to learn a new language next year.",
+      "pl": "Ona chce nauczyć się nowego języka w przyszłym roku.",
+      "de": "Sie will nächstes Jahr eine neue Sprache lernen.",
+      "level": "B1"
+    },
+    {
+      "en": "May I ask you (formal) a short question?",
+      "pl": "Czy mogę zadać Panu krótkie pytanie?",
+      "de": "Darf ich Ihnen eine kurze Frage stellen?",
+      "level": "B1"
+    },
+    {
+      "en": "The guests should leave their room keys at the reception.",
+      "pl": "Goście powinni zostawić klucze do pokoju w recepcji.",
+      "de": "Die Gäste sollen ihre Zimmerschlüssel an der Rezeption lassen.",
+      "level": "B1"
+    },
+    {
+      "en": "He does not want to work late on Friday.",
+      "pl": "On nie chce pracować do późna w piątek.",
+      "de": "Er will am Freitag nicht spät arbeiten.",
+      "level": "B1"
+    },
+    {
+      "en": "Are you (plural) allowed to use the company car on weekends?",
+      "pl": "Czy wolno wam korzystać z samochodu służbowego w weekendy?",
+      "de": "Dürft ihr das Firmenauto am Wochenende benutzen?",
+      "level": "B1"
+    },
+    {
+      "en": "I am supposed to pick up a parcel from the post office.",
+      "pl": "Mam odebrać paczkę z poczty.",
+      "de": "Ich soll ein Paket von der Post abholen.",
+      "level": "B1"
+    },
+    {
+      "en": "They want to move into a larger apartment in spring.",
+      "pl": "Oni chcą wprowadzić się wiosną do większego mieszkania.",
+      "de": "Sie wollen im Frühling in eine größere Wohnung einziehen.",
+      "level": "B1"
+    },
+    {
+      "en": "You (formal) must not enter the laboratory without protective glasses.",
+      "pl": "Nie wolno Państwu wchodzić do laboratorium bez okularów ochronnych.",
+      "de": "Sie dürfen das Labor nicht ohne Schutzbrille betreten.",
+      "level": "B1"
+    },
+    {
+      "en": "The trainee is supposed to sort all documents alphabetically.",
+      "pl": "Stażysta ma posortować wszystkie dokumenty alfabetycznie.",
+      "de": "Der Praktikant soll alle Dokumente alphabetisch sortieren.",
+      "level": "B1"
+    },
+    {
+      "en": "We want to invite our neighbours to dinner on Saturday.",
+      "pl": "Chcemy zaprosić naszych sąsiadów na kolację w sobotę.",
+      "de": "Wir wollen unsere Nachbarn am Samstag zum Abendessen einladen.",
+      "level": "B1"
+    },
+    {
+      "en": "May my dog come into the garden?",
+      "pl": "Czy mój pies może wejść do ogrodu?",
+      "de": "Darf mein Hund in den Garten kommen?",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor says that I should walk for thirty minutes every day.",
+      "pl": "Lekarz mówi, że powinienem codziennie spacerować przez trzydzieści minut.",
+      "de": "Der Arzt sagt, dass ich jeden Tag dreißig Minuten spazieren gehen soll.",
+      "level": "B1"
+    },
+    {
+      "en": "Why do you (informal) want to cancel the hotel reservation?",
+      "pl": "Dlaczego chcesz anulować rezerwację hotelu?",
+      "de": "Warum willst du die Hotelreservierung stornieren?",
+      "level": "B1"
+    },
+    {
+      "en": "Employees are allowed to work from home twice a week.",
+      "pl": "Pracownicy mogą pracować z domu dwa razy w tygodniu.",
+      "de": "Mitarbeiter dürfen zweimal pro Woche von zu Hause arbeiten.",
+      "level": "B1"
+    },
+    {
+      "en": "Who is supposed to prepare the coffee for the meeting?",
+      "pl": "Kto ma przygotować kawę na spotkanie?",
+      "de": "Wer soll den Kaffee für die Besprechung vorbereiten?",
+      "level": "B1"
+    },
+    {
+      "en": "She wants to compare the train prices before booking.",
+      "pl": "Ona chce porównać ceny biletów kolejowych przed rezerwacją.",
+      "de": "Sie will die Zugpreise vor der Buchung vergleichen.",
+      "level": "B1"
+    },
+    {
+      "en": "You (informal) must not tell anyone this password.",
+      "pl": "Nie wolno ci nikomu podawać tego hasła.",
+      "de": "Du darfst niemandem dieses Passwort verraten.",
+      "level": "B1"
+    },
+    {
+      "en": "The city council wants to renovate three primary schools next year.",
+      "pl": "Rada miasta chce w przyszłym roku wyremontować trzy szkoły podstawowe.",
+      "de": "Der Stadtrat will im nächsten Jahr drei Grundschulen sanieren.",
+      "level": "B2"
+    },
+    {
+      "en": "External visitors must not bring cameras into the production hall.",
+      "pl": "Zewnętrznym gościom nie wolno wnosić aparatów fotograficznych do hali produkcyjnej.",
+      "de": "Externe Besucher dürfen keine Kameras in die Produktionshalle mitbringen.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting is supposed to reconcile the bank statements before the audit.",
+      "pl": "Księgowość ma uzgodnić wyciągi bankowe przed badaniem.",
+      "de": "Die Buchhaltung soll die Kontoauszüge vor der Prüfung abstimmen.",
+      "level": "B2"
+    },
+    {
+      "en": "The energy supplier intends to invest heavily in wind power.",
+      "pl": "Dostawca energii zamierza mocno zainwestować w energetykę wiatrową.",
+      "de": "Der Energieversorger will stark in Windkraft investieren.",
+      "level": "B2"
+    },
+    {
+      "en": "Employees are allowed to claim travel expenses up to a fixed limit.",
+      "pl": "Pracownicy mogą rozliczać koszty podróży do ustalonego limitu.",
+      "de": "Mitarbeiter dürfen Reisekosten bis zu einem festen Limit abrechnen.",
+      "level": "B2"
+    },
+    {
+      "en": "The new software is supposed to reduce processing times in customer service.",
+      "pl": "Nowe oprogramowanie ma skrócić czas obsługi w dziale obsługi klienta.",
+      "de": "Die neue Software soll die Bearbeitungszeiten im Kundenservice verkürzen.",
+      "level": "B2"
+    },
+    {
+      "en": "The management wants to renegotiate the lease for the warehouse.",
+      "pl": "Kierownictwo chce renegocjować umowę najmu magazynu.",
+      "de": "Die Geschäftsleitung will den Mietvertrag für das Lager neu verhandeln.",
+      "level": "B2"
+    },
+    {
+      "en": "Journalists must not reveal the identity of a protected source.",
+      "pl": "Dziennikarzom nie wolno ujawniać tożsamości chronionego źródła.",
+      "de": "Journalisten dürfen die Identität einer geschützten Quelle nicht preisgeben.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee is supposed to submit a written recommendation by Wednesday.",
+      "pl": "Komisja ma przedłożyć pisemną rekomendację do środy.",
+      "de": "Der Ausschuss soll bis Mittwoch eine schriftliche Empfehlung vorlegen.",
+      "level": "B2"
+    },
+    {
+      "en": "Several municipalities want to introduce a shared digital citizen portal.",
+      "pl": "Kilka gmin chce wprowadzić wspólny cyfrowy portal mieszkańca.",
+      "de": "Mehrere Gemeinden wollen ein gemeinsames digitales Bürgerportal einführen.",
+      "level": "B2"
+    },
+    {
+      "en": "Are shareholders allowed to ask critical questions during the general meeting?",
+      "pl": "Czy akcjonariusze mogą zadawać krytyczne pytania podczas walnego zgromadzenia?",
+      "de": "Dürfen Aktionäre während der Hauptversammlung kritische Fragen stellen?",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO intends to reduce short-term bank debt in the second quarter.",
+      "pl": "Dyrektor finansowy zamierza zmniejszyć krótkoterminowe zadłużenie bankowe w drugim kwartale.",
+      "de": "Der Finanzvorstand will die kurzfristigen Bankschulden im zweiten Quartal abbauen.",
+      "level": "B2"
+    },
+    {
+      "en": "Every department should document its internal control steps carefully.",
+      "pl": "Każdy dział powinien starannie dokumentować swoje kroki kontroli wewnętrznej.",
+      "de": "Jede Abteilung soll ihre internen Kontrollschritte sorgfältig dokumentieren.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline wants to offer more direct connections to Northern Europe.",
+      "pl": "Linia lotnicza chce oferować więcej bezpośrednich połączeń do Europy Północnej.",
+      "de": "Die Fluggesellschaft will mehr Direktverbindungen nach Nordeuropa anbieten.",
+      "level": "B2"
+    },
+    {
+      "en": "Drivers must not overtake in the construction zone.",
+      "pl": "Kierowcom nie wolno wyprzedzać w strefie robót drogowych.",
+      "de": "Autofahrer dürfen in der Baustelle nicht überholen.",
+      "level": "B2"
+    },
+    {
+      "en": "The regional hospital is supposed to receive additional funding for emergency care.",
+      "pl": "Szpital regionalny ma otrzymać dodatkowe środki na opiekę ratunkową.",
+      "de": "Das regionale Krankenhaus soll zusätzliche Mittel für die Notfallversorgung erhalten.",
+      "level": "B2"
+    },
+    {
+      "en": "We want to evaluate the supplier offers objectively before signing.",
+      "pl": "Chcemy obiektywnie ocenić oferty dostawców przed podpisaniem umowy.",
+      "de": "Wir wollen die Angebote der Lieferanten vor der Unterschrift objektiv bewerten.",
+      "level": "B2"
+    },
+    {
+      "en": "Students are allowed to borrow reference books only over the weekend.",
+      "pl": "Studenci mogą wypożyczać książki z księgozbioru podręcznego tylko na weekend.",
+      "de": "Studierende dürfen Nachschlagewerke nur über das Wochenende ausleihen.",
+      "level": "B2"
+    },
+    {
+      "en": "The project team is supposed to present an interim budget update on Thursday.",
+      "pl": "Zespół projektowy ma przedstawić w czwartek okresową aktualizację budżetu.",
+      "de": "Das Projektteam soll am Donnerstag einen aktuellen Zwischenstand zum Budget präsentieren.",
+      "level": "B2"
+    },
+    {
+      "en": "The publishing house wants to digitise its historical archive.",
+      "pl": "Wydawnictwo chce zdigitalizować swoje archiwum historyczne.",
+      "de": "Der Verlag will sein historisches Archiv digitalisieren.",
+      "level": "B2"
+    },
+    {
+      "en": "Minors must not purchase these financial products without parental consent.",
+      "pl": "Osoby niepełnoletnie nie mogą nabywać tych produktów finansowych bez zgody rodziców.",
+      "de": "Minderjährige dürfen diese Finanzprodukte nicht ohne Zustimmung der Eltern erwerben.",
+      "level": "B2"
+    },
+    {
+      "en": "The research institute is supposed to verify the climate data independently.",
+      "pl": "Instytut badawczy ma niezależnie zweryfikować dane klimatyczne.",
+      "de": "Das Forschungsinstitut soll die Klimadaten unabhängig überprüfen.",
+      "level": "B2"
+    },
+    {
+      "en": "The union wants to achieve a fair balance between pay and working hours.",
+      "pl": "Związek zawodowy chce osiągnąć sprawiedliwą równowagę między płacą a czasem pracy.",
+      "de": "Die Gewerkschaft will ein faires Gleichgewicht zwischen Lohn und Arbeitszeit erreichen.",
+      "level": "B2"
+    },
+    {
+      "en": "May the subsidiary transfer profits to the parent company this month?",
+      "pl": "Czy spółka zależna może przekazać zyski spółce matce w tym miesiącu?",
+      "de": "Darf die Tochtergesellschaft in diesem Monat Gewinne an die Muttergesellschaft überweisen?",
+      "level": "B2"
+    },
+    {
+      "en": "The new recycling rule is supposed to cut packaging waste by twenty percent.",
+      "pl": "Nowy przepis o recyklingu ma ograniczyć odpady opakowaniowe o dwadzieścia procent.",
+      "de": "Die neue Recyclingregel soll den Verpackungsmüll um zwanzig Prozent senken.",
+      "level": "B2"
+    },
+    {
+      "en": "The engineering firm intends to open a branch in Munich.",
+      "pl": "Firma inżynieryjna zamierza otworzyć oddział w Monachium.",
+      "de": "Das Ingenieurbüro will eine Niederlassung in München eröffnen.",
+      "level": "B2"
+    },
+    {
+      "en": "Contractors must not forward confidential blueprints to subcontractors without approval.",
+      "pl": "Wykonawcom nie wolno przekazywać poufnych planów podwykonawcom bez zgody.",
+      "de": "Auftragnehmer dürfen vertrauliche Baupläne nicht ohne Genehmigung an Subunternehmer weiterleiten.",
+      "level": "B2"
+    },
+    {
+      "en": "The tax advisor is supposed to review the depreciation schedule again.",
+      "pl": "Doradca podatkowy ma ponownie sprawdzić plan amortyzacji.",
+      "de": "Der Steuerberater soll den Abschreibungsplan noch einmal prüfen.",
+      "level": "B2"
+    },
+    {
+      "en": "Many commuters want to switch from cars to electric bicycles.",
+      "pl": "Wielu dojeżdżających chce przesiąść się z samochodów na rowery elektryczne.",
+      "de": "Viele Pendler wollen vom Auto auf Elektrofahrräder umsteigen.",
+      "level": "B2"
+    },
+    {
+      "en": "Customers are allowed to withdraw their online order within fourteen days.",
+      "pl": "Klienci mogą wycofać swoje zamówienie internetowe w ciągu czternastu dni.",
+      "de": "Kunden dürfen ihre Online-Bestellung innerhalb von vierzehn Tagen widerrufen.",
+      "level": "B2"
+    },
+    {
+      "en": "The treasury department is supposed to hedge the currency risk for the US order.",
+      "pl": "Dział skarbu ma zabezpieczyć ryzyko walutowe dla zamówienia z USA.",
+      "de": "Die Finanzabteilung soll das Währungsrisiko für den US-Auftrag absichern.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum wants to attract younger audiences with interactive exhibitions.",
+      "pl": "Muzeum chce przyciągnąć młodszą publiczność wystawami interaktywnymi.",
+      "de": "Das Museum will mit interaktiven Ausstellungen ein jüngeres Publikum anziehen.",
+      "level": "B2"
+    },
+    {
+      "en": "Interns must not sign binding supplier contracts on their own.",
+      "pl": "Praktykanci nie mogą samodzielnie podpisywać wiążących umów z dostawcami.",
+      "de": "Praktikanten dürfen keine verbindlichen Lieferantenverträge allein unterschreiben.",
+      "level": "B2"
+    },
+    {
+      "en": "The railway company is supposed to improve punctuality on regional routes.",
+      "pl": "Przewoźnik kolejowy ma poprawić punktualność na trasach regionalnych.",
+      "de": "Das Bahnunternehmen soll die Pünktlichkeit auf Regionalstrecken verbessern.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank wants to streamline its loan approval process.",
+      "pl": "Bank chce uprościć proces zatwierdzania kredytów.",
+      "de": "Die Bank will ihren Kreditgenehmigungsprozess straffen.",
+      "level": "B2"
+    },
+    {
+      "en": "Are tenants allowed to install solar panels on the balcony?",
+      "pl": "Czy najemcy mogą montować panele słoneczne na balkonie?",
+      "de": "Dürfen Mieter Solarmodule auf dem Balkon installieren?",
+      "level": "B2"
+    },
+    {
+      "en": "The compliance officer is supposed to investigate the anonymous tip immediately.",
+      "pl": "Oficer ds. zgodności ma natychmiast zbadać anonimowe zgłoszenie.",
+      "de": "Der Compliance-Beauftragte soll dem anonymen Hinweis sofort nachgehen.",
+      "level": "B2"
+    },
+    {
+      "en": "The start-up intends to raise fresh venture capital before autumn.",
+      "pl": "Start-up zamierza pozyskać świeży kapitał podwyższonego ryzyka przed jesienią.",
+      "de": "Das Start-up will noch vor dem Herbst frisches Risikokapital aufnehmen.",
+      "level": "B2"
+    },
+    {
+      "en": "Participants must not record the confidential workshop.",
+      "pl": "Uczestnikom nie wolno nagrywać poufnych warsztatów.",
+      "de": "Teilnehmer dürfen den vertraulichen Workshop nicht aufzeichnen.",
+      "level": "B2"
+    },
+    {
+      "en": "The quarterly report is supposed to explain the margin decline transparently.",
+      "pl": "Raport kwartalny ma przejrzyście wyjaśnić spadek marży.",
+      "de": "Der Quartalsbericht soll den Margenrückgang transparent erläutern.",
+      "level": "B2"
+    },
+    {
+      "en": "The federal ministry wants to accelerate approval procedures for grid expansion.",
+      "pl": "Ministerstwo federalne chce przyspieszyć procedury zatwierdzania rozbudowy sieci.",
+      "de": "Das Bundesministerium will die Genehmigungsverfahren für den Netzausbau beschleunigen.",
+      "level": "C1"
+    },
+    {
+      "en": "Listed companies must not selectively disclose price-sensitive information to individual analysts.",
+      "pl": "Spółki giełdowe nie mogą wybiórczo ujawniać informacji cenotwórczych pojedynczym analitykom.",
+      "de": "Börsennotierte Unternehmen dürfen kursrelevante Informationen nicht selektiv an einzelne Analysten weitergeben.",
+      "level": "C1"
+    },
+    {
+      "en": "The independent commission is supposed to assess the long-term sustainability of the pension system.",
+      "pl": "Niezależna komisja ma ocenić długoterminową stabilność systemu emerytalnego.",
+      "de": "Die unabhängige Kommission soll die langfristige Tragfähigkeit des Rentensystems bewerten.",
+      "level": "C1"
+    },
+    {
+      "en": "The group intends to divest non-core assets to strengthen liquidity.",
+      "pl": "Grupa zamierza sprzedać aktywa spoza działalności podstawowej w celu wzmocnienia płynności.",
+      "de": "Der Konzern will nicht betriebsnotwendige Vermögenswerte veräußern, um die Liquidität zu stärken.",
+      "level": "C1"
+    },
+    {
+      "en": "Medical researchers are allowed to use anonymised patient data only under strict ethical safeguards.",
+      "pl": "Naukowcy medyczni mogą wykorzystywać zanonimizowane dane pacjentów wyłącznie pod ścisłymi zabezpieczeniami etycznymi.",
+      "de": "Medizinforscher dürfen anonymisierte Patientendaten nur unter strengen ethischen Schutzvorkehrungen nutzen.",
+      "level": "C1"
+    },
+    {
+      "en": "The revised accounting standard is supposed to prevent aggressive revenue recognition.",
+      "pl": "Znowelizowany standard rachunkowości ma zapobiegać agresywnemu ujmowaniu przychodów.",
+      "de": "Der überarbeitete Rechnungslegungsstandard soll eine aggressive Umsatzrealisierung verhindern.",
+      "level": "C1"
+    },
+    {
+      "en": "The opposition wants to challenge the emergency budget before the Constitutional Court.",
+      "pl": "Opozycja chce zaskarżyć budżet kryzysowy przed Trybunałem Konstytucyjnym.",
+      "de": "Die Opposition will den Nothaushalt vor dem Verfassungsgericht anfechten.",
+      "level": "C1"
+    },
+    {
+      "en": "Public authorities must not award major infrastructure contracts without a competitive tender.",
+      "pl": "Organy publiczne nie mogą udzielać dużych zamówień infrastrukturalnych bez przetargu konkurencyjnego.",
+      "de": "Öffentliche Auftraggeber dürfen größere Infrastrukturverträge nicht ohne Wettbewerbsverfahren vergeben.",
+      "level": "C1"
+    },
+    {
+      "en": "The audit committee is supposed to monitor the effectiveness of internal risk management continuously.",
+      "pl": "Komitet audytu ma stale monitorować skuteczność wewnętrznego zarządzania ryzykiem.",
+      "de": "Der Prüfungsausschuss soll die Wirksamkeit des internen Risikomanagements laufend überwachen.",
+      "level": "C1"
+    },
+    {
+      "en": "Several European central banks want to coordinate their digital currency pilot projects.",
+      "pl": "Kilka europejskich banków centralnych chce koordynować swoje pilotażowe projekty waluty cyfrowej.",
+      "de": "Mehrere europäische Zentralbanken wollen ihre Pilotprojekte für digitale Währungen koordinieren.",
+      "level": "C1"
+    },
+    {
+      "en": "May a member state temporarily restrict imports for reasons of public health?",
+      "pl": "Czy państwo członkowskie może czasowo ograniczyć import ze względów zdrowia publicznego?",
+      "de": "Darf ein Mitgliedstaat Einfuhren aus Gründen der öffentlichen Gesundheit vorübergehend beschränken?",
+      "level": "C1"
+    },
+    {
+      "en": "The new climate package is supposed to reconcile industrial competitiveness with emission targets.",
+      "pl": "Nowy pakiet klimatyczny ma pogodzić konkurencyjność przemysłu z celami emisyjnymi.",
+      "de": "Das neue Klimapaket soll industrielle Wettbewerbsfähigkeit und Emissionsziele miteinander vereinbaren.",
+      "level": "C1"
+    },
+    {
+      "en": "The pharmaceutical company intends to expand its clinical research capacity in Europe.",
+      "pl": "Spółka farmaceutyczna zamierza rozbudować swoje moce w zakresie badań klinicznych w Europie.",
+      "de": "Das Pharmaunternehmen will seine Kapazitäten für klinische Forschung in Europa ausbauen.",
+      "level": "C1"
+    },
+    {
+      "en": "Statutory auditors must not provide prohibited tax structuring advice to their audit clients.",
+      "pl": "Biegli rewidenci nie mogą świadczyć zakazanego doradztwa w zakresie optymalizacji podatkowej swoim klientom z badania.",
+      "de": "Abschlussprüfer dürfen ihren Prüfungsmandanten keine unzulässige steuerliche Gestaltungsberatung anbieten.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipality is supposed to allocate green bond proceeds exclusively to certified climate projects.",
+      "pl": "Gmina ma przeznaczać wpływy z zielonych obligacji wyłącznie na certyfikowane projekty klimatyczne.",
+      "de": "Die Kommune soll die Erlöse aus grünen Anleihen ausschließlich zertifizierten Klimaprojekten zuordnen.",
+      "level": "C1"
+    },
+    {
+      "en": "Universities want to safeguard academic freedom against political interference.",
+      "pl": "Uniwersytety chcą chronić wolność akademicką przed ingerencją polityczną.",
+      "de": "Universitäten wollen die wissenschaftliche Freiheit gegen politische Einflussnahme schützen.",
+      "level": "C1"
+    },
+    {
+      "en": "Employees are allowed to report suspected regulatory breaches anonymously through an external channel.",
+      "pl": "Pracownicy mogą zgłaszać podejrzenia naruszeń regulacyjnych anonimowo przez kanał zewnętrzny.",
+      "de": "Beschäftigte dürfen mutmaßliche Regelverstöße anonym über einen externen Meldekanal anzeigen.",
+      "level": "C1"
+    },
+    {
+      "en": "The restructuring plan is supposed to restore operating profitability within eighteen months.",
+      "pl": "Plan restrukturyzacyjny ma przywrócić rentowność operacyjną w ciągu osiemnastu miesięcy.",
+      "de": "Der Sanierungsplan soll die operative Ertragskraft innerhalb von achtzehn Monaten wiederherstellen.",
+      "level": "C1"
+    },
+    {
+      "en": "The consortium wants to standardise technical interfaces across all European freight corridors.",
+      "pl": "Konsorcjum chce ujednolicić interfejsy techniczne na wszystkich europejskich korytarzach towarowych.",
+      "de": "Das Konsortium will technische Schnittstellen auf allen europäischen Güterverkehrskorridoren vereinheitlichen.",
+      "level": "C1"
+    },
+    {
+      "en": "Commercial banks must not bypass anti-money-laundering checks even for urgent transactions.",
+      "pl": "Bankom komercyjnym nie wolno pomijać kontroli przeciwko praniu pieniędzy nawet przy pilnych transakcjach.",
+      "de": "Geschäftsbanken dürfen Prüfungen zur Geldwäscheprävention selbst bei Eilüberweisungen nicht umgehen.",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory authority intends to tighten stress-testing parameters for commercial real estate portfolios.",
+      "pl": "Organ nadzoru zamierza zaostrzyć parametry testów warunków skrajnych dla portfeli nieruchomości komercyjnych.",
+      "de": "Die Aufsichtsbehörde will die Stresstest-Parameter für gewerbliche Immobilienportfolios verschärfen.",
+      "level": "C2"
+    },
+    {
+      "en": "Historical exhibits of national significance must not leave the country without a ministerial export permit.",
+      "pl": "Zabytkowe eksponaty o znaczeniu narodowym nie mogą opuszczać kraju bez ministerialnego pozwolenia na wywóz.",
+      "de": "Historische Exponate von nationaler Bedeutung dürfen das Land nicht ohne ministerielle Ausfuhrgenehmigung verlassen.",
+      "level": "C2"
+    },
+    {
+      "en": "The proposed directive on corporate due diligence is supposed to hold parent companies accountable along global supply chains.",
+      "pl": "Proponowana dyrektywa w sprawie należytej staranności przedsiębiorstw ma pociągać spółki dominujące do odpowiedzialności w globalnych łańcuchach dostaw.",
+      "de": "Die geplante Richtlinie zur unternehmerischen Sorgfaltspflicht soll Muttergesellschaften entlang globaler Lieferketten in die Pflicht nehmen.",
+      "level": "C2"
+    },
+    {
+      "en": "The constitutional tribunal wants to clarify the limits of executive emergency decrees once and for all.",
+      "pl": "Trybunał konstytucyjny chce raz na zawsze wyjaśnić granice rozporządzeń kryzysowych władzy wykonawczej.",
+      "de": "Das Verfassungsgericht will die Grenzen exekutiver Notverordnungen ein für alle Mal klären.",
+      "level": "C2"
+    },
+    {
+      "en": "Institutional investors are allowed to exercise voting rights by proxy only when explicit instructions are documented.",
+      "pl": "Inwestorzy instytucjonalni mogą wykonywać prawo głosu przez pełnomocnika wyłącznie wtedy, gdy udokumentowane są wyraźne instrukcje.",
+      "de": "Institutionelle Anleger dürfen Stimmrechte per Vollmacht nur ausüben, wenn eindeutige Weisungen dokumentiert sind.",
+      "level": "C2"
+    },
+    {
+      "en": "The revised valuation methodology is supposed to capture illiquidity discounts more accurately in volatile markets.",
+      "pl": "Zmodyfikowana metodologia wyceny ma dokładniej ujmować dyskonta z tytułu braku płynności na zmiennych rynkach.",
+      "de": "Die überarbeitete Bewertungsmethodik soll Illiquiditätsabschläge in volatilen Märkten präziser abbilden.",
+      "level": "C2"
+    },
+    {
+      "en": "The coalition government wants to anchor a binding debt-reduction path in the multi-year fiscal framework.",
+      "pl": "Rząd koalicyjny chce zakotwiczyć wiążącą ścieżkę redukcji długu w wieloletnich ramach fiskalnych.",
+      "de": "Die Koalitionsregierung will einen verbindlichen Schuldenabbaupfad im mehrjährigen Finanzrahmen verankern.",
+      "level": "C2"
+    },
+    {
+      "en": "Investigative committees must not compel witnesses to incriminate themselves during public hearings.",
+      "pl": "Komisje śledcze nie mogą zmuszać świadków do obciążania samych siebie podczas jawnych przesłuchań.",
+      "de": "Untersuchungsausschüsse dürfen Zeugen in öffentlichen Anhörungen nicht zur Selbstbelastung zwingen.",
+      "level": "C2"
+    },
+    {
+      "en": "The interdisciplinary working group is supposed to reconcile conflicting epidemiological models before policy adoption.",
+      "pl": "Interdyscyplinarna grupa robocza ma uzgodnić sprzeczne modele epidemiologiczne przed przyjęciem polityki.",
+      "de": "Die interdisziplinäre Arbeitsgruppe soll widersprüchliche epidemiologische Modelle vor der politischen Verabschiedung abgleichen.",
+      "level": "C2"
+    },
+    {
+      "en": "The consolidated notes are supposed to substantiate all material judgement calls regarding impairment testing.",
+      "pl": "Skonsolidowana informacja dodatkowa ma uzasadniać wszystkie istotne osądy dotyczące testów na utratę wartości.",
+      "de": "Der Konzernanhang soll sämtliche wesentlichen Ermessensentscheidungen bei Werthaltigkeitstests nachvollziehbar belegen.",
+      "level": "C2"
+    }
+  ]
+}

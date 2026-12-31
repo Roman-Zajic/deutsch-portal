@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "034",
+    "code": "034",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Modal Verbs können and müssen in the Present Tense",
+      "pl": "Czasowniki modalne können i müssen w czasie teraźniejszym"
+    },
+    "subtitle": "Modalverben: können und müssen"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>Modal verbs allow you to express <strong>ability, possibility, necessity, and obligation</strong> rather than just stating a plain action. In German, <strong>können</strong> (can / to be able to) and <strong>müssen</strong> (must / to have to) are the two most frequent modal verbs in everyday conversation, workplace communication, and formal reporting. Unlike English, where modal verbs never change form (<em>I can, he can, we can</em>), German conjugates modal verbs for person and number—yet it follows a surprisingly logical pattern that differs from regular verbs in two vital ways: a vowel change in the singular and an open sentence bracket that pushes the main verb to the very end.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Put the conjugated modal verb (<em>kann / kannst / können / könnt</em> or <em>muss / musst / müssen / müsst</em>) in <strong>position 2</strong>, and place the second verb in its <strong>bare infinitive</strong> (without <em>zu</em>) at the <strong>very end</strong> of the clause. The <em>ich</em> and <em>er/sie/es</em> forms are always identical and take <strong>no ending</strong>.</div>",
+        "<h3>1. Present-tense conjugation: stem shift and zero endings</h3><p>German modal verbs historically come from old past-tense forms, which explains why they look unusual in the present tense. First, both <strong>können</strong> and <strong>müssen</strong> drop the umlaut and shift their stem vowel throughout the singular (<em>ö → a</em> in <em>kann</em>; <em>ü → u</em> in <em>muss</em>), while returning to the original infinitive vowel in the plural (<em>können, könnt</em>; <em>müssen, müsst</em>). Second, the first-person singular (<em>ich</em>) and third-person singular (<em>er/sie/es</em>) share the exact same bare form without <em>-e</em> or <em>-t</em>: <em>ich kann / er kann</em> and <em>ich muss / sie muss</em>.</p><ul><li><em>Ich <strong>kann</strong> heute länger <strong>bleiben</strong>.</em> (1st person singular: <em>kann</em>, no <em>-e</em> ending)</li><li><em>Der Prüfer <strong>muss</strong> den Bericht bis Freitag <strong>freigeben</strong>.</em> (3rd person singular: <em>muss</em>, never <em>musst</em> for <em>er/sie/es</em>)</li><li><em>Wir <strong>können</strong> die Kosten noch <strong>senken</strong>, aber ihr <strong>müsst</strong> sofort <strong>handeln</strong>.</em> (plural restores <em>ö</em> and <em>ü</em>)</li></ul><p>Notice the spelling of <em>müssen</em> as well: because the stem vowel in the singular is short, the <em>ss</em> stays <strong>ss</strong> in <em>ich muss</em>, <em>du musst</em>, and <em>er muss</em>—never <em>ß</em>—just like in <em>ihr müsst</em> and <em>wir müssen</em>.</p>",
+        "<table><thead><tr><th>Pronoun</th><th>können (can / be able to)</th><th>müssen (must / have to)</th><th>Pattern Note</th></tr></thead><tbody><tr><td>ich</td><td class='de'><strong>kann</strong></td><td class='de'><strong>muss</strong></td><td>Stem change, no <em>-e</em></td></tr><tr><td>du</td><td class='de'><strong>kannst</strong></td><td class='de'><strong>musst</strong></td><td>Stem change + <em>-st</em> (no extra <em>s</em>)</td></tr><tr><td>er / sie / es</td><td class='de'><strong>kann</strong></td><td class='de'><strong>muss</strong></td><td>Identical to <em>ich</em>, no <em>-t</em></td></tr><tr><td>wir</td><td class='de'>können</td><td class='de'>müssen</td><td>Umlaut returns + <em>-en</em></td></tr><tr><td>ihr</td><td class='de'>könnt</td><td class='de'>müsst</td><td>Umlaut returns + <em>-t</em></td></tr><tr><td>sie / Sie</td><td class='de'>können</td><td class='de'>müssen</td><td>Identical to infinitive</td></tr></tbody></table>",
+        "<h3>2. The sentence bracket (Satzklammer) and bare infinitives</h3><p>For English and Polish speakers, the hardest habit to build is separating the two verbs. In both English (<em>We must check the invoice today</em>) and Polish (<em>Musimy dziś sprawdzić fakturę</em>), the two verbs normally sit right next to each other. German splits them apart: the conjugated modal verb anchors <strong>position 2</strong>, while the main action verb waits at the <strong>final position</strong> in its dictionary infinitive form, creating a frame around all time, manner, place, and object details.</p><p>Remember two strict rules inside this frame. First, never insert <em>zu</em> before the final verb (say <em>Ich muss gehen</em>, never <em>Ich muss zu gehen</em>). Second, if you move a time phrase or object to position 1 for emphasis, the modal verb remains glued to position 2 and the subject steps directly behind it: <em>Heute <strong>müssen</strong> wir den Entwurf <strong>prüfen</strong></em>. In yes/no questions, the modal verb moves to position 1 while the infinitive still stays last: <em><strong>Können</strong> Sie das Protokoll kurz <strong>lesen</strong>?</em></p>",
+        "<table><thead><tr><th>Clause Type</th><th>Pos. 1</th><th>Pos. 2 (Modal)</th><th>Middle Field</th><th>End (Infinitive)</th></tr></thead><tbody><tr><td>Statement</td><td>Die Abteilung</td><td class='de'><strong>muss</strong></td><td>die Frist genau</td><td class='de'><strong>einhalten</strong>.</td></tr><tr><td>Inverted</td><td>Bis morgen</td><td class='de'><strong>können</strong></td><td>wir die Daten</td><td class='de'><strong>liefern</strong>.</td></tr><tr><td>Yes/No Question</td><td>—</td><td class='de'><strong>Kannst</strong></td><td>du den Termin</td><td class='de'><strong>verschieben</strong>?</td></tr><tr><td>Subordinate (<em>weil</em>)</td><td>…, weil</td><td>sie</td><td>das Budget kürzen</td><td class='de'><strong>müssen</strong>.</td></tr></tbody></table>",
+        "<h3>3. Key meanings and the classic negation trap</h3><p><strong>Können</strong> covers physical or learned ability (<em>Ich kann schwimmen</em>, <em>Sie kann gut verhandeln</em>), situational possibility (<em>Wir können den Zug noch erreichen</em>), and informal permission (<em>Du kannst jetzt gehen</em>). <strong>Müssen</strong> expresses necessity or legal, practical, or logical obligation (<em>Der Konzern muss die Zahlen melden</em>).</p><ul><li><em>Das Team <strong>kann</strong> die Software problemlos <strong>bedienen</strong>.</em> (learned ability)</li><li><em>Die Bank <strong>muss</strong> höhere Rücklagen <strong>bilden</strong>.</em> (regulatory obligation)</li><li><em>Sie <strong>müssen</strong> das Formular <strong>nicht ausfüllen</strong>.</em> (lack of obligation: you do <strong>not have to</strong> fill it out)</li></ul><p>Be especially careful with negation! While <strong>nicht können</strong> simply means <em>cannot / be unable to</em>, <strong>nicht müssen</strong> means <em>do not have to / need not</em>—it never means <em>must not</em>. To prohibit something (<em>must not</em> / <em>nie wolno</em>), German uses <em>nicht dürfen</em>, never <em>nicht müssen</em>.</p>",
+        "<div class='box warn'><strong>Common mistakes: adding -t to er/sie/es, inserting zu, or confusing nicht müssen</strong><p>✗ Er <strong>müsst</strong> heute arbeiten. / Sie kann gut <strong>zu</strong> kochen. / Du <strong>musst</strong> hier <strong>nicht</strong> rauchen (= prohibition).</p><p>✓ Er <strong>muss</strong> heute arbeiten. / Sie kann gut kochen. / Du <strong>darfst</strong> hier <strong>nicht</strong> rauchen. (<em>Du musst nicht zahlen</em> = You don't have to pay.)</p><p>Always check that <em>er/sie/es</em> uses <em>kann / muss</em> without <em>-t</em>, strip out any <em>zu</em>, and verify whether you mean <em>don't have to</em> (<em>nicht müssen</em>) or <em>must not</em> (<em>nicht dürfen</em>).</p></div>",
+        "<div class='box tip'><strong>Memory aid: the three-step modal check</strong><p>Before saying a sentence with <em>können</em> or <em>müssen</em>, run a quick mental scan: (1) Singular subject? Drop the umlaut (<em>kann / muss</em>) and use zero ending for <em>ich / er / sie / es</em>. (2) Main action verb? Push the bare infinitive to the end. (3) Negating <em>müssen</em>? Translate <em>nicht müssen</em> as <em>don't have to</em>, never as a ban.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Singular vs. Plural</strong><p><em>kann / muss</em> (no umlaut) vs. <em>können / müssen</em></p></div><div class='tile'><strong>ich = er / sie / es</strong><p><em>ich kann / er kann</em>; <em>ich muss / sie muss</em></p></div><div class='tile'><strong>Satzklammer</strong><p>Modal in Pos. 2 + bare infinitive at the very end</p></div><div class='tile'><strong>nicht müssen</strong><p>Means <em>don't have to</em> (prohibition = <em>nicht dürfen</em>)</p></div></div>"
+      ],
+      "pl": [
+        "<p>Czasowniki modalne pozwalają wyrazić <strong>umiejętność, możliwość, konieczność oraz obowiązek</strong> zamiast samego stwierdzenia faktu. W języku niemieckim <strong>können</strong> (móc / umieć / potrafić) oraz <strong>müssen</strong> (musieć) to dwa najczęściej używane czasowniki modalne w codziennych rozmowach, pracy biurowej i formalnych raportach. W przeciwieństwie do angielskiego, gdzie czasowniki modalne są nieodmienne (<em>I can, he can, we can</em>), niemiecki odmienia je przez osoby i liczby—kieruje się jednak zaskakująco spójną logiką, która różni się od zwykłych czasowników w dwóch kluczowych punktach: zmianą samogłoski w liczbie pojedynczej oraz otwartą ramą zdaniową spychającą drugi czasownik na sam koniec.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Odmieniony czasownik modalny (<em>kann / kannst / können / könnt</em> lub <em>muss / musst / müssen / müsst</em>) stoi na <strong>2. pozycji</strong>, a drugi czasownik w <strong>czystym bezokoliczniku</strong> (bez <em>zu</em>) ląduje na <strong>samym końcu</strong> zdania. Formy dla <em>ich</em> oraz <em>er/sie/es</em> są zawsze identyczne i nie mają <strong>żadnej końcówki</strong>.</div>",
+        "<h3>1. Odmiana w czasie teraźniejszym: zmiana rdzenia i brak końcówek</h3><p>Niemieckie czasowniki modalne wywodzą się historycznie z dawnych form czasu przeszłego, co tłumaczy ich nietypowy wygląd w czasie teraźniejszym. Po pierwsze, zarówno <strong>können</strong>, jak i <strong>müssen</strong> tracą przegłos (umlaut) i zmieniają samogłoskę rdzenną w całej liczbie pojedynczej (<em>ö → a</em> w <em>kann</em>; <em>ü → u</em> w <em>muss</em>), natomiast w liczbie mnogiej wracają do pierwotnej samogłoski bezokolicznika (<em>können, könnt</em>; <em>müssen, müsst</em>). Po drugie, 1. osoba l. poj. (<em>ich</em>) oraz 3. osoba l. poj. (<em>er/sie/es</em>) mają identyczną, krótką formę bez <em>-e</em> i bez <em>-t</em>: <em>ich kann / er kann</em> oraz <em>ich muss / sie muss</em>.</p><ul><li><em>Ich <strong>kann</strong> heute länger <strong>bleiben</strong>.</em> (1. os. l. poj.: <em>kann</em>, bez końcówki <em>-e</em>)</li><li><em>Der Prüfer <strong>muss</strong> den Bericht bis Freitag <strong>freigeben</strong>.</em> (3. os. l. poj.: <em>muss</em>, nigdy <em>musst</em> dla <em>er/sie/es</em>)</li><li><em>Wir <strong>können</strong> die Kosten noch <strong>senken</strong>, aber ihr <strong>müsst</strong> sofort <strong>handeln</strong>.</em> (liczba mnoga przywraca <em>ö</em> oraz <em>ü</em>)</li></ul><p>Zwróć też uwagę na pisownię czasownika <em>müssen</em>: ponieważ samogłoska w liczbie pojedynczej jest krótka, zapisujemy podwójne <strong>ss</strong> w formach <em>ich muss</em>, <em>du musst</em> i <em>er muss</em>—nigdy <em>ß</em>—dokładnie tak samo jak w <em>ihr müsst</em> i <em>wir müssen</em>.</p>",
+        "<table><thead><tr><th>Zaimek</th><th>können (móc / umieć)</th><th>müssen (musieć)</th><th>Uwaga do wzoru</th></tr></thead><tbody><tr><td>ich</td><td class='de'><strong>kann</strong></td><td class='de'><strong>muss</strong></td><td>Zmiana samogłoski, brak <em>-e</em></td></tr><tr><td>du</td><td class='de'><strong>kannst</strong></td><td class='de'><strong>musst</strong></td><td>Zmiana samogłoski + <em>-st</em> (bez dodatkowego <em>s</em>)</td></tr><tr><td>er / sie / es</td><td class='de'><strong>kann</strong></td><td class='de'><strong>muss</strong></td><td>Identyczna jak <em>ich</em>, brak <em>-t</em></td></tr><tr><td>wir</td><td class='de'>können</td><td class='de'>müssen</td><td>Powrót umlautu + <em>-en</em></td></tr><tr><td>ihr</td><td class='de'>könnt</td><td class='de'>müsst</td><td>Powrót umlautu + <em>-t</em></td></tr><tr><td>sie / Sie</td><td class='de'>können</td><td class='de'>müssen</td><td>Identyczna jak bezokolicznik</td></tr></tbody></table>",
+        "<h3>2. Rama zdaniowa (Satzklammer) i czysty bezokolicznik</h3><p>Dla osób mówiących po polsku i angielsku najtrudniejszym nawykiem do wyrobienia jest rozdzielanie obu czasowników. Zarówno po polsku (<em>Musimy dziś sprawdzić fakturę</em>), jak i po angielsku (<em>We must check the invoice today</em>), oba czasowniki stoją zazwyczaj obok siebie. Niemiecki rozsuwa je na dwa bieguny: odmieniony czasownik modalny kotwiczy na <strong>2. pozycji</strong>, a właściwy czasownik czynnościowy czeka na <strong>końcu zdania</strong> w bezokoliczniku, obejmując ramą wszystkie określenia czasu, miejsca i dopełnienia.</p><p>Wewnątrz tej ramy obowiązują dwie żelazne reguły. Po pierwsze, przed końcowym czasownikiem nigdy nie wstawiamy <em>zu</em> (mówimy <em>Ich muss gehen</em>, nigdy <em>Ich muss zu gehen</em>). Po drugie, gdy przeniesiesz określenie czasu lub dopełnienie na 1. pozycję dla podkreślenia sensu, czasownik modalny pozostaje na 2. pozycji, a podmiot przesuwa się tuż za niego: <em>Heute <strong>müssen</strong> wir den Entwurf <strong>prüfen</strong></em>. W pytaniach rozstrzygających modalny wchodzi na 1. miejsce, a bezokolicznik nadal zostaje na końcu: <em><strong>Können</strong> Sie das Protokoll kurz <strong>lesen</strong>?</em></p>",
+        "<table><thead><tr><th>Typ zdania</th><th>Poz. 1</th><th>Poz. 2 (Modalny)</th><th>Środek zdania</th><th>Koniec (Bezokolicznik)</th></tr></thead><tbody><tr><td>Twierdzące</td><td>Die Abteilung</td><td class='de'><strong>muss</strong></td><td>die Frist genau</td><td class='de'><strong>einhalten</strong>.</td></tr><tr><td>Z inwersją</td><td>Bis morgen</td><td class='de'><strong>können</strong></td><td>wir die Daten</td><td class='de'><strong>liefern</strong>.</td></tr><tr><td>Pytanie (Tak/Nie)</td><td>—</td><td class='de'><strong>Kannst</strong></td><td>du den Termin</td><td class='de'><strong>verschieben</strong>?</td></tr><tr><td>Podrzędne (<em>weil</em>)</td><td>…, weil</td><td>sie</td><td>das Budget kürzen</td><td class='de'><strong>müssen</strong>.</td></tr></tbody></table>",
+        "<h3>3. Główne znaczenia i klasyczna pułapka przeczenia</h3><p><strong>Können</strong> obejmuje nabytą lub fizyczną umiejętność (<em>Ich kann schwimmen</em>, <em>Sie kann gut verhandeln</em>), sytuacyjną możliwość (<em>Wir können den Zug noch erreichen</em>) oraz nieformalne pozwolenie (<em>Du kannst jetzt gehen</em>). <strong>Müssen</strong> wyraża konieczność oraz prawny, praktyczny lub logiczny przymus (<em>Der Konzern muss die Zahlen melden</em>).</p><ul><li><em>Das Team <strong>kann</strong> die Software problemlos <strong>bedienen</strong>.</em> (umiejętność)</li><li><em>Die Bank <strong>muss</strong> höhere Rücklagen <strong>bilden</strong>.</em> (obowiązek regulacyjny)</li><li><em>Sie <strong>müssen</strong> das Formular <strong>nicht ausfüllen</strong>.</em> (brak konieczności: <strong>nie musi Pan/Pani</strong> tego wypełniać)</li></ul><p>Uważaj szczególnie na przeczenie! Podczas gdy <strong>nicht können</strong> oznacza po prostu <em>nie móc / nie umieć</em>, wyrażenie <strong>nicht müssen</strong> znaczy <em>nie musieć</em> (brak obowiązku)—nigdy nie oznacza zakazu <em>nie wolno</em>. Do wyrażania zakazu (<em>nie wolno</em> / <em>must not</em>) niemiecki używa czasownika <em>nicht dürfen</em>, a nie <em>nicht müssen</em>.</p>",
+        "<div class='box warn'><strong>Częste błędy: dodawanie -t w er/sie/es, wstawianie zu lub mylenie nicht müssen</strong><p>✗ Er <strong>müsst</strong> heute arbeiten. / Sie kann gut <strong>zu</strong> kochen. / Du <strong>musst</strong> hier <strong>nicht</strong> rauchen (= zakaz).</p><p>✓ Er <strong>muss</strong> heute arbeiten. / Sie kann gut kochen. / Du <strong>darfst</strong> hier <strong>nicht</strong> rauchen. (<em>Du musst nicht zahlen</em> = Nie musisz płacić.)</p><p>Zawsze sprawdzaj, czy <em>er/sie/es</em> ma formę <em>kann / muss</em> bez <em>-t</em>, usuń zbędne <em>zu</em> i upewnij się, czy chodzi o brak przymusu (<em>nicht müssen</em>), czy o zakaz (<em>nicht dürfen</em>).</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: trzykrokowy test czasownika modalnego</strong><p>Przed wypowiedzeniem zdania z <em>können</em> lub <em>müssen</em> sprawdź trzy punkty: (1) Podmiot w liczbie pojedynczej? Zdejmij umlaut (<em>kann / muss</em>) i nie dodawaj końcówki w <em>ich / er / sie / es</em>. (2) Główna czynność? Wyślij czysty bezokolicznik na sam koniec. (3) Przeczysz <em>müssen</em>? Przetłumacz <em>nicht müssen</em> jako <em>nie musieć</em>, a nie zakaz.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>L. poj. vs. L. mn.</strong><p><em>kann / muss</em> (bez umlautu) vs. <em>können / müssen</em></p></div><div class='tile'><strong>ich = er / sie / es</strong><p><em>ich kann / er kann</em>; <em>ich muss / sie muss</em></p></div><div class='tile'><strong>Satzklammer</strong><p>Modalny na 2. poz. + czysty bezokolicznik na końcu</p></div><div class='tile'><strong>nicht müssen</strong><p>Oznacza <em>nie musieć</em> (zakaz = <em>nicht dürfen</em>)</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **kann** gut Deutsch **sprechen**.",
+      "en": "I can speak German well.",
+      "pl": "Umiem dobrze mówić po niemiecku.",
+      "level": "A1"
+    },
+    {
+      "de": "Er **muss** heute früh **aufstehen**.",
+      "en": "He has to get up early today.",
+      "pl": "On musi dziś wcześnie wstać.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir **können** am Samstag **kommen**.",
+      "en": "We can come on Saturday.",
+      "pl": "Możemy przyjść w sobotę.",
+      "level": "A1"
+    },
+    {
+      "de": "Du (informal) **musst** das Ticket am Automaten **kaufen**.",
+      "en": "You (informal) have to buy the ticket at the machine.",
+      "pl": "Musisz kupić bilet w automacie.",
+      "level": "A2"
+    },
+    {
+      "de": "Sie **kann** das Paket nicht allein **tragen**.",
+      "en": "She cannot carry the parcel alone.",
+      "pl": "Ona nie może sama nieść tej paczki.",
+      "level": "A2"
+    },
+    {
+      "de": "**Können** Sie (formal) bitte das Fenster **öffnen**?",
+      "en": "Can you (formal) please open the window?",
+      "pl": "Czy może Pan/Pani otworzyć okno?",
+      "level": "A2"
+    },
+    {
+      "de": "Die Gäste **müssen** das Hotelzimmer bis elf Uhr **räumen**.",
+      "en": "The guests have to vacate the hotel room by eleven o'clock.",
+      "pl": "Goście muszą zwolnić pokój hotelowy do jedenastej.",
+      "level": "B1"
+    },
+    {
+      "de": "Am Nachmittag **kann** ich leider keinen Termin **wahrnehmen**.",
+      "en": "In the afternoon, unfortunately, I cannot attend an appointment.",
+      "pl": "Po południu niestety nie mogę odbyć żadnego spotkania.",
+      "level": "B1"
+    },
+    {
+      "de": "Ihr **müsst** die Unterlagen nicht heute Abend **unterschreiben**.",
+      "en": "You (plural, informal) do not have to sign the documents tonight.",
+      "pl": "Nie musicie podpisywać dokumentów dziś wieczorem.",
+      "level": "B1"
+    },
+    {
+      "de": "Die neue Kollegin **kann** mehrere Tabellen gleichzeitig **vergleichen**.",
+      "en": "The new colleague can compare several tables at the same time.",
+      "pl": "Nowa koleżanka potrafi porównywać kilka tabel jednocześnie.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Ausschuss **muss** die Vorlage vor der Abstimmung **überprüfen**.",
+      "en": "The committee must review the proposal before the vote.",
+      "pl": "Komisja musi sprawdzić projekt przed głosowaniem.",
+      "level": "B2"
+    },
+    {
+      "de": "Unter diesen Umständen **können** wir den Kreditrahmen nicht **erweitern**.",
+      "en": "Under these circumstances, we cannot expand the credit facility.",
+      "pl": "W tych okolicznościach nie możemy rozszerzyć limitu kredytowego.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Stadtverwaltung **muss** den Verkehr während der Bauarbeiten **umleiten**.",
+      "en": "The city administration has to divert traffic during the construction work.",
+      "pl": "Zarząd miasta musi skierować ruch na objazdy podczas prac budowlanych.",
+      "level": "B2"
+    },
+    {
+      "de": "Ein erfahrener Controller **kann** Abweichungen im Budget früh **erkennen**.",
+      "en": "An experienced controller can detect deviations in the budget early.",
+      "pl": "Doświadczony kontroler potrafi wcześnie rozpoznać odchylenia w budżecie.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Aufsichtsbehörde **kann** bei Verstößen empfindliche Bußgelder **verhängen**.",
+      "en": "The regulatory authority can impose substantial fines in the event of violations.",
+      "pl": "Organ nadzoru może w razie naruszeń nakładać dotkliwe kary pieniężne.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Unternehmen **muss** eine außerplanmäßige Abschreibung **vornehmen**.",
+      "en": "The company must recognise an unscheduled write-down.",
+      "pl": "Spółka musi dokonać nieplanowanego odpisu aktualizującego.",
+      "level": "C1"
+    },
+    {
+      "de": "Ohne belastbare Daten **kann** das Institut keine verlässliche Prognose **erstellen**.",
+      "en": "Without robust data, the institute cannot produce a reliable forecast.",
+      "pl": "Bez rzetelnych danych instytut nie może sporządzić wiarygodnej prognozy.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Konzern **muss** sämtliche Eventualverbindlichkeiten im Anhang **offenlegen**.",
+      "en": "The group must disclose all contingent liabilities in the notes.",
+      "pl": "Grupa kapitałowa musi ujawnić wszelkie zobowiązania warunkowe w informacji dodatkowej.",
+      "level": "C2"
+    },
+    {
+      "de": "Das Verfassungsgericht **kann** ein Gesetz wegen formaler Mängel für nichtig **erklären**.",
+      "en": "The constitutional court can declare a statute void due to formal defects.",
+      "pl": "Trybunał Konstytucyjny może uznać ustawę za nieważną z powodu uchybień formalnych.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Abschlussprüfer **muss** die Tragfähigkeit der Fortführungsannahme kritisch **würdigen**.",
+      "en": "The statutory auditor must critically assess the viability of the going-concern assumption.",
+      "pl": "Biegły rewident musi krytycznie ocenić zasadność założenia kontynuacji działalności.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I can swim very well.",
+      "pl": "Umiem bardzo dobrze pływać.",
+      "de": "Ich kann sehr gut schwimmen.",
+      "level": "A2"
+    },
+    {
+      "en": "He has to go to the doctor today.",
+      "pl": "On musi dziś iść do lekarza.",
+      "de": "Er muss heute zum Arzt gehen.",
+      "level": "A2"
+    },
+    {
+      "en": "We can meet at the station.",
+      "pl": "Możemy spotkać się na dworcu.",
+      "de": "Wir können uns am Bahnhof treffen.",
+      "level": "A2"
+    },
+    {
+      "en": "She has to pay the bill now.",
+      "pl": "Ona musi teraz zapłacić rachunek.",
+      "de": "Sie muss die Rechnung jetzt bezahlen.",
+      "level": "A2"
+    },
+    {
+      "en": "Can you (informal) help me tomorrow?",
+      "pl": "Czy możesz mi jutro pomóc?",
+      "de": "Kannst du mir morgen helfen?",
+      "level": "A2"
+    },
+    {
+      "en": "You (plural, informal) have to clean the kitchen.",
+      "pl": "Musicie posprzątać kuchnię.",
+      "de": "Ihr müsst die Küche aufräumen.",
+      "level": "A2"
+    },
+    {
+      "en": "I cannot find my passport.",
+      "pl": "Nie mogę znaleźć mojego paszportu.",
+      "de": "Ich kann meinen Reisepass nicht finden.",
+      "level": "A2"
+    },
+    {
+      "en": "Do we have to take the bus?",
+      "pl": "Czy musimy jechać autobusem?",
+      "de": "Müssen wir den Bus nehmen?",
+      "level": "A2"
+    },
+    {
+      "en": "She can play the piano.",
+      "pl": "Ona umie grać na pianinie.",
+      "de": "Sie kann Klavier spielen.",
+      "level": "A2"
+    },
+    {
+      "en": "They have to wait ten minutes.",
+      "pl": "Oni muszą poczekać dziesięć minut.",
+      "de": "Sie müssen zehn Minuten warten.",
+      "level": "A2"
+    },
+    {
+      "en": "The trainee has to check the incoming mail every morning.",
+      "pl": "Praktykant musi codziennie rano sprawdzać przychodzącą pocztę.",
+      "de": "Der Praktikant muss jeden Morgen die Eingangspost prüfen.",
+      "level": "B1"
+    },
+    {
+      "en": "We can postpone the meeting until Thursday.",
+      "pl": "Możemy przełożyć spotkanie na czwartek.",
+      "de": "Wir können die Besprechung auf Donnerstag verschieben.",
+      "level": "B1"
+    },
+    {
+      "en": "You (formal) do not have to bring your own laptop.",
+      "pl": "Nie musi Pan/Pani przynosić własnego laptopa.",
+      "de": "Sie müssen keinen eigenen Laptop mitbringen.",
+      "level": "B1"
+    },
+    {
+      "en": "Can he repair the printer before noon?",
+      "pl": "Czy on może naprawić drukarkę przed południem?",
+      "de": "Kann er den Drucker vor dem Mittag reparieren?",
+      "level": "B1"
+    },
+    {
+      "en": "Passengers must show a valid ID at the gate.",
+      "pl": "Pasażerowie muszą okazać ważny dokument tożsamości przy bramce.",
+      "de": "Die Passagiere müssen am Gate einen gültigen Ausweis vorzeigen.",
+      "level": "B1"
+    },
+    {
+      "en": "In winter, we have to heat the rooms earlier.",
+      "pl": "Zimą musimy ogrzewać pokoje wcześniej.",
+      "de": "Im Winter müssen wir die Räume früher heizen.",
+      "level": "B1"
+    },
+    {
+      "en": "She cannot read the small print without glasses.",
+      "pl": "Ona nie może przeczytać drobnego druku bez okularów.",
+      "de": "Sie kann das Kleingedruckte ohne Brille nicht lesen.",
+      "level": "B1"
+    },
+    {
+      "en": "The landlord has to replace the broken heating system.",
+      "pl": "Wynajmujący musi wymienić zepsute ogrzewanie.",
+      "de": "Der Vermieter muss die defekte Heizung ersetzen.",
+      "level": "B1"
+    },
+    {
+      "en": "Can you (informal) send me the address by email?",
+      "pl": "Czy możesz wysłać mi adres e-mailem?",
+      "de": "Kannst du mir die Adresse per E-Mail schicken?",
+      "level": "B1"
+    },
+    {
+      "en": "We do not have to work on Sunday.",
+      "pl": "Nie musimy pracować w niedzielę.",
+      "de": "Wir müssen am Sonntag nicht arbeiten.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor must explain the side effects clearly.",
+      "pl": "Lekarz musi jasno wyjaśnić skutki uboczne.",
+      "de": "Der Arzt muss die Nebenwirkungen klar erklären.",
+      "level": "B1"
+    },
+    {
+      "en": "You (plural, informal) can park behind the building.",
+      "pl": "Możecie zaparkować za budynkiem.",
+      "de": "Ihr könnt hinter dem Gebäude parken.",
+      "level": "B1"
+    },
+    {
+      "en": "The baker has to start work at four in the morning.",
+      "pl": "Piekarz musi zaczynać pracę o czwartej rano.",
+      "de": "Der Bäcker muss morgens um vier Uhr mit der Arbeit beginnen.",
+      "level": "B1"
+    },
+    {
+      "en": "I can explain the route on the city map.",
+      "pl": "Mogę wyjaśnić trasę na planie miasta.",
+      "de": "Ich kann den Weg auf dem Stadtplan erklären.",
+      "level": "B1"
+    },
+    {
+      "en": "Must the customer sign every page?",
+      "pl": "Czy klient musi podpisać każdą stronę?",
+      "de": "Muss der Kunde jede Seite unterschreiben?",
+      "level": "B1"
+    },
+    {
+      "en": "They cannot stay in the apartment after May.",
+      "pl": "Oni nie mogą zostać w mieszkaniu po maju.",
+      "de": "Sie können nach Mai nicht in der Wohnung bleiben.",
+      "level": "B1"
+    },
+    {
+      "en": "Every employee must follow the safety instructions.",
+      "pl": "Każdy pracownik musi przestrzegać instrukcji bezpieczeństwa.",
+      "de": "Jeder Mitarbeiter muss die Sicherheitsanweisungen beachten.",
+      "level": "B1"
+    },
+    {
+      "en": "With this ticket, you (formal) can use all regional trains.",
+      "pl": "Z tym biletem może Pan/Pani korzystać ze wszystkich pociągów regionalnych.",
+      "de": "Mit diesem Ticket können Sie alle Regionalzüge nutzen.",
+      "level": "B1"
+    },
+    {
+      "en": "He does not have to pay for the delivery.",
+      "pl": "On nie musi płacić za dostawę.",
+      "de": "Er muss für die Lieferung nicht bezahlen.",
+      "level": "B1"
+    },
+    {
+      "en": "We can order the missing parts directly from the manufacturer.",
+      "pl": "Możemy zamówić brakujące części bezpośrednio u producenta.",
+      "de": "Wir können die fehlenden Teile direkt beim Hersteller bestellen.",
+      "level": "B1"
+    },
+    {
+      "en": "Accounting must reconcile the bank accounts before the end of the month.",
+      "pl": "Księgowość musi uzgodnić konta bankowe przed końcem miesiąca.",
+      "de": "Die Buchhaltung muss die Bankkonten vor Monatsende abstimmen.",
+      "level": "B2"
+    },
+    {
+      "en": "The municipality can expand the wind farm next year.",
+      "pl": "Gmina może w przyszłym roku rozbudować farmę wiatrową.",
+      "de": "Die Gemeinde kann den Windpark im nächsten Jahr ausbauen.",
+      "level": "B2"
+    },
+    {
+      "en": "Consumers must be able to compare electricity tariffs easily.",
+      "pl": "Konsumenci muszą mieć możliwość łatwego porównywania taryf za prąd.",
+      "de": "Verbraucher müssen Stromtarife leicht vergleichen können.",
+      "level": "B2"
+    },
+    {
+      "en": "The project team cannot meet the deadline without additional staff.",
+      "pl": "Zespół projektowy nie może dotrzymać terminu bez dodatkowego personelu.",
+      "de": "Das Projektteam kann die Frist ohne zusätzliches Personal nicht einhalten.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO must justify the higher marketing expenses to the board.",
+      "pl": "Dyrektor finansowy musi uzasadnić wyższe wydatki marketingowe przed zarządem.",
+      "de": "Der Finanzvorstand muss die höheren Marketingausgaben vor dem Vorstand rechtfertigen.",
+      "level": "B2"
+    },
+    {
+      "en": "Can the supplier guarantee delivery within forty-eight hours?",
+      "pl": "Czy dostawca może zagwarantować dostawę w ciągu czterdziestu ośmiu godzin?",
+      "de": "Kann der Lieferant eine Lieferung innerhalb von achtundvierzig Stunden garantieren?",
+      "level": "B2"
+    },
+    {
+      "en": "Citizens do not have to submit the tax return in paper form.",
+      "pl": "Obywatele nie muszą składać zeznania podatkowego w formie papierowej.",
+      "de": "Bürger müssen die Steuererklärung nicht in Papierform einreichen.",
+      "level": "B2"
+    },
+    {
+      "en": "The software can automatically detect duplicate invoices.",
+      "pl": "Oprogramowanie potrafi automatycznie wykrywać zduplikowane faktury.",
+      "de": "Die Software kann doppelte Rechnungen automatisch erkennen.",
+      "level": "B2"
+    },
+    {
+      "en": "Every hospital must protect patient data against unauthorised access.",
+      "pl": "Każdy szpital musi chronić dane pacjentów przed nieuprawnionym dostępem.",
+      "de": "Jedes Krankenhaus muss Patientendaten vor unbefugtem Zugriff schützen.",
+      "level": "B2"
+    },
+    {
+      "en": "At the moment, we cannot forecast energy prices reliably.",
+      "pl": "Obecnie nie możemy wiarygodnie prognozować cen energii.",
+      "de": "Im Moment können wir die Energiepreise nicht verlässlich vorhersagen.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary has to transfer the quarterly figures by Monday.",
+      "pl": "Spółka zależna musi przekazać dane kwartalne do poniedziałku.",
+      "de": "Die Tochtergesellschaft muss die Quartalszahlen bis Montag übermitteln.",
+      "level": "B2"
+    },
+    {
+      "en": "Journalists must verify their sources before publication.",
+      "pl": "Dziennikarze muszą weryfikować swoje źródła przed publikacją.",
+      "de": "Journalisten müssen ihre Quellen vor der Veröffentlichung überprüfen.",
+      "level": "B2"
+    },
+    {
+      "en": "With this measure, the city can reduce traffic noise considerably.",
+      "pl": "Dzięki temu środkowi miasto może znacznie ograniczyć hałas uliczny.",
+      "de": "Mit dieser Maßnahme kann die Stadt den Verkehrslärm erheblich senken.",
+      "level": "B2"
+    },
+    {
+      "en": "You (formal) must report any changes to the contract in writing.",
+      "pl": "Musi Pan/Pani zgłosić wszelkie zmiany umowy na piśmie.",
+      "de": "Sie müssen jede Änderung des Vertrags schriftlich melden.",
+      "level": "B2"
+    },
+    {
+      "en": "The laboratory cannot repeat the test until next week.",
+      "pl": "Laboratorium może powtórzyć badanie dopiero w przyszłym tygodniu.",
+      "de": "Das Labor kann den Test erst nächste Woche wiederholen.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank must examine the creditworthiness of every applicant.",
+      "pl": "Bank musi zbadać zdolność kredytową każdego wnioskodawcy.",
+      "de": "Die Bank muss die Kreditwürdigkeit jedes Antragstellers prüfen.",
+      "level": "B2"
+    },
+    {
+      "en": "Can the insurance company cover the water damage completely?",
+      "pl": "Czy firma ubezpieczeniowa może w pełni pokryć szkodę wodną?",
+      "de": "Kann die Versicherung den Wasserschaden vollständig abdecken?",
+      "level": "B2"
+    },
+    {
+      "en": "We must adjust the travel budget to the current inflation rate.",
+      "pl": "Musimy dostosować budżet podróżny do obecnej stopy inflacji.",
+      "de": "Wir müssen das Reisebudget an die aktuelle Inflationsrate anpassen.",
+      "level": "B2"
+    },
+    {
+      "en": "The railway operator cannot restore normal service before evening.",
+      "pl": "Operator kolejowy nie może przywrócić normalnego ruchu przed wieczorem.",
+      "de": "Der Bahnbetreiber kann den regulären Betrieb nicht vor dem Abend wiederherstellen.",
+      "level": "B2"
+    },
+    {
+      "en": "Teachers have to adapt their methods to digital tools.",
+      "pl": "Nauczyciele muszą dostosować swoje metody do narzędzi cyfrowych.",
+      "de": "Lehrkräfte müssen ihre Methoden an digitale Werkzeuge anpassen.",
+      "level": "B2"
+    },
+    {
+      "en": "The company can finance the new warehouse out of its own cash flow.",
+      "pl": "Spółka może sfinansować nowy magazyn z własnych przepływów pieniężnych.",
+      "de": "Das Unternehmen kann das neue Lager aus dem eigenen Cashflow finanzieren.",
+      "level": "B2"
+    },
+    {
+      "en": "Drivers must maintain a sufficient safety distance on the motorway.",
+      "pl": "Kierowcy muszą zachować odpowiedni odstęp bezpieczeństwa na autostradzie.",
+      "de": "Autofahrer müssen auf der Autobahn einen ausreichenden Sicherheitsabstand einhalten.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum can only admit a limited number of visitors per hour.",
+      "pl": "Muzeum może wpuszczać tylko ograniczoną liczbę zwiedzających na godzinę.",
+      "de": "Das Museum kann pro Stunde nur eine begrenzte Zahl an Besuchern einlassen.",
+      "level": "B2"
+    },
+    {
+      "en": "The purchasing department must negotiate better payment terms.",
+      "pl": "Dział zakupów musi wynegocjować lepsze warunki płatności.",
+      "de": "Die Einkaufsabteilung muss bessere Zahlungsbedingungen aushandeln.",
+      "level": "B2"
+    },
+    {
+      "en": "We do not have to book the reserves again in this quarter.",
+      "pl": "Nie musimy ponownie księgować rezerw w tym kwartale.",
+      "de": "Wir müssen die Rückstellungen in diesem Quartal nicht erneut buchen.",
+      "level": "B2"
+    },
+    {
+      "en": "The court can hear additional witnesses on Friday.",
+      "pl": "Sąd może przesłuchać dodatkowych świadków w piątek.",
+      "de": "Das Gericht kann am Freitag weitere Zeugen anhören.",
+      "level": "B2"
+    },
+    {
+      "en": "All branches must apply the updated accounting guideline.",
+      "pl": "Wszystkie oddziały muszą stosować zaktualizowane wytyczne księgowe.",
+      "de": "Alle Niederlassungen müssen die aktualisierte Bilanzierungsrichtlinie anwenden.",
+      "level": "B2"
+    },
+    {
+      "en": "Without a clear plan, the committee cannot evaluate the applications.",
+      "pl": "Bez jasnego planu komisja nie może ocenić wniosków.",
+      "de": "Ohne einen klaren Plan kann der Ausschuss die Anträge nicht bewerten.",
+      "level": "B2"
+    },
+    {
+      "en": "The engineer must calibrate the measuring device before each series.",
+      "pl": "Inżynier musi skalibrować urządzenie pomiarowe przed każdą serią.",
+      "de": "Der Ingenieur muss das Messgerät vor jeder Serie kalibrieren.",
+      "level": "B2"
+    },
+    {
+      "en": "Can the tenant terminate the lease at the end of the quarter?",
+      "pl": "Czy najemca może wypowiedzieć umowę najmu na koniec kwartału?",
+      "de": "Kann der Mieter den Mietvertrag zum Quartalsende kündigen?",
+      "level": "B2"
+    },
+    {
+      "en": "The airline must compensate passengers for long delays.",
+      "pl": "Linia lotnicza musi zrekompensować pasażerom długie opóźnienia.",
+      "de": "Die Fluggesellschaft muss Fluggäste bei langen Verspätungen entschädigen.",
+      "level": "B2"
+    },
+    {
+      "en": "Internal audit can inspect all invoices without prior notice.",
+      "pl": "Audyt wewnętrzny może kontrolować wszystkie faktury bez uprzedzenia.",
+      "de": "Die Innenrevision kann alle Rechnungen ohne Vorankündigung prüfen.",
+      "level": "B2"
+    },
+    {
+      "en": "The region must invest more heavily in local public transport.",
+      "pl": "Region musi mocniej inwestować w lokalny transport publiczny.",
+      "de": "Die Region muss stärker in den öffentlichen Nahverkehr investieren.",
+      "level": "B2"
+    },
+    {
+      "en": "The analyst cannot explain the sudden drop in share prices yet.",
+      "pl": "Analityk nie potrafi jeszcze wyjaśnić nagłego spadku cen akcji.",
+      "de": "Der Analyst kann den plötzlichen Kursrückgang noch nicht erklären.",
+      "level": "B2"
+    },
+    {
+      "en": "You (informal) must document every cost centre accurately.",
+      "pl": "Musisz dokładnie udokumentować każde miejsce powstawania kosztów.",
+      "de": "Du musst jede Kostenstelle genau dokumentieren.",
+      "level": "B2"
+    },
+    {
+      "en": "The fire brigade can only reach the forest path with small vehicles.",
+      "pl": "Straż pożarna może dotrzeć do leśnej drogi tylko małymi pojazdami.",
+      "de": "Die Feuerwehr kann den Waldweg nur mit kleinen Fahrzeugen erreichen.",
+      "level": "B2"
+    },
+    {
+      "en": "The holding company must consolidate all foreign subsidiaries.",
+      "pl": "Spółka holdingowa musi skonsolidować wszystkie zagraniczne spółki zależne.",
+      "de": "Die Holding muss alle ausländischen Tochtergesellschaften konsolidieren.",
+      "level": "B2"
+    },
+    {
+      "en": "We can save considerable time through automated data imports.",
+      "pl": "Możemy zaoszczędzić sporo czasu dzięki zautomatyzowanemu importowi danych.",
+      "de": "Wir können durch automatisierte Datenimporte erhebliche Zeit sparen.",
+      "level": "B2"
+    },
+    {
+      "en": "The university must renovate two historic lecture halls this summer.",
+      "pl": "Uczelnia musi tego lata wyremontować dwie zabytkowe sale wykładowe.",
+      "de": "Die Universität muss in diesem Sommer zwei historische Hörsäle sanieren.",
+      "level": "B2"
+    },
+    {
+      "en": "Small businesses do not have to publish a full management report.",
+      "pl": "Małe przedsiębiorstwa nie muszą publikować pełnego sprawozdania z działalności.",
+      "de": "Kleine Unternehmen müssen keinen vollständigen Lagebericht veröffentlichen.",
+      "level": "B2"
+    },
+    {
+      "en": "The group must recognise an impairment loss on goodwill in the fourth quarter.",
+      "pl": "Grupa musi ująć w czwartym kwartale odpis z tytułu utraty wartości firmy.",
+      "de": "Der Konzern muss im vierten Quartal eine Wertminderung auf den Firmenwert erfassen.",
+      "level": "C1"
+    },
+    {
+      "en": "Parliament can only adopt the constitutional amendment with a two-thirds majority.",
+      "pl": "Parlament może przyjąć zmianę konstytucji wyłącznie większością dwóch trzecich głosów.",
+      "de": "Das Parlament kann die Verfassungsänderung nur mit einer Zweidrittelmehrheit beschließen.",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory authority must monitor systemic risks in the banking sector continuously.",
+      "pl": "Organ nadzoru musi stale monitorować ryzyko systemowe w sektorze bankowym.",
+      "de": "Die Aufsichtsbehörde muss systemische Risiken im Bankensektor kontinuierlich überwachen.",
+      "level": "C1"
+    },
+    {
+      "en": "Without sufficient collateral, the borrower cannot refinance the syndicated loan.",
+      "pl": "Bez wystarczającego zabezpieczenia kredytobiorca nie może zrefinansować kredytu konsorcjalnego.",
+      "de": "Ohne ausreichende Sicherheiten kann der Kreditnehmer den Konsortialkredit nicht refinanzieren.",
+      "level": "C1"
+    },
+    {
+      "en": "Researchers must disclose potential conflicts of interest in every clinical study.",
+      "pl": "Badacze muszą ujawniać potencjalne konflikty interesów w każdym badaniu klinicznym.",
+      "de": "Forschende müssen mögliche Interessenkonflikte in jeder klinischen Studie offenlegen.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry can issue an urgent ordinance to secure the gas supply.",
+      "pl": "Ministerstwo może wydać pilne rozporządzenie w celu zabezpieczenia dostaw gazu.",
+      "de": "Das Ministerium kann eine Eilverordnung zur Sicherung der Gasversorgung erlassen.",
+      "level": "C1"
+    },
+    {
+      "en": "Management must substantiate the restructuring plan with measurable milestones.",
+      "pl": "Zarząd musi poprzeć plan restrukturyzacji mierzalnymi kamieniami milowymi.",
+      "de": "Die Geschäftsleitung muss den Restrukturierungsplan mit messbaren Meilensteinen untermauern.",
+      "level": "C1"
+    },
+    {
+      "en": "The central bank cannot curb persistent inflation through interest rate hikes alone.",
+      "pl": "Bank centralny nie może opanować uporczywej inflacji samymi podwyżkami stóp procentowych.",
+      "de": "Die Zentralbank kann eine hartnäckige Inflation nicht allein durch Zinserhöhungen eindämmen.",
+      "level": "C1"
+    },
+    {
+      "en": "The environmental agency must weigh economic interests against nature conservation.",
+      "pl": "Agencja ochrony środowiska musi wyważyć interesy gospodarcze i ochronę przyrody.",
+      "de": "Das Umweltamt muss wirtschaftliche Interessen gegen den Naturschutz abwägen.",
+      "level": "C1"
+    },
+    {
+      "en": "Can the company offset the tax loss carryforward against future profits?",
+      "pl": "Czy spółka może skompensować stratę podatkową z lat ubiegłych z przyszłymi zyskami?",
+      "de": "Kann das Unternehmen den steuerlichen Verlustvortrag mit künftigen Gewinnen verrechnen?",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial team must distinguish clearly between commentary and factual reporting.",
+      "pl": "Redakcja musi wyraźnie oddzielać komentarz od relacji faktograficznej.",
+      "de": "Die Redaktion muss klar zwischen Kommentar und sachlicher Berichterstattung unterscheiden.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipality cannot award the public contract without a Europe-wide tender.",
+      "pl": "Gmina nie może udzielić zamówienia publicznego bez ogólnoeuropejskiego przetargu.",
+      "de": "Die Kommune kann den öffentlichen Auftrag nicht ohne eine europaweite Ausschreibung vergeben.",
+      "level": "C1"
+    },
+    {
+      "en": "The audit committee must examine the effectiveness of the internal control system.",
+      "pl": "Komitet audytu musi zbadać skuteczność systemu kontroli wewnętrznej.",
+      "de": "Der Prüfungsausschuss muss die Wirksamkeit des internen Kontrollsystems überprüfen.",
+      "level": "C1"
+    },
+    {
+      "en": "Through early mediation, the parties can avoid protracted litigation.",
+      "pl": "Poprzez wczesną mediację strony mogą uniknąć przewlekłego sporu sądowego.",
+      "de": "Durch eine frühzeitige Mediation können die Parteien einen langwierigen Rechtsstreit vermeiden.",
+      "level": "C1"
+    },
+    {
+      "en": "Every data controller must verify the legal basis for cross-border transfers.",
+      "pl": "Każdy administrator danych musi zweryfikować podstawę prawną przekazywania danych za granicę.",
+      "de": "Jeder Datenverantwortliche muss die Rechtsgrundlage für grenzüberschreitende Übermittlungen prüfen.",
+      "level": "C1"
+    },
+    {
+      "en": "The insurer must adjust technical provisions to rising claims costs.",
+      "pl": "Ubezpieczyciel musi dostosować rezerwy techniczno-ubezpieczeniowe do rosnących kosztów szkód.",
+      "de": "Der Versicherer muss die versicherungstechnischen Rückstellungen an steigende Schadenkosten anpassen.",
+      "level": "C1"
+    },
+    {
+      "en": "Under current law, the agency cannot compel witnesses to testify without a court order.",
+      "pl": "W świetle obecnego prawa agencja nie może zmusić świadków do zeznań bez nakazu sądowego.",
+      "de": "Nach geltendem Recht kann die Behörde Zeugen nicht ohne richterlichen Beschluss zur Aussage zwingen.",
+      "level": "C1"
+    },
+    {
+      "en": "The syndicate must allocate the infrastructure funding transparently across all regions.",
+      "pl": "Konsorcjum musi rozdzielać środki na infrastrukturę w sposób przejrzysty między wszystkie regiony.",
+      "de": "Das Konsortium muss die Infrastrukturmittel transparent auf alle Regionen verteilen.",
+      "level": "C1"
+    },
+    {
+      "en": "Historians can reconstruct medieval trade routes from surviving customs registers.",
+      "pl": "Historycy potrafią odtworzyć średniowieczne szlaki handlowe z zachowanych rejestrów celnych.",
+      "de": "Historiker können mittelalterliche Handelsrouten aus erhaltenen Zollregistern rekonstruieren.",
+      "level": "C1"
+    },
+    {
+      "en": "The group must translate foreign currency balances at the closing exchange rate.",
+      "pl": "Grupa musi przeliczać salda w walutach obcych według kursu zamknięcia.",
+      "de": "Der Konzern muss Fremdwährungsbestände zum Stichtagskurs umrechnen.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor must qualify the audit opinion in the event of material misstatements.",
+      "pl": "Biegły rewident musi wydać opinię z zastrzeżeniem w przypadku istotnych zniekształceń.",
+      "de": "Der Abschlussprüfer muss das Testat bei wesentlichen falschen Darstellungen einschränken.",
+      "level": "C2"
+    },
+    {
+      "en": "Even in emergencies, the executive cannot suspend fundamental rights without parliamentary oversight.",
+      "pl": "Nawet w sytuacjach nadzwyczajnych władza wykonawcza nie może zawiesić praw podstawowych bez kontroli parlamentu.",
+      "de": "Selbst in Notlagen kann die Exekutive Grundrechte nicht ohne parlamentarische Kontrolle aussetzen.",
+      "level": "C2"
+    },
+    {
+      "en": "Capital-market-oriented companies must substantiate sustainability targets with auditable metrics.",
+      "pl": "Spółki notowane na rynku kapitałowym muszą popierać cele zrównoważonego rozwoju weryfikowalnymi wskaźnikami.",
+      "de": "Kapitalmarktorientierte Unternehmen müssen Nachhaltigkeitsziele mit prüfbaren Kennzahlen belegen.",
+      "level": "C2"
+    },
+    {
+      "en": "The appellate court can overturn the prior judgment only on grounds of legal error.",
+      "pl": "Sąd apelacyjny może uchylić wcześniejszy wyrok wyłącznie z powodu naruszenia prawa.",
+      "de": "Das Berufungsgericht kann das vorherige Urteil nur wegen Rechtsfehlern aufheben.",
+      "level": "C2"
+    },
+    {
+      "en": "Treasury must hedge volatile foreign exchange exposures through forward contracts.",
+      "pl": "Dział skarbu musi zabezpieczać zmienne ekspozycje walutowe za pomocą kontraktów terminowych.",
+      "de": "Das Treasury muss schwankende Währungsrisiken durch Termingeschäfte absichern.",
+      "level": "C2"
+    },
+    {
+      "en": "The philologist can trace the syntactic shift across three centuries of correspondence.",
+      "pl": "Filolog potrafi prześledzić zmianę składniową w korespondencji z trzech stuleci.",
+      "de": "Der Philologe kann den syntaktischen Wandel über drei Jahrhunderte Briefkultur nachvollziehen.",
+      "level": "C2"
+    },
+    {
+      "en": "Regulatory authorities must enforce strict capital adequacy ratios across systemic institutions.",
+      "pl": "Organy regulacyjne muszą egzekwować surowe współczynniki adekwatności kapitałowej w instytucjach systemowych.",
+      "de": "Regulierungsbehörden müssen strenge Eigenkapitalquoten bei systemrelevanten Instituten durchsetzen.",
+      "level": "C2"
+    },
+    {
+      "en": "Without a quorum, the general meeting cannot pass binding resolutions on the capital increase.",
+      "pl": "Bez kworum walne zgromadzenie nie może podejmować wiążących uchwał w sprawie podwyższenia kapitału.",
+      "de": "Ohne Beschlussfähigkeit kann die Hauptversammlung keine verbindlichen Beschlüsse zur Kapitalerhöhung fassen.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher must reconcile empirical findings with normative ethics in the concluding chapter.",
+      "pl": "Filozof musi pogodzić ustalenia empiryczne z etyką normatywną w rozdziale końcowym.",
+      "de": "Der Philosoph muss empirische Befunde im Schlusskapitel mit der normativen Ethik in Einklang bringen.",
+      "level": "C2"
+    },
+    {
+      "en": "The diplomatic envoy can broker a compromise only if all delegations drop maximalist demands.",
+      "pl": "Wysłannik dyplomatyczny może wynegocjować kompromis tylko wtedy, gdy wszystkie delegacje odstąpią od maksymalistycznych żądań.",
+      "de": "Der Sondergesandte kann einen Kompromiss nur vermitteln, wenn alle Delegationen Maximalforderungen aufgeben.",
+      "level": "C2"
+    }
+  ]
+}
