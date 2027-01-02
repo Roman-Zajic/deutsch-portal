@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "039",
+    "code": "039",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Compound Nouns: Identifying the Grammatical Head and Gender",
+      "pl": "Rzeczowniki złożone: określanie członu głównego i rodzaju gramatycznego"
+    },
+    "subtitle": "Zusammengesetzte Nomen (Komposita)"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>German is famous for building long, precise nouns by fusing smaller words together without spaces. Whereas English writes two separate nouns side by side (<em>bus stop</em>, <em>annual report</em>) and Polish typically pairs a noun with an adjective or a genitive noun (<em>przystanek autobusowy</em>, <em>raport roczny</em>), German merges the elements into a single uninterrupted noun (<em>die Bushaltestelle</em>, <em>der Jahresbericht</em>). For learners, the biggest challenge is not reading the word itself—it is knowing which article (<em>der</em>, <em>die</em>, or <em>das</em>) belongs in front of it when the component nouns have different genders.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Every German compound noun consists of a modifier (<em>Bestimmungswort</em>) on the left and a grammatical head (<em>Grundwort</em>) on the right. The <strong>last component alone</strong> determines the grammatical gender, the article, and the plural form of the entire word.</div>",
+        "<h3>1. Reading from right to left: the head-final principle</h3><p>When you encounter an unfamiliar German compound noun, resist the habit of looking at the first word to guess its gender. In German, the first part only narrows down the meaning—it answers <em>what kind of thing is this?</em> The final noun on the far right is the grammatical anchor. Even if a compound combines three or four nouns with completely different genders, only the final noun counts for grammar.</p><ul><li><em>das Haus</em> + <em><strong>die Tür</strong></em> → <em><strong>die</strong> Haustür</em> (the front door is feminine because <em>Tür</em> is feminine, not neuter like <em>Haus</em>)</li><li><em>die Arbeit</em> + <em><strong>der Vertrag</strong></em> → <em><strong>der</strong> Arbeitsvertrag</em> (the employment contract is masculine because <em>Vertrag</em> is masculine, not feminine like <em>Arbeit</em>)</li><li><em>der Monat</em> + <em><strong>das Gehalt</strong></em> → <em><strong>das</strong> Monatsgehalt</em> (the monthly salary is neuter because <em>Gehalt</em> is neuter, not masculine like <em>Monat</em>)</li></ul><p>This rule holds without exception, regardless of how long the word becomes. Take <em>die Krankenversicherungskarte</em> (health insurance card): <em>krank</em> (adjective) + <em>die Versicherung</em> (feminine) + <em><strong>die Karte</strong></em> (feminine) yields <em>die</em>, and in <em>der Krankenversicherungsbeitrag</em> (health insurance contribution) the switch to <em><strong>der Beitrag</strong></em> immediately turns the whole word masculine.</p>",
+        "<table><thead><tr><th>Modifier (Left)</th><th>Head (Right)</th><th>Compound Noun</th><th>Gender Source</th><th>Meaning</th></tr></thead><tbody><tr><td class='de'>das Haus</td><td class='de'><strong>die Tür</strong></td><td class='de'><strong>die</strong> Haustür</td><td>head: <em>die Tür</em></td><td>front door</td></tr><tr><td class='de'>die Sonne</td><td class='de'><strong>der Schirm</strong></td><td class='de'><strong>der</strong> Sonnenschirm</td><td>head: <em>der Schirm</em></td><td>parasol / sunshade</td></tr><tr><td class='de'>der Apfel</td><td class='de'><strong>das Mus</strong></td><td class='de'><strong>das</strong> Apfelmus</td><td>head: <em>das Mus</em></td><td>applesauce</td></tr><tr><td class='de'>die Bilanz</td><td class='de'><strong>der Stichtag</strong></td><td class='de'><strong>der</strong> Bilanzstichtag</td><td>head: <em>der Tag</em></td><td>balance sheet date</td></tr></tbody></table>",
+        "<h3>2. Linking elements (Fugenelemente) and non-noun modifiers</h3><p>Between the modifier and the head, German frequently inserts a small linking sound—most often <strong>-s-</strong>, <strong>-es-</strong>, <strong>-n-</strong>, <strong>-en-</strong>, or <strong>-er-</strong>—called a <em>Fugenelement</em>. Learners often mistake these letters for a plural ending on the whole noun, or assume a feminine noun like <em>die Arbeit</em> cannot take an <em>-s-</em>. In reality, linking elements are purely phonetic glue that makes long words easier to pronounce; they have zero effect on the grammatical gender or plural of the compound.</p><p>Notice also that the modifier on the left does not even have to be a noun. German freely places verb stems (<em>schreiben</em> → <em>der Schreib<strong>tisch</strong></em>), adjectives (<em>groß</em> → <em>die Groß<strong>stadt</strong></em>), or prepositions and adverbs (<em>vor</em> → <em>das Vor<strong>teil</strong></em> / <em>der Vor<strong>trag</strong></em>) in front of the head noun. In every single case, the right-hand noun still dictates <em>der</em>, <em>die</em>, or <em>das</em>.</p>",
+        "<table><thead><tr><th>Modifier Type</th><th>Linking Sound</th><th>Compound Noun</th><th>Head &amp; Gender</th></tr></thead><tbody><tr><td>Noun + Noun</td><td class='de'><strong>-s-</strong></td><td class='de'><strong>das</strong> Jahresergebnis</td><td class='de'>das Ergebnis (neuter)</td></tr><tr><td>Noun + Noun</td><td class='de'><strong>-en-</strong></td><td class='de'><strong>der</strong> Taschenrechner</td><td class='de'>der Rechner (masculine)</td></tr><tr><td>Verb stem + Noun</td><td class='de'>—</td><td class='de'><strong>die</strong> Waschmaschine</td><td class='de'>die Maschine (feminine)</td></tr><tr><td>Adjective + Noun</td><td class='de'>—</td><td class='de'><strong>das</strong> Hochhaus</td><td class='de'>das Haus (neuter)</td></tr></tbody></table>",
+        "<h3>3. How the head governs cases, pronouns, and plurals</h3><p>Identifying the grammatical head is essential because German cases and pronouns react to it automatically. If <em>der Vertrag</em> becomes <em>den Vertrag</em> in the accusative and <em>dem Vertrag</em> in the dative, then <em>der Arbeitsvertrag</em>, <em>der Mietvertrag</em>, and <em>der Kreditvertrag</em> behave identically: <em>Ich unterschreibe <strong>den</strong> Arbeitsvertrag</em>; <em>Wir sprechen über <strong>den</strong> Mietvertrag</em>. Likewise, the plural of <em>das Wörterbuch</em> is <em>die Wörterbücher</em> because <em>das Buch</em> forms <em>die Bücher</em>, and any pronoun referring back to <em>die Lieferkette</em> must be feminine (<em>sie</em>) because <em>die Kette</em> is feminine.</p>",
+        "<div class='box warn'><strong>Common mistakes: taking gender from the first noun or splitting words</strong><p>✗ Ich öffne <strong>das</strong> Haustür. / Er unterschreibt <strong>die</strong> Arbeitsvertrag. / Wir prüfen <strong>das</strong> Projekt Management.</p><p>✓ Ich öffne <strong>die</strong> Haustür. / Er unterschreibt <strong>den</strong> Arbeitsvertrag. / Wir prüfen <strong>das</strong> Projektmanagement.</p><p>Never use the gender of the first element, and never leave spaces between parts of a standard German compound (write one word, or use a hyphen only for acronyms and unusual loan clusters like <em>das IT-Projekt</em>).</p></div>",
+        "<div class='box tip'><strong>Memory aid: the cover-the-left test</strong><p>Whenever you need the article of a compound noun, place your thumb over everything to the left of the final noun. Ask yourself the article of just that exposed final word (<em>Tür</em> → <em>die</em>; <em>Vertrag</em> → <em>der</em>; <em>Ergebnis</em> → <em>das</em>). Uncover the word and apply that exact article and case ending to the full compound.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Last noun wins</strong><p>Gender and plural always come from the final component.</p></div><div class='tile'><strong>Written as one word</strong><p>No spaces between parts: <em>der Geschäftsbericht</em>.</p></div><div class='tile'><strong>Linking -s- / -n-</strong><p><em>Fugenelemente</em> glue parts together without changing gender.</p></div><div class='tile'><strong>Same case rules</strong><p><em>der Vertrag</em> → <em>den Arbeitsvertrag</em> in accusative.</p></div></div>"
+      ],
+      "pl": [
+        "<p>Język niemiecki słynie z budowania długich, precyzyjnych rzeczowników przez łączenie krótszych wyrazów bez spacji. Podczas gdy angielski zestawia dwa osobne rzeczowniki obok siebie (<em>bus stop</em>, <em>annual report</em>), a polski łączy rzeczownik z przymiotnikiem lub dopełniaczem (<em>przystanek autobusowy</em>, <em>raport roczny</em>), niemiecki scala składniki w jeden nieprzerwany wyraz (<em>die Bushaltestelle</em>, <em>der Jahresbericht</em>). Największym wyzwaniem dla uczących się nie jest samo przeczytanie takiego słowa, lecz dobranie właściwego rodzajnika (<em>der</em>, <em>die</em> lub <em>das</em>), gdy człony składowe mają różne rodzaje gramatyczne.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Każdy niemiecki rzeczownik złożony składa się z członu określającego (<em>Bestimmungswort</em>) po lewej stronie oraz członu głównego (<em>Grundwort</em>) po prawej. <strong>Wyłącznie ostatni element</strong> decyduje o rodzaju gramatycznym, rodzajniku i formie liczby mnogiej całego wyrazu.</div>",
+        "<h3>1. Czytanie od prawej do lewej: zasada członu końcowego</h3><p>Gdy spotykasz nieznany niemiecki rzeczownik złożony, oprzyj się pokusie zgadywania rodzaju po pierwszym wyrazie. Pierwsza część jedynie zawęża znaczenie—odpowiada na pytanie, <em>jakiego rodzaju jest to rzecz</em>. Gramatyczną kotwicą jest dopiero ostatni rzeczownik na samym końcu wyrazu. Nawet jeśli złożenie łączy trzy lub cztery rzeczowniki o zupełnie różnych rodzajach, dla gramatyki liczy się wyłącznie ostatni z nich.</p><ul><li><em>das Haus</em> + <em><strong>die Tür</strong></em> → <em><strong>die</strong> Haustür</em> (drzwi wejściowe są rodzaju żeńskiego, bo <em>Tür</em> jest rodzaju żeńskiego, a nie nijakiego jak <em>Haus</em>)</li><li><em>die Arbeit</em> + <em><strong>der Vertrag</strong></em> → <em><strong>der</strong> Arbeitsvertrag</em> (umowa o pracę jest rodzaju męskiego, bo <em>Vertrag</em> jest rodzaju męskiego, a nie żeńskiego jak <em>Arbeit</em>)</li><li><em>der Monat</em> + <em><strong>das Gehalt</strong></em> → <em><strong>das</strong> Monatsgehalt</em> (miesięczna pensja jest rodzaju nijakiego, bo <em>Gehalt</em> jest rodzaju nijakiego, a nie męskiego jak <em>Monat</em>)</li></ul><p>Ta zasada obowiązuje bez wyjątków niezależnie od długości wyrazu. Spójrzmy na <em>die Krankenversicherungskarte</em> (karta ubezpieczenia zdrowotnego): <em>krank</em> (przymiotnik) + <em>die Versicherung</em> (rodzaj żeński) + <em><strong>die Karte</strong></em> (rodzaj żeński) daje rodzajnik <em>die</em>, natomiast zmiana końcówki na <em><strong>der Beitrag</strong></em> w <em>der Krankenversicherungsbeitrag</em> natychmiast czyni całe słowo męskim.</p>",
+        "<table><thead><tr><th>Człon określający (lewy)</th><th>Człon główny (prawy)</th><th>Rzeczownik złożony</th><th>Źródło rodzaju</th><th>Znaczenie</th></tr></thead><tbody><tr><td class='de'>das Haus</td><td class='de'><strong>die Tür</strong></td><td class='de'><strong>die</strong> Haustür</td><td>człon główny: <em>die Tür</em></td><td>drzwi wejściowe</td></tr><tr><td class='de'>die Sonne</td><td class='de'><strong>der Schirm</strong></td><td class='de'><strong>der</strong> Sonnenschirm</td><td>człon główny: <em>der Schirm</em></td><td>parasol słoneczny</td></tr><tr><td class='de'>der Apfel</td><td class='de'><strong>das Mus</strong></td><td class='de'><strong>das</strong> Apfelmus</td><td>człon główny: <em>das Mus</em></td><td>mus jabłkowy</td></tr><tr><td class='de'>die Bilanz</td><td class='de'><strong>der Stichtag</strong></td><td class='de'><strong>der</strong> Bilanzstichtag</td><td>człon główny: <em>der Tag</em></td><td>dzień bilansowy</td></tr></tbody></table>",
+        "<h3>2. Elementy łączące (Fugenelemente) i człony niebędące rzeczownikami</h3><p>Pomiędzy członem określającym a głównym niemiecki często wstawia krótką głoskę łączącą—najczęściej <strong>-s-</strong>, <strong>-es-</strong>, <strong>-n-</strong>, <strong>-en-</strong> lub <strong>-er-</strong>—zwaną <em>Fugenelement</em>. Uczący się często mylą te litery z końcówką liczby mnogiej całego wyrazu albo zakładają, że rzeczownik żeński taki jak <em>die Arbeit</em> nie może przyjąć <em>-s-</em>. W rzeczywistości elementy łączące są wyłącznie fonetycznym klejem ułatwiającym wymowę długich słów i nie mają żadnego wpływu na rodzaj ani liczbę mnogą złożenia.</p><p>Zwróć też uwagę, że człon po lewej stronie wcale nie musi być rzeczownikiem. Niemiecki swobodnie stawia przed rzeczownikiem głównym tematy czasowników (<em>schreiben</em> → <em>der Schreib<strong>tisch</strong></em>), przymiotniki (<em>groß</em> → <em>die Groß<strong>stadt</strong></em>) oraz przyimki lub przysłówki (<em>vor</em> → <em>der Vor<strong>trag</strong></em>). W każdym z tych przypadków to rzeczownik z prawej strony nadal narzuca <em>der</em>, <em>die</em> lub <em>das</em>.</p>",
+        "<table><thead><tr><th>Typ członu lewego</th><th>Łącznik</th><th>Rzeczownik złożony</th><th>Człon główny i rodzaj</th></tr></thead><tbody><tr><td>Rzeczownik + Rzeczownik</td><td class='de'><strong>-s-</strong></td><td class='de'><strong>das</strong> Jahresergebnis</td><td class='de'>das Ergebnis (nijaki)</td></tr><tr><td>Rzeczownik + Rzeczownik</td><td class='de'><strong>-en-</strong></td><td class='de'><strong>der</strong> Taschenrechner</td><td class='de'>der Rechner (męski)</td></tr><tr><td>Temat czasownika + Rzeczownik</td><td class='de'>—</td><td class='de'><strong>die</strong> Waschmaschine</td><td class='de'>die Maschine (żeński)</td></tr><tr><td>Przymiotnik + Rzeczownik</td><td class='de'>—</td><td class='de'><strong>das</strong> Hochhaus</td><td class='de'>das Haus (nijaki)</td></tr></tbody></table>",
+        "<h3>3. Jak człon główny rządzi przypadkami, zaimkami i liczbą mnogą</h3><p>Rozpoznanie członu głównego jest kluczowe, ponieważ automatycznie reagują na niego niemieckie przypadki i zaimki. Skoro <em>der Vertrag</em> zmienia się na <em>den Vertrag</em> w bierniku i <em>dem Vertrag</em> w celowniku, dokładnie tak samo zachowują się <em>der Arbeitsvertrag</em>, <em>der Mietvertrag</em> i <em>der Kreditvertrag</em>: <em>Ich unterschreibe <strong>den</strong> Arbeitsvertrag</em>; <em>Wir sprechen über <strong>den</strong> Mietvertrag</em>. Podobnie liczba mnoga od <em>das Wörterbuch</em> to <em>die Wörterbücher</em>, bo <em>das Buch</em> tworzy <em>die Bücher</em>, a zaimek odnoszący się do <em>die Lieferkette</em> musi być żeński (<em>sie</em>), bo <em>die Kette</em> jest rodzaju żeńskiego.</p>",
+        "<div class='box warn'><strong>Częste błędy: branie rodzaju od pierwszego rzeczownika lub rozdzielanie słów</strong><p>✗ Ich öffne <strong>das</strong> Haustür. / Er unterschreibt <strong>die</strong> Arbeitsvertrag. / Wir prüfen <strong>das</strong> Projekt Management.</p><p>✓ Ich öffne <strong>die</strong> Haustür. / Er unterschreibt <strong>den</strong> Arbeitsvertrag. / Wir prüfen <strong>das</strong> Projektmanagement.</p><p>Nigdy nie bierz rodzaju od pierwszego członu i nie zostawiaj spacji między częściami zwykłego złożenia (pisz łącznie, a łącznika używaj tylko przy skrótowcach i zbitkach obcych, np. <em>das IT-Projekt</em>).</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test zakrycia lewej strony</strong><p>Ilekroć potrzebujesz rodzajnika dla rzeczownika złożonego, zakryj kciukiem wszystko na lewo od ostatniego rzeczownika. Przypomnij sobie rodzajnik tylko tego odsłoniętego wyrazu (<em>Tür</em> → <em>die</em>; <em>Vertrag</em> → <em>der</em>; <em>Ergebnis</em> → <em>das</em>), a potem zastosuj go wraz z odpowiednią końcówką przypadka do całego złożenia.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Decyduje ostatni człon</strong><p>Rodzaj i liczba mnoga zawsze pochodzą od końcowego rzeczownika.</p></div><div class='tile'><strong>Pisownia łączna</strong><p>Bez spacji między członami: <em>der Geschäftsbericht</em>.</p></div><div class='tile'><strong>Łączniki -s- / -n-</strong><p><em>Fugenelemente</em> łączą człony bez zmiany rodzaju.</p></div><div class='tile'><strong>Ta sama odmiana</strong><p><em>der Vertrag</em> → <em>den Arbeitsvertrag</em> w bierniku.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich öffne **die Haustür**.",
+      "en": "I open the front door.",
+      "pl": "Otwieram drzwi wejściowe.",
+      "level": "A1"
+    },
+    {
+      "de": "Er trinkt **den Apfelsaft**.",
+      "en": "He drinks the apple juice.",
+      "pl": "On pije sok jabłkowy.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir putzen **das Schlafzimmer**.",
+      "en": "We clean the bedroom.",
+      "pl": "Sprzątamy sypialnię.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie wartet an **der Bushaltestelle**.",
+      "en": "She is waiting at the bus stop.",
+      "pl": "Ona czeka na przystanku autobusowym.",
+      "level": "A2"
+    },
+    {
+      "de": "Ich brauche **ein Wörterbuch** für den Kurs.",
+      "en": "I need a dictionary for the course.",
+      "pl": "Potrzebuję słownika na kurs.",
+      "level": "A2"
+    },
+    {
+      "de": "Er stellt die Milch in **den Kühlschrank**.",
+      "en": "He puts the milk into the fridge.",
+      "pl": "On stawia mleko do lodówki.",
+      "level": "A2"
+    },
+    {
+      "de": "Wir lesen **den Arbeitsvertrag** vor dem Termin.",
+      "en": "We read the employment contract before the appointment.",
+      "pl": "Czytamy umowę o pracę przed spotkaniem.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Gäste schauen auf **die Speisekarte**.",
+      "en": "The guests look at the menu.",
+      "pl": "Goście patrzą w kartę dań.",
+      "level": "B1"
+    },
+    {
+      "de": "Er verliert **das Flugticket** am Schalter.",
+      "en": "He loses the flight ticket at the counter.",
+      "pl": "On gubi bilet lotniczy przy stanowisku.",
+      "level": "B1"
+    },
+    {
+      "de": "Sie trägt ihre Bücher in **das Arbeitszimmer**.",
+      "en": "She carries her books into the study.",
+      "pl": "Ona niesie swoje książki do gabinetu.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Vorstand präsentiert **den Geschäftsbericht** am Donnerstag.",
+      "en": "The executive board presents the annual report on Thursday.",
+      "pl": "Zarząd prezentuje raport roczny w czwartek.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Abteilung überwacht **die Bilanzsumme** genau.",
+      "en": "The department monitors the balance sheet total closely.",
+      "pl": "Dział dokładnie monitoruje sumę bilansową.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Unternehmen steigert **das Jahresergebnis** deutlich.",
+      "en": "The company increases the annual result significantly.",
+      "pl": "Przedsiębiorstwo wyraźnie zwiększa wynik roczny.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Ingenieur prüft **den Stromverbrauch** der neuen Anlage.",
+      "en": "The engineer checks the electricity consumption of the new facility.",
+      "pl": "Inżynier sprawdza zużycie prądu nowej instalacji.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Regierung fördert **den Klimaschutz** durch strengere Vorgaben.",
+      "en": "The government promotes climate protection through stricter requirements.",
+      "pl": "Rząd wspiera ochronę klimatu poprzez surowsze wymogi.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Konzern stärkt **die Eigenkapitalquote** vor der Übernahme.",
+      "en": "The group strengthens the equity ratio before the acquisition.",
+      "pl": "Grupa kapitałowa wzmacnia wskaźnik kapitału własnego przed przejęciem.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Gericht bestätigt **das Insolvenzverfahren** gegen den Anbieter.",
+      "en": "The court confirms the insolvency proceedings against the provider.",
+      "pl": "Sąd zatwierdza postępowanie upadłościowe wobec dostawcy.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Aufsichtsrat verabschiedet **das Vergütungssystem** nach intensiver Beratung.",
+      "en": "The supervisory board adopts the remuneration system after intensive deliberation.",
+      "pl": "Rada nadzorcza przyjmuje system wynagrodzeń po intensywnych naradach.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Behörde überprüft **die Haftungsobergrenze** im nationalen Bankensektor.",
+      "en": "The authority reviews the liability cap in the national banking sector.",
+      "pl": "Urząd weryfikuje górny limit odpowiedzialności w krajowym sektorze bankowym.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Historiker analysiert **den Strukturwandel** in der europäischen Medienlandschaft.",
+      "en": "The historian analyses the structural change in the European media landscape.",
+      "pl": "Historyk analizuje przemiany strukturalne w europejskim krajobrazie medialnym.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I have the house key.",
+      "pl": "Mam klucz do domu.",
+      "de": "Ich habe den Hausschlüssel.",
+      "level": "A2"
+    },
+    {
+      "en": "She drinks a cup of coffee from the coffee machine.",
+      "pl": "Ona pije filiżankę kawy z ekspresu do kawy.",
+      "de": "Sie trinkt eine Tasse Kaffee aus der Kaffeemaschine.",
+      "level": "A2"
+    },
+    {
+      "en": "We are looking for the main train station.",
+      "pl": "Szukamy dworca głównego.",
+      "de": "Wir suchen den Hauptbahnhof.",
+      "level": "A2"
+    },
+    {
+      "en": "He buys a toothbrush.",
+      "pl": "On kupuje szczoteczkę do zębów.",
+      "de": "Er kauft eine Zahnbürste.",
+      "level": "A2"
+    },
+    {
+      "en": "I write down the phone number.",
+      "pl": "Zapisuję numer telefonu.",
+      "de": "Ich schreibe die Telefonnummer auf.",
+      "level": "A2"
+    },
+    {
+      "en": "We eat dinner in the dining room.",
+      "pl": "Jemy kolację w jadalni.",
+      "de": "Wir essen das Abendessen im Esszimmer.",
+      "level": "A2"
+    },
+    {
+      "en": "She wears sunglasses today.",
+      "pl": "Ona nosi dziś okulary przeciwsłoneczne.",
+      "de": "Sie trägt heute eine Sonnenbrille.",
+      "level": "A2"
+    },
+    {
+      "en": "He brings an umbrella.",
+      "pl": "On przynosi parasol przeciwdeszczowy.",
+      "de": "Er bringt einen Regenschirm mit.",
+      "level": "A2"
+    },
+    {
+      "en": "I clean the window with the dishcloth.",
+      "pl": "Czyszczę okno ścierką do naczyń.",
+      "de": "Ich putze das Fenster mit dem Geschirrtuch.",
+      "level": "A2"
+    },
+    {
+      "en": "We visit the swimming pool on Saturday.",
+      "pl": "Odwiedzamy basen w sobotę.",
+      "de": "Wir besuchen das Schwimmbad am Samstag.",
+      "level": "A2"
+    },
+    {
+      "en": "He sends the cover letter and the CV.",
+      "pl": "On wysyła list motywacyjny i życiorys.",
+      "de": "Er schickt das Anschreiben und den Lebenslauf.",
+      "level": "B1"
+    },
+    {
+      "en": "She forgets the admission ticket at home.",
+      "pl": "Ona zapomina w domu biletu wstępu.",
+      "de": "Sie vergisst die Eintrittskarte zu Hause.",
+      "level": "B1"
+    },
+    {
+      "en": "We put the desk next to the window.",
+      "pl": "Stawiamy biurko obok okna.",
+      "de": "Wir stellen den Schreibtisch neben das Fenster.",
+      "level": "B1"
+    },
+    {
+      "en": "The dentist checks my teeth.",
+      "pl": "Dentysta bada moje zęby.",
+      "de": "Der Zahnarzt untersucht meine Zähne.",
+      "level": "B1"
+    },
+    {
+      "en": "I repair the washing machine today.",
+      "pl": "Naprawiam dziś pralkę.",
+      "de": "Ich repariere heute die Waschmaschine.",
+      "level": "B1"
+    },
+    {
+      "en": "She signs the rental contract tomorrow.",
+      "pl": "Ona podpisuje jutro umowę najmu.",
+      "de": "Sie unterschreibt morgen den Mietvertrag.",
+      "level": "B1"
+    },
+    {
+      "en": "He drives to the shopping centre by tram.",
+      "pl": "On jedzie do centrum handlowego tramwajem.",
+      "de": "Er fährt mit der Straßenbahn zum Einkaufszentrum.",
+      "level": "B1"
+    },
+    {
+      "en": "We need a new passport before the trip.",
+      "pl": "Potrzebujemy nowego paszportu przed podróżą.",
+      "de": "Wir brauchen einen neuen Reisepass vor der Reise.",
+      "level": "B1"
+    },
+    {
+      "en": "The child receives pocket money every Monday.",
+      "pl": "Dziecko dostaje kieszonkowe w każdy poniedziałek.",
+      "de": "Das Kind bekommt jeden Montag Taschengeld.",
+      "level": "B1"
+    },
+    {
+      "en": "She drops the letter into the letterbox.",
+      "pl": "Ona wrzuca list do skrzynki pocztowej.",
+      "de": "Sie wirft den Brief in den Briefkasten.",
+      "level": "B1"
+    },
+    {
+      "en": "He works in the hospital near the park.",
+      "pl": "On pracuje w szpitalu blisko parku.",
+      "de": "Er arbeitet in dem Krankenhaus in der Nähe des Parks.",
+      "level": "B1"
+    },
+    {
+      "en": "I note the departure time on my phone.",
+      "pl": "Notuję godzinę odjazdu w moim telefonie.",
+      "de": "Ich notiere die Abfahrtszeit auf meinem Handy.",
+      "level": "B1"
+    },
+    {
+      "en": "We prepare the birthday party together.",
+      "pl": "Przygotowujemy razem przyjęcie urodzinowe.",
+      "de": "Wir bereiten die Geburtstagsparty zusammen vor.",
+      "level": "B1"
+    },
+    {
+      "en": "She reads the homework carefully.",
+      "pl": "Ona czyta uważnie pracę domową.",
+      "de": "Sie liest die Hausaufgabe sorgfältig.",
+      "level": "B1"
+    },
+    {
+      "en": "He checks the customer account in the system.",
+      "pl": "On sprawdza konto klienta w systemie.",
+      "de": "Er prüft das Kundenkonto im System.",
+      "level": "B1"
+    },
+    {
+      "en": "The colleague explains the working hours.",
+      "pl": "Kolega wyjaśnia czas pracy.",
+      "de": "Der Kollege erklärt die Arbeitszeit.",
+      "level": "B1"
+    },
+    {
+      "en": "I buy a train ticket at the ticket machine.",
+      "pl": "Kupuję bilet kolejowy w automacie biletowym.",
+      "de": "Ich kaufe eine Fahrkarte am Fahrkartenautomat.",
+      "level": "B1"
+    },
+    {
+      "en": "We leave the office building at six o'clock.",
+      "pl": "Opuszczamy budynek biurowy o szóstej.",
+      "de": "Wir verlassen das Bürogebäude um sechs Uhr.",
+      "level": "B1"
+    },
+    {
+      "en": "She gets her driving licence in May.",
+      "pl": "Ona otrzymuje prawo jazdy w maju.",
+      "de": "Sie bekommt den Führerschein im Mai.",
+      "level": "B1"
+    },
+    {
+      "en": "He plans the weekend with his family.",
+      "pl": "On planuje weekend ze swoją rodziną.",
+      "de": "Er plant das Wochenende mit seiner Familie.",
+      "level": "B1"
+    },
+    {
+      "en": "The ministry strengthens environmental protection in the cities.",
+      "pl": "Ministerstwo wzmacnia ochronę środowiska w miastach.",
+      "de": "Das Ministerium stärkt den Umweltschutz in den Städten.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting checks the receipt of payment daily.",
+      "pl": "Księgowość sprawdza codziennie wpływ płatności.",
+      "de": "Die Buchhaltung prüft den Zahlungseingang täglich.",
+      "level": "B2"
+    },
+    {
+      "en": "The city modernizes the healthcare system step by step.",
+      "pl": "Miasto modernizuje system opieki zdrowotnej krok po kroku.",
+      "de": "Die Stadt modernisiert das Gesundheitssystem Schritt für Schritt.",
+      "level": "B2"
+    },
+    {
+      "en": "She submits the tax return before the deadline.",
+      "pl": "Ona składa zeznanie podatkowe przed terminem.",
+      "de": "Sie reicht die Steuererklärung vor der Frist ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The experts analyse climate change in Northern Europe.",
+      "pl": "Eksperci analizują zmiany klimatu w Europie Północnej.",
+      "de": "Die Experten analysieren den Klimawandel in Nordeuropa.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank increases the interest rate for new loans.",
+      "pl": "Bank podnosi stopę procentową dla nowych kredytów.",
+      "de": "Die Bank erhöht den Zinssatz für neue Kredite.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalists discuss freedom of expression in parliament.",
+      "pl": "Dziennikarze dyskutują o wolności słowa w parlamencie.",
+      "de": "Die Journalisten diskutieren über die Meinungsfreiheit im Parlament.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller explains the cost increase to the management.",
+      "pl": "Kontroler wyjaśnia kierownictwu wzrost kosztów.",
+      "de": "Der Controller erklärt der Geschäftsführung den Kostenanstieg.",
+      "level": "B2"
+    },
+    {
+      "en": "The police explain the traffic rule after the accident.",
+      "pl": "Policja wyjaśnia przepis drogowy po wypadku.",
+      "de": "Die Polizei erklärt die Verkehrsregel nach dem Unfall.",
+      "level": "B2"
+    },
+    {
+      "en": "The group reduces the credit line at the end of the quarter.",
+      "pl": "Grupa zmniejsza linię kredytową na koniec kwartału.",
+      "de": "Der Konzern reduziert die Kreditlinie am Ende des Quartals.",
+      "level": "B2"
+    },
+    {
+      "en": "The university funds the research project for three years.",
+      "pl": "Uniwersytet finansuje projekt badawczy przez trzy lata.",
+      "de": "Die Universität finanziert das Forschungsprojekt für drei Jahre.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO presents the budget year in detail.",
+      "pl": "Dyrektor finansowy szczegółowo przedstawia rok budżetowy.",
+      "de": "Der Finanzvorstand präsentiert das Haushaltsjahr im Detail.",
+      "level": "B2"
+    },
+    {
+      "en": "The software closes the security gap immediately.",
+      "pl": "Oprogramowanie natychmiast zamyka lukę bezpieczeństwa.",
+      "de": "Die Software schließt die Sicherheitslücke sofort.",
+      "level": "B2"
+    },
+    {
+      "en": "The company expands its fixed assets through new machines.",
+      "pl": "Firma powiększa swój majątek trwały poprzez nowe maszyny.",
+      "de": "Das Unternehmen erweitert das Anlagevermögen durch neue Maschinen.",
+      "level": "B2"
+    },
+    {
+      "en": "The institute observes the labour market in the region.",
+      "pl": "Instytut obserwuje rynek pracy w regionie.",
+      "de": "Das Institut beobachtet den Arbeitsmarkt in der Region.",
+      "level": "B2"
+    },
+    {
+      "en": "We check the profit margin for every product group.",
+      "pl": "Sprawdzamy marżę zysku dla każdej grupy produktów.",
+      "de": "Wir prüfen die Gewinnmarge für jede Produktgruppe.",
+      "level": "B2"
+    },
+    {
+      "en": "The patient updates his health insurance online.",
+      "pl": "Pacjent aktualizuje swoje ubezpieczenie zdrowotne przez internet.",
+      "de": "Der Patient aktualisiert seine Krankenversicherung online.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier prevents a supply bottleneck with extra shifts.",
+      "pl": "Dostawca zapobiega wąskiemu gardłu w dostawach dzięki dodatkowym zmianom.",
+      "de": "Der Lieferant verhindert einen Lieferengpass durch Sonderschichten.",
+      "level": "B2"
+    },
+    {
+      "en": "The municipality renovates the city centre before summer.",
+      "pl": "Gmina odnawia centrum miasta przed latem.",
+      "de": "Die Gemeinde renoviert das Stadtzentrum vor dem Sommer.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor reviews equity capital in the balance sheet.",
+      "pl": "Rewident bada kapitał własny w bilansie.",
+      "de": "Der Prüfer begutachtet das Eigenkapital in der Bilanz.",
+      "level": "B2"
+    },
+    {
+      "en": "The technician improves data security on all servers.",
+      "pl": "Technik poprawia bezpieczeństwo danych na wszystkich serwerach.",
+      "de": "Der Techniker verbessert die Datensicherheit auf allen Servern.",
+      "level": "B2"
+    },
+    {
+      "en": "The team adapts the business model to new customer habits.",
+      "pl": "Zespół dostosowuje model biznesowy do nowych nawyków klientów.",
+      "de": "Das Team passt das Geschäftsmodell an neue Kundengewohnheiten an.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee discusses the education system on Monday.",
+      "pl": "Komisja omawia system edukacji w poniedziałek.",
+      "de": "Der Ausschuss bespricht das Bildungswesen am Montag.",
+      "level": "B2"
+    },
+    {
+      "en": "Investors follow the stock price throughout the afternoon.",
+      "pl": "Inwestorzy śledzą kurs giełdowy przez całe popołudnie.",
+      "de": "Anleger verfolgen den Börsenkurs den ganzen Nachmittag.",
+      "level": "B2"
+    },
+    {
+      "en": "The manager identifies a major security risk in the warehouse.",
+      "pl": "Kierownik rozpoznaje poważne ryzyko bezpieczeństwa w magazynie.",
+      "de": "Der Manager erkennt ein großes Sicherheitsrisiko im Lager.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary reports a slight drop in sales.",
+      "pl": "Spółka zależna zgłasza niewielki spadek obrotów.",
+      "de": "Die Tochtergesellschaft meldet einen leichten Umsatzrückgang.",
+      "level": "B2"
+    },
+    {
+      "en": "The association protects the nature reserve along the river.",
+      "pl": "Stowarzyszenie chroni park ochrony przyrody wzdłuż rzeki.",
+      "de": "Der Verein schützt den Naturschutzpark entlang des Flusses.",
+      "level": "B2"
+    },
+    {
+      "en": "The group improves the operating result in the fourth quarter.",
+      "pl": "Grupa poprawia wynik operacyjny w czwartym kwartale.",
+      "de": "Der Konzern verbessert das Betriebsergebnis im vierten Quartal.",
+      "level": "B2"
+    },
+    {
+      "en": "The speaker criticizes the housing shortage in large cities.",
+      "pl": "Mówca krytykuje niedobór mieszkań w dużych miastach.",
+      "de": "Der Redner kritisiert die Wohnungsnot in großen Städten.",
+      "level": "B2"
+    },
+    {
+      "en": "The newspaper comments on the price increase for energy.",
+      "pl": "Gazeta komentuje wzrost cen energii.",
+      "de": "Die Zeitung kommentiert die Preissteigerung bei der Energie.",
+      "level": "B2"
+    },
+    {
+      "en": "The factory stabilizes the supply chain after the storm.",
+      "pl": "Fabryka stabilizuje łańcuch dostaw po burzy.",
+      "de": "Die Fabrik stabilisiert die Lieferkette nach dem Sturm.",
+      "level": "B2"
+    },
+    {
+      "en": "The government raises the retirement age gradually.",
+      "pl": "Rząd stopniowo podnosi wiek emerytalny.",
+      "de": "Die Regierung hebt das Rentenalter schrittweise an.",
+      "level": "B2"
+    },
+    {
+      "en": "Analysts compare the quarterly figure with the forecast.",
+      "pl": "Analitycy porównują wynik kwartalny z prognozą.",
+      "de": "Analysten vergleichen die Quartalszahl mit der Prognose.",
+      "level": "B2"
+    },
+    {
+      "en": "The chamber warns about the skills shortage in craftsmanship.",
+      "pl": "Izba ostrzega przed niedoborem wykwalifikowanych kadr w rzemiośle.",
+      "de": "Die Kammer warnt vor dem Fachkräftemangel im Handwerk.",
+      "level": "B2"
+    },
+    {
+      "en": "The transport company tests an electric means of transport.",
+      "pl": "Przedsiębiorstwo transportowe testuje elektryczny środek transportu.",
+      "de": "Das Verkehrsunternehmen testet ein elektrisches Verkehrsmittel.",
+      "level": "B2"
+    },
+    {
+      "en": "The board sets a strict debt limit for all divisions.",
+      "pl": "Zarząd wyznacza surowy limit zadłużenia dla wszystkich pionów.",
+      "de": "Der Vorstand setzt ein strenges Schuldenlimit für alle Bereiche.",
+      "level": "B2"
+    },
+    {
+      "en": "The press attends the press conference in Berlin.",
+      "pl": "Prasa uczestniczy w konferencji prasowej w Berlinie.",
+      "de": "Die Presse besucht die Pressekonferenz in Berlin.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum presents cultural exchange between neighbouring countries.",
+      "pl": "Muzeum prezentuje wymianę kulturalną między sąsiednimi krajami.",
+      "de": "Das Museum präsentiert den Kulturaustausch zwischen Nachbarländern.",
+      "level": "B2"
+    },
+    {
+      "en": "The parliament debates the draft budget until midnight.",
+      "pl": "Parlament debatuje nad projektem budżetu do północy.",
+      "de": "Das Parlament debattiert über den Haushaltsentwurf bis Mitternacht.",
+      "level": "B2"
+    },
+    {
+      "en": "The minister supports the energy transition with public funds.",
+      "pl": "Minister wspiera transformację energetyczną ze środków publicznych.",
+      "de": "Der Minister unterstützt die Energiewende mit öffentlichen Geldern.",
+      "level": "B2"
+    },
+    {
+      "en": "The constitutional court reviews the amendment to the law.",
+      "pl": "Sąd konstytucyjny bada nowelizację ustawy.",
+      "de": "Das Verfassungsgericht überprüft die Gesetzesänderung.",
+      "level": "C1"
+    },
+    {
+      "en": "The group monitors currency risk across all foreign subsidiaries.",
+      "pl": "Grupa monitoruje ryzyko walutowe we wszystkich zagranicznych spółkach zależnych.",
+      "de": "Der Konzern überwacht das Währungsrisiko bei allen ausländischen Tochtergesellschaften.",
+      "level": "C1"
+    },
+    {
+      "en": "The historian investigates the post-war year in official archives.",
+      "pl": "Historyk bada rok powojenny w oficjalnych archiwach.",
+      "de": "Der Historiker untersucht das Nachkriegsjahr in offiziellen Archiven.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor submits the audit report on Friday.",
+      "pl": "Biegły rewident przedkłada sprawozdanie z badania w piątek.",
+      "de": "Der Abschlussprüfer legt den Prüfungsbericht am Freitag vor.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry publishes the data protection guideline for hospitals.",
+      "pl": "Ministerstwo publikuje wytyczną dotyczącą ochrony danych dla szpitali.",
+      "de": "Das Ministerium veröffentlicht die Datenschutzrichtlinie für Krankenhäuser.",
+      "level": "C1"
+    },
+    {
+      "en": "The bank increases the liquidity reserve ahead of stress tests.",
+      "pl": "Bank zwiększa rezerwę płynnościową przed testami warunków skrajnych.",
+      "de": "Die Bank erhöht die Liquiditätsreserve vor den Stresstests.",
+      "level": "C1"
+    },
+    {
+      "en": "The commission demands strict budget discipline from member states.",
+      "pl": "Komisja żąda surowej dyscypliny budżetowej od państw członkowskich.",
+      "de": "Die Kommission fordert eine strenge Haushaltsdisziplin von den Mitgliedstaaten.",
+      "level": "C1"
+    },
+    {
+      "en": "The company manages current assets with automated treasury tools.",
+      "pl": "Spółka zarządza majątkiem obrotowym za pomocą zautomatyzowanych narzędzi skarbowych.",
+      "de": "Das Unternehmen steuert das Umlaufvermögen mit automatisierten Treasury-Programmen.",
+      "level": "C1"
+    },
+    {
+      "en": "The opposition criticizes the breach of the constitution in parliament.",
+      "pl": "Opozycja krytykuje naruszenie konstytucji w parlamencie.",
+      "de": "Die Opposition kritisiert den Verfassungsbruch im Parlament.",
+      "level": "C1"
+    },
+    {
+      "en": "The CFO explains the higher interest expense during the call.",
+      "pl": "Dyrektor finansowy wyjaśnia wyższy koszt odsetek podczas telekonferencji.",
+      "de": "Der Finanzvorstand erläutert den höheren Zinsaufwand während des Gesprächs.",
+      "level": "C1"
+    },
+    {
+      "en": "The university defines a new research focus on artificial intelligence.",
+      "pl": "Uniwersytet określa nowy priorytet badawczy dotyczący sztucznej inteligencji.",
+      "de": "Die Universität definiert einen neuen Forschungsschwerpunkt zur künstlichen Intelligenz.",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory board confirms the supervisory board resolution unanimously.",
+      "pl": "Rada nadzorcza jednogłośnie zatwierdza uchwałę rady nadzorczej.",
+      "de": "Der Aufsichtsrat bestätigt den Aufsichtsratsbeschluss einstimmig.",
+      "level": "C1"
+    },
+    {
+      "en": "The city implements the climate protection measure immediately.",
+      "pl": "Miasto wdraża natychmiast środek ochrony klimatu.",
+      "de": "Die Stadt setzt die Klimaschutzmaßnahme sofort um.",
+      "level": "C1"
+    },
+    {
+      "en": "The group prepares the annual financial statements in accordance with IFRS.",
+      "pl": "Grupa sporządza roczne sprawozdanie finansowe zgodnie z MSSF.",
+      "de": "Der Konzern erstellt den Jahresabschluss nach IFRS.",
+      "level": "C1"
+    },
+    {
+      "en": "The federal court clarifies constitutional law in a landmark decision.",
+      "pl": "Sąd federalny wyjaśnia prawo konstytucyjne w przełomowym orzeczeniu.",
+      "de": "Das Bundesgericht klärt das Verfassungsrecht in einer Grundsatzentscheidung.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator enforces the disclosure obligation strictly.",
+      "pl": "Organ nadzoru surowo egzekwuje obowiązek informacyjny.",
+      "de": "Die Aufsichtsbehörde setzt die Informationspflicht streng durch.",
+      "level": "C1"
+    },
+    {
+      "en": "The management implements a reliable internal control system.",
+      "pl": "Zarząd wdraża niezawodny wewnętrzny system kontroli.",
+      "de": "Die Geschäftsführung implementiert ein verlässliches internes Kontrollsystem.",
+      "level": "C1"
+    },
+    {
+      "en": "Economists welcome the unexpected economic upswing in autumn.",
+      "pl": "Ekonomiści z zadowoleniem przyjmują nieoczekiwane ożywienie gospodarcze jesienią.",
+      "de": "Ökonomen begrüßen den unerwarteten Wirtschaftsaufschwung im Herbst.",
+      "level": "C1"
+    },
+    {
+      "en": "The sociologists discuss the generational contract in an ageing society.",
+      "pl": "Socjologowie omawiają umowę pokoleniową w starzejącym się społeczeństwie.",
+      "de": "Die Soziologen diskutieren über den Generationenvertrag in einer alternden Gesellschaft.",
+      "level": "C1"
+    },
+    {
+      "en": "The creditors evaluate the restructuring concept before voting.",
+      "pl": "Wierzyciele oceniają koncepcję restrukturyzacji przed głosowaniem.",
+      "de": "Die Gläubiger bewerten das Sanierungskonzept vor der Abstimmung.",
+      "level": "C1"
+    },
+    {
+      "en": "The group avoids a liquidity bottleneck through early refinancing.",
+      "pl": "Grupa unika wąskiego gardła płynnościowego dzięki wczesnemu refinansowaniu.",
+      "de": "Der Konzern vermeidet einen Liquiditätsengpass durch frühzeitige Refinanzierung.",
+      "level": "C2"
+    },
+    {
+      "en": "The rating agency lowers the borrower's creditworthiness after repeated losses.",
+      "pl": "Agencja ratingowa obniża zdolność kredytową kredytobiorcy po powtarzających się stratach.",
+      "de": "Die Ratingagentur senkt die Kreditwürdigkeit des Kreditnehmers nach wiederholten Verlusten.",
+      "level": "C2"
+    },
+    {
+      "en": "The editorial examines the catalogue of fundamental rights in historical perspective.",
+      "pl": "Artykuł wstępny bada katalog praw podstawowych w perspektywie historycznej.",
+      "de": "Der Leitartikel untersucht den Grundrechtskatalog in historischer Perspektive.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee reviews risk management across all business segments.",
+      "pl": "Komitet audytu dokonuje przeglądu zarządzania ryzykiem we wszystkich segmentach działalności.",
+      "de": "Der Prüfungsausschuss überprüft das Risikomanagement über alle Geschäftsbereiche hinweg.",
+      "level": "C2"
+    },
+    {
+      "en": "The competition authority blocks the merger after a thorough market investigation.",
+      "pl": "Urząd ds. konkurencji blokuje fuzję po dokładnym zbadaniu rynku.",
+      "de": "Die Wettbewerbsbehörde untersagt den Zusammenschluss nach einer gründlichen Marktuntersuchung.",
+      "level": "C2"
+    },
+    {
+      "en": "The analyst assesses the degree of indebtedness in comparison with peers.",
+      "pl": "Analityk ocenia stopień zadłużenia w porównaniu z konkurentami.",
+      "de": "Der Analyst bewertet den Verschuldungsgrad im Vergleich zu Wettbewerbern.",
+      "level": "C2"
+    },
+    {
+      "en": "The preservation foundation protects Europe's architectural cultural heritage.",
+      "pl": "Fundacja ochrony zabytków chroni architektoniczne dziedzictwo kulturowe Europy.",
+      "de": "Die Denkmalstiftung schützt das architektonische Kulturerbe Europas.",
+      "level": "C2"
+    },
+    {
+      "en": "The compliance officer uncovers an undisclosed conflict of interest in procurement.",
+      "pl": "Specjalista ds. zgodności wykrywa nieujawniony konflikt interesów w dziale zakupów.",
+      "de": "Der Compliance-Beauftragte deckt einen nicht offengelegten Interessenkonflikt im Einkauf auf.",
+      "level": "C2"
+    },
+    {
+      "en": "The central bank stabilises the domestic price level with decisive rate hikes.",
+      "pl": "Bank centralny stabilizuje krajowy poziom cen zdecydowanymi podwyżkami stóp.",
+      "de": "Die Zentralbank stabilisiert das inländische Preisniveau durch entschlossene Zinserhöhungen.",
+      "level": "C2"
+    },
+    {
+      "en": "The board aligns the sustainability strategy with European reporting standards.",
+      "pl": "Zarząd dostosowuje strategię zrównoważonego rozwoju do europejskich standardów sprawozdawczości.",
+      "de": "Der Vorstand richtet die Nachhaltigkeitsstrategie an den europäischen Berichtsstandards aus.",
+      "level": "C2"
+    }
+  ]
+}

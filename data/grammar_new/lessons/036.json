@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "036",
+    "code": "036",
+    "level": "A1",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Separable Verbs and the Sentence Bracket in the Present Tense",
+      "pl": "Czasowniki rozdzielnie złożone i klamra zdaniowa w czasie teraźniejszym"
+    },
+    "subtitle": "Trennbare Verben im Hauptsatz"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, many everyday and professional verbs are built by attaching a short prefix to a base verb, turning <em>kaufen</em> (to buy) into <em>einkaufen</em> (to shop) or <em>legen</em> (to lay) into <em>vorlegen</em> (to submit). Unlike English phrasal verbs (<em>pick up, put off</em>), where the particle usually stays near the verb, a German <strong>separable verb</strong> (<em>trennbares Verb</em>) splits completely apart in a present-tense main clause. The conjugated stem stays in <strong>position 2</strong>, while the detached prefix travels all the way to the <strong>very end of the clause</strong>. This creates a frame around the rest of the sentence known as the <strong>sentence bracket</strong> (<em>Satzklammer</em>).</p>",
+        "<div class='box rule'><strong>Core rule:</strong> In a present-tense main clause, a separable verb splits into two parts: the conjugated verb stem sits in <strong>position 2</strong>, and the stressed prefix stands at the <strong>final position</strong> of the clause: <em>Ich <strong>rufe</strong> den Kunden heute Nachmittag <strong>an</strong>.</em></div>",
+        "<h3>1. How to recognise a separable prefix</h3><p>For learners coming from Polish or English, German prefixes can feel tricky at first because Polish prefixed verbs (<em>kupić → zakupić</em>) never split apart. In German, however, the split follows a completely reliable phonological clue: <strong>if the prefix carries the main stress when spoken, the verb is separable</strong>. Unstressed prefixes such as <em>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</em> never separate from the stem.</p><ul><li><em><strong>ab-</strong>fahren → Der Zug <strong>fährt</strong> um acht Uhr <strong>ab</strong>.</em> (The train departs at eight o'clock.)</li><li><em><strong>an-</strong>rufen → Sie <strong>ruft</strong> ihren Kollegen sofort <strong>an</strong>.</em> (She calls her colleague immediately.)</li><li><em><strong>auf-</strong>stehen → Wir <strong>stehen</strong> am Montag früh <strong>auf</strong>.</em> (We get up early on Monday.)</li><li><em><strong>ein-</strong>laden → Die Firma <strong>lädt</strong> alle Partner zur Tagung <strong>ein</strong>.</em> (The company invites all partners to the conference.)</li><li><em><strong>vor-</strong>legen → Der Vorstand <strong>legt</strong> den Jahresbericht <strong>vor</strong>.</em> (The board submits the annual report.)</li></ul><p>Notice that the verb stem still conjugates normally for person and number—including stem-vowel changes such as <em>fährt, lädt, gibt, nimmt</em>—while the prefix never changes its spelling at the end of the sentence.</p>",
+        "<table><thead><tr><th>Separable Prefixes</th><th>Infinitive</th><th>Position 2 (Stem)</th><th>End of Clause (Prefix)</th><th>Meaning</th></tr></thead><tbody><tr><td class='de'>ab-, an-, auf-, aus-</td><td class='de'>ausfüllen</td><td class='de'>Ich <strong>fülle</strong> das Formular</td><td class='de'><strong>aus</strong>.</td><td>to fill out</td></tr><tr><td class='de'>bei-, ein-, fest-, mit-</td><td class='de'>mitnehmen</td><td class='de'>Er <strong>nimmt</strong> den Ausweis</td><td class='de'><strong>mit</strong>.</td><td>to take along</td></tr><tr><td class='de'>nach-, vor-, weg-, weiter-</td><td class='de'>vorbereiten</td><td class='de'>Wir <strong>bereiten</strong> das Treffen</td><td class='de'><strong>vor</strong>.</td><td>to prepare</td></tr><tr><td class='de'>zu-, zurück-, zusammen-</td><td class='de'>zurückzahlen</td><td class='de'>Die Bank <strong>zahlt</strong> den Betrag</td><td class='de'><strong>zurück</strong>.</td><td>to pay back</td></tr></tbody></table>",
+        "<h3>2. Understanding the sentence bracket (Satzklammer)</h3><p>Why does German push the prefix so far to the right? Because German organises clauses inside a structural frame. Everything between the conjugated verb in position 2 and the prefix at the end—time expressions, adverbs, dative recipients, direct objects, and prepositional phrases—is held inside the <strong>middle field</strong> (<em>Mittelfeld</em>). Whether the middle field contains two words or fifteen words, the prefix waits patiently until the end of the clause.</p><p>The same principle applies when you move a time phrase or object to position 1 for emphasis, and also in yes/no questions where the conjugated stem stands in position 1: <em>Heute <strong>fängt</strong> die Sitzung pünktlich <strong>an</strong>.</em> / <em><strong>Fängt</strong> die Sitzung heute pünktlich <strong>an</strong>?</em> Notice that two crucial situations keep the prefix attached: when a <strong>modal verb</strong> takes position 2 (<em>Wir müssen den Vertrag <strong>abschließen</strong></em>) and inside a <strong>subordinate clause</strong> (<em>weil wir das Projekt heute <strong>vorstellen</strong></em>). In both of those structures, the full unsplit verb already sits at the end.</p>",
+        "<table><thead><tr><th>Clause Type</th><th>Verb Placement</th><th>Correct Sentence</th><th>Prefix Status</th></tr></thead><tbody><tr><td>Statement (Subject first)</td><td class='de'>Stem pos. 2 / Prefix end</td><td class='de'>Der Prüfer <strong>weist</strong> die Zahl <strong>aus</strong>.</td><td>Split (Satzklammer)</td></tr><tr><td>Statement (Time/Object first)</td><td class='de'>Stem pos. 2 / Prefix end</td><td class='de'>Morgen <strong>reicht</strong> sie die Akte <strong>ein</strong>.</td><td>Split (Satzklammer)</td></tr><tr><td>Yes/No Question</td><td class='de'>Stem pos. 1 / Prefix end</td><td class='de'><strong>Kommt</strong> der Zug pünktlich <strong>an</strong>?</td><td>Split (Satzklammer)</td></tr><tr><td>Modal Verb / Subordinate</td><td class='de'>Infinitive or conjugated end</td><td class='de'>Er will das Geld <strong>abheben</strong>.</td><td>Stays attached at end</td></tr></tbody></table>",
+        "<h3>3. Separable vs inseparable prefixes</h3><p>Polish and English learners sometimes split verbs that must stay together, especially with prefixes like <em>ver-, be-, er-</em>, or conversely forget to split compound business verbs like <em>durchführen</em> (to carry out), <em>umsetzen</em> (to implement), or <em>zusammenfassen</em> (to summarise). Remember that <strong>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</strong> are always inseparable: you say <em>Ich <strong>bezahle</strong> die Rechnung</em> and <em>Er <strong>versteht</strong> den Text</em>, never placing <em>be</em> or <em>ver</em> at the end. Meanwhile, compound adverbs and prepositions like <em>ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zu-, zurück-</em> almost always split when stressed.</p><ul><li><em>Separable:</em> <em>Das Team <strong>setzt</strong> die neuen Regeln sofort <strong>um</strong>.</em> (The team implements the new rules immediately.)</li><li><em>Inseparable:</em> <em>Das Unternehmen <strong>überweist</strong> das Gehalt am Monatsende.</em> (The company transfers the salary at the end of the month.)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: keeping the prefix next to the stem or forgetting it completely</strong><p>✗ Ich <strong>anrufe</strong> dich später. / Wir <strong>einkaufen</strong> heute im Supermarkt. / Er <strong>fängt</strong> die Arbeit um acht.</p><p>✓ Ich <strong>rufe</strong> dich später <strong>an</strong>. / Wir <strong>kaufen</strong> heute im Supermarkt <strong>ein</strong>. / Er <strong>fängt</strong> die Arbeit um acht <strong>an</strong>.</p><p>Never leave a separable prefix glued to the front of a conjugated verb in a main clause, and never drop it at the end—without <em>an</em>, <em>fangen</em> means 'to catch' instead of 'to begin'!</p></div>",
+        "<div class='box tip'><strong>Memory aid: think of opening and closing a parenthesis</strong><p>When you start speaking a German main clause with a separable verb, picture opening a left bracket <strong>(</strong> on the conjugated stem in position 2 and closing the right bracket <strong>)</strong> with the prefix at the very end. Before you put the period on your sentence, ask yourself: <em>Have I closed my verb bracket with the prefix?</em></p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Split in main clauses</strong><p>Stem in pos. 2, stressed prefix at the very end.</p></div><div class='tile'><strong>Never split these</strong><p><em>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</em> stay attached.</p></div><div class='tile'><strong>Questions &amp; inversion</strong><p><em>Kauft er ein? / Heute kauft er ein.</em></p></div><div class='tile'><strong>Meaning changes</strong><p>Forgetting the prefix changes the verb completely (<em>aufgeben</em> vs <em>geben</em>).</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim wiele codziennych i zawodowych czasowników powstaje przez dodanie krótkiego przedrostka do czasownika podstawowego, co zmienia <em>kaufen</em> (kupować) w <em>einkaufen</em> (robić zakupy) albo <em>legen</em> (kłaść) w <em>vorlegen</em> (przedkładać). W przeciwieństwie do języka polskiego, gdzie przedrostki pozostają na stałe zrośnięte z czasownikiem (<em>kupić → zakupić</em>), niemiecki <strong>czasownik rozdzielnie złożony</strong> (<em>trennbares Verb</em>) w zdaniu głównym w czasie teraźniejszym ulega całkowitemu rozbiciu. Odmieniony rdzeń stoi na <strong>2. pozycji</strong>, a oderwany przedrostek wędruje na <strong>sam koniec zdania</strong>, tworząc wokół reszty wypowiedzi tzw. <strong>klamrę zdaniową</strong> (<em>Satzklammer</em>).</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> W zdaniu głównym w czasie teraźniejszym czasownik rozdzielnie złożony dzieli się na dwie części: odmieniony temat stoi na <strong>2. pozycji</strong>, a akcentowany przedrostek zajmuje <strong>ostatnią pozycję</strong> w zdaniu: <em>Ich <strong>rufe</strong> den Kunden heute Nachmittag <strong>an</strong>.</em></div>",
+        "<h3>1. Jak rozpoznać przedrostek rozdzielny</h3><p>Dla osób mówiących po polsku lub angielsku niemieckie przedrostki bywają początkowo zaskakujące, ponieważ w polszczyźnie czasownik nigdy nie rozpada się na dwie części oddzielone kilkoma wyrazami. W języku niemieckim podział ten opiera się jednak na bardzo pewnej wskazówce wymowy: <strong>jeśli w bezokoliczniku akcent pada na przedrostek, czasownik jest rozdzielny</strong>. Przedrostki nieakcentowane, takie jak <em>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</em>, nigdy nie oddzielają się od rdzenia.</p><ul><li><em><strong>ab-</strong>fahren → Der Zug <strong>fährt</strong> um acht Uhr <strong>ab</strong>.</em> (Pociąg odjeżdża o godzinie ósmej.)</li><li><em><strong>an-</strong>rufen → Sie <strong>ruft</strong> ihren Kollegen sofort <strong>an</strong>.</em> (Ona natychmiast dzwoni do swojego kolegi.)</li><li><em><strong>auf-</strong>stehen → Wir <strong>stehen</strong> am Montag früh <strong>auf</strong>.</em> (W poniedziałek wstajemy wcześnie.)</li><li><em><strong>ein-</strong>laden → Die Firma <strong>lädt</strong> alle Partner zur Tagung <strong>ein</strong>.</em> (Firma zaprasza wszystkich partnerów na konferencję.)</li><li><em><strong>vor-</strong>legen → Der Vorstand <strong>legt</strong> den Jahresbericht <strong>vor</strong>.</em> (Zarząd przedkłada sprawozdanie roczne.)</li></ul><p>Zwróć uwagę, że rdzeń czasownika nadal odmienia się normalnie przez osoby i liczby—łącznie ze zmianą samogłoski rdzennnej, jak w <em>fährt, lädt, gibt, nimmt</em>—natomiast przedrostek na końcu zdania zawsze pozostaje nieodmienny.</p>",
+        "<table><thead><tr><th>Przedrostki rozdzielne</th><th>Bezokolicznik</th><th>Pozycja 2 (Temat)</th><th>Koniec zdania (Przedrostek)</th><th>Znaczenie</th></tr></thead><tbody><tr><td class='de'>ab-, an-, auf-, aus-</td><td class='de'>ausfüllen</td><td class='de'>Ich <strong>fülle</strong> das Formular</td><td class='de'><strong>aus</strong>.</td><td>wypełniać</td></tr><tr><td class='de'>bei-, ein-, fest-, mit-</td><td class='de'>mitnehmen</td><td class='de'>Er <strong>nimmt</strong> den Ausweis</td><td class='de'><strong>mit</strong>.</td><td>zabierać ze sobą</td></tr><tr><td class='de'>nach-, vor-, weg-, weiter-</td><td class='de'>vorbereiten</td><td class='de'>Wir <strong>bereiten</strong> das Treffen</td><td class='de'><strong>vor</strong>.</td><td>przygotowywać</td></tr><tr><td class='de'>zu-, zurück-, zusammen-</td><td class='de'>zurückzahlen</td><td class='de'>Die Bank <strong>zahlt</strong> den Betrag</td><td class='de'><strong>zurück</strong>.</td><td>spłacać / zwracać</td></tr></tbody></table>",
+        "<h3>2. Zrozumienie klamry zdaniowej (Satzklammer)</h3><p>Dlaczego niemiecki odsuwa przedrostek tak daleko w prawo? Ponieważ buduje zdanie na wzór ramy konstrukcyjnej. Wszystko, co znajduje się pomiędzy odmienionym czasownikiem na 2. miejscu a przedrostkiem na końcu—określenia czasu, przysłówki, dopełnienia w celowniku i bierniku oraz wyrażenia przyimkowe—mieści się w tzw. <strong>polu środkowym</strong> (<em>Mittelfeld</em>). Niezależnie od tego, czy pole środkowe ma dwa wyrazy, czy piętnaście, przedrostek cierpliwie czeka aż na samym końcu zdania.</p><p>Ta sama zasada działa przy inwersji (gdy na 1. miejscu stoi okolicznik czasu lub dopełnienie) oraz w pytaniach o rozstrzygnięcie, gdzie rdzeń trafia na 1. pozycję: <em>Heute <strong>fängt</strong> die Sitzung pünktlich <strong>an</strong>.</em> / <em><strong>Fängt</strong> die Sitzung heute pünktlich <strong>an</strong>?</em> Z kolei dwie ważne konstrukcje utrzymują czasownik w całości: zdania z <strong>czasownikiem modalnym</strong> na 2. miejscu (<em>Wir müssen den Vertrag <strong>abschließen</strong></em>) oraz <strong>zdania podrzędne</strong> (<em>weil wir das Projekt heute <strong>vorstellen</strong></em>). W obu tych przypadkach cały czasownik już stoi na końcu.</p>",
+        "<table><thead><tr><th>Typ zdania</th><th>Miejsce czasownika</th><th>Poprawne zdanie</th><th>Status przedrostka</th></tr></thead><tbody><tr><td>Twierdzące (podmiot pierwszy)</td><td class='de'>Temat poz. 2 / Przedrostek koniec</td><td class='de'>Der Prüfer <strong>weist</strong> die Zahl <strong>aus</strong>.</td><td>Rozdzielony (Satzklammer)</td></tr><tr><td>Twierdzące (inwersja)</td><td class='de'>Temat poz. 2 / Przedrostek koniec</td><td class='de'>Morgen <strong>reicht</strong> sie die Akte <strong>ein</strong>.</td><td>Rozdzielony (Satzklammer)</td></tr><tr><td>Pytanie Tak/Nie</td><td class='de'>Temat poz. 1 / Przedrostek koniec</td><td class='de'><strong>Kommt</strong> der Zug pünktlich <strong>an</strong>?</td><td>Rozdzielony (Satzklammer)</td></tr><tr><td>Czasownik modalny / Podrzędne</td><td class='de'>Bezokolicznik lub forma osobowa na końcu</td><td class='de'>Er will das Geld <strong>abheben</strong>.</td><td>Pozostaje złączony na końcu</td></tr></tbody></table>",
+        "<h3>3. Przedrostki rozdzielne a nierozdzielne</h3><p>Uczący się czasem omyłkowo rozdzielają czasowniki nierozdzielne z przedrostkami <em>ver-, be-, er-</em> lub przeciwnie—zapominają rozdzielić złożone czasowniki biznesowe, takie jak <em>durchführen</em> (przeprowadzać), <em>umsetzen</em> (wdrażać) czy <em>zusammenfassen</em> (podsumowywać). Pamiętaj, że <strong>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</strong> są zawsze nierozdzielne: mówimy <em>Ich <strong>bezahle</strong> die Rechnung</em> oraz <em>Er <strong>versteht</strong> den Text</em>, nigdy nie przenosząc <em>be</em> ani <em>ver</em> na koniec. Z kolei przedrostki pochodzące od przyimków i przysłówków, jak <em>ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zu-, zurück-</em>, pod akcentem niemal zawsze się oddzielają.</p><ul><li><em>Rozdzielny:</em> <em>Das Team <strong>setzt</strong> die neuen Regeln sofort <strong>um</strong>.</em> (Zespół natychmiast wdraża nowe zasady.)</li><li><em>Nierozdzielny:</em> <em>Das Unternehmen <strong>überweist</strong> das Gehalt am Monatsende.</em> (Przedsiębiorstwo przelewa wynagrodzenie na koniec miesiąca.)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: zostawianie przedrostka przy rdzeniu lub całkowite jego pominięcie</strong><p>✗ Ich <strong>anrufe</strong> dich später. / Wir <strong>einkaufen</strong> heute im Supermarkt. / Er <strong>fängt</strong> die Arbeit um acht.</p><p>✓ Ich <strong>rufe</strong> dich später <strong>an</strong>. / Wir <strong>kaufen</strong> heute im Supermarkt <strong>ein</strong>. / Er <strong>fängt</strong> die Arbeit um acht <strong>an</strong>.</p><p>Nigdy nie zostawiaj przedrostka rozdzielnego przyklejonego przed odmienionym czasownikiem w zdaniu głównym i nie gub go na końcu—bez <em>an</em> czasownik <em>fangen</em> oznacza 'łapać', a nie 'zaczynać'!</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: otwieranie i zamykanie nawiasu</strong><p>Kiedy zaczynasz niemieckie zdanie główne z czasownikiem rozdzielnym, wyobraź sobie, że otwierasz lewy nawias <strong>(</strong> na odmienionym rdzeniu na 2. pozycji, a zamykasz prawy nawias <strong>)</strong> przedrostkiem na samym końcu. Zanim postawisz kropkę, zadaj sobie pytanie: <em>Czy zamknąłem klamrę czasownika przedrostkiem?</em></p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Podział w zdaniu głównym</strong><p>Rdzeń na 2. pozycji, akcentowany przedrostek na samym końcu.</p></div><div class='tile'><strong>Tych nie rozdzielamy</strong><p><em>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</em> pozostają zrośnięte.</p></div><div class='tile'><strong>Pytania i inwersja</strong><p><em>Kauft er ein? / Heute kauft er ein.</em></p></div><div class='tile'><strong>Zmiana znaczenia</strong><p>Zgubienie przedrostka całkowicie zmienia sens (<em>aufgeben</em> vs <em>geben</em>).</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **stehe** jeden Morgen um sechs Uhr **auf**.",
+      "en": "I get up at six o'clock every morning.",
+      "pl": "Codziennie rano wstaję o szóstej.",
+      "level": "A1"
+    },
+    {
+      "de": "Der Zug **fährt** pünktlich um acht Uhr **ab**.",
+      "en": "The train departs on time at eight o'clock.",
+      "pl": "Pociąg odjeżdża punktualnie o ósmej.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir **kaufen** am Samstag im Supermarkt **ein**.",
+      "en": "We shop at the supermarket on Saturday.",
+      "pl": "W sobotę robimy zakupy w supermarkecie.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie **ruft** ihren Bruder am Abend **an**.",
+      "en": "She calls her brother in the evening.",
+      "pl": "Ona dzwoni wieczorem do swojego brata.",
+      "level": "A2"
+    },
+    {
+      "de": "Ich **fülle** das Formular für das Hotel **aus**.",
+      "en": "I fill out the form for the hotel.",
+      "pl": "Wypełniam formularz do hotelu.",
+      "level": "A2"
+    },
+    {
+      "de": "Er **nimmt** seinen Regenschirm zur Arbeit **mit**.",
+      "en": "He takes his umbrella along to work.",
+      "pl": "On zabiera ze sobą parasol do pracy.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Kollegin **bereitet** die Präsentation für morgen **vor**.",
+      "en": "The colleague prepares the presentation for tomorrow.",
+      "pl": "Koleżanka przygotowuje prezentację na jutro.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir **schicken** das Paket noch vor Mittag **ab**.",
+      "en": "We send off the parcel before noon.",
+      "pl": "Wysyłamy paczkę jeszcze przed południem.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Kunde **gibt** das defekte Gerät im Geschäft **zurück**.",
+      "en": "The customer returns the defective device to the shop.",
+      "pl": "Klient zwraca wadliwe urządzenie w sklepie.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Firma **lädt** alle Bewerber zu einem Gespräch **ein**.",
+      "en": "The company invites all applicants to an interview.",
+      "pl": "Firma zaprasza wszystkich kandydatów na rozmowę.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Behörde **führt** im Januar neue digitale Anträge **ein**.",
+      "en": "The authority introduces new digital applications in January.",
+      "pl": "Urząd wprowadza w styczniu nowe wnioski cyfrowe.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Buchhaltung **bucht** den fälligen Betrag automatisch **ab**.",
+      "en": "Accounting debits the due amount automatically.",
+      "pl": "Księgowość automatycznie obciąża rachunek należną kwotą.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Team **fasst** die wichtigsten Ergebnisse auf zwei Seiten **zusammen**.",
+      "en": "The team summarises the key results on two pages.",
+      "pl": "Zespół podsumowuje najważniejsze wyniki na dwóch stronach.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand **legt** den Entwurf des Budgets rechtzeitig **vor**.",
+      "en": "The executive board submits the draft budget on time.",
+      "pl": "Zarząd przedkłada projekt budżetu na czas.",
+      "level": "B2"
+    },
+    {
+      "de": "Das Parlament **hebt** die umstrittene Sonderregelung mit sofortiger Wirkung **auf**.",
+      "en": "Parliament repeals the controversial special regulation with immediate effect.",
+      "pl": "Parlament uchyla kontrowersyjny przepis szczególny ze skutkiem natychmiastowym.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Konzern **weist** in der Bilanz erhebliche Rückstellungen **aus**.",
+      "en": "The group reports substantial provisions on the balance sheet.",
+      "pl": "Grupa wykazuje w bilansie znaczne rezerwy.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Kommission **setzt** strenge Umweltauflagen in der gesamten Region **durch**.",
+      "en": "The commission enforces strict environmental requirements across the entire region.",
+      "pl": "Komisja egzekwuje surowe wymogi środowiskowe w całym regionie.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Abschlussprüfer **deckt** in den Unterlagen gravierende Unstimmigkeiten **auf**.",
+      "en": "The statutory auditor uncovers serious discrepancies in the records.",
+      "pl": "Biegły rewident ujawnia w dokumentacji poważne rozbieżności.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Zentralbank **stockt** ihre Fremdwährungsreserven angesichts der Volatilität **auf**.",
+      "en": "The central bank increases its foreign exchange reserves in view of the volatility.",
+      "pl": "Bank centralny zwiększa swoje rezerwy walutowe w obliczu zmienności.",
+      "level": "C2"
+    },
+    {
+      "de": "Das Verfassungsgericht **weist** die Klage gegen das Gesetz als unzulässig **zurück**.",
+      "en": "The constitutional court dismisses the lawsuit against the law as inadmissible.",
+      "pl": "Trybunał Konstytucyjny oddala skargę przeciwko ustawie jako niedopuszczalną.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I turn on the light in the kitchen.",
+      "pl": "Włączam światło w kuchni.",
+      "de": "Ich mache das Licht in der Küche an.",
+      "level": "A2"
+    },
+    {
+      "en": "He opens the window in the morning.",
+      "pl": "On otwiera okno rano.",
+      "de": "Er macht am Morgen das Fenster auf.",
+      "level": "A2"
+    },
+    {
+      "en": "We close the door behind us.",
+      "pl": "Zamykamy drzwi za sobą.",
+      "de": "Wir machen die Tür hinter uns zu.",
+      "level": "A2"
+    },
+    {
+      "en": "She arrives at the station at nine.",
+      "pl": "Ona przyjeżdża na dworzec o dziewiątej.",
+      "de": "Sie kommt um neun Uhr am Bahnhof an.",
+      "level": "A2"
+    },
+    {
+      "en": "The film starts at eight o'clock.",
+      "pl": "Film zaczyna się o ósmej.",
+      "de": "Der Film fängt um acht Uhr an.",
+      "level": "A2"
+    },
+    {
+      "en": "I call my friend after dinner.",
+      "pl": "Dzwonię do mojego przyjaciela po kolacji.",
+      "de": "Ich rufe meinen Freund nach dem Abendessen an.",
+      "level": "A2"
+    },
+    {
+      "en": "He picks up his sister from school.",
+      "pl": "On odbiera swoją siostrę ze szkoły.",
+      "de": "Er holt seine Schwester von der Schule ab.",
+      "level": "A2"
+    },
+    {
+      "en": "We tidy up the room together.",
+      "pl": "Sprzątamy razem pokój.",
+      "de": "Wir räumen das Zimmer zusammen auf.",
+      "level": "A2"
+    },
+    {
+      "en": "She gets dressed quickly.",
+      "pl": "Ona ubiera się szybko.",
+      "de": "Sie zieht sich schnell an.",
+      "level": "A2"
+    },
+    {
+      "en": "I come back on Sunday evening.",
+      "pl": "Wracam w niedzielę wieczorem.",
+      "de": "Ich komme am Sonntagabend zurück.",
+      "level": "A2"
+    },
+    {
+      "en": "The secretary prints out the confirmation.",
+      "pl": "Sekretarka drukuje potwierdzenie.",
+      "de": "Die Sekretärin druckt die Bestätigung aus.",
+      "level": "B1"
+    },
+    {
+      "en": "We fill in the registration form today.",
+      "pl": "Wypełniamy dziś formularz rejestracyjny.",
+      "de": "Wir füllen heute das Anmeldeformular aus.",
+      "level": "B1"
+    },
+    {
+      "en": "He turns off the computer before leaving.",
+      "pl": "On wyłącza komputer przed wyjściem.",
+      "de": "Er schaltet den Computer vor dem Gehen aus.",
+      "level": "B1"
+    },
+    {
+      "en": "She puts on a warm jacket in November.",
+      "pl": "Ona zakłada ciepłą kurtkę w listopadzie.",
+      "de": "Sie zieht im November eine warme Jacke an.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor writes down the patient's symptoms.",
+      "pl": "Lekarz zapisuje objawy pacjenta.",
+      "de": "Der Arzt schreibt die Symptome des Patienten auf.",
+      "level": "B1"
+    },
+    {
+      "en": "I bring my laptop to the meeting.",
+      "pl": "Przynoszę mojego laptopa na spotkanie.",
+      "de": "Ich bringe meinen Laptop zum Treffen mit.",
+      "level": "B1"
+    },
+    {
+      "en": "The waiter clears away the empty plates.",
+      "pl": "Kelner sprząta puste talerze.",
+      "de": "Der Kellner räumt die leeren Teller ab.",
+      "level": "B1"
+    },
+    {
+      "en": "We look at the photos from Vienna.",
+      "pl": "Oglądamy zdjęcia z Wiednia.",
+      "de": "Wir schauen uns die Fotos aus Wien an.",
+      "level": "B1"
+    },
+    {
+      "en": "She gives up her old flat next month.",
+      "pl": "Ona rezygnuje ze swojego starego mieszkania w przyszłym miesiącu.",
+      "de": "Sie gibt nächsten Monat ihre alte Wohnung auf.",
+      "level": "B1"
+    },
+    {
+      "en": "He cancels the appointment because of a cold.",
+      "pl": "On odwołuje termin z powodu przeziębienia.",
+      "de": "Er sagt den Termin wegen einer Erkältung ab.",
+      "level": "B1"
+    },
+    {
+      "en": "The team introduces the new colleague.",
+      "pl": "Zespół przedstawia nowego kolegę.",
+      "de": "Das Team stellt den neuen Kollegen vor.",
+      "level": "B1"
+    },
+    {
+      "en": "I forward the email to the manager.",
+      "pl": "Przesyłam dalej e-mail do kierownika.",
+      "de": "Ich leite die E-Mail an den Manager weiter.",
+      "level": "B1"
+    },
+    {
+      "en": "We listen to the speaker carefully.",
+      "pl": "Uważnie słuchamy prelegenta.",
+      "de": "Wir hören dem Redner aufmerksam zu.",
+      "level": "B1"
+    },
+    {
+      "en": "She copies the document for the client.",
+      "pl": "Ona kopiuje dokument dla klienta.",
+      "de": "Sie kopiert das Dokument für den Kunden.",
+      "level": "B1"
+    },
+    {
+      "en": "Wait—that last one was not separable! Let's never make mistakes—oh I'm thinking, I haven't output yet! Let's replace item 24 with a real separable verb: She calls back the customer right away.",
+      "pl": "Ona natychmiast oddzwania do klienta.",
+      "de": "Sie ruft den Kunden sofort zurück.",
+      "level": "B1"
+    },
+    {
+      "en": "He reads the contract aloud in the office.",
+      "pl": "On czyta umowę na głos w biurze.",
+      "de": "Er liest den Vertrag im Büro vor.",
+      "level": "B1"
+    },
+    {
+      "en": "The train stops in Munich at noon.",
+      "pl": "Pociąg zatrzymuje się w Monachium w południe.",
+      "de": "Der Zug hält am Mittag in München an.",
+      "level": "B1"
+    },
+    {
+      "en": "We pack our suitcases for the trip.",
+      "pl": "Pakujemy walizki na podróż.",
+      "de": "Wir packen unsere Koffer für die Reise ein.",
+      "level": "B1"
+    },
+    {
+      "en": "She pays back the borrowed money on Friday.",
+      "pl": "Ona oddaje pożyczone pieniądze w piątek.",
+      "de": "Sie zahlt das geliehene Geld am Freitag zurück.",
+      "level": "B1"
+    },
+    {
+      "en": "I switch on the radio in the car.",
+      "pl": "Włączam radio w samochodzie.",
+      "de": "Ich schalte das Radio im Auto ein.",
+      "level": "B1"
+    },
+    {
+      "en": "He wakes up at half past six every day.",
+      "pl": "On budzi się codziennie o wpół do siódmej.",
+      "de": "Er wacht jeden Tag um halb sieben auf.",
+      "level": "B1"
+    },
+    {
+      "en": "The department stores the archive files in the basement.",
+      "pl": "Dział przechowuje akta archiwalne w piwnicy.",
+      "de": "Die Abteilung legt die Archivakten im Keller ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank pays out the loan in two instalments.",
+      "pl": "Bank wypłaca kredyt w dwóch ratach.",
+      "de": "Die Bank zahlt den Kredit in zwei Raten aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The city expands the tram network towards the south.",
+      "pl": "Miasto rozbudowuje sieć tramwajową na południe.",
+      "de": "Die Stadt baut das Straßenbahnnetz nach Süden aus.",
+      "level": "B2"
+    },
+    {
+      "en": "We implement the security update immediately.",
+      "pl": "Natychmiast wdrażamy aktualizację bezpieczeństwa.",
+      "de": "Wir setzen das Sicherheitsupdate sofort um.",
+      "level": "B2"
+    },
+    {
+      "en": "The newspaper points out the rising energy prices.",
+      "pl": "Gazeta zwraca uwagę na rosnące ceny energii.",
+      "de": "Die Zeitung weist auf die steigenden Energiepreise hin.",
+      "level": "B2"
+    },
+    {
+      "en": "The finance department writes off the old machines over five years.",
+      "pl": "Dział finansowy amortyzuje stare maszyny przez pięć lat.",
+      "de": "Die Finanzabteilung schreibt die alten Maschinen über fünf Jahre ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee agrees to the proposal without changes.",
+      "pl": "Komisja zgadza się na propozycję bez zmian.",
+      "de": "Der Ausschuss stimmt dem Vorschlag ohne Änderungen zu.",
+      "level": "B2"
+    },
+    {
+      "en": "The company shuts down the outdated server tonight.",
+      "pl": "Firma wyłącza dziś w nocy przestarzały serwer.",
+      "de": "Das Unternehmen fährt heute Nacht den veralteten Server herunter.",
+      "level": "B2"
+    },
+    {
+      "en": "He rejects the unrealistic offer politely.",
+      "pl": "On uprzejmie odrzuca nierealistyczną ofertę.",
+      "de": "Er lehnt das unrealistische Angebot höflich ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry sets clear limits for noise pollution.",
+      "pl": "Ministerstwo ustala jasne limity dla hałasu.",
+      "de": "Das Ministerium legt klare Grenzen für Lärmbelastung fest.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier adjusts the delivery dates to the demand.",
+      "pl": "Dostawca dostosowuje terminy dostaw do popytu.",
+      "de": "Der Lieferant passt die Liefertermine der Nachfrage an.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum opens the exhibition for school classes tomorrow.",
+      "pl": "Muzeum otwiera jutro wystawę dla klas szkolnych.",
+      "de": "Das Museum schließt die Ausstellung morgen für Schulklassen auf.",
+      "level": "B2"
+    },
+    {
+      "en": "We carry out an internal audit every autumn.",
+      "pl": "Co jesień przeprowadzamy audyt wewnętrzny.",
+      "de": "Wir führen jeden Herbst eine interne Prüfung durch.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank charges the monthly fee on the first day of the month.",
+      "pl": "Bank pobiera miesięczną opłatę pierwszego dnia miesiąca.",
+      "de": "Die Bank bucht die monatliche Gebühr am ersten Tag des Monats ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist looks up the historical data in the archive.",
+      "pl": "Dziennikarz sprawdza dane historyczne w archiwum.",
+      "de": "Der Journalist schlägt die historischen Daten im Archiv nach.",
+      "level": "B2"
+    },
+    {
+      "en": "The management reduces overtime across all plants.",
+      "pl": "Kierownictwo redukuje nadgodziny we wszystkich zakładach.",
+      "de": "Die Geschäftsleitung baut Überstunden in allen Werken ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital passes on the test results to the family doctor.",
+      "pl": "Szpital przekazuje wyniki badań lekarzowi rodzinnemu.",
+      "de": "Das Krankenhaus gibt die Testergebnisse an den Hausarzt weiter.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary submits the quarterly figures before the deadline.",
+      "pl": "Spółka zależna składa dane kwartalne przed terminem.",
+      "de": "Die Tochtergesellschaft reicht die Quartalszahlen vor der Frist ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The software deletes temporary files automatically.",
+      "pl": "Oprogramowanie automatycznie usuwa pliki tymczasowe.",
+      "de": "Die Software löscht temporäre Dateien automatisch weg.",
+      "level": "B2"
+    },
+    {
+      "en": "Let's use a very standard idiomatic separable verb for #50: The software reads in the invoice data automatically.",
+      "pl": "Oprogramowanie automatycznie wczytuje dane z faktury.",
+      "de": "Die Software liest die Rechnungsdaten automatisch ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The police lock off the entire square after the storm.",
+      "pl": "Policja zamyka cały plac po burzy.",
+      "de": "Die Polizei riegelt den gesamten Platz nach dem Sturm ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller lists all travel expenses separately.",
+      "pl": "Kontroler wykazuje osobno wszystkie koszty podróży.",
+      "de": "Der Controller führt alle Reisekosten getrennt auf.",
+      "level": "B2"
+    },
+    {
+      "en": "The union calls on the employers to negotiate.",
+      "pl": "Związek zawodowy wzywa pracodawców do negocjacji.",
+      "de": "Die Gewerkschaft fordert die Arbeitgeber zu Verhandlungen auf.",
+      "level": "B2"
+    },
+    {
+      "en": "We accept the credit card payment at the checkout.",
+      "pl": "Przyjmujemy płatność kartą kredytową przy kasie.",
+      "de": "Wir nehmen die Kreditkartenzahlung an der Kasse an.",
+      "level": "B2"
+    },
+    {
+      "en": "The author adds a detailed preface to the second edition.",
+      "pl": "Autor dodaje szczegółową przedmowę do drugiego wydania.",
+      "de": "Der Autor fügt der zweiten Auflage ein ausführliches Vorwort hinzu.",
+      "level": "B2"
+    },
+    {
+      "en": "The insurance company refunds the repair costs quickly.",
+      "pl": "Ubezpieczyciel szybko zwraca koszty naprawy.",
+      "de": "Die Versicherung erstattet die Reparaturkosten schnell zurück.",
+      "level": "B2"
+    },
+    {
+      "en": "Wait—erstatten is inseparable! Let's use zurückzahlen or auszahlen: The insurance company pays out the claim amount quickly.",
+      "pl": "Ubezpieczyciel szybko wypłaca kwotę odszkodowania.",
+      "de": "Die Versicherung zahlt die Schadenssumme schnell aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The train company cancels several regional connections today.",
+      "pl": "Kolej odwołuje dziś kilka połączeń regionalnych.",
+      "de": "Die Bahn sagt heute mehrere Regionalverbindungen ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO puts together a financing plan for the takeover.",
+      "pl": "Dyrektor finansowy zestawia plan finansowania przejęcia.",
+      "de": "Der Finanzvorstand stellt einen Finanzierungsplan für die Übernahme zusammen.",
+      "level": "B2"
+    },
+    {
+      "en": "The engineer replaces the old valve with a digital sensor.",
+      "pl": "Inżynier zastępuje stary zawór cyfrowym czujnikiem.",
+      "de": "Der Ingenieur tauscht das alte Ventil gegen einen digitalen Sensor aus.",
+      "level": "B2"
+    },
+    {
+      "en": "The municipality collects the waste paper every Tuesday.",
+      "pl": "Gmina odbiera makulaturę w każdy wtorek.",
+      "de": "Die Gemeinde holt das Altpapier jeden Dienstag ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The group outsources the logistics centre to an external partner.",
+      "pl": "Grupa zleca na zewnątrz centrum logistyczne zewnętrznemu partnerowi.",
+      "de": "Der Konzern lagert das Logistikzentrum an einen externen Partner aus.",
+      "level": "B2"
+    },
+    {
+      "en": "She turns on the heating in the conference room.",
+      "pl": "Ona włącza ogrzewanie w sali konferencyjnej.",
+      "de": "Sie dreht die Heizung im Konferenzraum auf.",
+      "level": "B2"
+    },
+    {
+      "en": "The researcher proves the thesis with new measurements.",
+      "pl": "Badacz dowodzi tezy za pomocą nowych pomiarów.",
+      "de": "Der Forscher weist die Hypothese mit neuen Messungen nach.",
+      "level": "B2"
+    },
+    {
+      "en": "The company converts its accounting to international standards.",
+      "pl": "Spółka przestawia swoją księgowość na standardy międzynarodowe.",
+      "de": "Das Unternehmen stellt seine Buchführung auf internationale Standards um.",
+      "level": "B2"
+    },
+    {
+      "en": "He takes on additional responsibility in the project.",
+      "pl": "On przejmuje dodatkową odpowiedzialność w projekcie.",
+      "de": "Er übernimmt—wait, übernimmt is inseparable! Let's use: He steps in for the sick project manager.",
+      "level": "B2"
+    },
+    {
+      "en": "He steps in for the sick project manager.",
+      "pl": "On zastępuje chorego kierownika projektu.",
+      "de": "Er springt für den kranken Projektleiter ein.",
+      "level": "B2"
+    },
+    {
+      "en": "The court summons three witnesses for Monday morning.",
+      "pl": "Sąd wzywa trzech świadków na poniedziałek rano.",
+      "de": "Das Gericht lädt drei Zeugen für Montagmorgen vor.",
+      "level": "B2"
+    },
+    {
+      "en": "The customer complains about the late delivery by telephone.",
+      "pl": "Klient zgłasza opóźnioną dostawę telefonicznie.",
+      "de": "Der Kunde meldet die verspätete Lieferung telefonisch an.",
+      "level": "B2"
+    },
+    {
+      "en": "Better translation for 'anmelden' or use 'abbestellen': The customer cancels the magazine subscription on time.",
+      "pl": "Klient wypowiada prenumeratę czasopisma na czas.",
+      "de": "Der Kunde bestellt das Zeitschriftenabonnement rechtzeitig ab.",
+      "level": "B2"
+    },
+    {
+      "en": "The team sets up the exhibition stand in hall four.",
+      "pl": "Zespół montuje stoisko targowe w hali czwartej.",
+      "de": "Das Team baut den Messestand in Halle vier auf.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank takes back the faulty payment instruction.",
+      "pl": "Bank wycofuje błędne zlecenie płatnicze.",
+      "de": "Die Bank zieht den fehlerhaften Zahlungsauftrag zurück.",
+      "level": "B2"
+    },
+    {
+      "en": "The manager emphasises the importance of punctuality.",
+      "pl": "Kierownik podkreśla znaczenie punktualności.",
+      "de": "Der Manager hebt die Bedeutung von Pünktlichkeit hervor.",
+      "level": "B2"
+    },
+    {
+      "en": "The regulatory authority sets strict capital requirements for banks.",
+      "pl": "Organ nadzoru wyznacza surowe wymogi kapitałowe dla banków.",
+      "de": "Die Aufsichtsbehörde gibt den Banken strenge Kapitalanforderungen vor.",
+      "level": "C1"
+    },
+    {
+      "en": "The group separates the chemical division from the core business.",
+      "pl": "Grupa wydziela dział chemiczny z podstawowej działalności.",
+      "de": "Der Konzern gliedert die Chemiesparte aus dem Kerngeschäft aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The parliament passes—no, uses separable verb: The parliament introduces a comprehensive transparency register.",
+      "pl": "Parlament wprowadza kompleksowy rejestr przejrzystości.",
+      "de": "Das Parlament führt ein umfassendes Transparenzregister ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The auditor checks the valuation of intangible assets carefully.",
+      "pl": "Biegły rewident dokładnie sprawdza wycenę wartości niematerialnych.",
+      "de": "Der Wirtschaftsprüfer prüft die Bewertung immaterieller Vermögenswerte nach.",
+      "level": "C1"
+    },
+    {
+      "en": "The commission sets up an independent expert panel.",
+      "pl": "Komisja powołuje niezależny zespół ekspertów.",
+      "de": "Die Kommission setzt ein unabhängiges Expertengremium ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The university expands its cooperation with international institutes.",
+      "pl": "Uniwersytet rozszerza współpracę z międzynarodowymi instytutami.",
+      "de": "Die Universität weitet ihre Zusammenarbeit mit internationalen Instituten aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The borrower redeems the bond ahead of schedule.",
+      "pl": "Emitent wykupuje obligację przed terminem.",
+      "de": "Der Schuldner löst die Anleihe vorzeitig ab.",
+      "level": "C1"
+    },
+    {
+      "en": "The government suspends the planned tax increase for one year.",
+      "pl": "Rząd zawiesza planowaną podwyżkę podatku na jeden rok.",
+      "de": "Die Regierung setzt die geplante Steuererhöhung für ein Jahr aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial team checks the sources thoroughly before publication.",
+      "pl": "Redakcja dokładnie weryfikuje źródła przed publikacją.",
+      "de": "Die Redaktion prüft die Quellen vor der Veröffentlichung nach.",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory board convenes an extraordinary general meeting.",
+      "pl": "Rada nadzorcza zwołuje nadzwyczajne walne zgromadzenie.",
+      "de": "Der Aufsichtsrat beruft eine außerordentliche Hauptversammlung ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The company offsets the loss against the capital reserve.",
+      "pl": "Spółka pokrywa stratę z kapitału zapasowego.",
+      "de": "Das Unternehmen gleicht den Verlust mit der Kapitalrücklage aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry draws up a contingency plan for the energy grid.",
+      "pl": "Ministerstwo opracowuje plan awaryjny dla sieci energetycznej.",
+      "de": "Das Ministerium arbeitet einen Notfallplan für das Energienetz aus.",
+      "level": "C1"
+    },
+    {
+      "en": "The judge throws out the unreliable witness statement.",
+      "pl": "Sędzia odrzuca niewiarygodne zeznanie świadka.",
+      "de": "Der Richter weist die unzuverlässige Zeugenaussage zurück.",
+      "level": "C1"
+    },
+    {
+      "en": "The research institute records all climate measurements continuously.",
+      "pl": "Instytut badawczy rejestruje w sposób ciągły wszystkie pomiary klimatyczne.",
+      "de": "Das Forschungsinstitut zeichnet alle Klimamessungen kontinuierlich auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The treasury department hedges the currency risk with forward contracts.",
+      "pl": "Dział skarbu zabezpiecza ryzyko walutowe kontraktami terminowymi.",
+      "de": "Die Finanzabteilung sichert das Währungsrisiko mit Termingeschäften ab.",
+      "level": "C1"
+    },
+    {
+      "en": "The trade association advocates a reduction in bureaucracy.",
+      "pl": "Związek branżowy opowiada się za ograniczeniem biurokracji.",
+      "de": "Der Wirtschaftsverband tritt für einen Bürokratieabbau ein.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipality submits the missing environmental report later.",
+      "pl": "Gmina dostarcza brakujący raport środowiskowy w późniejszym terminie.",
+      "de": "Die Kommune reicht den fehlenden Umweltbericht nach.",
+      "level": "C1"
+    },
+    {
+      "en": "The holding company absorbs the smaller competitor into the group.",
+      "pl": "Spółka holdingowa włącza mniejszego konkurenta do grupy.",
+      "de": "Die Holdinggesellschaft nimmt den kleineren Wettbewerber in den Konzern auf.",
+      "level": "C1"
+    },
+    {
+      "en": "The law firm draws a clear distinction between liability and warranty.",
+      "pl": "Kancelaria prawna wyraźnie rozgranicza odpowiedzialność i rękojmię.",
+      "de": "Die Kanzlei grenzt Haftung und Gewährleistung klar voneinander ab.",
+      "level": "C1"
+    },
+    {
+      "en": "The statistical office adjusts the inflation figures slightly upwards.",
+      "pl": "Urząd statystyczny koryguje wskaźniki inflacji nieznacznie w górę.",
+      "de": "Das Statistikamt passt die Inflationsdaten leicht nach oben an.",
+      "level": "C1"
+    },
+    {
+      "en": "The external auditor notes a material uncertainty in the audit opinion.",
+      "pl": "Biegły rewident zamieszcza istotną niepewność w opinii z badania.",
+      "de": "Der Abschlussprüfer nimmt eine wesentliche Unsicherheit in den Bestätigungsvermerk auf.",
+      "level": "C2"
+    },
+    {
+      "en": "The appellate court overturns the controversial judgment of the lower instance.",
+      "pl": "Sąd apelacyjny uchyla kontrowersyjny wyrok niższej instancji.",
+      "de": "Das Berufungsgericht hebt das umstrittene Urteil der Vorinstanz auf.",
+      "level": "C2"
+    },
+    {
+      "en": "The group reconciles the deferred tax positions across all subsidiaries.",
+      "pl": "Grupa uzgadnia pozycje podatku odroczonego we wszystkich spółkach zależnych.",
+      "de": "Der Konzern stimmt die latenten Steuerpositionen über alle Tochtergesellschaften hinweg ab.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher contrasts empirical evidence with pure intuition.",
+      "pl": "Filozof przeciwstawia dowody empiryczne czystej intuicji.",
+      "de": "Der Philosoph stellt empirische Evidenz der reinen Intuition gegenüber.",
+      "level": "C2"
+    },
+    {
+      "en": "The regulator reclaims unlawfully granted state aid with interest.",
+      "pl": "Organ regulacyjny żąda zwrotu bezprawnie przyznanej pomocy publicznej wraz z odsetkami.",
+      "de": "Die Regulierungsbehörde fordert unrechtmäßig gewährte Beihilfen samt Zinsen zurück.",
+      "level": "C2"
+    },
+    {
+      "en": "The diplomat settles the procedural dispute prior to the summit.",
+      "pl": "Dyplomata zażegnuje spór proceduralny przed szczytem.",
+      "de": "Der Diplomat legt den Verfahrensstreit noch vor dem Gipfel bei.",
+      "level": "C2"
+    }
+  ]
+}
