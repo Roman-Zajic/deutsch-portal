@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "043",
+    "code": "043",
+    "level": "A2",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Positional vs. Directional Verb Pairs: stehen/stellen, liegen/legen, sitzen/setzen, hängen",
+      "pl": "Czasowniki określające pozycję i kierunek: stehen/stellen, liegen/legen, sitzen/setzen, hängen"
+    },
+    "subtitle": "Positions- und Richtungsverben"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>English speakers commonly rely on one multipurpose verb—<strong>put</strong>—regardless of whether an object ends up upright, flat, seated, or suspended. German is far more visual and precise: it divides spatial actions into strict <strong>positional vs. directional verb pairs</strong>. Positional verbs (<em>stehen, liegen, sitzen, hängen</em>) describe a static location and answer <em>Wo?</em> (Where?), whereas directional verbs (<em>stellen, legen, setzen, hängen</em>) describe an action that moves something into that position and answer <em>Wohin?</em> (Where to?). For Polish learners, the meaning feels intuitive—similar to <em>stać / stawiać</em> or <em>leżeć / kłaść</em>—yet German adds essential case and conjugation rules.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Positional verbs (<em>stehen, liegen, sitzen, hängen</em>) take <strong>no direct object</strong>, trigger the <strong>dative</strong> after two-way prepositions (<em>Wo?</em>), and are <strong>irregular</strong>. Directional verbs (<em>stellen, legen, setzen, hängen</em>) require an <strong>accusative object</strong> (or reflexive pronoun), trigger the <strong>accusative</strong> after two-way prepositions (<em>Wohin?</em>), and are <strong>regular</strong>.</div>",
+        "<h3>1. The four pairs: upright, flat, seated, and hanging</h3><p>Choosing the right German verb begins with picturing an object's orientation—or its figurative posture in formal prose. Items with a vertical base or legs (cups, lamps, buildings, monitors, figures in a report) <strong>stand</strong> (<em>stehen / stellen</em>). Flat or flexible items (documents, keys, carpets, cities on a map) <strong>lie</strong> (<em>liegen / legen</em>). People, animals, or fitted elements (glasses, a lid, board members) <strong>sit</strong> (<em>sitzen / setzen</em>). Suspended objects (pictures, coats, flags) <strong>hang</strong> (<em>hängen / hängen</em>).</p><ul><li><em>Die Akte <strong>liegt auf dem</strong> Schreibtisch.</em> (flat document at rest: <em>Wo?</em> → Dative)</li><li><em>Ich <strong>lege</strong> die Akte <strong>auf den</strong> Schreibtisch.</em> (placing it flat: <em>Wohin?</em> → Accusative)</li><li><em>Der Drucker <strong>steht neben dem</strong> Regal.</em> (upright machine at rest: <em>Wo?</em> → Dative)</li><li><em>Wir <strong>stellen</strong> den Drucker <strong>neben das</strong> Regal.</em> (moving it upright: <em>Wohin?</em> → Accusative)</li></ul><p>Polish distinguishes these pairs in a similar way (<em>stać/stawiać, leżeć/kłaść, siedzieć/sadzać, wisieć/wieszać</em>). The main trap is forgetting to switch the German preposition from dative to accusative or omitting the reflexive pronoun when someone sits or lies down.</p>",
+        "<table><thead><tr><th>Orientation</th><th>Positional (Wo? + Dative)</th><th>Directional (Wohin? + Accusative)</th><th>Example Pair</th></tr></thead><tbody><tr><td>Upright / Vertical</td><td class='de'><strong>stehen</strong></td><td class='de'><strong>stellen</strong></td><td class='de'>Die Lampe steht am Bett. / Ich stelle sie ans Bett.</td></tr><tr><td>Flat / Horizontal</td><td class='de'><strong>liegen</strong></td><td class='de'><strong>legen</strong></td><td class='de'>Das Buch liegt im Regal. / Er legt es ins Regal.</td></tr><tr><td>Seated / Fixed</td><td class='de'><strong>sitzen</strong></td><td class='de'><strong>setzen</strong></td><td class='de'>Das Kind sitzt auf dem Stuhl. / Sie setzt es auf den Stuhl.</td></tr><tr><td>Suspended</td><td class='de'><strong>hängen</strong></td><td class='de'><strong>hängen</strong></td><td class='de'>Das Bild hängt an der Wand. / Wir hängen es an die Wand.</td></tr></tbody></table>",
+        "<h3>2. Two-way prepositions, reflexives, and the hidden split of <em>hängen</em></h3><p>Whenever these verbs combine with a two-way preposition (<em>an, auf, hinter, in, neben, über, unter, vor, zwischen</em>), the verb determines the case. Positional verbs express rest and require the <strong>dative</strong>; directional verbs express movement toward a target and require the <strong>accusative</strong>.</p><p>Because <em>stellen, legen,</em> and <em>setzen</em> are transitive, they demand a direct object. When people move their own bodies into a seated or lying posture, German requires a <strong>reflexive pronoun</strong> in the accusative: <em>Ich <strong>setze mich</strong> auf das Sofa</em> (I sit down on the sofa) or <em>Er <strong>legt sich</strong> aufs Bett</em> (He lies down on the bed). Furthermore, <em>hängen</em> looks identical in the present tense for both meanings, so only the object and prepositional case show the difference—until the past tense reveals two completely separate forms.</p><p>In <em>Präteritum</em> and <em>Perfekt</em>, positional verbs are <strong>strong (irregular)</strong> with vowel changes, whereas directional verbs are strictly <strong>weak (regular)</strong> with <em>-te</em> and <em>ge-...-t</em>.</p>",
+        "<table><thead><tr><th>Verb &amp; Type</th><th>Present (er/sie)</th><th>Präteritum</th><th>Perfekt</th><th>Case After Prep.</th></tr></thead><tbody><tr><td><strong>stehen</strong> / <strong>stellen</strong></td><td class='de'>steht / stellt</td><td class='de'><strong>stand</strong> / <strong>stellte</strong></td><td class='de'>hat <strong>gestanden</strong> / <strong>gestellt</strong></td><td>Dat. / Akk.</td></tr><tr><td><strong>liegen</strong> / <strong>legen</strong></td><td class='de'>liegt / legt</td><td class='de'><strong>lag</strong> / <strong>legte</strong></td><td class='de'>hat <strong>gelegen</strong> / <strong>gelegt</strong></td><td>Dat. / Akk.</td></tr><tr><td><strong>sitzen</strong> / <strong>setzen</strong></td><td class='de'>sitzt / setzt</td><td class='de'><strong>saß</strong> / <strong>setzte</strong></td><td class='de'>hat <strong>gesessen</strong> / <strong>gesetzt</strong></td><td>Dat. / Akk.</td></tr><tr><td><strong>hängen</strong> (Pos. / Dir.)</td><td class='de'>hängt / hängt</td><td class='de'><strong>hing</strong> / <strong>hängte</strong></td><td class='de'>hat <strong>gehangen</strong> / <strong>gehängt</strong></td><td>Dat. / Akk.</td></tr></tbody></table>",
+        "<h3>3. Figurative and professional expressions</h3><p>At B2–C2 level, these four pairs drive countless idioms in journalism, law, and corporate finance, and the spatial logic remains intact. Compare <em>im Mittelpunkt <strong>stehen</strong></em> (to be the focus) with <em>etwas in den Mittelpunkt <strong>stellen</strong></em> (to place something at the center). Similarly, managers <em><strong>legen</strong> Wert auf Qualität</em> (attach importance to quality), regulators <em><strong>setzen</strong> eine Frist</em> (set a deadline), responsibility <em><strong>liegt</strong> beim Vorstand</em> (lies with the board), and projects <em><strong>hängen</strong> am Budget</em> (depend on the budget). Recognising the core verb clarifies both meaning and case.</p>",
+        "<div class='box warn'><strong>Common mistakes: mixing up verbs, dropping sich, or confusing hing/hängte</strong><p>✗ Ich <strong>stehe</strong> die Vase auf dem Tisch. / Er <strong>sitzt sich</strong> auf den Stuhl. / Das Bild hat an der Wand <strong>gehängt</strong>.</p><p>✓ Ich <strong>stelle</strong> die Vase auf <strong>den</strong> Tisch. / Er <strong>setzt sich</strong> auf den Stuhl. / Das Bild hat an der Wand <strong>gehangen</strong>.</p><p>Check first whether something is <em>already at rest</em> (positional + dative + irregular) or <em>being moved</em> (directional + accusative + regular).</p></div>",
+        "<div class='box tip'><strong>Memory aid: vowel clues</strong><p>Positional verbs contain long or high vowels (<em>st<strong>eh</strong>en, l<strong>ie</strong>gen, s<strong>i</strong>tzen</em>) and irregular past stems (<em>stand, lag, saß, hing</em>). Directional verbs mostly feature <strong>-e-</strong> (<em>st<strong>e</strong>llen, l<strong>e</strong>gen, s<strong>e</strong>tzen</em>), take a direct accusative object, and form their past regularly with <strong>-te</strong>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Wo? → Dative</strong><p><em>stehen, liegen, sitzen, hängen</em> (static, irregular past)</p></div><div class='tile'><strong>Wohin? → Accusative</strong><p><em>stellen, legen, setzen, hängen</em> (action, regular <em>-te</em> past)</p></div><div class='tile'><strong>Reflexive posture</strong><p><em>sich setzen</em> (sit down), <em>sich legen</em> (lie down)</p></div><div class='tile'><strong>hängen in past</strong><p><em>hing / gehangen</em> (rest) vs. <em>hängte / gehängt</em> (action)</p></div></div>"
+      ],
+      "pl": [
+        "<p>Osoby mówiące po angielsku używają zwykle jednego uniwersalnego czasownika <strong>put</strong>, niezależnie od tego, czy przedmiot stoi, leży, siedzi czy wisi. Niemiecki jest znacznie bardziej obrazowy i precyzyjny: dzieli czasowniki przestrzenne na ścisłe <strong>pary określające pozycję i kierunek</strong>. Czasowniki pozycyjne (<em>stehen, liegen, sitzen, hängen</em>) opisują stan spoczynku i odpowiadają na pytanie <em>Wo?</em> (Gdzie?), natomiast czasowniki kierunkowe (<em>stellen, legen, setzen, hängen</em>) opisują przemieszczanie czegoś i odpowiadają na pytanie <em>Wohin?</em> (Dokąd?). Dla Polaków to rozróżnienie jest naturalne—jak <em>stać / stawiać</em> czy <em>leżeć / kłaść</em>—lecz niemiecki dodaje tu ważne reguły przypadków i odmiany.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Czasowniki pozycyjne (<em>stehen, liegen, sitzen, hängen</em>) są <strong>nieprzechodnie</strong> (bez dopełnienia w bierniku), po przyimkach zmiennych wymagają <strong>celownika</strong> (<em>Wo?</em>) i są <strong>nieregularne</strong>. Czasowniki kierunkowe (<em>stellen, legen, setzen, hängen</em>) wymagają <strong>dopełnienia w bierniku</strong> (lub zaimka zwrotnego), łączą się z <strong>biernikiem</strong> po przyimkach (<em>Wohin?</em>) i są <strong>regularne</strong>.</div>",
+        "<h3>1. Cztery pary: w pionie, na płasko, w pozycji siedzącej i w zwisie</h3><p>Wybór właściwego czasownika zaczyna się od wyobrażenia ułożenia przedmiotu—lub jego przenośnej pozycji w tekstach formalnych. Obiekty z pionową podstawą lub nogami (kubki, lampy, budynki, monitory, liczby w tabeli) <strong>stoją</strong> (<em>stehen / stellen</em>). Przedmioty płaskie lub elastyczne (dokumenty, klucze, dywany, miasta na mapie) <strong>leżą</strong> (<em>liegen / legen</em>). Ludzie, zwierzęta i elementy dopasowane (okulary, pokrywka, członkowie zarządu) <strong>siedzą</strong> (<em>sitzen / setzen</em>). Przedmioty zawieszone (obrazy, płaszcze, flagi) <strong>wiszą</strong> (<em>hängen / hängen</em>).</p><ul><li><em>Die Akte <strong>liegt auf dem</strong> Schreibtisch.</em> (płaski dokument w spoczynku: <em>Wo?</em> → Celownik)</li><li><em>Ich <strong>lege</strong> die Akte <strong>auf den</strong> Schreibtisch.</em> (kładzenie na płasko: <em>Wohin?</em> → Biernik)</li><li><em>Der Drucker <strong>steht neben dem</strong> Regal.</em> (stojące urządzenie w spoczynku: <em>Wo?</em> → Celownik)</li><li><em>Wir <strong>stellen</strong> den Drucker <strong>neben das</strong> Regal.</em> (stawianie na miejscu: <em>Wohin?</em> → Biernik)</li></ul><p>Język polski rozróżnia te pary bardzo podobnie (<em>stać/stawiać, leżeć/kłaść, siedzieć/sadzać, wisieć/wieszać</em>). Główną pułapką jest zapominanie o zmianie przypadka po przyimku z celownika na biernik lub pomijanie zaimka zwrotnego, gdy ktoś siada albo się kładzie.</p>",
+        "<table><thead><tr><th>Ułożenie</th><th>Pozycja (Wo? + Celownik)</th><th>Kierunek (Wohin? + Biernik)</th><th>Para przykładów</th></tr></thead><tbody><tr><td>Pionowe</td><td class='de'><strong>stehen</strong></td><td class='de'><strong>stellen</strong></td><td class='de'>Die Lampe steht am Bett. / Ich stelle sie ans Bett.</td></tr><tr><td>Poziome / płaskie</td><td class='de'><strong>liegen</strong></td><td class='de'><strong>legen</strong></td><td class='de'>Das Buch liegt im Regal. / Er legt es ins Regal.</td></tr><tr><td>Siedzące / osadzone</td><td class='de'><strong>sitzen</strong></td><td class='de'><strong>setzen</strong></td><td class='de'>Das Kind sitzt auf dem Stuhl. / Sie setzt es auf den Stuhl.</td></tr><tr><td>Wiszące</td><td class='de'><strong>hängen</strong></td><td class='de'><strong>hängen</strong></td><td class='de'>Das Bild hängt an der Wand. / Wir hängen es an die Wand.</td></tr></tbody></table>",
+        "<h3>2. Przyimki zmienne, zwrotność i ukryty podział czasownika <em>hängen</em></h3><p>Gdy czasowniki te występują z przyimkiem zmiennym (<em>an, auf, hinter, in, neben, über, unter, vor, zwischen</em>), to właśnie czasownik decyduje o przypadku. Czasowniki pozycyjne wyrażają spoczynek i wymagają <strong>celownika</strong>; czasowniki kierunkowe oznaczają ruch ku celowi i wymagają <strong>biernika</strong>.</p><p>Ponieważ <em>stellen, legen</em> i <em>setzen</em> są przechodnie, potrzebują dopełnienia bliższego. Gdy człowiek sam przyjmuje pozycję siedzącą lub leżącą, niemiecki wymaga <strong>zaimka zwrotnego</strong> w bierniku: <em>Ich <strong>setze mich</strong> auf das Sofa</em> (Siadam na kanapie) lub <em>Er <strong>legt sich</strong> aufs Bett</em> (Kładzie się na łóżku). Ponadto <em>hängen</em> ma w czasie teraźniejszym identyczne formy dla obu znaczeń, więc różnicę widać tylko po dopełnieniu i przypadku po przyimku—aż do czasu przeszłego, który ujawnia dwa zupełnie odrębne wzory.</p><p>W czasach <em>Präteritum</em> i <em>Perfekt</em> czasowniki pozycyjne są <strong>mocne (nieregularne)</strong> ze zmianą samogłoski, natomiast kierunkowe są zawsze <strong>słabe (regularne)</strong> z <em>-te</em> oraz <em>ge-...-t</em>.</p>",
+        "<table><thead><tr><th>Czasownik i typ</th><th>Teraźniejszy (er/sie)</th><th>Präteritum</th><th>Perfekt</th><th>Przypadek po przyimku</th></tr></thead><tbody><tr><td><strong>stehen</strong> / <strong>stellen</strong></td><td class='de'>steht / stellt</td><td class='de'><strong>stand</strong> / <strong>stellte</strong></td><td class='de'>hat <strong>gestanden</strong> / <strong>gestellt</strong></td><td>Cel. / Biern.</td></tr><tr><td><strong>liegen</strong> / <strong>legen</strong></td><td class='de'>liegt / legt</td><td class='de'><strong>lag</strong> / <strong>legte</strong></td><td class='de'>hat <strong>gelegen</strong> / <strong>gelegt</strong></td><td>Cel. / Biern.</td></tr><tr><td><strong>sitzen</strong> / <strong>setzen</strong></td><td class='de'>sitzt / setzt</td><td class='de'><strong>saß</strong> / <strong>setzte</strong></td><td class='de'>hat <strong>gesessen</strong> / <strong>gesetzt</strong></td><td>Cel. / Biern.</td></tr><tr><td><strong>hängen</strong> (Poz. / Kier.)</td><td class='de'>hängt / hängt</td><td class='de'><strong>hing</strong> / <strong>hängte</strong></td><td class='de'>hat <strong>gehangen</strong> / <strong>gehängt</strong></td><td>Cel. / Biern.</td></tr></tbody></table>",
+        "<h3>3. Zastosowania przenośne i biznesowe</h3><p>Na poziomach B2–C2 te cztery pary napędzają liczne idiomy w prasie, prawie i finansach przedsiębiorstw, zachowując tę samą logikę przestrzenną. Porównaj <em>im Mittelpunkt <strong>stehen</strong></em> (być w centrum uwagi) z <em>etwas in den Mittelpunkt <strong>stellen</strong></em> (stawiać coś w centrum). Podobnie menedżerowie <em><strong>legen</strong> Wert auf Qualität</em> (przywiązują wagę do jakości), regulatorzy <em><strong>setzen</strong> eine Frist</em> (wyznaczają termin), odpowiedzialność <em><strong>liegt</strong> beim Vorstand</em> (spoczywa na zarządzie), a projekty <em><strong>hängen</strong> am Budget</em> (zależą od budżetu). Rozpoznanie czasownika podstawowego ułatwia dobór sensu i przypadka.</p>",
+        "<div class='box warn'><strong>Częste błędy: mylenie czasowników, pomijanie sich lub mylenie hing/hängte</strong><p>✗ Ich <strong>stehe</strong> die Vase auf dem Tisch. / Er <strong>sitzt sich</strong> auf den Stuhl. / Das Bild hat an der Wand <strong>gehängt</strong>.</p><p>✓ Ich <strong>stelle</strong> die Vase auf <strong>den</strong> Tisch. / Er <strong>setzt sich</strong> auf den Stuhl. / Das Bild hat an der Wand <strong>gehangen</strong>.</p><p>Sprawdź najpierw, czy coś <em>już spoczywa</em> (pozycja + celownik + nieregularny), czy <em>jest przemieszczane</em> (kierunek + biernik + regularny).</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: wskazówki samogłoskowe</strong><p>Czasowniki pozycyjne mają długie lub wysokie samogłoski (<em>st<strong>eh</strong>en, l<strong>ie</strong>gen, s<strong>i</strong>tzen</em>) i nieregularne formy przeszłe (<em>stand, lag, saß, hing</em>). Czasowniki kierunkowe mają głównie <strong>-e-</strong> (<em>st<strong>e</strong>llen, l<strong>e</strong>gen, s<strong>e</strong>tzen</em>), wymagają dopełnienia w bierniku i tworzą czas przeszły regularnie z <strong>-te</strong>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Wo? → Celownik</strong><p><em>stehen, liegen, sitzen, hängen</em> (spoczynek, nieregularny)</p></div><div class='tile'><strong>Wohin? → Biernik</strong><p><em>stellen, legen, setzen, hängen</em> (ruch, regularny z <em>-te</em>)</p></div><div class='tile'><strong>Pozycja zwrotna</strong><p><em>sich setzen</em> (usiąść), <em>sich legen</em> (położyć się)</p></div><div class='tile'><strong>hängen w przeszłym</strong><p><em>hing / gehangen</em> (stan) vs. <em>hängte / gehängt</em> (czynność)</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Die Tasse **steht auf dem** Tisch.",
+      "en": "The cup is standing on the table.",
+      "pl": "Filiżanka stoi na stole.",
+      "level": "A1"
+    },
+    {
+      "de": "Ich **stelle** das Glas **auf den** Tisch.",
+      "en": "I put the glass upright on the table.",
+      "pl": "Stawiam szklankę na stole.",
+      "level": "A1"
+    },
+    {
+      "de": "Der Schlüssel **liegt auf dem** Stuhl.",
+      "en": "The key is lying on the chair.",
+      "pl": "Klucz leży na krześle.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie **legt** ihren Mantel **auf das** Bett.",
+      "en": "She lays her coat on the bed.",
+      "pl": "Ona kładzie swój płaszcz na łóżku.",
+      "level": "A2"
+    },
+    {
+      "de": "Wir **setzen uns an den** großen Tisch.",
+      "en": "We sit down at the big table.",
+      "pl": "Siadamy przy dużym stole.",
+      "level": "A2"
+    },
+    {
+      "de": "Das Foto **hängt an der** Wand im Flur.",
+      "en": "The photo is hanging on the wall in the hallway.",
+      "pl": "Zdjęcie wisi na ścianie w przedpokoju.",
+      "level": "A2"
+    },
+    {
+      "de": "Gestern **hing** die Jacke noch **im** Schrank.",
+      "en": "Yesterday the jacket was still hanging in the wardrobe.",
+      "pl": "Wczoraj kurtka wisiała jeszcze w szafie.",
+      "level": "B1"
+    },
+    {
+      "de": "Er **hängte** das neue Schild **über die** Tür.",
+      "en": "He hung the new sign above the door.",
+      "pl": "On powiesił nowy szyld nad drzwiami.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Mappe **hat** den ganzen Morgen **auf dem** Schreibtisch **gelegen**.",
+      "en": "The folder lay on the desk all morning.",
+      "pl": "Teczka leżała na biurku przez cały ranek.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Assistentin **hat** den Drucker **neben das** Regal **gestellt**.",
+      "en": "The assistant put the printer next to the shelf.",
+      "pl": "Asystentka postawiła drukarkę obok regału.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Wirtschaftskrise **steht** heute **im** Mittelpunkt der Debatte.",
+      "en": "The economic crisis stands at the center of the debate today.",
+      "pl": "Kryzys gospodarczy znajduje się dziś w centrum debaty.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Vorstand **stellt** die Liquidität **in den** Mittelpunkt der Strategie.",
+      "en": "The executive board places liquidity at the center of the strategy.",
+      "pl": "Zarząd stawia płynność w centrum strategii.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Verantwortung **liegt** allein **bei der** Geschäftsführung.",
+      "en": "The responsibility lies solely with the management.",
+      "pl": "Odpowiedzialność spoczywa wyłącznie na kierownictwie.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Behörde **setzte** dem Unternehmen eine strenge Frist.",
+      "en": "The authority set a strict deadline for the company.",
+      "pl": "Urząd wyznaczył przedsiębiorstwu surowy termin.",
+      "level": "B2"
+    },
+    {
+      "de": "Im Konzernabschluss **stand** die Verschuldung **unter** besonderer Beobachtung.",
+      "en": "In the consolidated financial statements, indebtedness stood under special scrutiny.",
+      "pl": "W skonsolidowanym sprawozdaniu finansowym zadłużenie znajdowało się pod szczególną obserwacją.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Abschlussprüfer **legt** großen Wert **auf eine** lückenlose Dokumentation.",
+      "en": "The statutory auditor attaches great importance to seamless documentation.",
+      "pl": "Biegły rewident przywiązuje dużą wagę do kompletnej dokumentacji.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Originalurkunde **hat** jahrelang unbeachtet **im** Tresor der Bank **gelegen**.",
+      "en": "The original deed lay unnoticed in the bank's vault for years.",
+      "pl": "Oryginalny dokument leżał przez lata niezauważony w sejfie banku.",
+      "level": "C1"
+    },
+    {
+      "de": "Die Wirtschaftsprüfer **stellten** die Werthaltigkeit der Forderungen **in** Frage.",
+      "en": "The auditors called the recoverability of the receivables into question.",
+      "pl": "Biegli rewidenci zakwestionowali realną wartość należności.",
+      "level": "C2"
+    },
+    {
+      "de": "Trotz intensiver Verhandlungen **saß** der Vermittler stundenlang **zwischen** allen Stühlen.",
+      "en": "Despite intensive negotiations, the mediator sat between two stools for hours.",
+      "pl": "Mimo intensywnych negocjacji mediator siedział godzinami między młotem a kowadłem.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Aufsichtsrat **legte** den Fokus **auf eine** konservative Risikobewertung im Kreditportfolio.",
+      "en": "The supervisory board placed the focus on a conservative risk assessment in the loan portfolio.",
+      "pl": "Rada nadzorcza położyła nacisk na konserwatywną ocenę ryzyka w portfelu kredytowym.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "The bottle is standing on the table.",
+      "pl": "Butelka stoi na stole.",
+      "de": "Die Flasche steht auf dem Tisch.",
+      "level": "A2"
+    },
+    {
+      "en": "I put the bag upright under the chair.",
+      "pl": "Stawiam torbę pod krzesłem.",
+      "de": "Ich stelle die Tasche unter den Stuhl.",
+      "level": "A2"
+    },
+    {
+      "en": "The mobile phone is lying next to the book.",
+      "pl": "Telefon leży obok książki.",
+      "de": "Das Handy liegt neben dem Buch.",
+      "level": "A2"
+    },
+    {
+      "en": "She lays the newspaper on the sofa.",
+      "pl": "Ona kładzie gazetę na kanapie.",
+      "de": "Sie legt die Zeitung auf das Sofa.",
+      "level": "A2"
+    },
+    {
+      "en": "We are sitting in the garden.",
+      "pl": "Siedzimy w ogrodzie.",
+      "de": "Wir sitzen im Garten.",
+      "level": "A2"
+    },
+    {
+      "en": "He sits down next to his friend.",
+      "pl": "On siada obok swojego przyjaciela.",
+      "de": "Er setzt sich neben seinen Freund.",
+      "level": "A2"
+    },
+    {
+      "en": "The lamp is hanging above the table.",
+      "pl": "Lampa wisi nad stołem.",
+      "de": "Die Lampe hängt über dem Tisch.",
+      "level": "A2"
+    },
+    {
+      "en": "I hang the coat in the wardrobe.",
+      "pl": "Wieszam płaszcz w szafie.",
+      "de": "Ich hänge den Mantel in den Schrank.",
+      "level": "A2"
+    },
+    {
+      "en": "The chairs are standing in front of the window.",
+      "pl": "Krzesła stoją przed oknem.",
+      "de": "Die Stühle stehen vor dem Fenster.",
+      "level": "A2"
+    },
+    {
+      "en": "She seats the child onto the chair.",
+      "pl": "Ona sadza dziecko na krześle.",
+      "de": "Sie setzt das Kind auf den Stuhl.",
+      "level": "A2"
+    },
+    {
+      "en": "The printer is standing behind the door.",
+      "pl": "Drukarka stoi za drzwiami.",
+      "de": "Der Drucker steht hinter der Tür.",
+      "level": "B1"
+    },
+    {
+      "en": "I place the plates onto the kitchen table.",
+      "pl": "Stawiam talerze na stole kuchennym.",
+      "de": "Ich stelle die Teller auf den Küchentisch.",
+      "level": "B1"
+    },
+    {
+      "en": "The contract is lying on my desk.",
+      "pl": "Umowa leży na moim biurku.",
+      "de": "Der Vertrag liegt auf meinem Schreibtisch.",
+      "level": "B1"
+    },
+    {
+      "en": "He puts the receipt flat into the folder.",
+      "pl": "On kładzie pokwitowanie do teczki.",
+      "de": "Er legt den Beleg in den Ordner.",
+      "level": "B1"
+    },
+    {
+      "en": "The guests are sitting in the conference room.",
+      "pl": "Goście siedzą w sali konferencyjnej.",
+      "de": "Die Gäste sitzen im Konferenzraum.",
+      "level": "B1"
+    },
+    {
+      "en": "Please sit down on the chair (formal).",
+      "pl": "Proszę usiąść na krześle (formalnie).",
+      "de": "Bitte setzen Sie sich auf den Stuhl.",
+      "level": "B1"
+    },
+    {
+      "en": "The calendar has been hanging on the wall since January.",
+      "pl": "Kalendarz wisi na ścianie od stycznia.",
+      "de": "Der Kalender hängt seit Januar an der Wand.",
+      "level": "B1"
+    },
+    {
+      "en": "Yesterday she hung the picture next to the window.",
+      "pl": "Wczoraj ona powiesiła obraz obok okna.",
+      "de": "Gestern hängte sie das Bild neben das Fenster.",
+      "level": "B1"
+    },
+    {
+      "en": "The old suitcase stood in the cellar for years.",
+      "pl": "Stara walizka stała przez lata w piwnicy.",
+      "de": "Der alte Koffer stand jahrelang im Keller.",
+      "level": "B1"
+    },
+    {
+      "en": "We put the new plants upright onto the balcony.",
+      "pl": "Postawiliśmy nowe rośliny na balkonie.",
+      "de": "Wir stellten die neuen Pflanzen auf den Balkon.",
+      "level": "B1"
+    },
+    {
+      "en": "The keys were lying on the kitchen counter.",
+      "pl": "Klucze leżały na blacie kuchennym.",
+      "de": "Die Schlüssel lagen auf der Küchenplatte.",
+      "level": "B1"
+    },
+    {
+      "en": "She lay down on the sofa after work.",
+      "pl": "Ona położyła się po pracy na kanapie.",
+      "de": "Sie legte sich nach der Arbeit auf das Sofa.",
+      "level": "B1"
+    },
+    {
+      "en": "Last week the jacket hung over the chair.",
+      "pl": "W zeszłym tygodniu kurtka wisiała na oparciu krzesła.",
+      "de": "Letzte Woche hing die Jacke über dem Stuhl.",
+      "level": "B1"
+    },
+    {
+      "en": "I have placed the parcel upright in front of the door.",
+      "pl": "Postawiłem paczkę przed drzwiami.",
+      "de": "Ich habe das Paket vor die Tür gestellt.",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor sat next to the patient.",
+      "pl": "Lekarz siedział obok pacjenta.",
+      "de": "Der Arzt saß neben dem Patienten.",
+      "level": "B1"
+    },
+    {
+      "en": "The glasses have lain in the car all day.",
+      "pl": "Okulary leżały w samochodzie przez cały dzień.",
+      "de": "Die Brille hat den ganzen Tag im Auto gelegen.",
+      "level": "B1"
+    },
+    {
+      "en": "He put the bicycle upright into the garage.",
+      "pl": "On postawił rower w garażu.",
+      "de": "Er hat das Fahrrad in die Garage gestellt.",
+      "level": "B1"
+    },
+    {
+      "en": "My colleague laid the report between the files.",
+      "pl": "Mój kolega położył raport między aktami.",
+      "de": "Mein Kollege legte den Bericht zwischen die Akten.",
+      "level": "B1"
+    },
+    {
+      "en": "The small café lies between the bank and the pharmacy.",
+      "pl": "Mała kawiarnia leży między bankiem a apteką.",
+      "de": "Das kleine Café liegt zwischen der Bank und der Apotheke.",
+      "level": "B1"
+    },
+    {
+      "en": "We have sat in the waiting room for half an hour.",
+      "pl": "Siedzieliśmy w poczekalni przez pół godziny.",
+      "de": "Wir haben eine halbe Stunde im Wartezimmer gesessen.",
+      "level": "B1"
+    },
+    {
+      "en": "The museum lies in the historic city center.",
+      "pl": "Muzeum leży w historycznym centrum miasta.",
+      "de": "Das Museum liegt im historischen Stadtzentrum.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist placed the new study at the center of his article.",
+      "pl": "Dziennikarz postawił nowe badanie w centrum swojego artykułu.",
+      "de": "Der Journalist stellte die neue Studie in den Mittelpunkt seines Artikels.",
+      "level": "B2"
+    },
+    {
+      "en": "Environmental protection stands at the very top of the agenda today.",
+      "pl": "Ochrona środowiska stoi dziś na samej górze porządku obrad.",
+      "de": "Der Umweltschutz steht heute ganz oben auf der Tagesordnung.",
+      "level": "B2"
+    },
+    {
+      "en": "The police set clear limits for the demonstration.",
+      "pl": "Policja wyznaczyła demonstracji jasne granice.",
+      "de": "Die Polizei setzte der Demonstration klare Grenzen.",
+      "level": "B2"
+    },
+    {
+      "en": "A heavy storm hung over the valley all evening.",
+      "pl": "Ciężka burza wisiała nad doliną przez cały wieczór.",
+      "de": "Ein schweres Gewitter hing den ganzen Abend über dem Tal.",
+      "level": "B2"
+    },
+    {
+      "en": "The researcher attaches great importance to precise measurements.",
+      "pl": "Badacz kładzie duży nacisk na precyzyjne pomiary.",
+      "de": "Der Forscher legt großen Wert auf präzise Messungen.",
+      "level": "B2"
+    },
+    {
+      "en": "The new monument stands directly in front of the university.",
+      "pl": "Nowy pomnik stoi bezpośrednio przed uniwersytetem.",
+      "de": "Das neue Denkmal steht direkt vor der Universität.",
+      "level": "B2"
+    },
+    {
+      "en": "She hung the emergency plan visibly next to the elevator.",
+      "pl": "Ona powiesiła plan ewakuacji w widocznym miejscu obok windy.",
+      "de": "Sie hängte den Notfallplan sichtbar neben den Aufzug.",
+      "level": "B2"
+    },
+    {
+      "en": "The suspect sat in pretrial detention for several months.",
+      "pl": "Podejrzany siedział przez kilka miesięcy w areszcie śledczym.",
+      "de": "Der Verdächtige saß mehrere Monate in Untersuchungshaft.",
+      "level": "B2"
+    },
+    {
+      "en": "The city council put an end to the illegal construction.",
+      "pl": "Rada miasta położyła kres nielegalnej budowie.",
+      "de": "Der Stadtrat setzte dem illegalen Bau ein Ende.",
+      "level": "B2"
+    },
+    {
+      "en": "Our school lies directly next to a large nature reserve.",
+      "pl": "Nasza szkoła leży bezpośrednio obok dużego rezerwatu przyrody.",
+      "de": "Unsere Schule liegt direkt neben einem großen Naturschutzgebiet.",
+      "level": "B2"
+    },
+    {
+      "en": "The technician placed the server upright into a cooled room.",
+      "pl": "Technik postawił serwer w chłodzonym pomieszczeniu.",
+      "de": "Der Techniker stellte den Server in einen gekühlten Raum.",
+      "level": "B2"
+    },
+    {
+      "en": "A large banner has been hanging above the entrance since Monday.",
+      "pl": "Duży baner wisi nad wejściem od poniedziałku.",
+      "de": "Ein großes Banner hängt seit Montag über dem Eingang.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee put several critical questions to the minister.",
+      "pl": "Komisja postawiła ministrowi kilka krytycznych pytań.",
+      "de": "Der Ausschuss stellte dem Minister mehrere kritische Fragen.",
+      "level": "B2"
+    },
+    {
+      "en": "Yesterday the laptops lay on the conference table all afternoon.",
+      "pl": "Wczoraj laptopy leżały na stole konferencyjnym przez całe popołudnie.",
+      "de": "Gestern lagen die Laptops den ganzen Nachmittag auf dem Konferenztisch.",
+      "level": "B2"
+    },
+    {
+      "en": "The teacher seated the noisy pupils in the front row.",
+      "pl": "Nauczyciel posadził głośnych uczniów w pierwszym rzędzie.",
+      "de": "Der Lehrer setzte die lauten Schüler in die erste Reihe.",
+      "level": "B2"
+    },
+    {
+      "en": "In this speech every single word sits in the right place.",
+      "pl": "W tym przemówieniu każde słowo siedzi na właściwym miejscu.",
+      "de": "In dieser Rede sitzt jedes Wort an der richtigen Stelle.",
+      "level": "B2"
+    },
+    {
+      "en": "The driver placed the warning triangle upright behind the car.",
+      "pl": "Kierowca postawił trójkąt ostrzegawczy za samochodem.",
+      "de": "Der Fahrer stellte das Warndreieck hinter das Auto.",
+      "level": "B2"
+    },
+    {
+      "en": "The responsibility for data protection lies with the IT department.",
+      "pl": "Odpowiedzialność za ochronę danych spoczywa na dziale IT.",
+      "de": "Die Verantwortung für den Datenschutz liegt bei der IT-Abteilung.",
+      "level": "B2"
+    },
+    {
+      "en": "Before leaving, he laid the signed contract into the safe.",
+      "pl": "Przed wyjściem położył podpisaną umowę do sejfu.",
+      "de": "Vor dem Gehen legte er den unterschriebenen Vertrag in den Tresor.",
+      "level": "B2"
+    },
+    {
+      "en": "The rare paintings have hung in the east wing for decades.",
+      "pl": "Rzadkie obrazy wisiały we wschodnim skrzydle przez dekady.",
+      "de": "Die seltenen Gemälde haben jahrzehntelang im Ostflügel gehangen.",
+      "level": "B2"
+    },
+    {
+      "en": "The university sets high standards for admission.",
+      "pl": "Uniwersytet stawia wysokie wymagania przy przyjęciu.",
+      "de": "Die Universität stellt hohe Anforderungen an die Zulassung.",
+      "level": "B2"
+    },
+    {
+      "en": "The patients sat calmly between their relatives.",
+      "pl": "Pacjenci siedzieli spokojnie między swoimi krewnymi.",
+      "de": "Die Patienten saßen ruhig zwischen ihren Angehörigen.",
+      "level": "B2"
+    },
+    {
+      "en": "She placed the fresh flowers upright between the two windows.",
+      "pl": "Ona postawiła świeże kwiaty między dwoma oknami.",
+      "de": "Sie stellte die frischen Blumen zwischen die beiden Fenster.",
+      "level": "B2"
+    },
+    {
+      "en": "The bicycle had stood under the bridge since morning.",
+      "pl": "Rower stał pod mostem od rana.",
+      "de": "Das Fahrrad hatte seit dem Morgen unter der Brücke gestanden.",
+      "level": "B2"
+    },
+    {
+      "en": "The architect hung a modern chandelier in the lobby.",
+      "pl": "Architekt powiesił w holu nowoczesny żyrandol.",
+      "de": "Der Architekt hängte einen modernen Kronleuchter in die Lobby.",
+      "level": "B2"
+    },
+    {
+      "en": "Cash flow stands at the center of our monthly planning.",
+      "pl": "Przepływy pieniężne stoją w centrum naszego miesięcznego planowania.",
+      "de": "Der Cashflow steht im Mittelpunkt unserer monatlichen Planung.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting laid the invoices on the director's desk for approval.",
+      "pl": "Księgowość położyła faktury na biurku dyrektora do zatwierdzenia.",
+      "de": "Die Buchhaltung legte die Rechnungen zur Genehmigung auf den Schreibtisch des Direktors.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank set a new credit limit for the subsidiary.",
+      "pl": "Bank wyznaczył spółce zależnej nowy limit kredytowy.",
+      "de": "Die Bank setzte der Tochtergesellschaft einen neuen Kreditrahmen.",
+      "level": "B2"
+    },
+    {
+      "en": "Currently, the operating margin stands at twelve percent.",
+      "pl": "Obecnie marża operacyjna kształtuje się na poziomie dwunastu procent.",
+      "de": "Derzeit liegt die operative Marge bei zwölf Prozent.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO put the revised budget to the vote.",
+      "pl": "Dyrektor finansowy poddał skorygowany budżet pod głosowanie.",
+      "de": "Der Finanzvorstand stellte den überarbeiteten Haushaltsplan zur Abstimmung.",
+      "level": "B2"
+    },
+    {
+      "en": "Two auditors sat at the head of the table during the meeting.",
+      "pl": "Dwóch audytorów siedziało podczas spotkania u szczytu stołu.",
+      "de": "Zwei Prüfer saßen während des Treffens am Kopfende des Tisches.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary is under strong cost pressure this quarter.",
+      "pl": "Spółka zależna znajduje się w tym kwartale pod silną presją kosztową.",
+      "de": "Die Tochtergesellschaft steht in diesem Quartal unter starkem Kostendruck.",
+      "level": "B2"
+    },
+    {
+      "en": "Management places great value on transparent reporting.",
+      "pl": "Kierownictwo kładzie duży nacisk na przejrzyste raportowanie.",
+      "de": "Das Management legt großen Wert auf eine transparente Berichterstattung.",
+      "level": "B2"
+    },
+    {
+      "en": "The unpaid invoice has been lying in the inbox for two weeks.",
+      "pl": "Nieopłacona faktura leży w skrzynce odbiorczej od dwóch tygodni.",
+      "de": "Die unbezahlte Rechnung liegt seit zwei Wochen im Posteingang.",
+      "level": "B2"
+    },
+    {
+      "en": "We put the new payment terms into effect on Monday.",
+      "pl": "Wprowadziliśmy nowe warunki płatności w życie w poniedziałek.",
+      "de": "Wir setzten die neuen Zahlungsbedingungen am Montag in Kraft.",
+      "level": "B2"
+    },
+    {
+      "en": "The liquidity reserve lies in a separate bank account.",
+      "pl": "Rezerwa płynności leży na osobnym koncie bankowym.",
+      "de": "Die Liquiditätsreserve liegt auf einem separaten Bankkonto.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller placed the travel receipts flat into the monthly folder.",
+      "pl": "Kontroler włożył rachunki z podróży do miesięcznej teczki.",
+      "de": "Der Controller legte die Reisebelege in den Monatsordner.",
+      "level": "B2"
+    },
+    {
+      "en": "Our team stands behind this conservative forecast.",
+      "pl": "Nasz zespół stoi za tą konserwatywną prognozą.",
+      "de": "Unser Team steht hinter dieser konservativen Prognose.",
+      "level": "B2"
+    },
+    {
+      "en": "The supplier hung an updated price list on the notice board.",
+      "pl": "Dostawca powiesił zaktualizowany cennik na tablicy ogłoszeń.",
+      "de": "Der Lieferant hängte eine aktualisierte Preisliste an das schwarze Brett.",
+      "level": "B2"
+    },
+    {
+      "en": "The constitutional court placed citizens' privacy above state surveillance interests.",
+      "pl": "Sąd konstytucyjny postawił prywatność obywateli ponad interesami nadzoru państwowego.",
+      "de": "Das Verfassungsgericht stellte die Privatsphäre der Bürger über staatliche Überwachungsinteressen.",
+      "level": "C1"
+    },
+    {
+      "en": "For months, the draft bill had lain in the ministry's drawer.",
+      "pl": "Przez miesiące projekt ustawy leżał w szufladzie ministerstwa.",
+      "de": "Monatelang hatte der Gesetzentwurf in der Schublade des Ministeriums gelegen.",
+      "level": "C1"
+    },
+    {
+      "en": "The diplomatic talks hung by a thin thread after the latest incident.",
+      "pl": "Rozmowy dyplomatyczne wisiały na cienkim włosku po ostatnim incydencie.",
+      "de": "Die diplomatischen Gespräche hingen nach dem jüngsten Vorfall an einem seidenen Faden.",
+      "level": "C1"
+    },
+    {
+      "en": "The university president placed international cooperation at the top of her priorities.",
+      "pl": "Rektor uczelni postawiła współpracę międzynarodową na szczycie swoich priorytetów.",
+      "de": "Die Universitätspräsidentin stellte die internationale Zusammenarbeit an die Spitze ihrer Prioritäten.",
+      "level": "C1"
+    },
+    {
+      "en": "The problem lies less in the law itself than in its implementation.",
+      "pl": "Problem leży nie tyle w samej ustawie, co w jej wdrożeniu.",
+      "de": "Das Problem liegt weniger im Gesetz selbst als in seiner Umsetzung.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial board set clear ethical guidelines for investigative reporting.",
+      "pl": "Redakcja wyznaczyła jasne wytyczne etyczne dla dziennikarstwa śledczego.",
+      "de": "Die Redaktion setzte klare ethische Leitlinien für den investigativen Journalismus.",
+      "level": "C1"
+    },
+    {
+      "en": "In the historical archive, thousands of letters still lie in wooden boxes.",
+      "pl": "W archiwum historycznym tysiące listów wciąż leżą w drewnianych skrzyniach.",
+      "de": "Im historischen Archiv liegen noch immer Tausende von Briefen in Holzkisten.",
+      "level": "C1"
+    },
+    {
+      "en": "The new security system sets narrow limits on unauthorized access.",
+      "pl": "Nowy system bezpieczeństwa wyznacza wąskie granice nieuprawnionemu dostępowi.",
+      "de": "Das neue Sicherheitssystem setzt dem unbefugten Zugriff enge Grenzen.",
+      "level": "C1"
+    },
+    {
+      "en": "The famous tapestry has hung in the cathedral since the seventeenth century.",
+      "pl": "Słynny gobelin wisi w katedrze od siedemnastego wieku.",
+      "de": "Der berühmte Wandteppich hängt seit dem siebzehnten Jahrhundert in der Kathedrale.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry placed the necessary emergency funds at the municipalities' disposal.",
+      "pl": "Ministerstwo oddało niezbędne środki kryzysowe do dyspozycji gmin.",
+      "de": "Das Ministerium stellte den Kommunen die notwendigen Notfallmittel zur Verfügung.",
+      "level": "C1"
+    },
+    {
+      "en": "The witness sat nervously in the courtroom before his testimony.",
+      "pl": "Świadek siedział nerwowo na sali sądowej przed swoimi zeznaniami.",
+      "de": "Der Zeuge saß vor seiner Aussage nervös im Gerichtssaal.",
+      "level": "C1"
+    },
+    {
+      "en": "The research institute laid the foundation stone for a new climate model.",
+      "pl": "Instytut badawczy położył kamień węgielny pod nowy model klimatyczny.",
+      "de": "Das Forschungsinstitut legte den Grundstein für ein neues Klimamodell.",
+      "level": "C1"
+    },
+    {
+      "en": "After the scandal, the mayor stood under immense public pressure.",
+      "pl": "Po skandalu burmistrz znajdował się pod ogromną presją społeczną.",
+      "de": "Nach dem Skandal stand der Bürgermeister unter enormem öffentlichem Druck.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor placed internal controls at the center of the audit.",
+      "pl": "Biegły rewident postawił kontrole wewnętrzne w centrum badania.",
+      "de": "Der Abschlussprüfer stellte die internen Kontrollen in den Mittelpunkt der Prüfung.",
+      "level": "C1"
+    },
+    {
+      "en": "The interest rate decision lies strictly within the competence of the central bank.",
+      "pl": "Decyzja w sprawie stóp procentowych leży wyłącznie w kompetencjach banku centralnego.",
+      "de": "Die Zinsentscheidung liegt strikt in der Zuständigkeit der Zentralbank.",
+      "level": "C1"
+    },
+    {
+      "en": "The regulator set a binding deadline for the bank's capital increase.",
+      "pl": "Organ nadzoru wyznaczył bankowi wiążący termin na podwyższenie kapitału.",
+      "de": "Die Aufsichtsbehörde setzte der Bank eine verbindliche Frist für die Kapitalerhöhung.",
+      "level": "C1"
+    },
+    {
+      "en": "During the negotiations, the creditors sat at the same table for the first time.",
+      "pl": "Podczas negocjacji wierzyciele po raz pierwszy zasiedli przy tym samym stole.",
+      "de": "Während der Verhandlungen saßen die Gläubiger erstmals an demselben Tisch.",
+      "level": "C1"
+    },
+    {
+      "en": "The group put the loss-making division up for sale in autumn.",
+      "pl": "Grupa wystawiła przynoszący straty dział na sprzedaż jesienią.",
+      "de": "Der Konzern stellte die verlustbringende Sparte im Herbst zum Verkauf.",
+      "level": "C1"
+    },
+    {
+      "en": "Unrecognized liabilities stood in sharp contrast to the optimistic outlook.",
+      "pl": "Nieujęte zobowiązania stały w jaskrawej sprzeczności z optymistyczną prognozą.",
+      "de": "Nicht erfasste Verbindlichkeiten standen in scharfem Kontrast zu dem optimistischen Ausblick.",
+      "level": "C1"
+    },
+    {
+      "en": "Management laid a detailed restructuring plan onto the supervisory board's table.",
+      "pl": "Zarząd położył radzie nadzorczej na stole szczegółowy plan restrukturyzacji.",
+      "de": "Das Management legte dem Aufsichtsrat einen detaillierten Restrukturierungsplan auf den Tisch.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecution placed every detail of the indictment on a solid evidentiary footing.",
+      "pl": "Prokuratura oparła każdy szczegół aktu oskarżenia na solidnym fundamencie dowodowym.",
+      "de": "Die Staatsanwaltschaft stellte jedes Detail der Anklage auf ein solides Beweisfundament.",
+      "level": "C2"
+    },
+    {
+      "en": "For decades, the medieval manuscript had lain untouched in a private collection.",
+      "pl": "Przez dekady średniowieczny rękopis leżał nietknięty w prywatnej kolekcji.",
+      "de": "Jahrzehntelang hatte die mittelalterliche Handschrift unberührt in einer Privatsammlung gelegen.",
+      "level": "C2"
+    },
+    {
+      "en": "In her essay, the philosopher places human dignity above technological efficiency.",
+      "pl": "W swoim eseju filozofka stawia godność ludzką ponad efektywnością technologiczną.",
+      "de": "In ihrem Essay stellt die Philosophin die Menschenwürde über technologische Effizienz.",
+      "level": "C2"
+    },
+    {
+      "en": "The fragile coalition hung between survival and collapse throughout the winter.",
+      "pl": "Krucha koalicja wisiała między przetrwaniem a rozpadem przez całą zimę.",
+      "de": "Die fragile Koalition hing den gesamten Winter über zwischen Fortbestand und Zerfall.",
+      "level": "C2"
+    },
+    {
+      "en": "The Supreme Court set narrow limits on retroactive tax legislation.",
+      "pl": "Sąd Najwyższy wyznaczył ścisłe granice dla retroaktywnego ustawodawstwa podatkowego.",
+      "de": "Der Oberste Gerichtshof setzte der rückwirkenden Steuergesetzgebung enge Grenzen.",
+      "level": "C2"
+    },
+    {
+      "en": "The curators hung the restored Baroque paintings in a specially climate-controlled hall.",
+      "pl": "Kuratorzy powiesili odrestaurowane barokowe obrazy w specjalnie klimatyzowanej sali.",
+      "de": "Die Kuratoren hängten die restaurierten Barockgemälde in einen speziell klimatisierten Saal.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee placed particular emphasis on the valuation of illiquid assets.",
+      "pl": "Komitet audytu położył szczególny nacisk na wycenę niepłynnych aktywów.",
+      "de": "Der Prüfungsausschuss legte besonderen Wert auf die Bewertung illiquider Vermögenswerte.",
+      "level": "C2"
+    },
+    {
+      "en": "The syndicated loan agreement lay at the core of the refinancing package.",
+      "pl": "Umowa kredytu konsorcjalnego leżała u podstaw pakietu refinansowania.",
+      "de": "Der Konsortialkreditvertrag lag im Kern des Refinanzierungspakets.",
+      "level": "C2"
+    },
+    {
+      "en": "Short-term market volatility stood in stark contrast to the company's resilient cash generation.",
+      "pl": "Krótkoterminowa zmienność rynkowa stała w silnym kontraście do odpornego generowania gotówki przez spółkę.",
+      "de": "Die kurzfristige Marktvolatilität stand in starkem Kontrast zur robusten Cash-Generierung des Unternehmens.",
+      "level": "C2"
+    },
+    {
+      "en": "The supervisory board put the executive board's risk assumptions to the test.",
+      "pl": "Rada nadzorcza wystawiła założenia zarządu dotyczące ryzyka na próbę.",
+      "de": "Der Aufsichtsrat stellte die Risikoannahmen des Vorstands auf den Prüfstand.",
+      "level": "C2"
+    }
+  ]
+}

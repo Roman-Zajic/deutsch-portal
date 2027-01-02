@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "044",
+    "code": "044",
+    "level": "A2",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Choosing Perfekt auxiliaries: haben vs sein",
+      "pl": "Wybór czasownika posiłkowego w Perfekcie: haben czy sein"
+    },
+    "subtitle": "Perfekt mit haben oder sein"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>In German, the <strong>Perfekt</strong> is the standard past tense used in conversation, emails, and business updates to report completed events. Whereas English uses <em>have</em> for every present-perfect verb and Polish builds past endings directly onto the verb (<em>zrobiłem</em>, <em>poszedłem</em>), German splits past tense auxiliaries into two helpers: <strong>haben</strong> and <strong>sein</strong>. Choosing between them is logical rather than random—it shows whether the verb describes an action directed outward or a movement or transformation happening to the subject itself.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> Roughly three-quarters of German verbs—including all transitive verbs with an accusative object, all reflexive verbs, and modal verbs—form the Perfekt with <strong>haben</strong>. Use <strong>sein</strong> only for intransitive verbs showing a <strong>change of location</strong> (from A to B), a <strong>change of state</strong>, or core exceptions like <em>sein</em>, <em>werden</em>, <em>bleiben</em>, <em>passieren</em>, and <em>gelingen</em>.</div>",
+        "<h3>1. The default auxiliary: when to choose haben</h3><p>Whenever an action takes a direct object in the accusative—even an implied one—German requires <strong>haben</strong>. The same rule covers every reflexive verb (<em>sich freuen</em>, <em>sich informieren</em>, <em>sich verschlechtern</em>), verbs expressing an ongoing activity or static location without travel (<em>arbeiten</em>, <em>schlafen</em>, <em>warten</em>, <em>wohnen</em>), and weather verbs (<em>es hat geregnet</em>).</p><ul><li><em>Wir <strong>haben</strong> den Jahresabschluss rechtzeitig <strong>geprüft</strong>.</em> (transitive verb with direct object <em>den Jahresabschluss</em>)</li><li><em>Die Liquidität <strong>hat</strong> sich leicht <strong>verschlechtert</strong>.</em> (reflexive verb—always takes <em>haben</em>, even when describing a change)</li><li><em>Ich <strong>habe</strong> acht Stunden im Büro <strong>gearbeitet</strong>.</em> (activity without change of place or state)</li></ul><p>In standard northern and written German, posture verbs (<em>sitzen</em>, <em>stehen</em>, <em>liegen</em>) also take <strong>haben</strong> (<em>Er hat am Tisch gesessen</em>), though southern speakers often use <em>sein</em>.</p>",
+        "<table><thead><tr><th>Auxiliary</th><th>Core Meaning</th><th>Key Verb Types</th><th>Example</th></tr></thead><tbody><tr><td class='de'><strong>haben</strong></td><td>Action, possession, state</td><td>Transitive, reflexive, static, weather</td><td class='de'>Sie <strong>hat</strong> die Rechnung <strong>bezahlt</strong>.</td></tr><tr><td class='de'><strong>sein</strong></td><td>Movement from A to B</td><td><em>fahren, gehen, fliegen, kommen, reisen</em></td><td class='de'>Er <strong>ist</strong> nach Zürich <strong>geflogen</strong>.</td></tr><tr><td class='de'><strong>sein</strong></td><td>Change of state / process</td><td><em>aufwachen, einschlafen, steigen, sinken</em></td><td class='de'>Der Umsatz <strong>ist</strong> stark <strong>gestiegen</strong>.</td></tr><tr><td class='de'><strong>sein</strong></td><td>Core state &amp; event verbs</td><td><em>sein, werden, bleiben, passieren, gelingen</em></td><td class='de'>Was <strong>ist</strong> gestern <strong>passiert</strong>?</td></tr></tbody></table>",
+        "<h3>2. When sein is required: movement, transformation, and exceptions</h3><p>German selects <strong>sein</strong> when the subject undergoes a shift—across physical space or into a new condition. Movement verbs take <em>sein</em> when describing travel from one point to another (<em>gehen</em>, <em>laufen</em>, <em>fahren</em>, <em>fliegen</em>, <em>umziehen</em>, <em>ankommen</em>). Equally vital are <strong>change-of-state verbs</strong>: waking up (<em>aufwachen</em>), falling asleep (<em>einschlafen</em>), growing (<em>wachsen</em>), rising (<em>steigen</em>), falling (<em>sinken</em>, <em>fallen</em>), emerging (<em>entstehen</em>), or expiring (<em>verfallen</em>, <em>ablaufen</em>).</p><ul><li><em>Der Zug <strong>ist</strong> pünktlich in Frankfurt <strong>angekommen</strong>.</em> (physical movement to a destination)</li><li><em>Die Energiekosten <strong>sind</strong> im ersten Quartal deutlich <strong>gesunken</strong>.</em> (change of level—frequent in financial reporting)</li><li><em>Die Verhandlungen <strong>sind</strong> leider <strong>gescheitert</strong>.</em> (shift of outcome or condition)</li></ul><p>Memorise five core verbs that take <em>sein</em> without physical travel: <strong>sein</strong> (<em>ist gewesen</em>), <strong>werden</strong> (<em>ist geworden</em>), <strong>bleiben</strong> (<em>ist geblieben</em>), <strong>passieren / geschehen</strong> (<em>ist passiert</em>), and <strong>gelingen</strong> (<em>ist gelungen</em>).</p>",
+        "<table><thead><tr><th>Verb</th><th>With <em>sein</em> (Intransitive: no direct object)</th><th>With <em>haben</em> (Transitive: accusative object)</th></tr></thead><tbody><tr><td class='de'><strong>fahren</strong></td><td class='de'>Sie <strong>ist</strong> nach Bonn <strong>gefahren</strong>.</td><td class='de'>Sie <strong>hat</strong> das neue Auto <strong>gefahren</strong>.</td></tr><tr><td class='de'><strong>fliegen</strong></td><td class='de'>Der Pilot <strong>ist</strong> nach Rom <strong>geflogen</strong>.</td><td class='de'>Der Pilot <strong>hat</strong> den Airbus <strong>geflogen</strong>.</td></tr><tr><td class='de'><strong>ziehen</strong></td><td class='de'>Die Familie <strong>ist</strong> nach Wien <strong>gezogen</strong>.</td><td class='de'>Er <strong>hat</strong> den Stuhl ans Fenster <strong>gezogen</strong>.</td></tr><tr><td class='de'><strong>trocknen</strong></td><td class='de'>Die Farbe <strong>ist</strong> schnell <strong>getrocknet</strong>.</td><td class='de'>Sie <strong>hat</strong> ihre Haare <strong>getrocknet</strong>.</td></tr></tbody></table>",
+        "<h3>3. Tricky border cases: transitive movement and financial verbs</h3><p>One verb can switch auxiliaries depending on sentence grammar. When <em>fahren</em>, <em>fliegen</em>, or <em>trocknen</em> has no direct object, the subject moves or transforms and takes <strong>sein</strong>. Add an accusative object stating <em>what</em> was driven, flown, or dried, and the verb becomes transitive, switching immediately to <strong>haben</strong>. In corporate and financial German, intransitive verbs tracking market or balance-sheet shifts—<em>steigen</em>, <em>sinken</em>, <em>fallen</em>, <em>wachsen</em>, <em>zurückgehen</em>, <em>einbrechen</em>, <em>entstehen</em>, and <em>ausfallen</em>—take <strong>sein</strong>. When management causes a change with a transitive verb (<em>erhöhen</em>, <em>senken</em>, <em>steigern</em>), use <strong>haben</strong>.</p><ul><li><em>Die Zinsen <strong>sind</strong> stark <strong>gestiegen</strong></em> (intransitive shift) vs. <em>Die Zentralbank <strong>hat</strong> die Zinsen <strong>erhöht</strong></em> (transitive action).</li><li><em>Ein Fehler <strong>ist</strong> <strong>entstanden</strong></em> (emerged) vs. <em>Der Prüfer <strong>hat</strong> den Fehler <strong>entdeckt</strong></em> (found).</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: translating Polish/English instincts literally</strong><p>✗ Ich <strong>habe</strong> zu Hause geblieben. / Wir <strong>haben</strong> nach Berlin gefahren. / Der Kurs <strong>hat</strong> gestiegen.</p><p>✓ Ich <strong>bin</strong> zu Hause geblieben. / Wir <strong>sind</strong> nach Berlin gefahren. / Der Kurs <strong>ist</strong> gestiegen.</p><p>Never use <em>haben</em> with <em>bleiben</em>, <em>werden</em>, <em>passieren</em>, travel from A to B, or intransitive change verbs like <em>steigen</em> and <em>sinken</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the Object + Shift test</strong><p>Ask two questions: <strong>1.</strong> Does the verb have (or take) a direct accusative object or <em>sich</em>? If yes, pick <strong>haben</strong>. <strong>2.</strong> If not, does the subject change place or state (or is it <em>sein/bleiben/werden/passieren</em>)? If yes, pick <strong>sein</strong>.</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Default: haben</strong><p>All transitive, reflexive, and static action verbs.</p></div><div class='tile'><strong>Movement: sein</strong><p><em>gehen, fahren, fliegen, kommen</em> (from A to B).</p></div><div class='tile'><strong>State shift: sein</strong><p><em>steigen, sinken, wachsen, einschlafen, scheitern</em>.</p></div><div class='tile'><strong>Core 5: sein</strong><p><em>sein, werden, bleiben, passieren, gelingen</em>.</p></div></div>"
+      ],
+      "pl": [
+        "<p>W języku niemieckim <strong>Perfekt</strong> to podstawowy czas przeszły używany w rozmowach, e-mailach i raportach biznesowych do opisu zakończonych zdarzeń. Podczas gdy angielski używa w czasie Present Perfect wyłącznie <em>have</em>, a polski tworzy czas przeszły bezpośrednio na temacie czasownika (<em>zrobiłem</em>, <em>poszedłem</em>), niemiecki dzieli czasowniki posiłkowe na dwa słowa: <strong>haben</strong> oraz <strong>sein</strong>. Wybór między nimi jest logiczny, a nie przypadkowy—pokazuje, czy czasownik opisuje czynność skierowaną na zewnątrz, czy ruch albo przemianę samego podmiotu.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Około trzy czwarte niemieckich czasowników—w tym wszystkie czasowniki przechodnie z dopełnieniem w bierniku, wszystkie czasowniki zwrotne oraz modalne—tworzy Perfekt z <strong>haben</strong>. Czasownika <strong>sein</strong> używaj tylko dla czasowników nieprzechodnich oznaczających <strong>zmianę miejsca</strong> (z punktu A do B), <strong>zmianę stanu</strong> lub dla podstawowych wyjątków, takich jak <em>sein</em>, <em>werden</em>, <em>bleiben</em>, <em>passieren</em> i <em>gelingen</em>.</div>",
+        "<h3>1. Domyślny czasownik posiłkowy: kiedy wybrać haben</h3><p>Ilekroć czynność łączy się z dopełnieniem bliższym w bierniku—nawet domyślnym—niemiecki wymaga <strong>haben</strong>. Ta sama reguła obejmuje każdy czasownik zwrotny (<em>sich freuen</em>, <em>sich informieren</em>, <em>sich verschlechtern</em>), czasowniki opisujące trwającą czynność lub stałe położenie bez przemieszczania się (<em>arbeiten</em>, <em>schlafen</em>, <em>warten</em>, <em>wohnen</em>) oraz czasowniki pogodowe (<em>es hat geregnet</em>).</p><ul><li><em>Wir <strong>haben</strong> den Jahresabschluss rechtzeitig <strong>geprüft</strong>.</em> (czasownik przechodni z dopełnieniem <em>den Jahresabschluss</em>)</li><li><em>Die Liquidität <strong>hat</strong> sich leicht <strong>verschlechtert</strong>.</em> (czasownik zwrotny—zawsze łączy się z <em>haben</em>, nawet gdy opisuje zmianę)</li><li><em>Ich <strong>habe</strong> acht Stunden im Büro <strong>gearbeitet</strong>.</em> (czynność bez zmiany miejsca ani stanu)</li></ul><p>W standardowym języku pisanym i na północy Niemiec czasowniki pozycji ciała (<em>sitzen</em>, <em>stehen</em>, <em>liegen</em>) także przyjmują <strong>haben</strong> (<em>Er hat am Tisch gesessen</em>), choć na południu często słyszy się <em>sein</em>.</p>",
+        "<table><thead><tr><th>Posiłkowy</th><th>Główne znaczenie</th><th>Kluczowe typy czasowników</th><th>Przykład</th></tr></thead><tbody><tr><td class='de'><strong>haben</strong></td><td>Czynność, posiadanie, stan</td><td>Przechodnie, zwrotne, statyczne, pogoda</td><td class='de'>Sie <strong>hat</strong> die Rechnung <strong>bezahlt</strong>.</td></tr><tr><td class='de'><strong>sein</strong></td><td>Ruch z A do B</td><td><em>fahren, gehen, fliegen, kommen, reisen</em></td><td class='de'>Er <strong>ist</strong> nach Zürich <strong>geflogen</strong>.</td></tr><tr><td class='de'><strong>sein</strong></td><td>Zmiana stanu / procesu</td><td><em>aufwachen, einschlafen, steigen, sinken</em></td><td class='de'>Der Umsatz <strong>ist</strong> stark <strong>gestiegen</strong>.</td></tr><tr><td class='de'><strong>sein</strong></td><td>Kluczowe stany i zdarzenia</td><td><em>sein, werden, bleiben, passieren, gelingen</em></td><td class='de'>Was <strong>ist</strong> gestern <strong>passiert</strong>?</td></tr></tbody></table>",
+        "<h3>2. Kiedy wymagane jest sein: ruch, przemiana i wyjątki</h3><p>Niemiecki wybiera <strong>sein</strong>, gdy sam podmiot podlega przesunięciu—w przestrzeni fizycznej lub w nowy stan. Czasowniki ruchu łączą się z <em>sein</em>, gdy opisują podróż z jednego punktu do drugiego (<em>gehen</em>, <em>laufen</em>, <em>fahren</em>, <em>fliegen</em>, <em>umziehen</em>, <em>ankommen</em>). Równie ważne są <strong>czasowniki zmiany stanu</strong>: budzenie się (<em>aufwachen</em>), zasypianie (<em>einschlafen</em>), rośnięcie (<em>wachsen</em>), wzrost (<em>steigen</em>), spadek (<em>sinken</em>, <em>fallen</em>), powstawanie (<em>entstehen</em>) czy wygasanie (<em>verfallen</em>, <em>ablaufen</em>).</p><ul><li><em>Der Zug <strong>ist</strong> pünktlich in Frankfurt <strong>angekommen</strong>.</em> (ruch fizyczny do miejsca docelowego)</li><li><em>Die Energiekosten <strong>sind</strong> im ersten Quartal deutlich <strong>gesunken</strong>.</em> (zmiana poziomu—częsta w raportach finansowych)</li><li><em>Die Verhandlungen <strong>sind</strong> leider <strong>gescheitert</strong>.</em> (zmiana wyniku lub położenia)</li></ul><p>Zapamiętaj pięć kluczowych czasowników przyjmujących <em>sein</em> bez fizycznego przemieszczania: <strong>sein</strong> (<em>ist gewesen</em>), <strong>werden</strong> (<em>ist geworden</em>), <strong>bleiben</strong> (<em>ist geblieben</em>), <strong>passieren / geschehen</strong> (<em>ist passiert</em>) oraz <strong>gelingen</strong> (<em>ist gelungen</em>).</p>",
+        "<table><thead><tr><th>Czasownik</th><th>Z <em>sein</em> (Nieprzechodni: brak dopełnienia)</th><th>Z <em>haben</em> (Przechodni: dopełnienie w bierniku)</th></tr></thead><tbody><tr><td class='de'><strong>fahren</strong></td><td class='de'>Sie <strong>ist</strong> nach Bonn <strong>gefahren</strong>.</td><td class='de'>Sie <strong>hat</strong> das neue Auto <strong>gefahren</strong>.</td></tr><tr><td class='de'><strong>fliegen</strong></td><td class='de'>Der Pilot <strong>ist</strong> nach Rom <strong>geflogen</strong>.</td><td class='de'>Der Pilot <strong>hat</strong> den Airbus <strong>geflogen</strong>.</td></tr><tr><td class='de'><strong>ziehen</strong></td><td class='de'>Die Familie <strong>ist</strong> nach Wien <strong>gezogen</strong>.</td><td class='de'>Er <strong>hat</strong> den Stuhl ans Fenster <strong>gezogen</strong>.</td></tr><tr><td class='de'><strong>trocknen</strong></td><td class='de'>Die Farbe <strong>ist</strong> schnell <strong>getrocknet</strong>.</td><td class='de'>Sie <strong>hat</strong> ihre Haare <strong>getrocknet</strong>.</td></tr></tbody></table>",
+        "<h3>3. Podchwytliwe pogranicza: ruch przechodni i czasowniki finansowe</h3><p>Ten sam czasownik może zmieniać słowo posiłkowe zależnie od składni zdania. Gdy <em>fahren</em>, <em>fliegen</em> lub <em>trocknen</em> nie ma dopełnienia w bierniku, podmiot przemieszcza się lub zmienia stan i wymaga <strong>sein</strong>. Dodaj dopełnienie mówiące, <em>co</em> prowadzono, pilotowano lub suszono, a czasownik staje się przechodni i od razu przechodzi na <strong>haben</strong>. W niemieckim biznesowym i finansowym czasowniki nieprzechodnie opisujące zmiany rynkowe lub bilansowe—<em>steigen</em>, <em>sinken</em>, <em>fallen</em>, <em>wachsen</em>, <em>zurückgehen</em>, <em>einbrechen</em>, <em>entstehen</em> i <em>ausfallen</em>—łączą się z <strong>sein</strong>. Gdy jednak zarząd wywołuje zmianę czasownikiem przechodnim (<em>erhöhen</em>, <em>senken</em>, <em>steigern</em>), użyj <strong>haben</strong>.</p><ul><li><em>Die Zinsen <strong>sind</strong> stark <strong>gestiegen</strong></em> (zmiana nieprzechodnia) vs. <em>Die Zentralbank <strong>hat</strong> die Zinsen <strong>erhöht</strong></em> (czynność przechodnia).</li><li><em>Ein Fehler <strong>ist</strong> <strong>entstanden</strong></em> (powstał) vs. <em>Der Prüfer <strong>hat</strong> den Fehler <strong>entdeckt</strong></em> (odkrył).</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: dosłowne przenoszenie nawyków z polskiego lub angielskiego</strong><p>✗ Ich <strong>habe</strong> zu Hause geblieben. / Wir <strong>haben</strong> nach Berlin gefahren. / Der Kurs <strong>hat</strong> gestiegen.</p><p>✓ Ich <strong>bin</strong> zu Hause geblieben. / Wir <strong>sind</strong> nach Berlin gefahren. / Der Kurs <strong>ist</strong> gestiegen.</p><p>Nigdy nie używaj <em>haben</em> z czasownikami <em>bleiben</em>, <em>werden</em>, <em>passieren</em>, przy podróży z A do B ani przy nieprzechodnich czasownikach zmiany takich jak <em>steigen</em> czy <em>sinken</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test Dopełnienie + Zmiana</strong><p>Zadaj dwa pytania: <strong>1.</strong> Czy czasownik ma (lub dopuszcza) dopełnienie w bierniku albo <em>sich</em>? Jeśli tak, wybierz <strong>haben</strong>. <strong>2.</strong> Jeśli nie, czy podmiot zmienia miejsce lub stan (albo czy to <em>sein/bleiben/werden/passieren</em>)? Jeśli tak, wybierz <strong>sein</strong>.</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Domyślnie: haben</strong><p>Wszystkie czasowniki przechodnie, zwrotne i statyczne.</p></div><div class='tile'><strong>Ruch: sein</strong><p><em>gehen, fahren, fliegen, kommen</em> (z A do B).</p></div><div class='tile'><strong>Zmiana stanu: sein</strong><p><em>steigen, sinken, wachsen, einschlafen, scheitern</em>.</p></div><div class='tile'><strong>Piątka kluczowa: sein</strong><p><em>sein, werden, bleiben, passieren, gelingen</em>.</p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich **habe** heute lange **gearbeitet**.",
+      "en": "I worked for a long time today.",
+      "pl": "Pracowałem dzisiaj długo.",
+      "level": "A1"
+    },
+    {
+      "de": "Er **ist** mit dem Bus **gekommen**.",
+      "en": "He came by bus.",
+      "pl": "On przyjechał autobusem.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir **haben** eine Pizza **bestellt**.",
+      "en": "We ordered a pizza.",
+      "pl": "Zamówiliśmy pizzę.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie **ist** am Wochenende nach Krakau **gefahren**.",
+      "en": "She travelled to Kraków at the weekend.",
+      "pl": "Pojechała w weekend do Krakowa.",
+      "level": "A2"
+    },
+    {
+      "de": "Mein Bruder **hat** den Schlüssel **gefunden**.",
+      "en": "My brother found the key.",
+      "pl": "Mój brat znalazł klucz.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Gäste **sind** bis Mitternacht im Hotel **geblieben**.",
+      "en": "The guests stayed at the hotel until midnight.",
+      "pl": "Goście zostali w hotelu do północy.",
+      "level": "A2"
+    },
+    {
+      "de": "Der Zug **ist** mit zehn Minuten Verspätung **angekommen**.",
+      "en": "The train arrived ten minutes late.",
+      "pl": "Pociąg przyjechał z dziesięciominutowym opóźnieniem.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Kollegin **hat** den Vertrag sofort **unterschrieben**.",
+      "en": "The colleague signed the contract immediately.",
+      "pl": "Koleżanka natychmiast podpisała umowę.",
+      "level": "B1"
+    },
+    {
+      "de": "Unser Nachbar **ist** letzte Woche nach München **umgezogen**.",
+      "en": "Our neighbour moved to Munich last week.",
+      "pl": "Nasz sąsiad przeprowadził się w zeszłym tygodniu do Monachium.",
+      "level": "B1"
+    },
+    {
+      "de": "Das Team **hat** das Budget am Montag **besprochen**.",
+      "en": "The team discussed the budget on Monday.",
+      "pl": "Zespół omówił budżet w poniedziałek.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Energiepreise **sind** im vergangenen Winter stark **gestiegen**.",
+      "en": "Energy prices rose sharply last winter.",
+      "pl": "Ceny energii gwałtownie wzrosły zeszłej zimy.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Fahrer **hat** den Lieferwagen direkt in die Halle **gefahren**.",
+      "en": "The driver drove the delivery van directly into the hall.",
+      "pl": "Kierowca wjechał furgonetką bezpośrednio do hali.",
+      "level": "B2"
+    },
+    {
+      "de": "Nach dem starken Regen **ist** der Wasserstand im Fluss schnell **gesunken**.",
+      "en": "After the heavy rain, the water level in the river dropped quickly.",
+      "pl": "Po ulewnym deszczu poziom wody w rzece szybko opadł.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Buchhaltung **hat** alle offenen Belege vor Monatsende **gebucht**.",
+      "en": "Accounting booked all open receipts before the end of the month.",
+      "pl": "Księgowość zaksięgowała wszystkie otwarte dokumenty przed końcem miesiąca.",
+      "level": "B2"
+    },
+    {
+      "de": "Die geplante Übernahme **ist** an unterschiedlichen Preisvorstellungen **gescheitert**.",
+      "en": "The planned acquisition failed due to differing price expectations.",
+      "pl": "Planowane przejęcie nie powiodło się z powodu rozbieżnych oczekiwań cenowych.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Bundesverfassungsgericht **hat** die umstrittene Vorschrift gestern **aufgehoben**.",
+      "en": "The Federal Constitutional Court annulled the controversial provision yesterday.",
+      "pl": "Federalny Trybunał Konstytucyjny uchylił wczoraj kontrowersyjny przepis.",
+      "level": "C1"
+    },
+    {
+      "de": "Durch den Ausfall des Hauptservers **ist** ein erheblicher Schaden **entstanden**.",
+      "en": "Considerable damage arose from the failure of the main server.",
+      "pl": "Na skutek awarii głównego serwera powstała znaczna szkoda.",
+      "level": "C1"
+    },
+    {
+      "de": "Die langjährige Sanierung des Traditionsunternehmens **ist** trotz schwieriger Marktlage **gelungen**.",
+      "en": "The multi-year restructuring of the long-established company succeeded despite difficult market conditions.",
+      "pl": "Wieloletnia restrukturyzacja firmy o ugruntowanej tradycji powiodła się mimo trudnej sytuacji rynkowej.",
+      "level": "C2"
+    },
+    {
+      "de": "Der Abschlussprüfer **hat** die Bilanzierungsänderungen im Konzernanhang ausführlich **gewürdigt**.",
+      "en": "The statutory auditor assessed the accounting policy changes in detail in the consolidated notes.",
+      "pl": "Biegły rewident szczegółowo ocenił zmiany zasad rachunkowości w skonsolidowanej informacji dodatkowej.",
+      "level": "C2"
+    },
+    {
+      "de": "Die ungenutzte Kaufoption **ist** am Ende des Geschäftsjahres ersatzlos **verfallen**.",
+      "en": "The unused call option expired without replacement at the end of the financial year.",
+      "pl": "Niewykorzystana opcja kupna wygasła bez zastępstwa na koniec roku obrotowego.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I bought fresh bread at the bakery.",
+      "pl": "Kupiłem świeży chleb w piekarni.",
+      "de": "Ich habe frisches Brot in der Bäckerei gekauft.",
+      "level": "A2"
+    },
+    {
+      "en": "She went to the supermarket on foot.",
+      "pl": "Ona poszła pieszo do supermarketu.",
+      "de": "Sie ist zu Fuß zum Supermarkt gegangen.",
+      "level": "A2"
+    },
+    {
+      "en": "We watched an interesting film yesterday.",
+      "pl": "Obejrzeliśmy wczoraj ciekawy film.",
+      "de": "Wir haben gestern einen interessanten Film gesehen.",
+      "level": "A2"
+    },
+    {
+      "en": "He flew to Vienna on Monday.",
+      "pl": "On poleciał w poniedziałek do Wiednia.",
+      "de": "Er ist am Montag nach Wien geflogen.",
+      "level": "A2"
+    },
+    {
+      "en": "They stayed at home on Sunday.",
+      "pl": "Oni zostali w niedzielę w domu.",
+      "de": "Sie sind am Sonntag zu Hause geblieben.",
+      "level": "A2"
+    },
+    {
+      "en": "I drank a cup of green tea.",
+      "pl": "Wypiłem filiżankę zielonej herbaty.",
+      "de": "Ich habe eine Tasse grünen Tee getrunken.",
+      "level": "A2"
+    },
+    {
+      "en": "She woke up at six o'clock.",
+      "pl": "Ona obudziła się o szóstej.",
+      "de": "Sie ist um sechs Uhr aufgewacht.",
+      "level": "A2"
+    },
+    {
+      "en": "We visited our grandparents last month.",
+      "pl": "Odwiedziliśmy naszych dziadków w zeszłym miesiącu.",
+      "de": "Wir haben letzten Monat unsere Großeltern besucht.",
+      "level": "A2"
+    },
+    {
+      "en": "The child fell asleep quickly.",
+      "pl": "Dziecko szybko zasnęło.",
+      "de": "Das Kind ist schnell eingeschlafen.",
+      "level": "A2"
+    },
+    {
+      "en": "He wrote a short message to his friend.",
+      "pl": "On napisał krótką wiadomość do swojego przyjaciela.",
+      "de": "Er hat seinem Freund eine kurze Nachricht geschrieben.",
+      "level": "A2"
+    },
+    {
+      "en": "The colleague arrived at the office early.",
+      "pl": "Kolega przyjechał wcześnie do biura.",
+      "de": "Der Kollege ist früh im Büro angekommen.",
+      "level": "B1"
+    },
+    {
+      "en": "We paid the electricity bill online.",
+      "pl": "Zapłaciliśmy rachunek za prąd przez internet.",
+      "de": "Wir haben die Stromrechnung online bezahlt.",
+      "level": "B1"
+    },
+    {
+      "en": "She became a team leader in January.",
+      "pl": "Ona została kierowniczką zespołu w styczniu.",
+      "de": "Sie ist im Januar Teamleiterin geworden.",
+      "level": "B1"
+    },
+    {
+      "en": "I forgot my umbrella on the train.",
+      "pl": "Zapomniałem parasola w pociągu.",
+      "de": "Ich habe meinen Regenschirm im Zug vergessen.",
+      "level": "B1"
+    },
+    {
+      "en": "What happened in the meeting yesterday?",
+      "pl": "Co wydarzyło się wczoraj na spotkaniu?",
+      "de": "Was ist gestern in der Besprechung passiert?",
+      "level": "B1"
+    },
+    {
+      "en": "The doctor examined the patient carefully.",
+      "pl": "Lekarz dokładnie zbadał pacjenta.",
+      "de": "Der Arzt hat den Patienten sorgfältig untersucht.",
+      "level": "B1"
+    },
+    {
+      "en": "My sister travelled through Italy for two weeks.",
+      "pl": "Moja siostra podróżowała przez dwa tygodnie po Włoszech.",
+      "de": "Meine Schwester ist zwei Wochen lang durch Italien gereist.",
+      "level": "B1"
+    },
+    {
+      "en": "We reserved two seats for the concert.",
+      "pl": "Zarezerwowaliśmy dwa miejsca na koncert.",
+      "de": "Wir haben zwei Plätze für das Konzert reserviert.",
+      "level": "B1"
+    },
+    {
+      "en": "The bus left five minutes too early.",
+      "pl": "Autobus odjechał pięć minut za wcześnie.",
+      "de": "Der Bus ist fünf Minuten zu früh abgefahren.",
+      "level": "B1"
+    },
+    {
+      "en": "He repaired the broken printer himself.",
+      "pl": "On sam naprawił zepsutą drukarkę.",
+      "de": "Er hat den kaputten Drucker selbst repariert.",
+      "level": "B1"
+    },
+    {
+      "en": "The temperature dropped sharply overnight.",
+      "pl": "Temperatura gwałtownie spadła w nocy.",
+      "de": "Die Temperatur ist über Nacht stark gesunken.",
+      "level": "B1"
+    },
+    {
+      "en": "I opened a new bank account today.",
+      "pl": "Otworzyłem dziś nowe konto bankowe.",
+      "de": "Ich habe heute ein neues Bankkonto eröffnet.",
+      "level": "B1"
+    },
+    {
+      "en": "She ran quickly to the tram stop.",
+      "pl": "Ona pobiegła szybko na przystanek tramwajowy.",
+      "de": "Sie ist schnell zur Straßenbahnhaltestelle gelaufen.",
+      "level": "B1"
+    },
+    {
+      "en": "The assistant sent the invitation by email.",
+      "pl": "Asystent wysłał zaproszenie e-mailem.",
+      "de": "Der Assistent hat die Einladung per E-Mail geschickt.",
+      "level": "B1"
+    },
+    {
+      "en": "The tourists hiked through the valley.",
+      "pl": "Turyści wędrowali przez dolinę.",
+      "de": "Die Touristen sind durch das Tal gewandert.",
+      "level": "B1"
+    },
+    {
+      "en": "We discussed the new schedule in detail.",
+      "pl": "Omówiliśmy szczegółowo nowy harmonogram.",
+      "de": "Wir haben den neuen Zeitplan ausführlich besprochen.",
+      "level": "B1"
+    },
+    {
+      "en": "The glass fell off the table.",
+      "pl": "Szklanka spadła ze stołu.",
+      "de": "Das Glas ist vom Tisch gefallen.",
+      "level": "B1"
+    },
+    {
+      "en": "He saved enough money for a holiday.",
+      "pl": "On zaoszczędził wystarczająco dużo pieniędzy na urlop.",
+      "de": "Er hat genug Geld für einen Urlaub gespart.",
+      "level": "B1"
+    },
+    {
+      "en": "The children grew fast this year.",
+      "pl": "Dzieci szybko urosły w tym roku.",
+      "de": "Die Kinder sind dieses Jahr schnell gewachsen.",
+      "level": "B1"
+    },
+    {
+      "en": "She checked the numbers twice before sending.",
+      "pl": "Ona sprawdziła liczby dwa razy przed wysłaniem.",
+      "de": "Sie hat die Zahlen vor dem Senden zweimal geprüft.",
+      "level": "B1"
+    },
+    {
+      "en": "The police closed the motorway after the accident.",
+      "pl": "Policja zamknęła autostradę po wypadku.",
+      "de": "Die Polizei hat die Autobahn nach dem Unfall gesperrt.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist went directly to the press conference.",
+      "pl": "Dziennikarz poszedł bezpośrednio na konferencję prasową.",
+      "de": "Der Journalist ist direkt zur Pressekonferenz gegangen.",
+      "level": "B2"
+    },
+    {
+      "en": "The IT department updated the security software overnight.",
+      "pl": "Dział IT zaktualizował w nocy oprogramowanie zabezpieczające.",
+      "de": "Die IT-Abteilung hat die Sicherheitssoftware über Nacht aktualisiert.",
+      "level": "B2"
+    },
+    {
+      "en": "Many young families moved to the suburbs.",
+      "pl": "Wiele młodych rodzin przeprowadziło się na przedmieścia.",
+      "de": "Viele junge Familien sind in die Vororte gezogen.",
+      "level": "B2"
+    },
+    {
+      "en": "The parliament passed a stricter environmental regulation.",
+      "pl": "Parlament uchwalił surowsze przepisy o ochronie środowiska.",
+      "de": "Das Parlament hat eine strengere Umweltverordnung verabschiedet.",
+      "level": "B2"
+    },
+    {
+      "en": "The pilot flew the modern aircraft safely to Oslo.",
+      "pl": "Pilot bezpiecznie poprowadził nowoczesny samolot do Oslo.",
+      "de": "Der Pilot hat das moderne Flugzeug sicher nach Oslo geflogen.",
+      "level": "B2"
+    },
+    {
+      "en": "Suddenly a serious problem occurred in the laboratory.",
+      "pl": "Nagle w laboratorium wystąpił poważny problem.",
+      "de": "Plötzlich ist im Labor ein ernstes Problem aufgetreten.",
+      "level": "B2"
+    },
+    {
+      "en": "The university invited three international guest lecturers.",
+      "pl": "Uniwersytet zaprosił trzech międzynarodowych wykładowców gościnnych.",
+      "de": "Die Universität hat drei internationale Gastdozenten eingeladen.",
+      "level": "B2"
+    },
+    {
+      "en": "The number of electric cars rose noticeably this year.",
+      "pl": "Liczba samochodów elektrycznych wyraźnie wzrosła w tym roku.",
+      "de": "Die Zahl der Elektroautos ist in diesem Jahr spürbar gestiegen.",
+      "level": "B2"
+    },
+    {
+      "en": "The engineer replaced the damaged cable immediately.",
+      "pl": "Inżynier natychmiast wymienił uszkodzony kabel.",
+      "de": "Der Ingenieur hat das beschädigte Kabel sofort ausgetauscht.",
+      "level": "B2"
+    },
+    {
+      "en": "The storm passed quickly without major damage.",
+      "pl": "Burza przeszła szybko bez większych szkód.",
+      "de": "Das Gewitter ist schnell ohne größere Schäden vorbeigezogen.",
+      "level": "B2"
+    },
+    {
+      "en": "The committee elected a new chairperson yesterday.",
+      "pl": "Komisja wybrała wczoraj nowego przewodniczącego.",
+      "de": "Der Ausschuss hat gestern einen neuen Vorsitzenden gewählt.",
+      "level": "B2"
+    },
+    {
+      "en": "The water level in the lake fell due to the drought.",
+      "pl": "Poziom wody w jeziorze opadł z powodu suszy.",
+      "de": "Der Wasserstand im See ist wegen der Dürre gefallen.",
+      "level": "B2"
+    },
+    {
+      "en": "The software developer tested the new interface thoroughly.",
+      "pl": "Programista dokładnie przetestował nowy interfejs.",
+      "de": "Der Softwareentwickler hat die neue Schnittstelle gründlich getestet.",
+      "level": "B2"
+    },
+    {
+      "en": "Several passengers got off at the wrong station.",
+      "pl": "Kilku pasażerów wysiadło na złej stacji.",
+      "de": "Mehrere Fahrgäste sind an der falschen Station ausgestiegen.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum opened a new exhibition on architecture.",
+      "pl": "Muzeum otworzyło nową wystawę poświęconą architekturze.",
+      "de": "Das Museum hat eine neue Ausstellung über Architektur eröffnet.",
+      "level": "B2"
+    },
+    {
+      "en": "The paint dried completely within two hours.",
+      "pl": "Farba wyschła całkowicie w ciągu dwóch godzin.",
+      "de": "Die Farbe ist innerhalb von zwei Stunden vollständig getrocknet.",
+      "level": "B2"
+    },
+    {
+      "en": "She dried her wet coat on the balcony.",
+      "pl": "Ona wysuszyła swój mokry płaszcz na balkonie.",
+      "de": "Sie hat ihren nassen Mantel auf dem Balkon getrocknet.",
+      "level": "B2"
+    },
+    {
+      "en": "The athletes ran ten kilometres in the morning.",
+      "pl": "Sportowcy przebiegli rano dziesięć kilometrów.",
+      "de": "Die Sportler sind am Morgen zehn Kilometer gelaufen.",
+      "level": "B2"
+    },
+    {
+      "en": "The city council approved the funding for the library.",
+      "pl": "Rada miasta zatwierdziła finansowanie dla biblioteki.",
+      "de": "Der Stadtrat hat die Finanzierung für die Bibliothek genehmigt.",
+      "level": "B2"
+    },
+    {
+      "en": "The fire brigade arrived at the factory within minutes.",
+      "pl": "Straż pożarna dotarła do fabryki w ciągu kilku minut.",
+      "de": "Die Feuerwehr ist innerhalb weniger Minuten bei der Fabrik eingetroffen.",
+      "level": "B2"
+    },
+    {
+      "en": "The author presented his latest book in Hamburg.",
+      "pl": "Autor zaprezentował swoją najnowszą książkę w Hamburgu.",
+      "de": "Der Autor hat sein neuestes Buch in Hamburg vorgestellt.",
+      "level": "B2"
+    },
+    {
+      "en": "The old bridge collapsed during the heavy flood.",
+      "pl": "Stary most zawalił się podczas silnej powodzi.",
+      "de": "Die alte Brücke ist während des starken Hochwassers eingestürzt.",
+      "level": "B2"
+    },
+    {
+      "en": "We informed all subscribers about the change.",
+      "pl": "Poinformowaliśmy wszystkich abonentów o tej zmianie.",
+      "de": "Wir haben alle Abonnenten über die Änderung informiert.",
+      "level": "B2"
+    },
+    {
+      "en": "A rare bird flew right past the window.",
+      "pl": "Rzadki ptak przeleciał tuż obok okna.",
+      "de": "Ein seltener Vogel ist direkt am Fenster vorbeigeflogen.",
+      "level": "B2"
+    },
+    {
+      "en": "The researchers compared the data from five regions.",
+      "pl": "Badacze porównali dane z pięciu regionów.",
+      "de": "Die Forscher haben die Daten aus fünf Regionen verglichen.",
+      "level": "B2"
+    },
+    {
+      "en": "Revenue grew by twelve percent in the third quarter.",
+      "pl": "Przychód wzrósł o dwanaście procent w trzecim kwartale.",
+      "de": "Der Umsatz ist im dritten Quartal um zwölf Prozent gewachsen.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO presented the quarterly figures to the board.",
+      "pl": "Dyrektor finansowy przedstawił zarządowi dane kwartalne.",
+      "de": "Der Finanzvorstand hat dem Vorstand die Quartalszahlen präsentiert.",
+      "level": "B2"
+    },
+    {
+      "en": "The share price dropped sharply after the announcement.",
+      "pl": "Kurs akcji gwałtownie spadł po ogłoszeniu komunikatu.",
+      "de": "Der Aktienkurs ist nach der Ankündigung stark gefallen.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting reconciled the bank statements before Friday.",
+      "pl": "Księgowość uzgodniła wyciągi bankowe przed piątkiem.",
+      "de": "Die Buchhaltung hat die Kontoauszüge vor Freitag abgestimmt.",
+      "level": "B2"
+    },
+    {
+      "en": "The loan agreement expired at the end of June.",
+      "pl": "Umowa kredytowa wygasła z końcem czerwca.",
+      "de": "Der Kreditvertrag ist Ende Juni abgelaufen.",
+      "level": "B2"
+    },
+    {
+      "en": "The company increased the dividend for shareholders.",
+      "pl": "Spółka podwyższyła dywidendę dla akcjonariuszy.",
+      "de": "Das Unternehmen hat die Dividende für die Aktionäre erhöht.",
+      "level": "B2"
+    },
+    {
+      "en": "Operating costs fell below last year's level.",
+      "pl": "Koszty operacyjne spadły poniżej poziomu z ubiegłego roku.",
+      "de": "Die Betriebskosten sind unter das Vorjahresniveau gesunken.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary transferred the balance on time.",
+      "pl": "Spółka zależna przelała saldo na czas.",
+      "de": "Die Tochtergesellschaft hat den Saldo pünktlich überwiesen.",
+      "level": "B2"
+    },
+    {
+      "en": "Demand for commercial real estate declined noticeably.",
+      "pl": "Popyt na nieruchomości komercyjne wyraźnie zmalał.",
+      "de": "Die Nachfrage nach Gewerbeimmobilien ist merklich zurückgegangen.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank granted a new credit line to the firm.",
+      "pl": "Bank przyznał firmie nową linię kredytową.",
+      "de": "Die Bank hat der Firma eine neue Kreditlinie gewährt.",
+      "level": "B2"
+    },
+    {
+      "en": "The planned merger failed because of high debt.",
+      "pl": "Planowana fuzja nie powiodła się z powodu wysokiego zadłużenia.",
+      "de": "Die geplante Fusion ist an der hohen Verschuldung gescheitert.",
+      "level": "B2"
+    },
+    {
+      "en": "We calculated the unit costs for the new product.",
+      "pl": "Obliczyliśmy koszty jednostkowe nowego produktu.",
+      "de": "Wir haben die Stückkosten für das neue Produkt berechnet.",
+      "level": "B2"
+    },
+    {
+      "en": "Unexpected repair costs arose in December.",
+      "pl": "Nieoczekiwane koszty napraw powstały w grudniu.",
+      "de": "Im Dezember sind unerwartete Reparaturkosten entstanden.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller reduced the travel budget by ten percent.",
+      "pl": "Kontroler obniżył budżet podróżny o dziesięć procent.",
+      "de": "Der Controller hat das Reisebudget um zehn Prozent gesenkt.",
+      "level": "B2"
+    },
+    {
+      "en": "The long-standing coalition collapsed after five rounds of talks.",
+      "pl": "Wieloletnia koalicja rozpadła się po pięciu rundach rozmów.",
+      "de": "Die langjährige Koalition ist nach fünf Verhandlungsrunden zerbrochen.",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory authority issued a binding directive yesterday.",
+      "pl": "Organ nadzoru wydał wczoraj wiążące rozporządzenie.",
+      "de": "Die Aufsichtsbehörde hat gestern eine verbindliche Anordnung erlassen.",
+      "level": "C1"
+    },
+    {
+      "en": "A serious misunderstanding arose during the mediation.",
+      "pl": "Podczas mediacji powstało poważne nieporozumienie.",
+      "de": "Während der Mediation ist ein schwerwiegendes Missverständnis entstanden.",
+      "level": "C1"
+    },
+    {
+      "en": "The delegation travelled to Brussels for emergency talks.",
+      "pl": "Delegacja udała się do Brukseli na rozmowy kryzysowe.",
+      "de": "Die Delegation ist zu Krisengesprächen nach Brüssel gereist.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor filed charges against the former director.",
+      "pl": "Prokurator wniósł oskarżenie przeciwko byłemu dyrektorowi.",
+      "de": "Die Staatsanwaltschaft hat Anklage gegen den ehemaligen Direktor erhoben.",
+      "level": "C1"
+    },
+    {
+      "en": "Public trust in the institution declined significantly.",
+      "pl": "Zaufanie publiczne do tej instytucji wyraźnie spadło.",
+      "de": "Das öffentliche Vertrauen in die Institution ist deutlich gesunken.",
+      "level": "C1"
+    },
+    {
+      "en": "The research institute developed an accurate forecasting model.",
+      "pl": "Instytut badawczy opracował dokładny model prognostyczny.",
+      "de": "Das Forschungsinstitut hat ein präzises Prognosemodell entwickelt.",
+      "level": "C1"
+    },
+    {
+      "en": "Several key witnesses failed to appear at the hearing.",
+      "pl": "Kilku kluczowych świadków nie stawiło się na rozprawie.",
+      "de": "Mehrere wichtige Zeugen sind zur Verhandlung nicht erschienen.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry coordinated the nationwide vaccination campaign.",
+      "pl": "Ministerstwo koordynowało ogólnokrajową kampanię szczepień.",
+      "de": "Das Ministerium hat die bundesweite Impfkampagne koordiniert.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory objection period expired without any formal appeal.",
+      "pl": "Ustawowy termin sprzeciwu upłynął bez żadnego formalnego odwołania.",
+      "de": "Die gesetzliche Einspruchsfrist ist ohne formellen Widerspruch verstrichen.",
+      "level": "C1"
+    },
+    {
+      "en": "The editorial team analysed the long-term demographic trend.",
+      "pl": "Redakcja przeanalizowała długoterminowy trend demograficzny.",
+      "de": "Die Redaktion hat den langfristigen demografischen Trend analysiert.",
+      "level": "C1"
+    },
+    {
+      "en": "The new power grid remained stable despite peak loads.",
+      "pl": "Nowa sieć energetyczna pozostała stabilna mimo szczytowych obciążeń.",
+      "de": "Das neue Stromnetz ist trotz Spitzenlasten stabil geblieben.",
+      "level": "C1"
+    },
+    {
+      "en": "The constitutional court clarified the scope of data protection law.",
+      "pl": "Trybunał konstytucyjny doprecyzował zakres prawa o ochronie danych.",
+      "de": "Das Verfassungsgericht hat den Umfang des Datenschutzrechts geklärt.",
+      "level": "C1"
+    },
+    {
+      "en": "The central bank raised the key interest rate again.",
+      "pl": "Bank centralny ponownie podniósł główną stopę procentową.",
+      "de": "Die Zentralbank hat den Leitzins erneut erhöht.",
+      "level": "C1"
+    },
+    {
+      "en": "The group's net liquidity deteriorated during the third quarter.",
+      "pl": "Płynność netto grupy pogorszyła się w trzecim kwartale.",
+      "de": "Die Nettoliquidität des Konzerns hat sich im dritten Quartal verschlechtert.",
+      "level": "C1"
+    },
+    {
+      "en": "The syndicated loan matured as scheduled in September.",
+      "pl": "Kredyt konsorcjalny zapadł zgodnie z harmonogramem we wrześniu.",
+      "de": "Der Konsortialkredit ist planmäßig im September fällig geworden.",
+      "level": "C1"
+    },
+    {
+      "en": "The external auditor documented all material control deficiencies.",
+      "pl": "Biegły rewident udokumentował wszystkie istotne słabości kontroli.",
+      "de": "Der Abschlussprüfer hat alle wesentlichen Kontrollmängel dokumentiert.",
+      "level": "C1"
+    },
+    {
+      "en": "Wholesale sales plunged following the supply chain disruption.",
+      "pl": "Sprzedaż hurtowa załamała się po przerwaniu łańcucha dostaw.",
+      "de": "Der Großhandelsabsatz ist nach der Lieferkettenstörung eingebrochen.",
+      "level": "C1"
+    },
+    {
+      "en": "The holding company recognised an impairment loss on goodwill.",
+      "pl": "Spółka holdingowa ujęła odpis z tytułu utraty wartości firmy.",
+      "de": "Die Holdinggesellschaft hat eine Wertminderung auf den Firmenwert erfasst.",
+      "level": "C1"
+    },
+    {
+      "en": "Material contingent liabilities arose after the tax audit.",
+      "pl": "Po kontroli podatkowej powstały istotne zobowiązania warunkowe.",
+      "de": "Nach der Steuerprüfung sind wesentliche Eventualverbindlichkeiten entstanden.",
+      "level": "C1"
+    },
+    {
+      "en": "The comprehensive reform of the pension system succeeded against all expectations.",
+      "pl": "Kompleksowa reforma systemu emerytalnego powiodła się wbrew wszelkim oczekiwaniom.",
+      "de": "Die umfassende Reform des Rentensystems ist wider Erwarten gelungen.",
+      "level": "C2"
+    },
+    {
+      "en": "The appellate court overturned the lower court's ruling on procedural grounds.",
+      "pl": "Sąd apelacyjny uchylił wyrok niższej instancji ze względów proceduralnych.",
+      "de": "Das Berufungsgericht hat das Urteil der Vorinstanz aus verfahrensrechtlichen Gründen aufgehoben.",
+      "level": "C2"
+    },
+    {
+      "en": "An unprecedented consensus emerged among the participating European states.",
+      "pl": "Wśród uczestniczących państw europejskich wyłonił się bezprecedensowy konsensus.",
+      "de": "Unter den teilnehmenden europäischen Staaten ist ein beispielloser Konsens entstanden.",
+      "level": "C2"
+    },
+    {
+      "en": "The historian traced the medieval manuscript back to a monastery library.",
+      "pl": "Historyk odnalazł ślad średniowiecznego rękopisu w bibliotece klasztornej.",
+      "de": "Der Historiker hat die mittelalterliche Handschrift bis zu einer Klosterbibliothek zurückverfolgt.",
+      "level": "C2"
+    },
+    {
+      "en": "The fragile ceasefire collapsed within hours of entering into force.",
+      "pl": "Kruche zawieszenie broni załamało się w ciągu kilku godzin od wejścia w życie.",
+      "de": "Der fragile Waffenstillstand ist innerhalb weniger Stunden nach seinem Inkrafttreten zusammengebrochen.",
+      "level": "C2"
+    },
+    {
+      "en": "The committee scrutinized the classified intelligence dossier behind closed doors.",
+      "pl": "Komisja zbadała tajny raport wywiadowczy za zamkniętymi drzwiami.",
+      "de": "Der Ausschuss hat das geheime Nachrichtendienstdossier unter Ausschluss der Öffentlichkeit geprüft.",
+      "level": "C2"
+    },
+    {
+      "en": "The group's debt-to-equity ratio climbed to a critical threshold.",
+      "pl": "Wskaźnik zadłużenia do kapitału własnego grupy wzrósł do krytycznego poziomu.",
+      "de": "Der Verschuldungsgrad des Konzerns ist auf eine kritische Schwelle gestiegen.",
+      "level": "C2"
+    },
+    {
+      "en": "Management restated the comparative prior-year figures due to a classification error.",
+      "pl": "Zarząd przekształcił porównawcze dane za rok ubiegły z powodu błędu klasyfikacji.",
+      "de": "Das Management hat die Vorjahresvergleichszahlen wegen eines Ausweisfehlers angepasst.",
+      "level": "C2"
+    },
+    {
+      "en": "The scheduled coupon payment failed due to technical insolvency.",
+      "pl": "Zaplanowana wypłata kuponu nie doszła do skutku z powodu technicznej niewypłacalności.",
+      "de": "Die fällige Kuponzahlung ist wegen technischer Zahlungsunfähigkeit ausgefallen.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee approved the restated consolidated financial statements before publication.",
+      "pl": "Komitet audytu zatwierdził przekształcone skonsolidowane sprawozdanie finansowe przed publikacją.",
+      "de": "Der Prüfungsausschuss hat den angepassten Konzernabschluss vor der Veröffentlichung gebilligt.",
+      "level": "C2"
+    }
+  ]
+}

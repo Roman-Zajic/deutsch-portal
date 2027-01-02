@@ -1,0 +1,765 @@
+{
+  "lesson": {
+    "id": "045",
+    "code": "045",
+    "level": "A2",
+    "vocabFocus": "General Professional German with Business & Finance Mix (A2–C2)",
+    "title": {
+      "en": "Forming Partizip II: Regular, Irregular and Mixed Verbs",
+      "pl": "Tworzenie Partizip II: czasowniki regularne, nieregularne i mieszane"
+    },
+    "subtitle": "Bildung des Partizip II"
+  },
+  "grammar": {
+    "html": {
+      "en": [
+        "<p>The <strong>Partizip II</strong> (past participle) is the structural backbone of German past and passive tenses. Whenever you form the spoken past (<em>Perfekt</em>), the past perfect (<em>Plusquamperfekt</em>), or the passive voice (<em>Passiv</em>), the conjugated auxiliary sits in second position while the Partizip II locks into the end of the clause. Whereas English mostly relies on a simple <em>-ed</em> ending alongside irregular forms and Polish conjugates past stems directly for gender (<em>zrobił, zrobiła</em>), German divides verbs into <strong>three formation classes</strong> and applies a strict stress rule to decide whether the prefix <strong>ge-</strong> appears.</p>",
+        "<div class='box rule'><strong>Core rule:</strong> <strong>Regular</strong> verbs take <strong>ge- + stem + -(e)t</strong> (<em>gemacht</em>). <strong>Irregular</strong> verbs take <strong>ge- + (often changed) stem + -en</strong> (<em>geschrieben</em>). <strong>Mixed</strong> verbs combine a stem change with <strong>-t</strong> (<em>gebracht</em>). Verbs with inseparable prefixes or ending in <strong>-ieren</strong> never add <strong>ge-</strong>.</div>",
+        "<h3>1. Regular, irregular, and mixed verb patterns</h3><p>German separates its core vocabulary into three groups based on what happens to the verb stem and the final suffix. <strong>Regular (weak) verbs</strong> never change their stem vowel; they simply attach <strong>-t</strong>, or <strong>-et</strong> when the stem ends in <em>-d</em>, <em>-t</em>, or heavy consonant clusters like <em>-chn-</em> or <em>-ffn-</em> so the ending remains pronounceable (<em>gearbeitet</em>, <em>geöffnet</em>).</p><p><strong>Irregular (strong) verbs</strong> always end in <strong>-en</strong> and usually alter their stem vowel—a historical shift called <em>Ablaut</em> (<em>finden → gefunden</em>, <em>sprechen → gesprochen</em>)—though a few keep the original vowel (<em>lesen → gelesen</em>, <em>fahren → gefahren</em>). Finally, a compact but essential bridge group of <strong>mixed verbs</strong> behaves like both: it changes the stem vowel (or consonant) like an irregular verb, yet attaches the regular <strong>-t</strong> ending.</p><ul><li><em>Wir haben den Bericht rechtzeitig <strong>geprüft</strong> und <strong>abgezeichnet</strong>.</em> (regular verbs: unchanged stem + <em>-t / -et</em>)</li><li><em>Der Vorstand hat den Jahresabschluss <strong>unterschrieben</strong>.</em> (irregular verb: vowel change <em>ei → ie</em> + <em>-en</em>)</li><li><em>Die Abteilung hat frische Ideen in das Projekt <strong>eingebracht</strong>.</em> (mixed verb: stem change + <em>-t</em>)</li></ul>",
+        "<table><thead><tr><th>Verb Class</th><th>Formula</th><th>Infinitive</th><th>Partizip II</th><th>Key Feature</th></tr></thead><tbody><tr><td>Regular (weak)</td><td class='de'>ge- + stem + -(e)t</td><td class='de'>buchen / arbeiten</td><td class='de'><strong>gebucht / gearbeitet</strong></td><td>No stem change; ends in <em>-t</em></td></tr><tr><td>Irregular (strong)</td><td class='de'>ge- + stem + -en</td><td class='de'>schreiben / treffen</td><td class='de'><strong>geschrieben / getroffen</strong></td><td>Often vowel change; ends in <em>-en</em></td></tr><tr><td>Mixed</td><td class='de'>ge- + changed stem + -t</td><td class='de'>bringen / denken / wissen</td><td class='de'><strong>gebracht / gedacht / gewusst</strong></td><td>Stem change + regular <em>-t</em></td></tr></tbody></table>",
+        "<h3>2. Where ge- goes: stress, prefixes, and -ieren</h3><p>Learners often wonder why <em>einkaufen</em> becomes <em>eingekauft</em> while <em>verkaufen</em> becomes <em>verkauft</em>. The secret is <strong>syllable stress</strong>: German places <strong>ge-</strong> directly before the stressed syllable of the infinitive, provided that syllable is the first one of the root verb.</p><p>With <strong>separable prefixes</strong> (<em>ab-, an-, auf-, aus-, ein-, mit-, vor-, zu-</em>), the prefix carries the primary stress, so <strong>ge-</strong> squeezes right between the prefix and the verb stem. By contrast, <strong>inseparable prefixes</strong> (<em>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</em>) are unstressed; because the stress already sits on the root syllable, there is no slot for <em>ge-</em>. The same logic applies to all verbs ending in <strong>-ieren</strong> (<em>studieren, informieren, bilanzieren</em>): because stress falls late on <em>-ier-</em>, they drop <em>ge-</em> completely.</p><ul><li><em>anrufen → <strong>angerufen</strong> / vorbereiten → <strong>vorbereitet</strong></em> (separable prefix: <em>ge-</em> sits inside)</li><li><em>bezahlen → <strong>bezahlt</strong> / verstehen → <strong>verstanden</strong></em> (inseparable prefix: no <em>ge-</em>)</li><li><em>reparieren → <strong>repariert</strong> / kalkulieren → <strong>kalkuliert</strong></em> (<em>-ieren</em> verb: no <em>ge-</em>, ends in <em>-t</em>)</li></ul>",
+        "<table><thead><tr><th>Verb Type</th><th>Stressed Syllable</th><th>ge- Rule</th><th>Infinitive → Partizip II</th></tr></thead><tbody><tr><td>Simple verb</td><td>Root syllable</td><td class='de'><strong>ge-</strong> at the front</td><td class='de'>machen → <strong>gemacht</strong></td></tr><tr><td>Separable prefix</td><td>Prefix (<em>ein-, ab-</em>)</td><td class='de'><strong>ge-</strong> after prefix</td><td class='de'>absenden → <strong>abgesandt</strong></td></tr><tr><td>Inseparable prefix</td><td>Root (<em>be-, ver-, er-</em>)</td><td>No <em>ge-</em></td><td class='de'>überweisen → <strong>überwiesen</strong></td></tr><tr><td>Ending in <em>-ieren</em></td><td><em>-ier-</em></td><td>No <em>ge-</em>, ends in <em>-t</em></td><td class='de'>organisieren → <strong>organisiert</strong></td></tr></tbody></table>",
+        "<h3>3. Clause position and auxiliary choice</h3><p>Once formed, the Partizip II never changes for person, number, or gender. In a standard main clause, the conjugated auxiliary verb (<em>haben</em>, <em>sein</em>, or passive <em>werden</em>) stands in position 2 while the Partizip II anchors the very end of the sentence, forming the German verb bracket (<em>Satzklammer</em>). Most verbs pair with <em>haben</em>; verbs expressing movement from A to B or a change of state (<em>fahren, ankommen, steigen, sinken, werden, bleiben</em>) take <em>sein</em>.</p><ul><li><em>Die Kurse <strong>sind</strong> gestern deutlich <strong>gestiegen</strong>.</em> (change of state with <em>sein</em>; Partizip II at the end)</li><li><em>Wir prüfen, ob die Bank den Betrag schon <strong>überwiesen hat</strong>.</em> (subordinate clause: Partizip II right before the final auxiliary)</li></ul>",
+        "<div class='box warn'><strong>Common mistakes: forcing ge- onto -ieren/be-/ver- verbs, or mixing -t and -en</strong><p>✗ Ich habe das <strong>gebezahlt</strong>. / Er hat <strong>gestudiert</strong>. / Sie hat das <strong>gebringt</strong>. / Wir haben <strong>geanrufen</strong>.</p><p>✓ Ich habe das <strong>bezahlt</strong>. / Er hat <strong>studiert</strong>. / Sie hat das <strong>gebracht</strong>. / Wir haben <strong>angerufen</strong>.</p><p>Never add <em>ge-</em> to <em>be-, er-, ver-, ent-, zer-</em> or <em>-ieren</em> verbs, and always verify mixed stems like <em>gebracht, gedacht, gekannt, gewusst</em>.</p></div>",
+        "<div class='box tip'><strong>Memory aid: the two-question check</strong><p>Before building a Partizip II, ask two quick questions: (1) <em>Does it take ge-?</em> (Yes for simple and separable verbs; no for inseparable prefixes and <em>-ieren</em>). (2) <em>Which ending?</em> (<em>-t</em> for regular and mixed; <em>-en</em> for irregular).</p></div>",
+        "<h3>Quick reference</h3><div class='tiles'><div class='tile'><strong>Regular (-t)</strong><p><em>gemacht, gearbeitet, gebucht</em></p></div><div class='tile'><strong>Irregular (-en)</strong><p><em>geschrieben, gesprochen, gefunden</em></p></div><div class='tile'><strong>Mixed (change + -t)</strong><p><em>gebracht, gedacht, gewusst, genannt</em></p></div><div class='tile'><strong>No ge- prefix</strong><p><em>bezahlt, verstanden, organisiert</em></p></div></div>"
+      ],
+      "pl": [
+        "<p>Imiesłów czasu przeszłego <strong>Partizip II</strong> stanowi konstrukcyjny kręgosłup niemieckich czasów przeszłych i strony biernej. Ilekroć tworzysz czas przeszły złożony (<em>Perfekt</em>), czas zaprzeszły (<em>Plusquamperfekt</em>) lub stronę bierną (<em>Passiv</em>), odmieniony czasownik posiłkowy stoi na drugiej pozycji, a Partizip II zamyka zdanie. Podczas gdy angielski opiera się głównie na końcówce <em>-ed</em> i formach nieregularnych, a polski odmienia temat czasu przeszłego przez rodzaje (<em>zrobił, zrobiła</em>), niemiecki dzieli czasowniki na <strong>trzy klasy</strong> i stosuje ścisłą regułę akcentu decydującą o użyciu przedrostka <strong>ge-</strong>.</p>",
+        "<div class='box rule'><strong>Główna zasada:</strong> Czasowniki <strong>regularne</strong> przyjmują <strong>ge- + temat + -(e)t</strong> (<em>gemacht</em>). Czasowniki <strong>nieregularne</strong> mają <strong>ge- + (często zmieniony) temat + -en</strong> (<em>geschrieben</em>). Czasowniki <strong>mieszane</strong> łączą zmianę tematu z końcówką <strong>-t</strong> (<em>gebracht</em>). Czasowniki z przedrostkami nierozdzielnymi oraz zakończone na <strong>-ieren</strong> nigdy nie dostają <strong>ge-</strong>.</div>",
+        "<h3>1. Czasowniki regularne, nieregularne i mieszane</h3><p>Niemiecki dzieli podstawowe słownictwo na trzy grupy w zależności od zachowania tematu i końcówki. <strong>Czasowniki regularne (słabe)</strong> nigdy nie zmieniają samogłoski tematowej; dodają jedynie <strong>-t</strong> lub <strong>-et</strong>, gdy temat kończy się na <em>-d</em>, <em>-t</em> bądź trudną zbitkę spółgłosek typu <em>-chn-</em> czy <em>-ffn-</em>, co ułatwia wymowę (<em>gearbeitet</em>, <em>geöffnet</em>).</p><p><strong>Czasowniki nieregularne (mocne)</strong> zawsze kończą się na <strong>-en</strong> i zazwyczaj zmieniają samogłoskę w temacie—zjawisko zwane przegłosem lub <em>Ablaut</em> (<em>finden → gefunden</em>, <em>sprechen → gesprochen</em>)—choć część z nich zachowuje samogłoskę bez zmian (<em>lesen → gelesen</em>, <em>fahren → gefahren</em>). Wreszcie niewielka, lecz kluczowa grupa <strong>czasowników mieszanych</strong> łączy obie cechy: zmienia temat jak czasownik nieregularny, ale przyjmuje regularną końcówkę <strong>-t</strong>.</p><ul><li><em>Wir haben den Bericht rechtzeitig <strong>geprüft</strong> und <strong>abgezeichnet</strong>.</em> (czasowniki regularne: niezmieniony temat + <em>-t / -et</em>)</li><li><em>Der Vorstand hat den Jahresabschluss <strong>unterschrieben</strong>.</em> (czasownik nieregularny: zmiana <em>ei → ie</em> + <em>-en</em>)</li><li><em>Die Abteilung hat frische Ideen in das Projekt <strong>eingebracht</strong>.</em> (czasownik mieszany: zmiana tematu + <em>-t</em>)</li></ul>",
+        "<table><thead><tr><th>Klasa czasownika</th><th>Schemat</th><th>Bezokolicznik</th><th>Partizip II</th><th>Cecha charakterystyczna</th></tr></thead><tbody><tr><td>Regularny (słaby)</td><td class='de'>ge- + temat + -(e)t</td><td class='de'>buchen / arbeiten</td><td class='de'><strong>gebucht / gearbeitet</strong></td><td>Bez zmiany tematu; końcówka <em>-t</em></td></tr><tr><td>Nieregularny (mocny)</td><td class='de'>ge- + temat + -en</td><td class='de'>schreiben / treffen</td><td class='de'><strong>geschrieben / getroffen</strong></td><td>Częsta zmiana samogłoski; <em>-en</em></td></tr><tr><td>Mieszany</td><td class='de'>ge- + zmieniony temat + -t</td><td class='de'>bringen / denken / wissen</td><td class='de'><strong>gebracht / gedacht / gewusst</strong></td><td>Zmiana tematu + regularne <em>-t</em></td></tr></tbody></table>",
+        "<h3>2. Miejsce ge-: akcent, przedrostki i końcówka -ieren</h3><p>Uczący się często zastanawiają się, dlaczego <em>einkaufen</em> daje <em>eingekauft</em>, a <em>verkaufen</em> staje się <em>verkauft</em>. Sekretem jest <strong>akcent wyrazowy</strong>: niemiecki wstawia <strong>ge-</strong> bezpośrednio przed akcentowaną sylabę bezokolicznika, o ile jest to pierwsza sylaba rdzenia czasownika.</p><p>W <strong>czasownikach rozdzielnie złożonych</strong> (<em>ab-, an-, auf-, aus-, ein-, mit-, vor-, zu-</em>) główny akcent pada na przedrostek, więc <strong>ge-</strong> wciska się pomiędzy przedrostek a temat. Z kolei <strong>przedrostki nierozdzielne</strong> (<em>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</em>) są nieakcentowane; ponieważ akcent leży już na rdzeniu, nie ma miejsca na <em>ge-</em>. Ta sama zasada dotyczy czasowników na <strong>-ieren</strong> (<em>studieren, informieren, bilanzieren</em>): akcent pada na <em>-ier-</em>, więc całkowicie pomijają <em>ge-</em>.</p><ul><li><em>anrufen → <strong>angerufen</strong> / vorbereiten → <strong>vorbereitet</strong></em> (rozdzielny: <em>ge-</em> w środku)</li><li><em>bezahlen → <strong>bezahlt</strong> / verstehen → <strong>verstanden</strong></em> (nierozdzielny: brak <em>ge-</em>)</li><li><em>reparieren → <strong>repariert</strong> / kalkulieren → <strong>kalkuliert</strong></em> (końcówka <em>-ieren</em>: brak <em>ge-</em>, końcówka <em>-t</em>)</li></ul>",
+        "<table><thead><tr><th>Typ czasownika</th><th>Akcentowana sylaba</th><th>Zasada dla ge-</th><th>Bezokolicznik → Partizip II</th></tr></thead><tbody><tr><td>Prosty</td><td>Sylaba rdzenia</td><td class='de'><strong>ge-</strong> na początku</td><td class='de'>machen → <strong>gemacht</strong></td></tr><tr><td>Przedrostek rozdzielny</td><td>Przedrostek (<em>ein-, ab-</em>)</td><td class='de'><strong>ge-</strong> po przedrostku</td><td class='de'>absenden → <strong>abgesandt</strong></td></tr><tr><td>Przedrostek nierozdzielny</td><td>Rdzeń (<em>be-, ver-, er-</em>)</td><td>Brak <em>ge-</em></td><td class='de'>überweisen → <strong>überwiesen</strong></td></tr><tr><td>Zakończony na <em>-ieren</em></td><td><em>-ier-</em></td><td>Brak <em>ge-</em>, końcówka <em>-t</em></td><td class='de'>organisieren → <strong>organisiert</strong></td></tr></tbody></table>",
+        "<h3>3. Szyk w zdaniu i wybór czasownika posiłkowego</h3><p>Gotowa forma Partizip II nigdy nie odmienia się przez osoby, liczbę ani rodzaj. W zwykłym zdaniu oznajmującym odmieniony czasownik posiłkowy (<em>haben</em>, <em>sein</em> lub w stronie biernej <em>werden</em>) zajmuje drugą pozycję, a Partizip II zamyka całe zdanie, tworząc ramę zdaniową (<em>Satzklammer</em>). Większość czasowników łączy się z <em>haben</em>; czasowniki wyrażające ruch z punktu A do B lub zmianę stanu (<em>fahren, ankommen, steigen, sinken, werden, bleiben</em>) wymagają <em>sein</em>.</p><ul><li><em>Die Kurse <strong>sind</strong> gestern deutlich <strong>gestiegen</strong>.</em> (zmiana stanu z <em>sein</em>; Partizip II na końcu)</li><li><em>Wir prüfen, ob die Bank den Betrag schon <strong>überwiesen hat</strong>.</em> (zdanie podrzędne: Partizip II tuż przed końcowym czasownikiem posiłkowym)</li></ul>",
+        "<div class='box warn'><strong>Częste błędy: dodawanie ge- do czasowników z -ieren/be-/ver- lub mylenie -t z -en</strong><p>✗ Ich habe das <strong>gebezahlt</strong>. / Er hat <strong>gestudiert</strong>. / Sie hat das <strong>gebringt</strong>. / Wir haben <strong>geanrufen</strong>.</p><p>✓ Ich habe das <strong>bezahlt</strong>. / Er hat <strong>studiert</strong>. / Sie hat das <strong>gebracht</strong>. / Wir haben <strong>angerufen</strong>.</p><p>Nigdy nie dodawaj <em>ge-</em> do czasowników z <em>be-, er-, ver-, ent-, zer-</em> ani <em>-ieren</em> i zawsze sprawdzaj tematy mieszane, takie jak <em>gebracht, gedacht, gekannt, gewusst</em>.</p></div>",
+        "<div class='box tip'><strong>Pomoc w zapamiętaniu: test dwóch pytań</strong><p>Zanim utworzysz Partizip II, zadaj dwa szybkie pytania: (1) <em>Czy ma ge-?</em> (Tak dla prostych i rozdzielnych; nie dla nierozdzielnych i <em>-ieren</em>). (2) <em>Jaka końcówka?</em> (<em>-t</em> dla regularnych i mieszanych; <em>-en</em> dla nieregularnych).</p></div>",
+        "<h3>Szybki przegląd</h3><div class='tiles'><div class='tile'><strong>Regularne (-t)</strong><p><em>gemacht, gearbeitet, gebucht</em></p></div><div class='tile'><strong>Nieregularne (-en)</strong><p><em>geschrieben, gesprochen, gefunden</em></p></div><div class='tile'><strong>Mieszane (zmiana + -t)</strong><p><em>gebracht, gedacht, gewusst, genannt</em></p></div><div class='tile'><strong>Bez przedrostka ge-</strong><p><em>bezahlt, verstanden, organisiert</em></p></div></div>"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "de": "Ich habe heute eine E-Mail **geschrieben**.",
+      "en": "I wrote an email today.",
+      "pl": "Napisałem dziś e-maila.",
+      "level": "A1"
+    },
+    {
+      "de": "Er hat das Abendessen **gekocht**.",
+      "en": "He cooked dinner.",
+      "pl": "On ugotował kolację.",
+      "level": "A1"
+    },
+    {
+      "de": "Wir haben im Supermarkt **eingekauft**.",
+      "en": "We shopped at the supermarket.",
+      "pl": "Zrobiliśmy zakupy w supermarkecie.",
+      "level": "A1"
+    },
+    {
+      "de": "Sie hat den Brief gestern **abgeschickt**.",
+      "en": "She sent off the letter yesterday.",
+      "pl": "Ona wysłała wczoraj ten list.",
+      "level": "A2"
+    },
+    {
+      "de": "Ich habe meine Kollegen zum Essen **eingeladen**.",
+      "en": "I invited my colleagues for a meal.",
+      "pl": "Zaprosiłem moich kolegów na posiłek.",
+      "level": "A2"
+    },
+    {
+      "de": "Er hat den ganzen Tag im Büro **gearbeitet**.",
+      "en": "He worked in the office all day.",
+      "pl": "On pracował cały dzień w biurze.",
+      "level": "A2"
+    },
+    {
+      "de": "Die Kundin hat die Rechnung sofort **bezahlt**.",
+      "en": "The customer paid the invoice immediately.",
+      "pl": "Klientka natychmiast opłaciła fakturę.",
+      "level": "B1"
+    },
+    {
+      "de": "Wir haben den ganzen Abend über das Projekt **gesprochen**.",
+      "en": "We talked about the project all evening.",
+      "pl": "Rozmawialiśmy o tym projekcie przez cały wieczór.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Praktikant hat die neuen Unterlagen ins Archiv **gebracht**.",
+      "en": "The intern brought the new documents to the archive.",
+      "pl": "Stażysta zaniósł nowe dokumenty do archiwum.",
+      "level": "B1"
+    },
+    {
+      "de": "Die Mechanikerin hat die Heizung schnell **repariert**.",
+      "en": "The mechanic repaired the heating quickly.",
+      "pl": "Mechaniczka szybko naprawiła ogrzewanie.",
+      "level": "B1"
+    },
+    {
+      "de": "Der Vorstand hat den neuen Mietvertrag bereits **unterschrieben**.",
+      "en": "The management board has already signed the new lease.",
+      "pl": "Zarząd podpisał już nową umowę najmu.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Behörde hat den Antrag auf Baugenehmigung **abgelehnt**.",
+      "en": "The authority rejected the application for a building permit.",
+      "pl": "Urząd odrzucił wniosek o pozwolenie na budowę.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Buchhaltung hat sämtliche Belege fristgerecht **gebucht**.",
+      "en": "Accounting booked all receipts on time.",
+      "pl": "Księgowość zaksięgowała wszystkie dowody księgowe w terminie.",
+      "level": "B2"
+    },
+    {
+      "de": "Der Abgeordnete hat einen überarbeiteten Gesetzentwurf **eingebracht**.",
+      "en": "The member of parliament introduced a revised draft bill.",
+      "pl": "Poseł wniósł skorygowany projekt ustawy.",
+      "level": "B2"
+    },
+    {
+      "de": "Die Zentralbank hat den Leitzins unerwartet **gesenkt**.",
+      "en": "The central bank unexpectedly lowered the key interest rate.",
+      "pl": "Bank centralny niespodziewanie obniżył główną stopę procentową.",
+      "level": "C1"
+    },
+    {
+      "de": "Niemand in der Abteilung hat die genauen Rückstellungsbeträge **gewusst**.",
+      "en": "Nobody in the department knew the exact provision amounts.",
+      "pl": "Nikt w dziale nie znał dokładnych kwot rezerw.",
+      "level": "C1"
+    },
+    {
+      "de": "Das Verfassungsgericht hat eine grundlegende Entscheidung **getroffen**.",
+      "en": "The constitutional court made a landmark decision.",
+      "pl": "Trybunał Konstytucyjny podjął zasadniczą decyzję.",
+      "level": "C1"
+    },
+    {
+      "de": "Der Konzern hat die außerordentliche Rückstellung im Anhang **offengelegt**.",
+      "en": "The group disclosed the extraordinary provision in the notes.",
+      "pl": "Grupa kapitałowa ujawniła nadzwyczajną rezerwę w informacji dodatkowej.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Unterhändler haben nach zähem Ringen einen tragfähigen Kompromiss **gefunden**.",
+      "en": "The negotiators found a viable compromise after tough bargaining.",
+      "pl": "Negocjatorzy wypracowali trwały kompromis po trudnych rozmowach.",
+      "level": "C2"
+    },
+    {
+      "de": "Die Wissenschaftlerin hat in ihrer Monografie ein völlig neues Paradigma **entworfen**.",
+      "en": "The scientist outlined a completely new paradigm in her monograph.",
+      "pl": "Badaczka nakreśliła w swojej monografii zupełnie nowy paradygmat.",
+      "level": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "en": "I cooked soup yesterday.",
+      "pl": "Wczoraj ugotowałem zupę.",
+      "de": "Ich habe gestern Suppe gekocht.",
+      "level": "A2"
+    },
+    {
+      "en": "She bought a new jacket.",
+      "pl": "Ona kupiła nową kurtkę.",
+      "de": "Sie hat eine neue Jacke gekauft.",
+      "level": "A2"
+    },
+    {
+      "en": "We watched a film on Friday.",
+      "pl": "W piątek obejrzeliśmy film.",
+      "de": "Wir haben am Freitag einen Film gesehen.",
+      "level": "A2"
+    },
+    {
+      "en": "He drank two cups of tea.",
+      "pl": "On wypił dwie filiżanki herbaty.",
+      "de": "Er hat zwei Tassen Tee getrunken.",
+      "level": "A2"
+    },
+    {
+      "en": "I read the book quickly.",
+      "pl": "Szybko przeczytałem tę książkę.",
+      "de": "Ich habe das Buch schnell gelesen.",
+      "level": "A2"
+    },
+    {
+      "en": "They travelled to Munich by train.",
+      "pl": "Pojechali pociągiem do Monachium.",
+      "de": "Sie sind mit dem Zug nach München gefahren.",
+      "level": "A2"
+    },
+    {
+      "en": "She called her brother in the evening.",
+      "pl": "Wieczorem zadzwoniła do swojego brata.",
+      "de": "Sie hat am Abend ihren Bruder angerufen.",
+      "level": "A2"
+    },
+    {
+      "en": "We cleaned the kitchen together.",
+      "pl": "Razem posprzątaliśmy kuchnię.",
+      "de": "Wir haben zusammen die Küche geputzt.",
+      "level": "A2"
+    },
+    {
+      "en": "He brought the keys to the office.",
+      "pl": "On przyniósł klucze do biura.",
+      "de": "Er hat die Schlüssel ins Büro gebracht.",
+      "level": "A2"
+    },
+    {
+      "en": "I found my bag under the table.",
+      "pl": "Znalazłem moją torbę pod stołem.",
+      "de": "Ich habe meine Tasche unter dem Tisch gefunden.",
+      "level": "A2"
+    },
+    {
+      "en": "The doctor examined the patient thoroughly.",
+      "pl": "Lekarz dokładnie zbadał pacjenta.",
+      "de": "Der Arzt hat den Patienten gründlich untersucht.",
+      "level": "B1"
+    },
+    {
+      "en": "We booked the flight online.",
+      "pl": "Zarezerwowaliśmy lot online.",
+      "de": "Wir haben den Flug online gebucht.",
+      "level": "B1"
+    },
+    {
+      "en": "The technician repaired the printer.",
+      "pl": "Technik naprawił drukarkę.",
+      "de": "Der Techniker hat den Drucker repariert.",
+      "level": "B1"
+    },
+    {
+      "en": "She forgot her umbrella on the bus.",
+      "pl": "Ona zapomniała swojego parasola w autobusie.",
+      "de": "Sie hat ihren Regenschirm im Bus vergessen.",
+      "level": "B1"
+    },
+    {
+      "en": "I explained the problem to the neighbour.",
+      "pl": "Wyjaśniłem sąsiadowi ten problem.",
+      "de": "Ich habe dem Nachbarn das Problem erklärt.",
+      "level": "B1"
+    },
+    {
+      "en": "The team discussed the new schedule.",
+      "pl": "Zespół omówił nowy harmonogram.",
+      "de": "Das Team hat den neuen Zeitplan besprochen.",
+      "level": "B1"
+    },
+    {
+      "en": "He lost his house keys on Monday.",
+      "pl": "W poniedziałek zgubił klucze do domu.",
+      "de": "Er hat am Montag seine Hausschlüssel verloren.",
+      "level": "B1"
+    },
+    {
+      "en": "We spent three days by the sea.",
+      "pl": "Spędziliśmy trzy dni nad morzem.",
+      "de": "Wir haben drei Tage am Meer verbracht.",
+      "level": "B1"
+    },
+    {
+      "en": "She wrote a polite reply to the customer.",
+      "pl": "Napisała uprzejmą odpowiedź do klienta.",
+      "de": "Sie hat dem Kunden eine höfliche Antwort geschrieben.",
+      "level": "B1"
+    },
+    {
+      "en": "The guests arrived punctually at six o'clock.",
+      "pl": "Goście przybyli punktualnie o szóstej.",
+      "de": "Die Gäste sind pünktlich um sechs Uhr angekommen.",
+      "level": "B1"
+    },
+    {
+      "en": "I knew his sister from university.",
+      "pl": "Znałem jego siostrę z uniwersytetu.",
+      "de": "Ich habe seine Schwester von der Universität gekannt.",
+      "level": "B1"
+    },
+    {
+      "en": "The city built a new bridge last year.",
+      "pl": "W zeszłym roku miasto wybudowało nowy most.",
+      "de": "Die Stadt hat letztes Jahr eine neue Brücke gebaut.",
+      "level": "B1"
+    },
+    {
+      "en": "He prepared the presentation for Tuesday.",
+      "pl": "Przygotował prezentację na wtorek.",
+      "de": "Er hat die Präsentation für Dienstag vorbereitet.",
+      "level": "B1"
+    },
+    {
+      "en": "We ordered office supplies from a supplier.",
+      "pl": "Zamówiliśmy materiały biurowe od dostawcy.",
+      "de": "Wir haben Büromaterial bei einem Lieferanten bestellt.",
+      "level": "B1"
+    },
+    {
+      "en": "She paid the electricity bill on time.",
+      "pl": "Zapłaciła rachunek za prąd na czas.",
+      "de": "Sie hat die Stromrechnung pünktlich bezahlt.",
+      "level": "B1"
+    },
+    {
+      "en": "The train departed from platform four.",
+      "pl": "Pociąg odjechał z peronu czwartego.",
+      "de": "Der Zug ist von Gleis vier abgefahren.",
+      "level": "B1"
+    },
+    {
+      "en": "I thought about your suggestion all weekend.",
+      "pl": "Przez cały weekend myślałem o twojej propozycji.",
+      "de": "Ich habe das ganze Wochenende über deinen Vorschlag nachgedacht.",
+      "level": "B1"
+    },
+    {
+      "en": "The nurse helped the older lady on the stairs.",
+      "pl": "Pielęgniarka pomogła starszej pani na schodach.",
+      "de": "Die Krankenschwester hat der älteren Dame auf der Treppe geholfen.",
+      "level": "B1"
+    },
+    {
+      "en": "He switched off the computer before leaving.",
+      "pl": "Wyłączył komputer przed wyjściem.",
+      "de": "Er hat den Computer vor dem Gehen ausgeschaltet.",
+      "level": "B1"
+    },
+    {
+      "en": "We met our new colleagues at lunch.",
+      "pl": "Spotkaliśmy naszych nowych kolegów na obiedzie.",
+      "de": "Wir haben unsere neuen Kollegen beim Mittagessen getroffen.",
+      "level": "B1"
+    },
+    {
+      "en": "The parliament passed a stricter environmental law.",
+      "pl": "Parlament uchwalił surowszą ustawę o ochronie środowiska.",
+      "de": "Das Parlament hat ein strengeres Umweltgesetz verabschiedet.",
+      "level": "B2"
+    },
+    {
+      "en": "Accounting posted all incoming invoices before the deadline.",
+      "pl": "Księgowość zaksięgowała wszystkie faktury przychodzące przed terminem.",
+      "de": "Die Buchhaltung hat alle Eingangsrechnungen vor der Frist gebucht.",
+      "level": "B2"
+    },
+    {
+      "en": "The researcher discovered a rare plant in the valley.",
+      "pl": "Badacz odkrył w dolinie rzadką roślinę.",
+      "de": "Der Forscher hat eine seltene Pflanze im Tal entdeckt.",
+      "level": "B2"
+    },
+    {
+      "en": "The bank transferred the approved loan amount immediately.",
+      "pl": "Bank natychmiast przelał zatwierdzoną kwotę kredytu.",
+      "de": "Die Bank hat den genehmigten Kreditbetrag sofort überwiesen.",
+      "level": "B2"
+    },
+    {
+      "en": "The firefighters extinguished the fire in the warehouse quickly.",
+      "pl": "Strażacy szybko ugasili pożar w magazynie.",
+      "de": "Die Feuerwehrleute haben das Feuer im Lagerhaus schnell gelöscht.",
+      "level": "B2"
+    },
+    {
+      "en": "The CFO presented the quarterly figures to the supervisory board.",
+      "pl": "Dyrektor finansowy przedstawił radzie nadzorczej wyniki kwartalne.",
+      "de": "Der Finanzvorstand hat dem Aufsichtsrat die Quartalszahlen präsentiert.",
+      "level": "B2"
+    },
+    {
+      "en": "The journalist compared the two reports carefully.",
+      "pl": "Dziennikarz uważnie porównał oba raporty.",
+      "de": "Der Journalist hat die beiden Berichte sorgfältig verglichen.",
+      "level": "B2"
+    },
+    {
+      "en": "Heavy rain interrupted rail traffic in the region.",
+      "pl": "Silny deszcz przerwał ruch kolejowy w regionie.",
+      "de": "Starker Regen hat den Bahnverkehr in der Region unterbrochen.",
+      "level": "B2"
+    },
+    {
+      "en": "The company reduced its operating costs by ten percent.",
+      "pl": "Spółka obniżyła swoje koszty operacyjne o dziesięć procent.",
+      "de": "Das Unternehmen hat seine Betriebskosten um zehn Prozent gesenkt.",
+      "level": "B2"
+    },
+    {
+      "en": "The university expanded its digital library significantly.",
+      "pl": "Uniwersytet znacznie rozbudował swoją bibliotekę cyfrową.",
+      "de": "Die Universität hat ihre digitale Bibliothek deutlich ausgebaut.",
+      "level": "B2"
+    },
+    {
+      "en": "The witness knew the exact time of the meeting.",
+      "pl": "Świadek znał dokładny czas spotkania.",
+      "de": "Der Zeuge hat den genauen Zeitpunkt des Treffens gewusst.",
+      "level": "B2"
+    },
+    {
+      "en": "The subsidiary repaid the short-term loan on schedule.",
+      "pl": "Spółka zależna spłaciła krótkoterminowy kredyt zgodnie z harmonogramem.",
+      "de": "Die Tochtergesellschaft hat den kurzfristigen Kredit planmäßig zurückgezahlt.",
+      "level": "B2"
+    },
+    {
+      "en": "The police closed the motorway after a serious accident.",
+      "pl": "Policja zamknęła autostradę po poważnym wypadku.",
+      "de": "Die Polizei hat die Autobahn nach einem schweren Unfall gesperrt.",
+      "level": "B2"
+    },
+    {
+      "en": "The software automatically blocked the suspicious login attempt.",
+      "pl": "Oprogramowanie automatycznie zablokowało podejrzaną próbę logowania.",
+      "de": "Die Software hat den verdächtigen Anmeldeversuch automatisch blockiert.",
+      "level": "B2"
+    },
+    {
+      "en": "The tax advisor checked the annual tax return thoroughly.",
+      "pl": "Doradca podatkowy dokładnie sprawdził roczne zeznanie podatkowe.",
+      "de": "Der Steuerberater hat die jährliche Steuererklärung gründlich geprüft.",
+      "level": "B2"
+    },
+    {
+      "en": "The museum opened a retrospective on modern architecture.",
+      "pl": "Muzeum otworzyło retrospektywę poświęconą nowoczesnej architekturze.",
+      "de": "Das Museum hat eine Retrospektive zur modernen Architektur eröffnet.",
+      "level": "B2"
+    },
+    {
+      "en": "The storm damaged dozens of roofs in the coastal town.",
+      "pl": "Burza uszkodziła dziesiątki dachów w nadmorskim mieście.",
+      "de": "Der Sturm hat Dutzende Dächer in der Küstenstadt beschädigt.",
+      "level": "B2"
+    },
+    {
+      "en": "We adjusted the budget for the marketing department.",
+      "pl": "Dostosowaliśmy budżet dla działu marketingu.",
+      "de": "Wir haben das Budget für die Marketingabteilung angepasst.",
+      "level": "B2"
+    },
+    {
+      "en": "The judge rejected the urgent application without a hearing.",
+      "pl": "Sędzia odrzucił pilny wniosek bez rozprawy.",
+      "de": "Der Richter hat den Eilantrag ohne Verhandlung abgelehnt.",
+      "level": "B2"
+    },
+    {
+      "en": "The engineer developed a quieter cooling system for trains.",
+      "pl": "Inżynier opracował cichszy system chłodzenia dla pociągów.",
+      "de": "Der Ingenieur hat ein leiseres Kühlsystem für Züge entwickelt.",
+      "level": "B2"
+    },
+    {
+      "en": "The group increased its revenue despite weak demand.",
+      "pl": "Grupa kapitałowa zwiększyła przychody mimo słabego popytu.",
+      "de": "Der Konzern hat seinen Umsatz trotz schwacher Nachfrage gesteigert.",
+      "level": "B2"
+    },
+    {
+      "en": "The airline cancelled three flights due to dense fog.",
+      "pl": "Linia lotnicza odwołała trzy loty z powodu gęstej mgły.",
+      "de": "Die Fluggesellschaft hat drei Flüge wegen dichten Nebels gestrichen.",
+      "level": "B2"
+    },
+    {
+      "en": "The teacher praised the students for their clear arguments.",
+      "pl": "Nauczyciel pochwalił uczniów za ich jasne argumenty.",
+      "de": "Der Lehrer hat die Schüler für ihre klaren Argumente gelobt.",
+      "level": "B2"
+    },
+    {
+      "en": "The auditor noticed a calculation error in the balance sheet.",
+      "pl": "Audytor zauważył błąd rachunkowy w bilansie.",
+      "de": "Der Prüfer hat einen Rechenfehler in der Bilanz bemerkt.",
+      "level": "B2"
+    },
+    {
+      "en": "The hospital introduced electronic patient records this spring.",
+      "pl": "Wiosną szpital wprowadził elektroniczną dokumentację medyczną.",
+      "de": "Das Krankenhaus hat in diesem Frühjahr elektronische Patientenakten eingeführt.",
+      "level": "B2"
+    },
+    {
+      "en": "The citizens' initiative collected five thousand signatures.",
+      "pl": "Inicjatywa obywatelska zebrała pięć tysięcy podpisów.",
+      "de": "Die Bürgerinitiative hat fünftausend Unterschriften gesammelt.",
+      "level": "B2"
+    },
+    {
+      "en": "The customer settled the overdue invoice after a reminder.",
+      "pl": "Klient uregulował przeterminowaną fakturę po przypomnieniu.",
+      "de": "Der Kunde hat die überfällige Rechnung nach einer Erinnerung beglichen.",
+      "level": "B2"
+    },
+    {
+      "en": "The composer composed a short piece for cello and piano.",
+      "pl": "Kompozytor skomponował krótki utwór na wiolonczelę i fortepian.",
+      "de": "Der Komponist hat ein kurzes Stück für Cello und Klavier komponiert.",
+      "level": "B2"
+    },
+    {
+      "en": "The ministry postponed the hearing until autumn.",
+      "pl": "Ministerstwo przełożyło wysłuchanie na jesień.",
+      "de": "Das Ministerium hat die Anhörung auf den Herbst verschoben.",
+      "level": "B2"
+    },
+    {
+      "en": "The controller calculated the unit costs for each product line.",
+      "pl": "Kontroler obliczył koszty jednostkowe dla każdej linii produktów.",
+      "de": "Der Controller hat die Stückkosten für jede Produktlinie berechnet.",
+      "level": "B2"
+    },
+    {
+      "en": "The athlete broke the national record in the final.",
+      "pl": "Lekkoatleta pobił rekord kraju w finale.",
+      "de": "Der Leichtathlet hat im Finale den nationalen Rekord gebrochen.",
+      "level": "B2"
+    },
+    {
+      "en": "The author named three historical sources in the foreword.",
+      "pl": "Autor wymienił w przedmowie trzy źródła historyczne.",
+      "de": "Der Autor hat im Vorwort drei historische Quellen genannt.",
+      "level": "B2"
+    },
+    {
+      "en": "The management board approved the investment plan yesterday.",
+      "pl": "Zarząd zatwierdził wczoraj plan inwestycyjny.",
+      "de": "Der Vorstand hat gestern den Investitionsplan genehmigt.",
+      "level": "B2"
+    },
+    {
+      "en": "The laboratory tested the water samples for heavy metals.",
+      "pl": "Laboratorium zbadało próbki wody pod kątem metali ciężkich.",
+      "de": "Das Labor hat die Wasserproben auf Schwermetalle getestet.",
+      "level": "B2"
+    },
+    {
+      "en": "The municipality built a modern solar park outside the town.",
+      "pl": "Gmina wybudowała nowoczesny park solarny poza miastem.",
+      "de": "Die Gemeinde hat einen modernen Solarpark außerhalb der Stadt errichtet.",
+      "level": "B2"
+    },
+    {
+      "en": "Energy prices rose sharply during the winter months.",
+      "pl": "Ceny energii gwałtownie wzrosły w miesiącach zimowych.",
+      "de": "Die Energiepreise sind in den Wintermonaten stark gestiegen.",
+      "level": "B2"
+    },
+    {
+      "en": "The editorial team interviewed several witnesses on site.",
+      "pl": "Redakcja przeprowadziła na miejscu wywiady z kilkoma świadkami.",
+      "de": "Die Redaktion hat mehrere Zeugen vor Ort interviewt.",
+      "level": "B2"
+    },
+    {
+      "en": "The exhibition attracted thousands of visitors from abroad.",
+      "pl": "Wystawa przyciągnęła tysiące gości z zagranicy.",
+      "de": "Die Ausstellung hat Tausende Besucher aus dem Ausland angezogen.",
+      "level": "B2"
+    },
+    {
+      "en": "The treasury team hedged the currency risk with forward contracts.",
+      "pl": "Zespół skarbu zabezpieczył ryzyko walutowe kontraktami terminowymi.",
+      "de": "Das Treasury-Team hat das Währungsrisiko mit Termingeschäften abgesichert.",
+      "level": "B2"
+    },
+    {
+      "en": "She read the fine print attentively before signing.",
+      "pl": "Przeczytała uważnie drobny druk przed podpisaniem.",
+      "de": "Sie hat das Kleingedruckte vor der Unterschrift aufmerksam gelesen.",
+      "level": "B2"
+    },
+    {
+      "en": "The constitutional court annulled the disputed regulation immediately.",
+      "pl": "Sąd konstytucyjny natychmiast uchylił sporne rozporządzenie.",
+      "de": "Das Verfassungsgericht hat die umstrittene Verordnung umgehend aufgehoben.",
+      "level": "C1"
+    },
+    {
+      "en": "The group recognised a substantial impairment loss on goodwill.",
+      "pl": "Grupa ujęła znaczny odpis z tytułu utraty wartości firmy.",
+      "de": "Der Konzern hat eine erhebliche Wertminderung auf den Firmenwert erfasst.",
+      "level": "C1"
+    },
+    {
+      "en": "The delegation submitted a detailed proposal for the energy transition.",
+      "pl": "Delegacja złożyła szczegółową propozycję transformacji energetycznej.",
+      "de": "Die Delegation hat einen detaillierten Vorschlag zur Energiewende vorgelegt.",
+      "level": "C1"
+    },
+    {
+      "en": "The historian refuted the popular thesis with archival documents.",
+      "pl": "Historyk obalił popularną tezę za pomocą dokumentów archiwalnych.",
+      "de": "Der Historiker hat die verbreitete These mit Archivdokumenten widerlegt.",
+      "level": "C1"
+    },
+    {
+      "en": "The statutory auditor issued an unqualified audit opinion yesterday.",
+      "pl": "Biegły rewident wydał wczoraj opinię z badania bez zastrzeżeń.",
+      "de": "Der Abschlussprüfer hat gestern einen uneingeschränkten Bestätigungsvermerk erteilt.",
+      "level": "C1"
+    },
+    {
+      "en": "The supervisory authority investigated a possible breach of data protection.",
+      "pl": "Organ nadzorczy zbadał możliwe naruszenie ochrony danych.",
+      "de": "Die Aufsichtsbehörde hat einen möglichen Verstoß gegen den Datenschutz untersucht.",
+      "level": "C1"
+    },
+    {
+      "en": "The parliamentary committee appointed an independent expert.",
+      "pl": "Komisja parlamentarna powołała niezależnego eksperta.",
+      "de": "Der Parlamentsausschuss hat einen unabhängigen Sachverständigen berufen.",
+      "level": "C1"
+    },
+    {
+      "en": "The company refinanced its syndicated loan ahead of maturity.",
+      "pl": "Spółka zrefinansowała swój kredyt konsorcjalny przed terminem zapadalności.",
+      "de": "Das Unternehmen hat seinen Konsortialkredit vor Fälligkeit refinanziert.",
+      "level": "C1"
+    },
+    {
+      "en": "The diplomatic mission achieved a breakthrough in the negotiations.",
+      "pl": "Misja dyplomatyczna osiągnęła przełom w negocjacjach.",
+      "de": "Die diplomatische Mission hat einen Durchbruch in den Verhandlungen erzielt.",
+      "level": "C1"
+    },
+    {
+      "en": "The research institute published comprehensive climate data.",
+      "pl": "Instytut badawczy opublikował kompleksowe dane klimatyczne.",
+      "de": "Das Forschungsinstitut hat umfassende Klimadaten veröffentlicht.",
+      "level": "C1"
+    },
+    {
+      "en": "The CFO explained the decline in operating margin to analysts.",
+      "pl": "Dyrektor finansowy wyjaśnił analitykom spadek marży operacyjnej.",
+      "de": "Der Finanzvorstand hat den Analysten den Rückgang der operativen Marge erläutert.",
+      "level": "C1"
+    },
+    {
+      "en": "The municipality recognised the historic building as a protected monument.",
+      "pl": "Gmina uznała zabytkowy budynek za zabytek.",
+      "de": "Die Gemeinde hat das historische Gebäude als Denkmal anerkannt.",
+      "level": "C1"
+    },
+    {
+      "en": "The prosecutor filed an indictment against the former manager.",
+      "pl": "Prokurator wniósł akt oskarżenia przeciwko byłemu menedżerowi.",
+      "de": "Die Staatsanwaltschaft hat Anklage gegen den ehemaligen Manager erhoben.",
+      "level": "C1"
+    },
+    {
+      "en": "The subsidiary reconciled all intercompany balances at year-end.",
+      "pl": "Spółka zależna uzgodniła na koniec roku wszystkie salda wewnątrzgrupowe.",
+      "de": "Die Tochtergesellschaft hat alle konzerninternen Salden zum Jahresende abgestimmt.",
+      "level": "C1"
+    },
+    {
+      "en": "The university senate elected a new vice-president for research.",
+      "pl": "Senat uczelni wybrał nowego wiceprezydenta ds. badań.",
+      "de": "Der Universitätssenat hat einen neuen Vizepräsidenten für Forschung gewählt.",
+      "level": "C1"
+    },
+    {
+      "en": "The journalist critically questioned the official statistics.",
+      "pl": "Dziennikarz krytycznie zakwestionował oficjalne statystyki.",
+      "de": "Der Journalist hat die offiziellen Statistiken kritisch hinterfragt.",
+      "level": "C1"
+    },
+    {
+      "en": "The bank strengthened its common equity tier 1 ratio through retained earnings.",
+      "pl": "Bank wzmocnił swój współczynnik kapitału podstawowego poprzez zyski zatrzymane.",
+      "de": "Die Bank hat ihre harte Kernkapitalquote durch einbehaltene Gewinne gestärkt.",
+      "level": "C1"
+    },
+    {
+      "en": "The ministry coordinated a nationwide disaster-relief exercise.",
+      "pl": "Ministerstwo skoordynowało ogólnokrajowe ćwiczenia z zakresu ochrony przed katastrofami.",
+      "de": "Das Ministerium hat eine bundesweite Katastrophenschutzübung koordiniert.",
+      "level": "C1"
+    },
+    {
+      "en": "The opposing party contradicted the central claims of the witness.",
+      "pl": "Strona przeciwna zaprzeczyła głównym twierdzeniom świadka.",
+      "de": "Die Gegenseite hat den zentralen Aussagen des Zeugen widersprochen.",
+      "level": "C1"
+    },
+    {
+      "en": "The group reported a slight increase in net debt.",
+      "pl": "Grupa wykazała niewielki wzrost zadłużenia netto.",
+      "de": "Der Konzern hat einen leichten Anstieg der Nettoverschuldung ausgewiesen.",
+      "level": "C1"
+    },
+    {
+      "en": "The Supreme Court clarified a long-disputed procedural question in its ruling.",
+      "pl": "Sąd Najwyższy wyjaśnił w swoim orzeczeniu długo sporną kwestię proceduralną.",
+      "de": "Der Oberste Gerichtshof hat in seinem Urteil eine lang umstrittene Verfahrensfrage geklärt.",
+      "level": "C2"
+    },
+    {
+      "en": "The parent company fully consolidated three foreign acquisitions for the first time.",
+      "pl": "Spółka dominująca po raz pierwszy w pełni skonsolidowała trzy zagraniczne przejęcia.",
+      "de": "Das Mutterunternehmen hat drei ausländische Übernahmen erstmals vollständig konsolidiert.",
+      "level": "C2"
+    },
+    {
+      "en": "The philosopher challenged the prevailing consensus with a rigorous argument.",
+      "pl": "Filozof zakwestionował panujący konsensus za pomocą ścisłego argumentu.",
+      "de": "Der Philosoph hat den herrschenden Konsens mit einem stringenten Argument infrage gestellt.",
+      "level": "C2"
+    },
+    {
+      "en": "The audit committee demanded a comprehensive root-cause analysis from internal audit.",
+      "pl": "Komitet audytu zażądał od audytu wewnętrznego kompleksowej analizy przyczyn źródłowych.",
+      "de": "Der Prüfungsausschuss hat von der Innenrevision eine umfassende Ursachenanalyse gefordert.",
+      "level": "C2"
+    },
+    {
+      "en": "The linguist reconstructed an extinct dialect from medieval manuscripts.",
+      "pl": "Językoznawca zrekonstruował wymarły dialekt ze średniowiecznych rękopisów.",
+      "de": "Der Sprachwissenschaftler hat einen ausgestorbenen Dialekt aus mittelalterlichen Handschriften rekonstruiert.",
+      "level": "C2"
+    },
+    {
+      "en": "The statutory filing reflected a conservative fair-value adjustment on illiquid assets.",
+      "pl": "Obowiązkowy raport odzwierciedlił ostrożną korektę wartości godziwej niepłynnych aktywów.",
+      "de": "Die Pflichtveröffentlichung hat eine vorsichtige Zeitwertanpassung bei illiquiden Vermögenswerten widergespiegelt.",
+      "level": "C2"
+    },
+    {
+      "en": "The diplomat mediated a fragile ceasefire after months of stalemate.",
+      "pl": "Dyplomata wynegocjował kruche zawieszenie broni po miesiącach impasu.",
+      "de": "Der Diplomat hat nach monatelangem Stillstand einen fragilen Waffenstillstand vermittelt.",
+      "level": "C2"
+    },
+    {
+      "en": "The regulator imposed a binding capital surcharge on the systemically important institution.",
+      "pl": "Organ nadzoru nałożył wiążący narzut kapitałowy na instytucję o znaczeniu systemowym.",
+      "de": "Die Aufsichtsbehörde hat dem systemrelevanten Institut einen verbindlichen Kapitalzuschlag auferlegt.",
+      "level": "C2"
+    },
+    {
+      "en": "The curator restored a severely damaged Baroque altarpiece for the exhibition.",
+      "pl": "Konserwator odrestaurował poważnie uszkodzony barokowy obraz ołtarzowy na wystawę.",
+      "de": "Der Kurator hat ein stark beschädigtes Barockaltarbild für die Ausstellung restauriert.",
+      "level": "C2"
+    },
+    {
+      "en": "The committee adopted a binding resolution despite considerable reservations.",
+      "pl": "Komisja przyjęła wiążącą uchwałę mimo znacznych zastrzeżeń.",
+      "de": "Der Ausschuss hat trotz erheblicher Bedenken eine verbindliche Entschließung gefasst.",
+      "level": "C2"
+    }
+  ]
+}
